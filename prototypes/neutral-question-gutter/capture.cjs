@@ -5,7 +5,7 @@ const assert=require('node:assert/strict');
 const path=require('node:path');
 const source=readFileSync(path.join(__dirname,'index.html'));
 const sha256=createHash('sha256').update(source).digest('hex');
-assert.equal(createHash('sha1').update(Buffer.concat([Buffer.from('blob '+source.length+'\0'),source])).digest('hex'),'8005b0192dfca70dc659b7fb804d0875fe8933aa','Expected exact committed study');
+assert.equal(createHash('sha1').update(Buffer.concat([Buffer.from('blob '+source.length+'\0'),source])).digest('hex'),'add647ce74c54e8c6da8ce86cf6037e69e0493c1','Expected exact committed study');
 (async()=>{
  const out=process.env.QUESTION_GUTTER_EVIDENCE_DIR||'question-gutter-evidence';
  mkdirSync(out,{recursive:true});
@@ -42,6 +42,11 @@ assert.equal(createHash('sha1').update(Buffer.concat([Buffer.from('blob '+source
  }
  try {
    await page.setContent(source.toString('utf8'),{waitUntil:'load'});
+   assert.equal(await page.locator('.brand > .brand-logo').count(),2);
+   assert.equal(await page.locator('.brand strong').count(),0);
+   assert.equal(await page.locator('.nav .brand-logo').getAttribute('aria-label'),'Exam App');
+   assert(await page.locator('.nav .brand-logo').isVisible());
+   assert.equal(await page.locator('.nav .brand-logo').evaluate(el=>getComputedStyle(el).width),'28px');
    await page.locator('input[data-id="0"][value="2"]').check();
    await page.locator('[data-answer="0"]').click();
    await page.locator('.result.bad').waitFor();
@@ -55,6 +60,16 @@ assert.equal(createHash('sha1').update(Buffer.concat([Buffer.from('blob '+source
    assert.equal(await page.locator('#app').getAttribute('data-dark'),'true');
    await verifyGutter(true);
    await capture('dark.png');
+   await page.locator('.toggle').click();
+   await page.mouse.move(1000,850);
+   await page.locator('.toggle').evaluate(el=>el.blur());
+   assert(await page.locator('.toggle .rail-logo').isVisible());
+   assert(!(await page.locator('.nav .brand > .brand-logo').isVisible()));
+   await capture('collapsed-dark.png');
+   await page.locator('.toggle').hover();
+   assert(await page.locator('.toggle .glyph').isVisible());
+   await page.locator('.toggle').click();
+   assert(await page.locator('.nav .brand-logo').isVisible());
    await page.setViewportSize({width:390,height:844});
    await page.locator('.theme-toggle').click();
    assert.equal(await page.locator('#app').getAttribute('data-dark'),'false');
@@ -63,6 +78,8 @@ assert.equal(createHash('sha1').update(Buffer.concat([Buffer.from('blob '+source
    assert(await page.evaluate(()=>document.documentElement.scrollWidth===innerWidth));
    await page.locator('.mobiletoggle').click();
    assert(await page.locator('.drawer').evaluate(el=>el.open));
+   assert(await page.locator('.drawer .brand-logo').isVisible());
+   await capture('drawer-light.png');
    await page.keyboard.press('Escape');
    assert(!(await page.locator('.drawer').evaluate(el=>el.open)));
    await page.locator('#fail').evaluate(el=>el.click());
@@ -72,6 +89,6 @@ assert.equal(createHash('sha1').update(Buffer.concat([Buffer.from('blob '+source
    await page.locator('[data-answer="1"]').click();
    await page.locator('.result.ok').waitFor();
    assert.deepEqual(errors,[]);
-   writeFileSync(path.join(out,'manifest.json'),JSON.stringify({commit:process.env.GITHUB_SHA||null,sourceSha256:sha256,chromium:browser.version(),captures,checks:['incorrect and correct cue','locked answer','theme','mobile width','drawer and Escape','failure preserves choice','successful retry','no page errors','neutral number colors, typography and alignment in both themes and mobile'],limitations:'Exploratory sample only; no full accessibility or product acceptance.'},null,2)+'\n');
+   writeFileSync(path.join(out,'manifest.json'),JSON.stringify({commit:process.env.GITHUB_SHA||null,sourceSha256:sha256,chromium:browser.version(),captures,checks:['incorrect and correct cue','locked answer','theme','mobile width','drawer and Escape','failure preserves choice','successful retry','no page errors','standalone logo in header and drawer','collapsed mark and contextual expand glyph','neutral number colors, typography and alignment in both themes and mobile'],limitations:'Exploratory sample only; no full accessibility or product acceptance.'},null,2)+'\n');
  } finally {await browser.close()}
 })().catch(error=>{console.error(error);process.exitCode=1});

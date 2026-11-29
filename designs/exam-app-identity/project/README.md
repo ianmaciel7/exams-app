@@ -77,3 +77,7 @@ The [separate amber/neutral workspace study](../../../prototypes/amber-craft-stu
 ### Selected question numbering
 
 The owner selected Arc-style neutral gray numbering on 2026-11-29. See the [component direction and independent revision](../../../prototypes/neutral-question-gutter/README.md). Use its margin anatomy in subsequent identity studies. This selection does not approve the Arc or Current palette, final branding, native token changes, Mockup stage entry or runtime accessibility. Preserve earlier studies and the active wireframe baseline.
+
+### Standalone header mark exploration
+
+On 2026-11-29 the owner requested replacing the adjacent icon and product text with a logo. The [neutral question gutter study](../../../prototypes/neutral-question-gutter/README.md) now explores the standalone provisional mark in its current theme colors, without a visible wordmark. Retain the original horizontal lockups and canonical assets as historical identity candidates. Final symbol, palette and native Mockup acceptance remain pending.
