@@ -81,3 +81,7 @@ The owner selected Arc-style neutral gray numbering on 2026-11-29. See the [comp
 ### Standalone header mark exploration
 
 On 2026-11-29 the owner requested replacing the adjacent icon and product text with a logo. The [neutral question gutter study](../../../prototypes/neutral-question-gutter/README.md) now explores the standalone provisional mark in its current theme colors, without a visible wordmark. Retain the original horizontal lockups and canonical assets as historical identity candidates. Final symbol, palette and native Mockup acceptance remain pending.
+
+### Temporary animated character benchmark
+
+The owner requested a temporary Grok Bot-like idle mark for the [neutral question gutter study](../../../prototypes/neutral-question-gutter/README.md) prior to further identity exploration. The independently drawn SVG and CSS motion are limited to that prototype; they do not replace canonical identity assets or imply exact xAI animation parity. Final identity, accessibility acceptance and stage progression remain pending.
