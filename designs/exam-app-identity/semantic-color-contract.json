@@ -29,8 +29,8 @@
     "indicator.incorrect": "incorrect",
     "indicator.technical-error": "technical-error",
     "boundary.functional": "boundary",
-    "overlay.light": "ink-alpha-40-or-42",
-    "overlay.dark": "black-alpha-56",
+    "overlay.light": "scrim at scrim-light opacity",
+    "overlay.dark": "scrim at scrim-dark opacity",
     "action.primary.hover": "action-hover",
     "action.primary.pressed": "action-pressed",
     "text.question-index": "question-index"
@@ -50,7 +50,7 @@
     },
     {
       "state": "selected+hover",
-      "surface": "pending-owner",
+      "surface": "tint (retain selection cue)",
       "foreground": "ink",
       "independentCue": "preserve selected cue"
     },
@@ -62,20 +62,20 @@
     },
     {
       "state": "hover/pressed primary",
-      "surface": "pending-owner",
+      "surface": "action-hover / action-pressed",
       "foreground": "on-brand",
       "independentCue": "no geometry shift"
     },
     {
       "state": "disabled",
-      "surface": "mix-8",
+      "surface": "surface-disabled",
       "foreground": "muted",
       "independentCue": "disabled semantics, stable dimensions"
     },
     {
       "state": "pending",
-      "surface": "pending-owner",
-      "foreground": "pending-owner",
+      "surface": "surface-pending",
+      "foreground": "muted",
       "independentCue": "Submitting and busy semantics"
     },
     {
@@ -98,8 +98,8 @@
     },
     {
       "state": "technical error",
-      "surface": "pending-owner",
-      "foreground": "pending-owner",
+      "surface": "ground",
+      "foreground": "technical-error",
       "independentCue": "failure message and safe Retry retaining selection"
     },
     {
