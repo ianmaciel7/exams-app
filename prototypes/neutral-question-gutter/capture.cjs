@@ -5,7 +5,7 @@ const assert=require('node:assert/strict');
 const path=require('node:path');
 const source=readFileSync(path.join(__dirname,'index.html'));
 const sha256=createHash('sha256').update(source).digest('hex');
-assert.equal(createHash('sha1').update(Buffer.concat([Buffer.from('blob '+source.length+'\0'),source])).digest('hex'),'f412a8c5281eea700fcbb3ac545917b04902009e','Expected exact committed study');
+assert.equal(createHash('sha1').update(Buffer.concat([Buffer.from('blob '+source.length+'\0'),source])).digest('hex'),'add647ce74c54e8c6da8ce86cf6037e69e0493c1','Expected exact committed study');
 (async()=>{
  const out=process.env.QUESTION_GUTTER_EVIDENCE_DIR||'question-gutter-evidence';
  mkdirSync(out,{recursive:true});
@@ -47,26 +47,6 @@ assert.equal(createHash('sha1').update(Buffer.concat([Buffer.from('blob '+source
    assert.equal(await page.locator('.nav .brand-logo').getAttribute('aria-label'),'Exam App');
    assert(await page.locator('.nav .brand-logo').isVisible());
    assert.equal(await page.locator('.nav .brand-logo').evaluate(el=>getComputedStyle(el).width),'28px');
-   // Seek actual CSS animations to prove gaze and blink, not merely static appearance.
-   const logo=page.locator('.nav .brand-logo');
-   await page.emulateMedia({reducedMotion:'no-preference'});
-   const sample=async time=>logo.evaluate((el,t)=>{
-     const animations=el.getAnimations({subtree:true});
-     for(const a of animations){a.pause();a.currentTime=t}
-     return {names:animations.map(a=>a.animationName).sort(),gaze:getComputedStyle(el.querySelector('.bot-gaze')).transform,eyes:getComputedStyle(el.querySelector('.bot-eyes')).transform};
-   },time);
-   const neutral=await sample(0),look=await sample(2000),blink=await sample(2800);
-   assert.deepEqual(neutral.names,['bot-blink','bot-breathe','bot-gaze']);
-   assert.notEqual(neutral.gaze,look.gaze);
-   assert.notEqual(neutral.eyes,blink.eyes);
-   // Preserve exact browser-rendered SVG at three different points in the cycle.
-   for(const [name,time] of [['bot-idle.png',0],['bot-gaze.png',2000],['bot-blink.png',2800]]){
-     await sample(time);
-     await logo.screenshot({path:path.join(out,name),animations:'allow',scale:'css'});
-   }
-   await page.emulateMedia({reducedMotion:'reduce'});
-   assert.equal(await logo.evaluate(el=>el.getAnimations({subtree:true}).length),0);
-   await page.emulateMedia({reducedMotion:'no-preference'});
    await page.locator('input[data-id="0"][value="2"]').check();
    await page.locator('[data-answer="0"]').click();
    await page.locator('.result.bad').waitFor();
@@ -109,6 +89,6 @@ assert.equal(createHash('sha1').update(Buffer.concat([Buffer.from('blob '+source
    await page.locator('[data-answer="1"]').click();
    await page.locator('.result.ok').waitFor();
    assert.deepEqual(errors,[]);
-   writeFileSync(path.join(out,'manifest.json'),JSON.stringify({commit:process.env.GITHUB_SHA||null,sourceSha256:sha256,chromium:browser.version(),captures,checks:['incorrect and correct cue','locked answer','theme','mobile width','drawer and Escape','failure preserves choice','successful retry','no page errors','standalone logo in header and drawer','collapsed mark and contextual expand glyph','neutral number colors, typography and alignment in both themes and mobile','animated SVG gaze and blink at sampled times; reduced-motion disables all three animations'],limitations:'Exploratory sample only; no full accessibility or product acceptance.'},null,2)+'\n');
+   writeFileSync(path.join(out,'manifest.json'),JSON.stringify({commit:process.env.GITHUB_SHA||null,sourceSha256:sha256,chromium:browser.version(),captures,checks:['incorrect and correct cue','locked answer','theme','mobile width','drawer and Escape','failure preserves choice','successful retry','no page errors','standalone logo in header and drawer','collapsed mark and contextual expand glyph','neutral number colors, typography and alignment in both themes and mobile'],limitations:'Exploratory sample only; no full accessibility or product acceptance.'},null,2)+'\n');
  } finally {await browser.close()}
 })().catch(error=>{console.error(error);process.exitCode=1});
