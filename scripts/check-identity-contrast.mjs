@@ -91,6 +91,7 @@ const pairs = [
     null
   ]
 ];
+pairs.push(...[["brand-mark","ground",3],["brand-mark","navigation",3],["technical-error","ground",4.5],["technical-error","tint",4.5],["boundary","ground",3],["boundary","navigation",3],["question-index","ground",4.5],["ink","navigation",4.5],["muted","navigation",4.5],["ink","surface-raised",4.5],["ink","surface-hover",4.5],["ink","surface-pressed",4.5],["muted","surface-disabled",4.5],["muted","surface-pending",4.5],["on-brand","action-hover",4.5],["on-brand","action-pressed",4.5],["on-tooltip","tooltip",4.5]]);
 const tokens=JSON.parse(readFileSync(new URL('../designs/exam-app-identity/project/tokens.json',import.meta.url),'utf8'));
 const css=readFileSync(new URL('../designs/exam-app-identity/project/tokens.css',import.meta.url),'utf8');
 const contract=JSON.parse(readFileSync(new URL('../designs/exam-app-identity/semantic-color-contract.json',import.meta.url),'utf8'));

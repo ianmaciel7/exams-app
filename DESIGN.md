@@ -101,3 +101,7 @@ At the owner's request, remove the adjacent plain-text product name and generic 
 ## Standalone prototype removal — 2026-11-29
 
 At the owner's request, Amber Craft, Current, Neutral Question Gutter and Animated Avatar were deleted from the active dev branch. Earlier descriptions are historical only and do not represent available demos. The native design studies, approved wireframe baseline, release stage and canonical identity assets remain unchanged. Future interactive prototypes require a new explicit decision.
+
+## Index identity revision 2 — 2026-11-29
+
+The owner requested a complete identity redesign. The [native identity](designs/exam-app-identity/project/README.md) now contains the Index proposal: an unboxed geometric mark, raspberry signature pigment, graphite actions, neutral reading surfaces, separate focus and evaluation roles, typography, geometry, spacing, elevation, motion and component state specimens. Companion native visual studies use the revised assets. The old teal direction remains in Git history; the approved grayscale High-Fidelity board, release state and product behavior are unchanged. Identity approval and runtime validation remain open (#23/#24). No standalone prototype was created.

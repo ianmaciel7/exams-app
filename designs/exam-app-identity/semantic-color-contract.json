@@ -1,36 +1,39 @@
 {
   "status": "provisional-not-approved",
-  "scope": "v0.1.0 identity exploration; no High-Fidelity or production token change",
+  "scope": "Index identity revision 2, provisional; no approved High-Fidelity or production change",
   "primitiveSource": "project/tokens.json (opaque sRGB values; reference/semantic values currently share storage)",
   "roles": {
     "surface.workspace": "ground",
-    "surface.navigation": "mix-4",
-    "surface.rail": "mix-4",
+    "surface.navigation": "navigation",
+    "surface.rail": "navigation",
     "surface.drawer": "ground",
     "surface.notice.light": "mix-5",
     "surface.notice.dark": "mix-6",
-    "surface.disabled": "mix-8",
-    "surface.hover": "pending-owner",
-    "surface.pressed": "pending-owner",
-    "surface.pending": "pending-owner",
-    "surface.tooltip": "pending-owner",
+    "surface.disabled": "surface-disabled",
+    "surface.hover": "surface-hover",
+    "surface.pressed": "surface-pressed",
+    "surface.pending": "surface-pending",
+    "surface.tooltip": "tooltip",
     "surface.selected": "tint",
     "text.primary": "ink",
     "text.secondary": "muted",
     "text.on-action": "on-brand",
     "icon.default": "muted",
     "icon.selected": "brand",
-    "brand.identity": "brand",
+    "brand.identity": "brand-mark",
     "action.primary": "brand",
     "action.ghost": "ink",
     "indicator.checked": "brand",
     "indicator.focus": "focus",
     "indicator.correct": "correct",
     "indicator.incorrect": "incorrect",
-    "indicator.technical-error": "pending-owner",
-    "boundary.functional": "pending-owner",
+    "indicator.technical-error": "technical-error",
+    "boundary.functional": "boundary",
     "overlay.light": "ink-alpha-40-or-42",
-    "overlay.dark": "black-alpha-56"
+    "overlay.dark": "black-alpha-56",
+    "action.primary.hover": "action-hover",
+    "action.primary.pressed": "action-pressed",
+    "text.question-index": "question-index"
   },
   "combinedStates": [
     {
@@ -170,11 +173,9 @@
       "provisional identity in approved grayscale wireframes"
     ],
     "pending": [
-      "meaningfully different identity alternatives and owner choice",
-      "actual hover/pressed/tooltip/loading/technical-error role values",
-      "rendered contrast and required indicator adjacency",
-      "forced colors, keyboard, touch, screen reader announcements and safe retry",
-      "canonical native token aliases/generated CSS and API regeneration after approval"
+      "Owner approval of Index identity revision 2",
+      "Rendered contrast, exact font rendering and indicator adjacency",
+      "Forced colors, keyboard, touch, screen reader announcements, long content and safe retry"
     ]
   }
 }

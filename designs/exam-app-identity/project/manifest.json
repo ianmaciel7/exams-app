@@ -7,7 +7,23 @@
     "tokens.css"
   ],
   "libraries": [],
-  "components": [],
+  "components": [
+    {
+      "name": "ActionStates",
+      "group": "Actions",
+      "summary": "Primary, ghost, hover, pressed, disabled and pending states; static swatches with focusable controls."
+    },
+    {
+      "name": "QuestionStates",
+      "group": "Reading",
+      "summary": "Neutral question gutter and explicit answer evaluation indicators."
+    },
+    {
+      "name": "NavigationAndFeedback",
+      "group": "Navigation",
+      "summary": "Navigation, selected item, and technical failure are independent of brand and correctness."
+    }
+  ],
   "assetGroups": [
     {
       "name": "Logos",
@@ -21,9 +37,9 @@
     }
   ],
   "lastChange": {
-    "by": "Codex",
-    "at": "2026-11-27T00:00:00Z",
-    "via": "Codex",
-    "note": "Added integrated horizontal logos for light and dark surfaces"
+    "by": "ChatGPT",
+    "at": "2026-11-29T19:30:00Z",
+    "via": "ChatGPT",
+    "note": "Index identity revision 2, pending owner approval"
   }
 }

@@ -1,73 +1,149 @@
-/* Exam App — generated from tokens.json */
+/* Exam App — compiled from tokens.json */
 :root, [data-theme="light"] {
-  --ground: #fafbf8; /* Main reading surface. */
-  --ink: #192823; /* Primary text on ground. */
-  --muted: #4d6158; /* Secondary text on ground. */
-  --brand: #155b55; /* Mark and primary actions. */
-  --on-brand: #ffffff; /* Text and symbol on brand. */
-  --tint: #dbede2; /* Selected surfaces with an explicit selection cue. */
-  --focus: #155b55; /* Separated keyboard focus outline on ground. */
-  --correct: #286044; /* Correct label on ground. */
-  --incorrect: #9a3731; /* Incorrect label on ground. */
+  --ground: #fafaf9;
+  --ink: #1c1d21;
+  --muted: #555861;
+  --brand: #222329;
+  --on-brand: #ffffff;
+  --brand-mark: #a50e50;
+  --tint: #e7e7e9;
+  --focus: #2859b6;
+  --correct: #196040;
+  --incorrect: #a12b36;
+  --technical-error: #795015;
+  --navigation: #f0f0ef;
+  --surface-raised: #ffffff;
+  --surface-hover: #eeeeef;
+  --surface-pressed: #dddee1;
+  --surface-disabled: #eeeeef;
+  --surface-pending: #f0f0f1;
+  --action-hover: #34363d;
+  --action-pressed: #111216;
+  --boundary: #747780;
+  --divider: #dadbdd;
+  --tooltip: #222329;
+  --on-tooltip: #ffffff;
+  --question-index: #555861;
+  --scrim: #000000;
+  --shadow-popover: 0 1px 3px rgba(17,18,22,.12), 0 8px 24px rgba(17,18,22,.10);
 }
 [data-theme="dark"] {
-  --ground: #141e1b;
-  --ink: #f4f8f4;
-  --muted: #b6c9bf;
-  --brand: #8cd7ba;
-  --on-brand: #102c26;
-  --tint: #304d40;
-  --focus: #8cd7ba;
-  --correct: #a0deb4;
-  --incorrect: #fdb1a4;
+  --ground: #17181b;
+  --ink: #f2f2f4;
+  --muted: #b8bac2;
+  --brand: #e8e8ea;
+  --on-brand: #18191d;
+  --brand-mark: #ff8bb8;
+  --tint: #34363d;
+  --focus: #9bbeff;
+  --correct: #92d5ae;
+  --incorrect: #ffb2b6;
+  --technical-error: #f1cb81;
+  --navigation: #202126;
+  --surface-raised: #23252a;
+  --surface-hover: #2a2c31;
+  --surface-pressed: #373941;
+  --surface-disabled: #292b31;
+  --surface-pending: #292b31;
+  --action-hover: #d6d7dc;
+  --action-pressed: #bec0c8;
+  --boundary: #898d98;
+  --divider: #34363d;
+  --tooltip: #e8e8ea;
+  --on-tooltip: #18191d;
+  --question-index: #b8bac2;
+  --scrim: #000000;
+  --shadow-popover: 0 1px 3px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
 }
 :root {
-  --space-1: 4px; /* Focus separation and inline gaps. */
-  --space-2: 8px; /* Gap between related controls and labels. */
-  --space-4: 16px; /* Control and compact surface padding. */
-  --space-8: 32px; /* Space between question groups. */
-  --radius-none: 0px; /* Flush workspace boundary. */
-  --radius-control: 6px; /* Control and brand tile corners. */
-  --radius-group: 12px; /* Contained samples and overlay surfaces. */
-  --font-sans: system-ui, sans-serif;
-  --text-display: 750 72px/0.95 var(--font-sans);
-  --text-heading: 700 28px/36px var(--font-sans);
-  --text-question: 600 20px/30px var(--font-sans);
-  --text-body: 400 16px/25px var(--font-sans);
-  --text-label: 600 14px/20px var(--font-sans);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --radius-none: 0px;
+  --radius-control: 4px;
+  --radius-group: 8px;
+  --radius-round: 999px;
+  --duration-feedback: 100ms;
+  --duration-overlay: 180ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --scrim-light: 0.40;
+  --scrim-dark: 0.56;
+  --target-min: 44px;
+  --question-gutter: 53px;
+  --question-gap: 20px;
+  --rail-width: 64px;
+  --sidebar-width: 272px;
+  --reading-max: 740px;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --text-display: 600 64px/1.0 var(--font-sans);
+  --text-heading: 600 30px/36px var(--font-sans);
+  --text-question: 500 18px/27px var(--font-sans);
+  --text-body: 400 16px/26px var(--font-sans);
+  --text-label: 500 14px/20px var(--font-sans);
+  --text-caption: 400 12px/18px var(--font-sans);
+  --text-index: 500 23px/28px var(--font-mono);
+  --text-index-label: 500 10px/14px var(--font-mono);
 }
 .display {
   font-family: var(--font-sans);
-  font-size: 72px;
-  line-height: 0.95;
-  font-weight: 750;
-  letter-spacing: 0;
+  font-size: 64px;
+  line-height: 1.0;
+  font-weight: 600;
+  letter-spacing: -2.6px;
 }
 .heading {
   font-family: var(--font-sans);
-  font-size: 28px;
+  font-size: 30px;
   line-height: 36px;
-  font-weight: 700;
-  letter-spacing: 0;
+  font-weight: 600;
+  letter-spacing: -0.65px;
 }
 .question {
   font-family: var(--font-sans);
-  font-size: 20px;
-  line-height: 30px;
-  font-weight: 600;
-  letter-spacing: 0;
+  font-size: 18px;
+  line-height: 27px;
+  font-weight: 500;
+  letter-spacing: 0px;
 }
 .body {
   font-family: var(--font-sans);
   font-size: 16px;
-  line-height: 25px;
+  line-height: 26px;
   font-weight: 400;
-  letter-spacing: 0;
+  letter-spacing: 0px;
 }
 .label {
   font-family: var(--font-sans);
   font-size: 14px;
   line-height: 20px;
-  font-weight: 600;
-  letter-spacing: 0;
+  font-weight: 500;
+  letter-spacing: 0px;
+}
+.caption {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 400;
+  letter-spacing: 0px;
+}
+.index {
+  font-family: var(--font-mono);
+  font-size: 23px;
+  line-height: 28px;
+  font-weight: 500;
+  letter-spacing: -0.8px;
+}
+.index-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 14px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
 }

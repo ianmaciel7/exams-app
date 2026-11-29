@@ -1,31 +1,23 @@
-# Exam App
+# Exam App — Index / identity revision 2
 
 Practice questions in focus.
 
-This identity proposal supports a reading-first workspace for public-service exam practice. A deep teal accent and ink text keep attention on the question. The mark uses an open page with a stepped edge, representing one question at a time. The expanded header uses the horizontal logo, with the page mark and tightly spaced wordmark in one vector asset. The collapsed rail uses the compact mark. Keep both distinct from navigation controls. Preserve text labels for answer outcomes, a distinct keyboard focus indicator, and a flush workspace boundary.
+**Status:** proposed, not approved. This replaces the previous teal exploration in the native identity and companion visual studies for owner review. The approved grayscale wireframes and stage remain unchanged. Historical baseline: [e3b05dd](https://github.com/ianmaciel7/exams-app/tree/e3b05dda1cf7de0103757df1daeb8488f732cb03/designs/exam-app-identity).
 
-Review the mark at 16 and 24 pixels, then test the palette in an approved mockup with long questions and feedback. Identity approval and application integration remain pending.
+## Brand idea
+An editorial index for concentrated practice: precision, calm, progress by answering. The symbol combines a reading margin, a square index and a cut response corner; no badge tile or mascot. Raspberry is a signature pigment, used on the mark and selective editorial details, never as the main action or failure color. Graphite actions, a separate blue focus cue, neutral surfaces and distinct evaluation/technical-failure roles keep question reading primary.
+
+## Visual grammar
+IBM Plex Sans for reading and controls; IBM Plex Mono for neutral question numbers and tabular metadata only. Font files are not bundled; fallback and actual browser font loading need review. Flush canvas/rail seams, 4 px controls, 8 px overlays, zero ambient card shadows. Only floating overlays receive elevation. Scale from 4 to 48 px, 44 px target intent, 53 px question index column and 20 px gap; mobile uses an inline index. Preserve the existing wireframe width, content and order. Use 20 px outline icons with consistent 1.6 px strokes, explicit names for icon-only controls, no decorative icon tiles.
+
+## State contract
+Primary action fills: brand, action-hover, action-pressed; disabled and pending use dedicated neutral roles and disabled/busy semantics. Keyboard focus has a distinct hue and a 3 px clear gap. Selection combines tint with an explicit radio or current-page cue. Correct, incorrect and technical failure use distinct text and indicators; never rely on color alone. Retry preserves selected answer. Loading maintains geometry; empty and error states remain explicit. Drawer/scrim, popovers, tooltip, hover, pressed and boundaries have separate roles. Reduced motion disables decorative transitions. Feedback is immediate; transitions are 100 ms for color/opacity and 180 ms for overlay movement only.
+
+## Review and governance
+The numerical contrast gate checks semantic pairs; it is not a rendered or assistive-technology compliance claim. Native component specimens demonstrate color, typography, control and feedback anatomy; they are not standalone prototypes. Native workspace/motion studies are visual explorations, not application runtime. The original comparison overlays remain historical isolated color comparisons. Review logo at 16/24/28 px, typography rendering, all nine artboards, keyboard, touch, reflow, forced colors, reduced motion, localization, actual long questions and safe retry before approval. Owner approval required; no automatic move from High-Fidelity to Mockup. Issues #23 and #24 retain their acceptance gates.
 
 <!-- open-artifact:usage (generated, do not edit) -->
 ## Consuming this system (generated — do not edit)
 
-Load the compiled tokens; every token is a CSS custom property and every text style a class:
-
-```html
-<link rel="stylesheet" href="tokens.css">
-```
-
-Themes: `light`, `dark`. The first applies by default; set `data-theme="<id>"` on any element to switch its subtree.
-
-For example `var(--ground)`, `var(--space-1)`, `var(--radius-none)`.
-
-Text styles are classes: `<h1 class="display">`.
-
-
-## Index (generated — do not edit)
-
-- `api/tokens.md` — Tokens
-- `api/assets.md` — Assets
-- `api/assets/Logos.md` — Logos
-- `api/README.md` — Exam App — agent reference
+Load `tokens.css`; themes are `light` and `dark` via `data-theme`. See `api/tokens.md`, `api/assets.md` and `api/README.md`.
 <!-- /open-artifact:usage -->
