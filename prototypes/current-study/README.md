@@ -47,3 +47,7 @@ The variants differ in fonts, palettes, radius and some density, but inherit the
 ## Evidence and limits
 
 The exact reviewed source was preserved. Local Chromium tests covered selection, wrong answer with correct-choice cue, theme, mobile width, drawer/Escape, failure and retry. New independent CI captures Light, Dark and Mobile and records source SHA and runtime checks. Original conversation PNGs are not committed; CI generates reproducible revision-specific evidence. Font families are CSS declarations; installed fonts may differ between runners. Two questions per page, illustrative competitions, sample Portuguese content and 760px drawer threshold are demonstration shortcuts, not release rules. Full ten-question pagination, locale detection, empty/loading/list-failure states, real data/backend safe idempotency, full long-content/zoom/AT verification and native editable mockup integration remain outstanding. No final identity, application or stage change; #23/#24 govern acceptance.
+
+## Later component decision
+
+The owner selected Arc-style neutral question numbering on 2026-11-29. [A separate revision](../neutral-question-gutter/README.md) applies it without changing this exact historical study or its capture hash. Subsequent identity studies should follow the new numbering direction; brand colors and logo remain unresolved.

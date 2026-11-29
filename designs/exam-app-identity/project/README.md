@@ -73,3 +73,7 @@ The [separate amber/neutral workspace study](../../../prototypes/amber-craft-stu
 ### Current study and distinct-system comparison
 
 [Current](../../../prototypes/current-study/README.md) is retained at the owner's request as an independent rounded-action/cobalt direction. Its comparative audit documents the repeated layout of prior studies and the required divergence for complete design-system alternatives. Do not treat a color-only overlay as a full system. No canonical native tokens, active release stage, or approved wireframes are changed. See #23/#24.
+
+### Selected question numbering
+
+The owner selected Arc-style neutral gray numbering on 2026-11-29. See the [component direction and independent revision](../../../prototypes/neutral-question-gutter/README.md). Use its margin anatomy in subsequent identity studies. This selection does not approve the Arc or Current palette, final branding, native token changes, Mockup stage entry or runtime accessibility. Preserve earlier studies and the active wireframe baseline.

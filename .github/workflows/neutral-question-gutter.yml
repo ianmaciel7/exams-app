@@ -1,0 +1,30 @@
+name: Neutral question gutter evidence
+on:
+  push:
+    branches: [dev]
+    paths:
+      - 'prototypes/neutral-question-gutter/**'
+      - '.github/workflows/neutral-question-gutter.yml'
+      - '.github/actions/setup-board-browser/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: ./.github/actions/setup-board-browser
+      - name: Verify owner-selected numbering and representative interactions
+        run: NODE_PATH=/tmp/board-browser/node_modules node prototypes/neutral-question-gutter/capture.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: question-gutter-evidence
+          path: question-gutter-evidence/
+          if-no-files-found: error
+          retention-days: 30
