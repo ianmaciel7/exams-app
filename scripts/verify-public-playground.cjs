@@ -19,14 +19,14 @@ async function currentInventory(){
 }
 (async()=>{
   const {m,p}=await currentInventory();
-  assert.equal(m.boards.length,11);assert.equal(p.boards.length,11);assert.equal(p.studies.length,3);
+  assert.equal(m.boards.length,11);assert.equal(p.boards.length,11);assert.equal(p.studies.length,0);
   const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
   try{
     const page=await browser.newPage({viewport:{width:1600,height:1000},colorScheme:'dark'});
     await page.goto(versioned('playground/'),{waitUntil:'domcontentloaded'});
     await page.locator('a.artifact').first().waitFor();
     assert.equal(await page.locator('a.artifact').count(),11);
-    assert.equal(await page.locator('a[data-study-id]').count(),3);
+    assert.equal(await page.locator('a[data-study-id]').count(),0);
     for(const board of [...p.boards,...p.studies]){
       const errors=[];const onError=e=>errors.push(e.message);page.on('pageerror',onError);
       try{
@@ -78,6 +78,6 @@ async function currentInventory(){
     }
     await page.getByRole('link',{name:'Back to artifacts',exact:true}).click();
     await page.locator('a.artifact').first().waitFor();
-    console.log('Public deployment verified:',sha,'14 artifacts');
+    console.log('Public deployment verified:',sha,'11 boards');
   }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

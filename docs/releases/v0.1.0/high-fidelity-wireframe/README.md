@@ -11,7 +11,6 @@ Companion technical specifications and studies for this stage:
 - [Safe retry specification](safe-retry-spec.md) (`#15`): client state machine, `attemptId` + `contextEpoch` stale-response guards, `aria-live` announcements, backend idempotency guarantees, and prototype test matrix.
 - [Dataset and content assessment](dataset-and-content-assessment.md) (`#16`): current repository dataset status, media/formula/table/passage/variable-option risks, and explicit deferral of historical out-of-scope features.
 - [Evidence packet](evidence-packet.md) (`#18`): pre-change baseline checks at `17bc17e`, isolated MCP + native comment lifecycle verification, and live host limits.
-- [Workspace mockup canvas](../../../../designs/exam-app-workspace-mockup/) and [Workspace motion study](../../../../designs/exam-app-workspace-motion/) (`#10`): provisional interactive design/motion studies across Light/Dark themes and `prefers-reduced-motion: reduce`, pending owner identity and High-Fidelity approval.
 
 ## Distinct stage question
 

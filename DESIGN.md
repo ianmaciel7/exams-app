@@ -1,4 +1,4 @@
-# Exam App — provisional design direction
+# Exam App — structural design record
 
 ## Overview
 
@@ -72,36 +72,10 @@ The selected layout stays consistent across stages. Approved Mid-Fidelity geomet
 
 ## High-Fidelity entry — 2026-11-27
 
-The [proposed Exam App identity study](designs/exam-app-identity/project/README.md) explores a provisional app mark and logo. Owner review is pending. The Mockup stage has not started.
+The identity has not been selected. Mockup has not started.
 
 The owner approved Mid-Fidelity. Earlier canvas dimensions above describe that historical baseline, not final constraints. The new structural specimens test a 272-unit sidebar, 64 rail, 40 desktop inset, 20 phone inset, 740 content maximum and 304 phone drawer, with 44-unit target intent. These are proposed structural dimensions, not brand tokens; review at representative widths, refine action and feedback anatomy, and verify native captures before approval. See the active stage record.
 
-## Provisional semantic color audit — 2026-11-27
+## Visual identity reset — 2026-11-29
 
-[Candidate semantic color contract](designs/exam-app-identity/semantic-color-contract.json) tracks reference values, roles, state combinations and unresolved aliases, without approving or changing the palette. `scripts/check-identity-contrast.mjs` checks canonical and mockup token CSS parity, opaque and sRGB mixed-surface ratios, and reports alpha-composited boundaries/backdrops separately. Do not infer app accessibility or visual identity approval from these calculations. The current grayscale High-Fidelity geometry and stage are unchanged. The preparatory issues #21/#22 are closed; #23/#24 track approved identity, rendered validation and interactive acceptance.
-
-## Amber Craft exploration — 2026-11-27
-
-The owner positively reviewed the neutral/amber visual study and requested that it be committed. The standalone study has since been removed. This records a preferred exploratory direction, not final palette or Mockup acceptance. The active High-Fidelity wireframe, canonical tokens, earlier studies and stage gates remain unchanged. Issue #23 owns the remaining visual-system decision; #24 owns interactive accessibility.
-
-## Current exploration and full-system divergence — 2026-11-28
-
-The owner requested preservation of Current (historical study, removed from dev), an expressive cobalt candidate with rounded actions, and identified insufficient differentiation across previous variants. Amber Craft (historical study, removed from dev) remains historical exploration. These are independent visual studies, not final identity approval, native token regeneration, or a stage advance. The canonical release README is generated; study links belong in this design record and the identity study record rather than manually extending generated release output. Issues #23 (Mockup) and #24 (Interactive Prototype) track remaining acceptance; #21/#22 are closed preparatory work.
-
-Separate color-only studies from complete design-system alternatives. For the latter, require a distinct visual thesis, material hierarchy, typography roles and density, control anatomy, shape relationships, borders and elevation, navigation/content composition, state feedback and motion. Differentiate the actual rendered hierarchy and component grouping even when viewed without color; cosmetic token changes on the same silhouette alone do not qualify. Preserve the approved product behavior and active fidelity baseline; do not introduce routes, cards, statistics or navigation mechanisms without justification and review. Compare the same representative content and states at desktop/mobile widths in both themes. Record exact values, side-by-side semantic coverage, measurable geometry, render and interaction evidence, and trade-offs; owner selection remains explicit. 
-
-## Owner-selected neutral question index — 2026-11-29
-
-The owner selected the Arc-style neutral gray question numbering (second recovered example). Adopt the neutral question gutter component direction (historical study, removed from dev) in subsequent visual variants: a discreet number in its own margin, small label above, no decorative circle, border or fill, independent statement alignment, and an inline label and number above the statement on narrow screens. The recovered Arc values are 23px number, weight 500, 10px label, 53px column and 20px gap. The implementation study uses dedicated neutral light/dark roles, not brand-accent colors. Preserve earlier exact studies and active grayscale wireframes; the current palette, wordmark, brandmark, native Mockup integration and remaining stage approval are separate decisions. #23 tracks this partial component selection and remaining review; #24 tracks runtime and accessibility.
-
-## Standalone logo exploration — 2026-11-29
-
-At the owner's request, remove the adjacent plain-text product name and generic icon from the header of the neutral question gutter study (historical study, removed from dev). Use one standalone vector symbol in the expanded header and mobile drawer, retaining an accessible product name. Reuse the existing provisional identity mark geometry, recolored to the current exploratory theme; no new palette or final symbol approval. Keep the collapse/expand control separate when expanded; the collapsed desktop trigger shows the compact mark at rest and the expand glyph on hover/focus, without changing its target. No-hover inputs retain the visible expand glyph. Preserve the approved numbering and wireframes. The previous full horizontal lockup remains historical identity evidence, not the selected header treatment in this study. #23 remains open for final identity and Mockup review.
-
-## Standalone prototype removal — 2026-11-29
-
-At the owner's request, Amber Craft, Current, Neutral Question Gutter and Animated Avatar were deleted from the active dev branch. Earlier descriptions are historical only and do not represent available demos. The native design studies, approved wireframe baseline, release stage and canonical identity assets remain unchanged. Future interactive prototypes require a new explicit decision.
-
-## Index identity revision 2 — 2026-11-29
-
-The owner requested a complete identity redesign. The [native identity](designs/exam-app-identity/project/README.md) now contains the Index proposal: an unboxed geometric mark, raspberry signature pigment, graphite actions, neutral reading surfaces, separate focus and evaluation roles, typography, geometry, spacing, elevation, motion and component state specimens. Companion native visual studies use the revised assets. The old teal direction remains in Git history; the approved grayscale High-Fidelity board, release state and product behavior are unchanged. Identity approval and runtime validation remain open (#23/#24). No standalone prototype was created.
+At the owner's request, all standalone identity, logo, palette, typography, token, design-system, mockup, motion and prototype studies were removed from the active branch. No previous visual identity is approved or serves as the next design baseline. Preserve the grayscale structural wireframes, their placeholder mark geometry only as structural evidence, and all approved product decisions. Future identity work starts with a new brief and explicit owner review before any implementation. The prior files remain only in Git history. No stage advancement.

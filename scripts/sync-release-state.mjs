@@ -13,7 +13,7 @@ export function outputs(s){
  const status=s.status;
  const common=`${status}\n\n${evidence}`;
  const history=`Historical decisions, source links and prior geometry are preserved in the [pre-reconciliation revision](https://github.com/ianmaciel7/exams-app/tree/165f554320d9077545296c0e252189bb5d0f22e6/docs/releases/v0.1.0). They are not current requirements.`;
- const identityStudy = 'The [proposed Exam App identity study](../../../designs/exam-app-identity/project/README.md) awaits owner review. Mockup has not started.';
+ const identityStudy = "The visual identity and all companion design studies were reset at the owner's request. No identity is selected. Mockup has not started.";
  const stageRows=s.stages.map(x=>[x.name,x.status]);
  const inventoryRows=s.inventory.map((v,i)=>[String(i+1),v.id,v.category]);
  const decisionRows=s.decisions;

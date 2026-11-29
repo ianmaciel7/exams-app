@@ -24,8 +24,6 @@ jobs:
         run: node scripts/check-boards.mjs
       - name: Test High-Fidelity structural QA
         run: node --test scripts/high-fidelity-qa.test.mjs scripts/fixed-paper-contrast.test.mjs
-      - name: Check provisional identity contrast and token parity
-        run: node scripts/check-identity-contrast.mjs
       - name: Test release projections
         run: node --test scripts/sync-release-state.test.mjs
       - name: Test runtime resolver
@@ -146,51 +144,5 @@ jobs:
         with:
           node-version: '22'
       - uses: ./.github/actions/setup-board-browser
-      - name: Verify actual published revision and 14 artifact routes
+      - name: Verify actual published revision and 11 board routes
         run: NODE_PATH=/tmp/board-browser/node_modules node scripts/verify-public-playground.cjs
-
-  verify-provisional-accessibility:
-    needs: deploy
-    runs-on: ubuntu-latest
-    timeout-minutes: 12
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.sha }}
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - uses: ./.github/actions/setup-board-browser
-      - name: Audit actual rendered provisional workspace
-        run: NODE_PATH=/tmp/board-browser/node_modules node scripts/audit-rendered-workspace.cjs
-      - name: Upload rendered accessibility evidence, including failed measurements
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: rendered-workspace-color-audit
-          path: _site/qa/rendered-color-audit.json
-          if-no-files-found: error
-          retention-days: 14
-
-  compare-provisional-colors:
-    needs: deploy
-    runs-on: ubuntu-latest
-    timeout-minutes: 8
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.sha }}
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - uses: ./.github/actions/setup-board-browser
-      - name: Compare provisional directions on actual rendered artboards
-        run: NODE_PATH=/tmp/board-browser/node_modules node scripts/compare-color-directions.cjs
-      - name: Upload exploratory comparisons and measured evidence
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: provisional-color-directions
-          path: _site/candidate-review/
-          retention-days: 14
-          if-no-files-found: error

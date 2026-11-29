@@ -54,7 +54,7 @@ Historical decisions, source links and prior geometry are preserved in the [pre-
 
 ## Supporting design study
 
-The [proposed Exam App identity study](../../../designs/exam-app-identity/project/README.md) awaits owner review. Mockup has not started.
+The visual identity and all companion design studies were reset at the owner's request. No identity is selected. Mockup has not started.
 
 ## Responsive navigation decision
 

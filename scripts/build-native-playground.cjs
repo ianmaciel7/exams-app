@@ -31,12 +31,8 @@ const orderedBoards=[...projectBoards,...releaseBoards];
 if(orderedBoards.length!==seeds.length||new Set(orderedBoards.map(b=>b.id)).size!==seeds.length)throw Error('Library order does not cover the board manifest');
 // Explicit publication inventory: native board previews plus source-only public studies.
 // Unknown design directories fail closed until classified and reviewed.
-const studyDefinitions={
-  'exam-app-identity': {title:'Exam App identity',type:'design-system',typeTitle:'Design system',visibleText:['ground','brand']},
-  'exam-app-workspace-mockup': {title:'Workspace visual study',type:'design',typeTitle:'Design',visibleText:['Desktop Expanded','Mobile Drawer']},
-  'exam-app-workspace-motion': {title:'Workspace motion study',type:'motion',typeTitle:'Motion',visibleText:['Sidebar collapse','Answer feedback']}
-};
-const studyDirs=execFileSync('git',['ls-tree','-d','--name-only',manifest.commit+':designs'],{cwd:root,encoding:'utf8'}).trim().split('\n').filter(Boolean);
+const studyDefinitions={};
+const studyDirs=execFileSync('git',['ls-tree','-d','--name-only',manifest.commit,'--','designs/'],{cwd:root,encoding:'utf8'}).trim().split('\n').filter(Boolean).map(p=>p.replace(/^designs\//,''));
 if(studyDirs.length!==Object.keys(studyDefinitions).length||studyDirs.some(id=>!Object.hasOwn(studyDefinitions,id)))throw Error('Unclassified or missing design study: '+studyDirs.join(', '));
 const sourceStudies=studyDirs.map(id=>({id,...studyDefinitions[id],path:'designs/'+id,status:'provisional',publication:'native-preview',seed:'study-'+id,href:'demo.html?type=study-'+id,sourceHref:'https://github.com/ianmaciel7/exams-app/tree/'+manifest.commit+'/designs/'+id}));
 const publicationInventory={commit:manifest.commit,boards:orderedBoards.map(b=>({id:b.id,path:b.dir,type:'whiteboard',publication:'native-preview',href:'demo.html?type='+b.seed})),studies:sourceStudies,exclusions:['Private/local comments and history','Unstarted stages','Uncommitted machine state and non-artifact files']};
@@ -261,27 +257,6 @@ async function verify(out) {
     replace(provider,'status: async () => agent.status(),','status: async () => ({ available: false, busy: false }),');
     replace(provider,"agent.request(request.text);\n      return { status: 'delivered' };","throw new ArtifactError('invalid', 'No agent is connected in this static preview.');");
     replace(provider,"const thread = comments.markSent(threadId, options?.unasked === true);\n      const asked = [...thread.messages].reverse().find((m) => m.author.kind === 'person');\n      agent.request(asked?.text ?? '', threadId);\n      return thread;","throw new ArtifactError('invalid', 'No agent is connected in this static preview.');");
-    // Upstream supports live=all for design-editor benchmarking. Propagate it only on the explicit QA route.
-    const shellBoot=path.join(pg,'src/shell-demo/main.tsx');
-    replace(shellBoot,"  const page = new URL(path, playgroundRoot()).href;",[
-      "  const editorPage = new URL(path, playgroundRoot());",
-      "  if (type === 'design' && demo.store.id === 'demo-study-exam-app-workspace-mockup') editorPage.searchParams.set('exam-static-study','workspace-mockup');",
-      "  if (type === 'design' && new URLSearchParams(location.search).get('qa-artboards') === 'all') editorPage.searchParams.set('open_artifact_live','all');",
-      "  const page = editorPage.href;",
-    ].join('\n'));
-    // The pinned design editor builds artboards using a project base URL. A memory
-    // provider does not serve that HTTP path or the type-server's /_blob/ endpoint.
-    // Bind the explicit public study to its exact committed static resources.
-    const designFrame=path.join(upstream,'packages/design-editor/src/lib/frame.ts');
-    replace(designFrame,
-      '  const base = `<base href="${escapeAttribute(new URL(dirOf(path), urls.project).toString())}">${options.canvas ? CANVAS_FRAME : \'\'}`;',
-      [
-        "  const staticStudy = new URLSearchParams(location.search).get('exam-static-study') === 'workspace-mockup';",
-        "  const staticRoot = new URL('../../study-assets/workspace-mockup/', location.href);",
-        "  const project = staticStudy ? new URL('project/', staticRoot).href : urls.project;",
-        "  if (staticStudy) source = source.replace(/\\bsrc=(['\"])[/]_blob[/]([0-9a-f]{32})\\1/g, (_, quote, id) => 'src='+quote+new URL('_blobs/'+id+'.svg', staticRoot).href+quote);",
-        '  const base = `<base href="${escapeAttribute(new URL(dirOf(path), project).toString())}">${options.canvas ? CANVAS_FRAME : \'\'}`;',
-      ].join('\n'));
     // Integrate preview navigation and its persistence warning into the native Shell top bar.
     // Remove the demo website banner (including its unrelated language and dismiss controls).
     const demo=path.join(pg,'demo.html');
@@ -303,15 +278,6 @@ async function verify(out) {
     run('npm',['ci'],pg);
     run('npm',['run','build'],pg);
     const out=path.join(pg,'dist');
-    const workspaceStudy=sourceStudies.find(s=>s.id==='exam-app-workspace-mockup');
-    const assetFiles=workspaceStudy.filePaths.filter(p=>p==='project/ds/examapp/tokens.css'||/^_blobs\/[a-f0-9]{32}\.svg$/.test(p));
-    if(!assetFiles.includes('project/ds/examapp/tokens.css')||assetFiles.filter(p=>p.startsWith('_blobs/')).length!==4)throw Error('Unclassified workspace resource inventory');
-    for(const file of assetFiles){
-      const dest=path.join(out,'study-assets/workspace-mockup',file);
-      fs.mkdirSync(path.dirname(dest),{recursive:true});
-      fs.copyFileSync(path.join(upstream,'exam-studies',workspaceStudy.id,file),dest);
-    }
-    workspaceStudy.staticAssets=assetFiles.map(p=>'study-assets/workspace-mockup/'+p);
     // Apply the same project-local native-view compatibility pass as the board launcher.
     const wb=path.join(out,'editors/whiteboard');
     fs.copyFileSync(path.join(root,'scripts/fixed-paper-contrast.mjs'),path.join(wb,'exam-fixed-paper-contrast.mjs'));
@@ -325,7 +291,7 @@ async function verify(out) {
     const icon='<svg width="13" height="13" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.52 8.25A5 5 0 1 0 8.25 11.52"/><rect x="8.25" y="8.25" width="10" height="10" rx="2.25"/></svg>';
     const card=b=>'<a class="artifact" data-current="'+Boolean(b.current)+'" href="demo.html?type='+escape(b.seed)+'"><picture class="thumbnail"><source media="(prefers-color-scheme: dark)" srcset="../'+escape(b.images.dark)+'"><img src="../'+escape(b.images.light)+'" alt="" loading="lazy" decoding="async"></picture><div class="details"><div class="name-row">'+(b.stageNumber?'<span class="stage-number">'+String(b.stageNumber).padStart(2,'0')+'</span>':'')+'<span class="name">'+escape(b.label)+'</span></div>'+(b.stageStatus?'<div class="stage-status">'+escape(b.stageStatus)+'</div>':'')+'<div class="metadata"><span class="type">'+icon+'Whiteboard</span>'+(b.current?'<span class="current-marker">Current stage</span>':'<span>'+b.elementCount+' elements</span>')+'</div></div></a>';
     const section=(name,boards)=>boards.length?'<section><div class="section-heading"><h2>'+escape(name)+'</h2><span class="count">'+boards.length+'</span></div><div class="grid">'+boards.map(card).join('')+'</div></section>':'';
-    const studySection='<section><div class="section-heading"><h2>Exploratory design studies</h2><span class="count">'+sourceStudies.length+'</span></div><p class="stage-status">Provisional, not approved. Open a native study or its exact committed source.</p><div class="grid">'+sourceStudies.map(s=>'<div class="artifact-source"><div class="details"><a data-study-id="'+escape(s.id)+'" href="'+escape(s.href)+'" class="name">'+escape(s.title)+'</a><span class="stage-status">'+escape(s.typeTitle)+' · Provisional</span><a data-study-source="'+escape(s.id)+'" href="'+escape(s.sourceHref)+'">View source on GitHub</a></div></div>').join('')+'</div></section>';
+    const studySection=sourceStudies.length?'<section><div class="section-heading"><h2>Exploratory design studies</h2><span class="count">'+sourceStudies.length+'</span></div><p class="stage-status">Provisional, not approved. Open a native study or its exact committed source.</p><div class="grid">'+sourceStudies.map(s=>'<div class="artifact-source"><div class="details"><a data-study-id="'+escape(s.id)+'" href="'+escape(s.href)+'" class="name">'+escape(s.title)+'</a><span class="stage-status">'+escape(s.typeTitle)+' · Provisional</span><a data-study-source="'+escape(s.id)+'" href="'+escape(s.sourceHref)+'">View source on GitHub</a></div></div>').join('')+'</div></section>':'';
     const sections=section('Project boards',projectBoards)+section(release.release+' / Product and structure',releaseBoards.filter(b=>b.stageNumber<=4))+section(release.release+' / Interface design',releaseBoards.filter(b=>b.stageNumber>4))+studySection;
     const current='<a class="current-link" href="demo.html?type='+escape(currentBoard.seed)+'"><span class="current-label">Current stage · '+escape(release.release)+'</span><span class="current-name">'+escape(currentBoard.label)+'</span></a>';
     const home=read(path.join(root,'docs/portal/playground-home.html')).replace('/* THEME_TOKENS */',tokens).replace('<!-- BOARD_SECTIONS -->',sections).replace('<!-- CURRENT_STAGE -->',current).replace('COMMIT_FULL',escape(manifest.commit)).replace('COMMIT_SHORT',escape(manifest.commit.slice(0,7)));
