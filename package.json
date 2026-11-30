@@ -1,0 +1,24 @@
+{
+  "name": "exams-app",
+  "version": "0.1.0",
+  "description": "Exam preparation application with hierarchical multi-agent orchestration and design lifecycle",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.21.0",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node --test scripts/*.test.mjs evals/*.test.mjs",
+    "check": "node scripts/check-boards.mjs",
+    "check:consistency": "node scripts/check-release-consistency.mjs",
+    "check:fidelity": "node scripts/check-fidelity-coverage.mjs",
+    "evals": "node evals/run-evals.mjs",
+    "audit": "node .agents/skills/version-manager/scripts/audit-release.mjs",
+    "diagnose": "node .agents/skills/exam-open-artifact/scripts/diagnose.mjs",
+    "boards:open": "node scripts/open-boards.mjs",
+    "runtime:install": "node scripts/open-artifact-runtime.mjs install",
+    "runtime:resolve": "node scripts/open-artifact-runtime.mjs resolve",
+    "runtime:doctor": "node scripts/open-artifact-runtime.mjs doctor"
+  }
+}
