@@ -40,14 +40,14 @@ const boardsToCheck = [
   'docs/boards/overview',
   'docs/boards/project-hub',
   'docs/boards/release-stages',
-  'docs/releases/v0.1.0/02-product',
-  'docs/releases/v0.1.0/03-information-architecture',
-  'docs/releases/v0.1.0/04-screen-inventory',
-  'docs/releases/v0.1.0/05-user-flows',
-  'docs/releases/v0.1.0/06-sketch',
-  'docs/releases/v0.1.0/07-low-fidelity-wireframe',
-  'docs/releases/v0.1.0/08-mid-fidelity-wireframe',
-  'docs/releases/v0.1.0/09-high-fidelity-wireframe'
+  'docs/releases/v0.1.0/01-product',
+  'docs/releases/v0.1.0/05-information-architecture',
+  'docs/releases/v0.1.0/06-screen-inventory',
+  'docs/releases/v0.1.0/07-user-flows',
+  'docs/releases/v0.1.0/08-sketch',
+  'docs/releases/v0.1.0/09-low-fidelity-wireframe',
+  'docs/releases/v0.1.0/10-mid-fidelity-wireframe',
+  'docs/releases/v0.1.0/11-high-fidelity-wireframe'
 ];
 
 let elementViolations = 0;
@@ -71,7 +71,7 @@ if (existsSync(statePath)) {
     const state = JSON.parse(readFileSync(statePath, 'utf8'));
     console.log(`  Release: ${state.release || 'v0.1.0'}`);
     console.log(`  Current stage: ${state.stage || 'unknown'} (${state.stageStatus || 'unknown'})`);
-    console.log(`  Active directory: docs/releases/v0.1.0/09-high-fidelity-wireframe`);
+    console.log(`  Active directory: docs/releases/v0.1.0/11-high-fidelity-wireframe`);
   } catch (e) {
     console.log(`  [WARN] Failed to read current-state.json: ${e.message}`);
   }

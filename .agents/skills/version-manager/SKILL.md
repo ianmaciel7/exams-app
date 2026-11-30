@@ -15,7 +15,7 @@ Every UX/UI activity has strict ownership boundaries. Select the smallest artifa
 
 | Activity / Stage | Owns / Expected Output | Does NOT Own / Prohibited |
 | :--- | :--- | :--- |
-| **01 Product discovery** | Problem definition, primary personas, goals, functional scope, constraints, explicit assumptions, empirical evidence, and success criteria. Release decision register (`docs/releases/<version>/02-product/README.md`). | Screen layout, detailed UI component design, production code, visual styling. |
+| **01 Product discovery** | Problem definition, primary personas, goals, functional scope, constraints, explicit assumptions, empirical evidence, and success criteria. Release decision register (`docs/releases/<version>/01-product/README.md`). | Screen layout, detailed UI component design, production code, visual styling. |
 | **02 Information architecture** | Primary destinations, content groupings, taxonomic hierarchy, official terminology, relationship models, and navigation findability maps. | Screen-by-screen layout, detailed action sequences, exhaustive state matrices. |
 | **03 Screen inventory** | Required screens, functional surfaces, modal/drawer overlays, key interface states, and coverage gap tracking linked to user flows. | Full wireframes, internal component architectures, final visual design, production implementation. |
 | **04 User flows** | Task progression paths, entry/exit points, decision branches, alternative paths, error/recovery branches, and user outcomes. | Pixel-level layout, component catalogs, design tokens, low-level event contracts. |
@@ -52,7 +52,7 @@ Use this mode when a user or agent asks:
 - "Is dark mode toggle approved in v0.1.0?"
 
 **Procedure:**
-1. Consult the Stage Responsibilities table above and the target release decision register (`docs/releases/<version>/02-product/README.md`).
+1. Consult the Stage Responsibilities table above and the target release decision register (`docs/releases/<version>/01-product/README.md`).
 2. Cite the exact stage contract. If prohibited (e.g., detailed tables or mockups in sketch), state clearly why it violates stage fidelity boundaries and recommend the appropriate stage (e.g., Stage 07 Mid-fidelity wireframe or Stage 09 Mockup).
 3. If checking release scope, verify approved decisions vs. unprioritized ideas.
 
@@ -72,14 +72,14 @@ When invoked without arguments or to verify project-wide release health:
 4. Review companion files to ensure atomic cascade synchronization.
 
 ### Mode 3: Targeted Audit
-When targeting a specific release version (e.g., `v0.1.0`) or a specific stage path (e.g., `docs/releases/v0.1.0/06-sketch`):
+When targeting a specific release version (e.g., `v0.1.0`) or a specific stage path (e.g., `docs/releases/v0.1.0/08-sketch`):
 1. Execute the audit script on the target:
    ```bash
    node .agents/skills/version-manager/scripts/audit-release.mjs v0.1.0
    ```
    or:
    ```bash
-   node .agents/skills/version-manager/scripts/audit-release.mjs docs/releases/v0.1.0/06-sketch
+   node .agents/skills/version-manager/scripts/audit-release.mjs docs/releases/v0.1.0/08-sketch
    ```
 2. Check for localized compliance against the release decision record and board schema.
 3. Validate board integrity using `scripts/check-boards.mjs`.
@@ -94,7 +94,7 @@ The companion script `.agents/skills/version-manager/scripts/audit-release.mjs` 
 node .agents/skills/version-manager/scripts/audit-release.mjs v0.1.0
 
 # Audit specific stage or directory
-node .agents/skills/version-manager/scripts/audit-release.mjs docs/releases/v0.1.0/06-sketch
+node .agents/skills/version-manager/scripts/audit-release.mjs docs/releases/v0.1.0/08-sketch
 
 # Check boards integrity across all boards
 node scripts/check-boards.mjs

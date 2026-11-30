@@ -6,7 +6,7 @@ Status: **Gate blocked pending CI Pages capture on committed SHA and explicit ow
 ## Inspection Provenance & Environment Limits
 
 - **Baseline `dev` HEAD:** `17bc17e923551288b8a6510f6197b8881cd7dfb1`
-- **Inspected Board Revision:** Uncommitted working-tree revision layered on `17bc17e923551288b8a6510f6197b8881cd7dfb1` (`scripts/high-fidelity-components.cjs` and `docs/releases/v0.1.0/09-high-fidelity-wireframe/db/**`, 776 elements across 12 sections; commit SHA pending final land).
+- **Inspected Board Revision:** Uncommitted working-tree revision layered on `17bc17e923551288b8a6510f6197b8881cd7dfb1` (`scripts/high-fidelity-components.cjs` and `docs/releases/v0.1.0/11-high-fidelity-wireframe/db/**`, 776 elements across 12 sections; commit SHA pending final land).
 - **Renderer & Capture Method:** Pinned Open Artifact `v0.17.0` standalone whiteboard CLI (`open-artifact-plugins/codex/skills/open-artifact/vendor/artifact-types/whiteboard/scripts/cli.mjs open`) + headless Google Chrome (`--headless=new`, `2560 x 1440` viewport at `deviceScaleFactor: 2`) driven via Chrome DevTools Protocol (CDP) WebSocket in both `light` and `dark` themes (`prefers-color-scheme` + `document.documentElement.dataset.theme`).
 - **DOM & Bounding-Box Audit:** Verified all `776 / 776` `[data-wb-id]` elements rendered in both Light and Dark, zero text/feedback/skeleton collisions (`collisions: []`), zero unexpected horizontal overflow across `desktop`, `collapsed`, `phone`, `phone_en`, `phone320`, `narrow`, `desktop_risk`, `long`, `long320`, and `question_loading` frames, and exact `dy = 0` alignment (`cy = 2734`) across `rail_brand0` and `rail_toggle1..4`.
 - **Browser / Capture Limits Disclosed:**

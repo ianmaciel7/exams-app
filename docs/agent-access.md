@@ -32,7 +32,7 @@ The fallback daemon uses an isolated project-local home with OPEN_ARTIFACT_WORKS
 
 ## Existing boards and viewer boundaries
 
-The canonical editable files are the eleven board folders under docs/boards and docs/releases/v0.1.0; current stage is in current-state.json. Use `node scripts/open-boards.mjs` for standalone native board viewing and the release Design System at `docs/releases/v0.1.0/01-design-system`; the launcher prints a separate Design System URL. Use the upstream whiteboard CLI for scoped board reads/checks. The standalone viewer and the daemon library are distinct registries. For full Shell collaboration, the owner may run the following from their own terminal with the official native daemon running:
+The canonical editable files are the eleven board folders under docs/boards and docs/releases/v0.1.0; current stage is in current-state.json. Use `node scripts/open-boards.mjs` for standalone native board viewing and the release Design System at `docs/releases/v0.1.0/12-design-system`; the launcher prints a separate Design System URL. Use the upstream whiteboard CLI for scoped board reads/checks. The standalone viewer and the daemon library are distinct registries. For full Shell collaboration, the owner may run the following from their own terminal with the official native daemon running:
 
 ```sh
 node scripts/open-artifact-library.mjs catalog

@@ -6,14 +6,14 @@ export const BOARDS = Object.freeze({
   overview: ['art_examappoverview', 'docs/boards/overview'],
   releases: ['art_examappreleasestages', 'docs/boards/release-stages'],
   hub: ['art_examappprojecthub', 'docs/boards/project-hub'],
-  product: ['art_examappproductv010', 'docs/releases/v0.1.0/02-product'],
-  architecture: ['art_examappinformationarchitecturev010', 'docs/releases/v0.1.0/03-information-architecture'],
-  screens: ['art_examappscreeninventoryv010', 'docs/releases/v0.1.0/04-screen-inventory'],
-  flows: ['art_examappuserflowsv010', 'docs/releases/v0.1.0/05-user-flows'],
-  sketch: ['art_examappsketchv010', 'docs/releases/v0.1.0/06-sketch'],
-  lowfidelity: ['art_examapplowfidelityv010', 'docs/releases/v0.1.0/07-low-fidelity-wireframe'],
-  midfidelity: ['art_examappmidfidelityv010', 'docs/releases/v0.1.0/08-mid-fidelity-wireframe'],
-  highfidelity: ['art_examapphighfidelityv010', 'docs/releases/v0.1.0/09-high-fidelity-wireframe'],
+  product: ['art_examappproductv010', 'docs/releases/v0.1.0/01-product'],
+  architecture: ['art_examappinformationarchitecturev010', 'docs/releases/v0.1.0/05-information-architecture'],
+  screens: ['art_examappscreeninventoryv010', 'docs/releases/v0.1.0/06-screen-inventory'],
+  flows: ['art_examappuserflowsv010', 'docs/releases/v0.1.0/07-user-flows'],
+  sketch: ['art_examappsketchv010', 'docs/releases/v0.1.0/08-sketch'],
+  lowfidelity: ['art_examapplowfidelityv010', 'docs/releases/v0.1.0/09-low-fidelity-wireframe'],
+  midfidelity: ['art_examappmidfidelityv010', 'docs/releases/v0.1.0/10-mid-fidelity-wireframe'],
+  highfidelity: ['art_examapphighfidelityv010', 'docs/releases/v0.1.0/11-high-fidelity-wireframe'],
 });
 export function catalog(root=ROOT) {
  const base=realpathSync(root);

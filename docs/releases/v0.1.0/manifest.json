@@ -1,0 +1,256 @@
+{
+  "release": "v0.1.0",
+  "name": "Exams App Release-based UX/UI & Brand Design Lifecycle",
+  "policy": "Open Artifact First, Markdown Complementary",
+  "version": "0.1.0",
+  "updatedAt": "2026-11-30",
+  "stages": [
+    {
+      "id": "01-product",
+      "number": 1,
+      "name": "Product",
+      "primaryType": "docs",
+      "complementaryTypes": ["whiteboard", "md"],
+      "path": "docs/releases/v0.1.0/01-product",
+      "nativeArtifactId": "art_examappproductv010",
+      "nativeArtifactType": "whiteboard",
+      "status": "in_progress",
+      "dependencies": [],
+      "validationReferences": [
+        "PRODUCT.md",
+        "docs/references/2026-11-25-qconcursos-archive-evidence.md",
+        "docs/references/2026-11-24-chatgpt-conversation-brazilian-civil-service-exams-structure.md"
+      ]
+    },
+    {
+      "id": "02-brand-strategy",
+      "number": 2,
+      "name": "Brand Strategy",
+      "primaryType": "docs",
+      "complementaryTypes": ["whiteboard", "md"],
+      "path": "docs/releases/v0.1.0/02-brand-strategy",
+      "nativeArtifactId": null,
+      "nativeArtifactType": null,
+      "status": "not_started",
+      "dependencies": ["01-product"],
+      "validationReferences": []
+    },
+    {
+      "id": "03-brand-exploration",
+      "number": 3,
+      "name": "Brand Exploration",
+      "primaryType": "design",
+      "complementaryTypes": ["slides", "whiteboard", "md"],
+      "path": "docs/releases/v0.1.0/03-brand-exploration",
+      "nativeArtifactId": null,
+      "nativeArtifactType": null,
+      "status": "not_started",
+      "dependencies": ["02-brand-strategy"],
+      "validationReferences": []
+    },
+    {
+      "id": "04-brand-system",
+      "number": 4,
+      "name": "Brand System",
+      "primaryType": "design-system",
+      "complementaryTypes": ["md"],
+      "path": "docs/releases/v0.1.0/04-brand-system",
+      "nativeArtifactId": null,
+      "nativeArtifactType": null,
+      "status": "not_started",
+      "dependencies": ["03-brand-exploration"],
+      "validationReferences": []
+    },
+    {
+      "id": "05-information-architecture",
+      "number": 5,
+      "name": "Information Architecture",
+      "primaryType": "whiteboard",
+      "complementaryTypes": ["sheets", "md"],
+      "path": "docs/releases/v0.1.0/05-information-architecture",
+      "nativeArtifactId": "art_examappinformationarchitecturev010",
+      "nativeArtifactType": "whiteboard",
+      "status": "in_progress",
+      "dependencies": ["01-product"],
+      "validationReferences": [
+        "docs/releases/v0.1.0/01-product/README.md"
+      ]
+    },
+    {
+      "id": "06-screen-inventory",
+      "number": 6,
+      "name": "Screen Inventory",
+      "primaryType": "sheets",
+      "complementaryTypes": ["whiteboard", "md"],
+      "path": "docs/releases/v0.1.0/06-screen-inventory",
+      "nativeArtifactId": "art_examappscreeninventoryv010",
+      "nativeArtifactType": "whiteboard",
+      "status": "in_progress",
+      "dependencies": ["01-product", "05-information-architecture"],
+      "validationReferences": [
+        "scripts/mid-fidelity-components.cjs"
+      ]
+    },
+    {
+      "id": "07-user-flows",
+      "number": 7,
+      "name": "User Flows",
+      "primaryType": "whiteboard",
+      "complementaryTypes": ["md"],
+      "path": "docs/releases/v0.1.0/07-user-flows",
+      "nativeArtifactId": "art_examappuserflowsv010",
+      "nativeArtifactType": "whiteboard",
+      "status": "in_progress",
+      "dependencies": ["01-product", "05-information-architecture", "06-screen-inventory"],
+      "validationReferences": [
+        "docs/releases/v0.1.0/01-product/README.md"
+      ]
+    },
+    {
+      "id": "08-sketch",
+      "number": 8,
+      "name": "Sketch",
+      "primaryType": "whiteboard",
+      "complementaryTypes": ["md"],
+      "path": "docs/releases/v0.1.0/08-sketch",
+      "nativeArtifactId": "art_examappsketchv010",
+      "nativeArtifactType": "whiteboard",
+      "status": "complete_for_progression",
+      "dependencies": ["01-product", "05-information-architecture", "06-screen-inventory", "07-user-flows"],
+      "validationReferences": [
+        "scripts/marker-sketch.mjs",
+        "scripts/marker-sketch-ink.mjs"
+      ]
+    },
+    {
+      "id": "09-low-fidelity-wireframe",
+      "number": 9,
+      "name": "Low-Fidelity Wireframe",
+      "primaryType": "whiteboard",
+      "complementaryTypes": ["design", "md"],
+      "path": "docs/releases/v0.1.0/09-low-fidelity-wireframe",
+      "nativeArtifactId": "art_examapplowfidelityv010",
+      "nativeArtifactType": "whiteboard",
+      "status": "complete_for_progression",
+      "dependencies": ["08-sketch"],
+      "validationReferences": [
+        "scripts/check-boards.mjs"
+      ]
+    },
+    {
+      "id": "10-mid-fidelity-wireframe",
+      "number": 10,
+      "name": "Mid-Fidelity Wireframe",
+      "primaryType": "design",
+      "complementaryTypes": ["whiteboard", "md"],
+      "path": "docs/releases/v0.1.0/10-mid-fidelity-wireframe",
+      "nativeArtifactId": "art_examappmidfidelityv010",
+      "nativeArtifactType": "whiteboard",
+      "status": "complete_for_progression",
+      "dependencies": ["09-low-fidelity-wireframe"],
+      "validationReferences": [
+        "scripts/mid-fidelity-components.cjs",
+        "scripts/sync-mid-fidelity.mjs"
+      ]
+    },
+    {
+      "id": "11-high-fidelity-wireframe",
+      "number": 11,
+      "name": "High-Fidelity Wireframe",
+      "primaryType": "design",
+      "complementaryTypes": ["md"],
+      "path": "docs/releases/v0.1.0/11-high-fidelity-wireframe",
+      "nativeArtifactId": "art_examapphighfidelityv010",
+      "nativeArtifactType": "whiteboard",
+      "status": "in_progress",
+      "dependencies": ["10-mid-fidelity-wireframe"],
+      "validationReferences": [
+        "scripts/high-fidelity-components.cjs",
+        "scripts/sync-high-fidelity.mjs",
+        "scripts/check-fidelity-coverage.mjs",
+        "scripts/high-fidelity-qa.test.mjs"
+      ]
+    },
+    {
+      "id": "12-design-system",
+      "number": 12,
+      "name": "Design System",
+      "primaryType": "design-system",
+      "complementaryTypes": ["page", "md"],
+      "path": "docs/releases/v0.1.0/12-design-system",
+      "nativeArtifactId": "art_0mx3341mq8755ed254178b3d7",
+      "nativeArtifactType": "design-system",
+      "status": "provisional_study",
+      "dependencies": ["04-brand-system", "11-high-fidelity-wireframe"],
+      "validationReferences": [
+        "docs/releases/v0.1.0/12-design-system/project/tokens.json",
+        "docs/releases/v0.1.0/12-design-system/project/tokens.css"
+      ]
+    },
+    {
+      "id": "13-motion-design",
+      "number": 13,
+      "name": "Motion Design",
+      "primaryType": "motion",
+      "complementaryTypes": ["page", "md"],
+      "path": "docs/releases/v0.1.0/13-motion-design",
+      "nativeArtifactId": null,
+      "nativeArtifactType": null,
+      "status": "not_started",
+      "dependencies": ["04-brand-system", "11-high-fidelity-wireframe", "12-design-system"],
+      "validationReferences": []
+    },
+    {
+      "id": "14-mockup",
+      "number": 14,
+      "name": "Mockup",
+      "primaryType": "design",
+      "complementaryTypes": ["slides", "md"],
+      "path": "docs/releases/v0.1.0/14-mockup",
+      "nativeArtifactId": null,
+      "nativeArtifactType": null,
+      "status": "not_started",
+      "dependencies": ["04-brand-system", "11-high-fidelity-wireframe", "12-design-system", "13-motion-design"],
+      "validationReferences": []
+    },
+    {
+      "id": "15-pages",
+      "number": 15,
+      "name": "Pages",
+      "primaryType": "page",
+      "complementaryTypes": ["md"],
+      "path": "docs/releases/v0.1.0/15-pages",
+      "nativeArtifactId": null,
+      "nativeArtifactType": null,
+      "status": "not_started",
+      "dependencies": ["14-mockup"],
+      "validationReferences": []
+    },
+    {
+      "id": "16-interactive-prototype",
+      "number": 16,
+      "name": "Interactive Prototype",
+      "primaryType": "design",
+      "complementaryTypes": ["page", "md"],
+      "path": "docs/releases/v0.1.0/16-interactive-prototype",
+      "nativeArtifactId": null,
+      "nativeArtifactType": null,
+      "status": "not_started",
+      "dependencies": ["14-mockup", "15-pages"],
+      "validationReferences": []
+    },
+    {
+      "id": "17-usability-testing",
+      "number": 17,
+      "name": "Usability Testing",
+      "primaryType": "docs",
+      "complementaryTypes": ["sheets", "data", "md"],
+      "path": "docs/releases/v0.1.0/17-usability-testing",
+      "nativeArtifactId": null,
+      "nativeArtifactType": null,
+      "status": "not_started",
+      "dependencies": ["16-interactive-prototype"],
+      "validationReferences": []
+    }
+  ]
+}

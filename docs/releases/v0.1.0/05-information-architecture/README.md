@@ -12,9 +12,9 @@ Competition label: `Name · Year · Position/exam`; one line with ellipsis on de
 
 ## Structural studies
 
-Expanded and collapsed narrow views, closed/open phone drawer, navigation loading/failure and empty sidebar are visual studies of the approved behavior. The phone drawer overlays content; empty navigation displays a message only, and competition-list failure offers manual Retry. Exact breakpoint, data source and implementation details require technical validation. See [screen inventory](../04-screen-inventory/README.md), [flows](../05-user-flows/README.md) and [product](../02-product/README.md).
+Expanded and collapsed narrow views, closed/open phone drawer, navigation loading/failure and empty sidebar are visual studies of the approved behavior. The phone drawer overlays content; empty navigation displays a message only, and competition-list failure offers manual Retry. Exact breakpoint, data source and implementation details require technical validation. See [screen inventory](../06-screen-inventory/README.md), [flows](../07-user-flows/README.md) and [product](../01-product/README.md).
 
-Historical [Sketch](../06-sketch/README.md) and [Low-Fidelity](../07-low-fidelity-wireframe/README.md) remain approved snapshots. The [prior record](https://github.com/ianmaciel7/exams-app/blob/45e695cbdcb450c3851d603eee05aa8f62e066ac/docs/releases/v0.1.0/information-architecture/README.md) preserves earlier geometry and decisions.
+Historical [Sketch](../08-sketch/README.md) and [Low-Fidelity](../09-low-fidelity-wireframe/README.md) remain approved snapshots. The [prior record](https://github.com/ianmaciel7/exams-app/blob/45e695cbdcb450c3851d603eee05aa8f62e066ac/docs/releases/v0.1.0/information-architecture/README.md) preserves earlier geometry and decisions.
 
 ## Collapsed navigation and action states
 
@@ -30,9 +30,9 @@ External component studies clarify default, hover and pressed actions, the colla
 | Empty competition list | Message only; no action button |
 | Phone sidebar | Overlay drawer |
 
-The navigation opens as a modal overlay when the expanded sidebar and readable questions cannot fit side by side. The prototype starts testing at 1024 CSS px and determines the final breakpoint using available width, zoom and long labels. See the [responsive navigation decision](../02-product/README.md#responsive-navigation-decision).
+The navigation opens as a modal overlay when the expanded sidebar and readable questions cannot fit side by side. The prototype starts testing at 1024 CSS px and determines the final breakpoint using available width, zoom and long labels. See the [responsive navigation decision](../01-product/README.md#responsive-navigation-decision).
 
-Entry selects the first competition in the displayed order. The list source and its underlying order remain pending. See the [initial competition selection decision](../02-product/README.md#initial-competition-selection).
+Entry selects the first competition in the displayed order. The list source and its underlying order remain pending. See the [initial competition selection decision](../01-product/README.md#initial-competition-selection).
 | Competition list failure | Error and manual Retry |
 | Unknown submission outcome | Retain choice and permit safe retry |
 | Interface languages | Brazilian Portuguese or English according to the device language, with English fallback |

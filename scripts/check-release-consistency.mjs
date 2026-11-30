@@ -8,7 +8,7 @@ const read=p=>readFileSync(p,'utf8');
 const json=p=>JSON.parse(read(p));
 export function checkReleaseConsistency(){
  const errors=[...syncReleaseState(),...checkCurrentFidelityCoverage()];
- const minimums={'docs/boards/project-hub':12,'docs/boards/release-stages':8,'docs/boards/overview':60,...Object.fromEntries(['02-product','03-information-architecture','04-screen-inventory','05-user-flows'].map(dir=>[join(release,dir),5]))};
+ const minimums={'docs/boards/project-hub':12,'docs/boards/release-stages':8,'docs/boards/overview':60,...Object.fromEntries(['01-product','05-information-architecture','06-screen-inventory','07-user-flows'].map(dir=>[join(release,dir),5]))};
  for(const [path,min] of Object.entries(minimums)){const meta=json(join(path,'db/board/meta.json'));if(meta.order.length<min)errors.push('Incomplete or blank planning board: '+path);}
  // Native link cards measure 320 × 56 canvas units in the current renderer.
  const linkW=320,linkH=56,gap=24;
@@ -27,16 +27,16 @@ export function checkReleaseConsistency(){
   if(path==='docs/boards/overview'&&links.some(e=>e.y+linkH+24>0))errors.push('Ideas Board navigation intrudes into header');
  }
  const state=json(join(release,'current-state.json'));
- for(const p of ['PRODUCT.md',join(release,'README.md'),join(release,'02-product/README.md'),join(release,'04-screen-inventory/README.md'),join(release,'05-user-flows/README.md')])if(!read(p).includes(state.approved))errors.push('Approved product decisions drift: '+p);
- for(const p of ['PRODUCT.md','DESIGN.md',join(release,'README.md'),join(release,'02-product/README.md'),join(release,'04-screen-inventory/README.md'),join(release,'05-user-flows/README.md')])if(!read(p).includes(state.open))errors.push('Open product decisions drift: '+p);
- const meta=json(join(release,'08-mid-fidelity-wireframe/db/board/meta.json'));
+ for(const p of ['PRODUCT.md',join(release,'README.md'),join(release,'01-product/README.md'),join(release,'06-screen-inventory/README.md'),join(release,'07-user-flows/README.md')])if(!read(p).includes(state.approved))errors.push('Approved product decisions drift: '+p);
+ for(const p of ['PRODUCT.md','DESIGN.md',join(release,'README.md'),join(release,'01-product/README.md'),join(release,'06-screen-inventory/README.md'),join(release,'07-user-flows/README.md')])if(!read(p).includes(state.open))errors.push('Open product decisions drift: '+p);
+ const meta=json(join(release,'10-mid-fidelity-wireframe/db/board/meta.json'));
  const count=meta.order.filter(id=>id.endsWith('_note')).length;
  if(state.inventory.map(x=>x.id).join('|')!==components.states.join('|'))errors.push('Canonical inventory order drift');
- if(state.stages.length!==11||state.stages.filter(x=>x.board).length!==8)errors.push('Release stage inventory drift');
+ if(state.stages.length!==17||state.stages.filter(x=>x.board).length!==8)errors.push('Release stage inventory drift');
  if(count!==state.variantCount||count!==components.states.length)errors.push('Mid-Fidelity variant count drift');
  if(json('docs/boards/release-stages/db/elements/release_v010_status.json').text!==state.stageNote)errors.push('Release stage board drift');
- for(const p of ['PRODUCT.md','DESIGN.md','docs/README.md',join(release,'README.md'),...['02-product','03-information-architecture','04-screen-inventory','05-user-flows','09-high-fidelity-wireframe'].map(dir=>join(release,dir,'README.md'))])if(!read(p).includes(state.status))errors.push('Current release status drift: '+p);
- for(const [dir,key] of [['06-sketch','sketch'],['07-low-fidelity-wireframe','lowFidelity'],['08-mid-fidelity-wireframe','midFidelity']]){
+ for(const p of ['PRODUCT.md','DESIGN.md','docs/README.md',join(release,'README.md'),...['01-product','05-information-architecture','06-screen-inventory','07-user-flows','11-high-fidelity-wireframe'].map(dir=>join(release,dir,'README.md'))])if(!read(p).includes(state.status))errors.push('Current release status drift: '+p);
+ for(const [dir,key] of [['08-sketch','sketch'],['09-low-fidelity-wireframe','lowFidelity'],['10-mid-fidelity-wireframe','midFidelity']]){
   const m=json(join(release,dir,'db/board/meta.json'));
   if(m.order.filter(id=>id.endsWith('_note')).length!==state.previousStages[key].count)errors.push('Historical state count drift: '+dir);
  }

@@ -7,7 +7,7 @@ import { ROOT, VERSION, assertNode } from './open-artifact-runtime.mjs';
 import { catalog } from './board-catalog.mjs';
 
 const canonical = path => {try{return realpathSync(path);}catch{return resolve(path);}};
-const designSystemPath = 'docs/releases/v0.1.0/01-design-system';
+const designSystemPath = 'docs/releases/v0.1.0/12-design-system';
 
 function planDesignSystem(list) {
  const base = realpathSync(ROOT);

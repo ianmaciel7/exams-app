@@ -83,7 +83,7 @@ try {
     routes[`/a/${id}`] = new URL(opened.url).pathname;
   }
 
-  const designSystemRoot = join(projectRoot, 'docs', 'releases', 'v0.1.0', '01-design-system');
+  const designSystemRoot = join(projectRoot, 'docs', 'releases', 'v0.1.0', '12-design-system');
   if (!existsSync(join(designSystemRoot, 'project', 'design-system.json'))) throw new Error(`Design System not found: ${designSystemRoot}`);
   const designSystemCli = join(resolveRuntime().vendor, 'artifact-types', 'design-system', 'scripts', 'cli.mjs');
   const designSystem = JSON.parse(call(designSystemCli, ['open', designSystemRoot, '--type', 'design-system', '--json']));
@@ -108,7 +108,7 @@ try {
   console.log('\nExam App boards are ready:\n\nProject boards:');
   for (const [index, name] of ['overview', 'releases', 'hub'].entries()) console.log(`${String(index + 1).padStart(2, '0')} ${name}: ${urls[name]}`);
   const release = JSON.parse(readFileSync(join(projectRoot, 'docs', 'releases', 'v0.1.0', 'current-state.json'), 'utf8'));
-  console.log(`\nRelease v0.1.0:\n01 design-system (supporting artifact): ${urls['design-system']}`);
+  console.log(`\nRelease v0.1.0:\n12 design-system (supporting artifact): ${urls['design-system']}`);
   for (const [index, stage] of release.stages.entries()) {
     if (!stage.board) continue;
     const match = Object.entries(boards).find(([, [, path]]) => path === `docs/releases/v0.1.0/${stage.board}`);

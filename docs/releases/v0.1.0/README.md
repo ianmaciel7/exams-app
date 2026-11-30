@@ -10,15 +10,21 @@ Automatically select the first available competition on entry. Browse ten questi
 
 | Stage | Current status |
 | --- | --- |
-| [Product](02-product/README.md) | In progress · synchronized |
-| [Information Architecture](03-information-architecture/README.md) | In progress · synchronized |
-| [Screen Inventory](04-screen-inventory/README.md) | In progress · 21 variants |
-| [User Flows](05-user-flows/README.md) | In progress · synchronized |
-| [Sketch](06-sketch/README.md) | Complete for progression · 8 variants |
-| [Low-Fidelity Wireframe](07-low-fidelity-wireframe/README.md) | Complete for progression · 9 variants |
-| [Mid-Fidelity Wireframe](08-mid-fidelity-wireframe/README.md) | Complete for progression · 21 variants |
-| [High-Fidelity Wireframe](09-high-fidelity-wireframe/README.md) | In progress · 4 specimens |
+| [Product](01-product/README.md) | In progress · synchronized |
+| Brand Strategy | Not started |
+| Brand Exploration | Not started |
+| Brand System | Not started |
+| [Information Architecture](05-information-architecture/README.md) | In progress · synchronized |
+| [Screen Inventory](06-screen-inventory/README.md) | In progress · 21 variants |
+| [User Flows](07-user-flows/README.md) | In progress · synchronized |
+| [Sketch](08-sketch/README.md) | Complete for progression · 8 variants |
+| [Low-Fidelity Wireframe](09-low-fidelity-wireframe/README.md) | Complete for progression · 9 variants |
+| [Mid-Fidelity Wireframe](10-mid-fidelity-wireframe/README.md) | Complete for progression · 21 variants |
+| [High-Fidelity Wireframe](11-high-fidelity-wireframe/README.md) | In progress · 4 specimens |
+| Design System | Provisional supporting study |
+| Motion Design | Not started |
 | Mockup | Not started |
+| Pages | Not started |
 | Interactive Prototype | Not started |
 | Usability Testing | Not started |
 
@@ -54,7 +60,7 @@ Historical decisions, source links and prior geometry are preserved in the [pre-
 
 ## Supporting design study
 
-The visual identity and all companion design studies were reset at the owner's request. No identity is selected. Mockup has not started. The [Design System](01-design-system/project/README.md) is a provisional supporting artifact.
+The visual identity and all companion design studies were reset at the owner's request. No identity is selected. Mockup has not started. The [Design System](12-design-system/project/README.md) is a provisional supporting artifact.
 
 ## Responsive navigation decision
 

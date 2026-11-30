@@ -7,14 +7,14 @@ const boards = [
   ['overview','Ideas Board','docs/boards/overview'],
   ['hub','Project Hub','docs/boards/project-hub'],
   ['releases','Release Stages','docs/boards/release-stages'],
-  ['product','Product','docs/releases/v0.1.0/02-product'],
-  ['architecture','Information Architecture','docs/releases/v0.1.0/03-information-architecture'],
-  ['screens','Screen Inventory','docs/releases/v0.1.0/04-screen-inventory'],
-  ['flows','User Flows','docs/releases/v0.1.0/05-user-flows'],
-  ['sketch','Sketch','docs/releases/v0.1.0/06-sketch'],
-  ['lowfidelity','Low-Fidelity Wireframe','docs/releases/v0.1.0/07-low-fidelity-wireframe'],
-  ['midfidelity','Mid-Fidelity Wireframe','docs/releases/v0.1.0/08-mid-fidelity-wireframe'],
-  ['highfidelity','High-Fidelity Wireframe','docs/releases/v0.1.0/09-high-fidelity-wireframe'],
+  ['product','Product','docs/releases/v0.1.0/01-product'],
+  ['architecture','Information Architecture','docs/releases/v0.1.0/05-information-architecture'],
+  ['screens','Screen Inventory','docs/releases/v0.1.0/06-screen-inventory'],
+  ['flows','User Flows','docs/releases/v0.1.0/07-user-flows'],
+  ['sketch','Sketch','docs/releases/v0.1.0/08-sketch'],
+  ['lowfidelity','Low-Fidelity Wireframe','docs/releases/v0.1.0/09-low-fidelity-wireframe'],
+  ['midfidelity','Mid-Fidelity Wireframe','docs/releases/v0.1.0/10-mid-fidelity-wireframe'],
+  ['highfidelity','High-Fidelity Wireframe','docs/releases/v0.1.0/11-high-fidelity-wireframe'],
 ];
 const urls = Object.fromEntries(fs.readFileSync('/tmp/board-urls','utf8').split(/\r?\n/).map(line=>line.match(/^(?:\d{2} )?([\w-]+)(?: \(supporting artifact\))?: (http\S+)$/)).filter(Boolean).map(m=>[m[1],m[2]]));
 

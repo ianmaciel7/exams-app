@@ -1,7 +1,7 @@
 import {readFileSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import components from './mid-fidelity-components.cjs';
-const root='docs/releases/v0.1.0/08-mid-fidelity-wireframe/db';
+const root='docs/releases/v0.1.0/10-mid-fidelity-wireframe/db';
 export function checkMidFidelityComponents(){
  const meta=JSON.parse(readFileSync(join(root,'board/meta.json'),'utf8'));
  const expected={...components.shared(),...components.studies()};

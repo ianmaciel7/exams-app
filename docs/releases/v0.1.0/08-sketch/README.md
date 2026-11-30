@@ -1,6 +1,6 @@
 # Sketch — v0.1.0
 
-**Historical approved snapshot:** complete for progression at `94072ce` (8 variants). Statements below describe the Sketch-stage review, not current release decisions or pending gates. Current stage and requirements: [release state](../current-state.json) and [Mid-Fidelity](../08-mid-fidelity-wireframe/README.md). Native board and resolved threads remain unchanged.
+**Historical approved snapshot:** complete for progression at `94072ce` (8 variants). Statements below describe the Sketch-stage review, not current release decisions or pending gates. Current stage and requirements: [release state](../current-state.json) and [Mid-Fidelity](../10-mid-fidelity-wireframe/README.md). Native board and resolved threads remain unchanged.
 
 Eight side-by-side states of the same exploratory native Open Artifact screen: competition sidebar and vertically stacked questions, inspired by the list pattern the user described in ExamTopics. DATAPREV and PPSA are illustrative labels; abstract statements and alternatives are placeholders. The first two states show the top and end of the same page, with the same sidebar and pagination inside the main region footer. The sidebar lists entries directly without a “Concursos” section heading. The selected competition is identified only in the sidebar; no repeated competition heading or header divider in the main region. The partially visible questions and scrollbar communicate scroll position. This is not a second destination or a sticky-footer requirement. No filters, mock exams or other features are included. Answer feedback is now depicted as requested. The drawing is static, not a working interaction.
 
@@ -51,7 +51,7 @@ Operate-mode layout: the question content is primary and the navigation supports
 
 ## Documentation synchronization
 
-The 36-unit row spacing and one-unit active marker supersede the earlier 38-unit sidebar study. See [provisional DESIGN.md](../../../../DESIGN.md), [Product](../02-product/README.md), [Information Architecture](../03-information-architecture/README.md), [Screen Inventory](../04-screen-inventory/README.md) and [User Flows](../05-user-flows/README.md). The four decision threads are resolved; visual validation remains pending. Source geometry is updated; new visual validation remains separate.
+The 36-unit row spacing and one-unit active marker supersede the earlier 38-unit sidebar study. See [provisional DESIGN.md](../../../../DESIGN.md), [Product](../01-product/README.md), [Information Architecture](../05-information-architecture/README.md), [Screen Inventory](../06-screen-inventory/README.md) and [User Flows](../07-user-flows/README.md). The four decision threads are resolved; visual validation remains pending. Source geometry is updated; new visual validation remains separate.
 
 ## Generic navigation icon refinement
 
@@ -71,7 +71,7 @@ All eight sketch variants now use English project-authored UI labels, state capt
 
 ## Capture and review gate — 2026-11-27
 
-[CI run 45981578592](https://github.com/ianmaciel7/exams-app/actions/runs/45981578592) for `0c5df27` passed board integrity and generated the downloadable light/dark captures; deployment failed separately. The dark overview contact sheet confirms English labels and preserved annotations. The cited capture predates the Answer and Retry control drawings. New captures and owner visual validation remain pending. See the [open product decisions](../02-product/README.md#open-product-decisions). The current eight variants remain unchanged; no new behavior is approved.
+[CI run 45981578592](https://github.com/ianmaciel7/exams-app/actions/runs/45981578592) for `0c5df27` passed board integrity and generated the downloadable light/dark captures; deployment failed separately. The dark overview contact sheet confirms English labels and preserved annotations. The cited capture predates the Answer and Retry control drawings. New captures and owner visual validation remain pending. See the [open product decisions](../01-product/README.md#open-product-decisions). The current eight variants remain unchanged; no new behavior is approved.
 
 ## Explicit action controls — 2026-11-27
 
@@ -93,4 +93,4 @@ Align Previous and Next chevrons to the optical center of the page controls, gro
 
 ## Stage closure — 2026-11-27
 
-Owner approved progression from the Sketch at `94072ce`. This board is preserved as historical evidence, including its native notes and resolved review threads. Structural refinements now belong to [Low-Fidelity Wireframe](../07-low-fidelity-wireframe/README.md). This approval does not settle open product decisions or validate runtime behavior.
+Owner approved progression from the Sketch at `94072ce`. This board is preserved as historical evidence, including its native notes and resolved review threads. Structural refinements now belong to [Low-Fidelity Wireframe](../09-low-fidelity-wireframe/README.md). This approval does not settle open product decisions or validate runtime behavior.

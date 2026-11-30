@@ -31,63 +31,99 @@
   "approved": "Automatically select the first available competition on entry. Browse ten questions per page; when there is more than one page, pagination follows the last question and resets scroll to the top. Select one option and explicitly submit with Answer. Correct and incorrect feedback identifies the correct choice and, when wrong, the user's choice. A confirmed answer is read-only on the current page. Changing page or competition, or closing the application, discards responses. Hide pagination when the list fits on one page. Show a nonmodal warning near page and competition navigation only when selected or evaluated answers would be discarded. On submission failure keep the choice and allow another submission; prevent duplicates while pending. Retry reloads a failed question list. A Ghost sidebar trigger is available across workspace states. The collapsed rail shows a provisional Exam App mark at rest. On hover-capable desktop, reveal the expand action on hover or keyboard focus while keeping its target fixed. Reserve the expanded header for the future Exam App logo. Final identity remains pending. Keep the control visible on touch and no-hover devices. The phone drawer open and close controls occupy the same position. Provide a localized accessible action name and expose expanded state. Use a desktop hover and focus tooltip as supplementary help. Hover adds subtle surface feedback and keyboard focus adds a visible outline without moving the layout. Explicit activation opens or closes navigation. Collapse/expand preserves current page, selection, scroll context and answers. Questions follow original exam order. If no competitions are available, show an empty-state message without an action button. On phones, navigation opens as a drawer over the question content rather than shifting it. If competition-list loading fails, show an error and manual Retry. If an answer outcome cannot be confirmed, retain the selected option and permit a safe retry without duplicate evaluation. Support the application interface in Brazilian Portuguese and English.",
   "open": "The six owner decisions are resolved. Exact responsive breakpoint, competition-list data source, safe-retry implementation and locale detection/English fallback verification require technical design and prototype validation. Exam-content translation is not implied. The navigation loading treatment remains a visual study. High-Fidelity structural and visual review, runtime, usability and accessibility validation remain pending.",
   "notes": {
-    "02-product": "**Current product decisions — v0.1.0**\nAutomatically select the first available competition on entry. Browse ten questions per page; when there is more than one page, pagination follows the last question and resets scroll to the top. Select one option and explicitly submit with Answer. Correct and incorrect feedback identifies the correct choice and, when wrong, the user's choice. A confirmed answer is read-only on the current page. Changing page or competition, or closing the application, discards responses. Hide pagination when the list fits on one page. Show a nonmodal warning near page and competition navigation only when selected or evaluated answers would be discarded. On submission failure keep the choice and allow another submission; prevent duplicates while pending. Retry reloads a failed question list. A Ghost sidebar trigger is available across workspace states. The collapsed rail shows a provisional Exam App mark at rest. On hover-capable desktop, reveal the expand action on hover or keyboard focus while keeping its target fixed. Reserve the expanded header for the future Exam App logo. Final identity remains pending. Keep the control visible on touch and no-hover devices. The phone drawer open and close controls occupy the same position. Provide a localized accessible action name and expose expanded state. Use a desktop hover and focus tooltip as supplementary help. Hover adds subtle surface feedback and keyboard focus adds a visible outline without moving the layout. Explicit activation opens or closes navigation. Collapse/expand preserves current page, selection, scroll context and answers. Questions follow original exam order. If no competitions are available, show an empty-state message without an action button. On phones, navigation opens as a drawer over the question content rather than shifting it. If competition-list loading fails, show an error and manual Retry. If an answer outcome cannot be confirmed, retain the selected option and permit a safe retry without duplicate evaluation. Support the application interface in Brazilian Portuguese and English.\n\n**Technical validation**\nThe six owner decisions are resolved. Exact responsive breakpoint, competition-list data source, safe-retry implementation and locale detection/English fallback verification require technical design and prototype validation. Exam-content translation is not implied. The navigation loading treatment remains a visual study. High-Fidelity structural and visual review, runtime, usability and accessibility validation remain pending.",
-    "03-information-architecture": "**Current workspace — v0.1.0**\nOne destination: competition sidebar and scrolling question list. Original exam order; 10 questions/page. First available competition selected automatically. Name · Year · Position/exam; desktop ellipsis and tooltip; phone labels wrap. Desktop Ghost trigger visible at rest; hover/focus feedback; phones use an overlay drawer. Empty competition list shows a message only; navigation failure offers manual Retry. Interface: Brazilian Portuguese and English. Use the device language when supported and fall back to English otherwise. No additional routes. Verify the final breakpoint, data source and locale detection in the prototype.\n\nHide pagination when the list fits on one page. Show a nonmodal warning near page and competition navigation only when selected or evaluated answers would be discarded.",
-    "04-screen-inventory": "**Current inventory — 21 variants**\nCore: unanswered, list end, selected, correct, incorrect, question loading, empty list, load failure, submitting, submission failure/uncertainty, middle/last page, long content, empty competitions and navigation failure.\nStudies: narrow expanded/collapsed, hover, keyboard focus, phone closed/open overlay, navigation loading. Component studies: no-hover rail, localized phone, footer boundaries, tooltip and long-option feedback. Six owner decisions resolved. Mid-Fidelity approved; High-Fidelity selects representative scenarios; component specimens are not separate workspace variants.\n\nHide pagination when the list fits on one page. Show a nonmodal warning near page and competition navigation only when selected or evaluated answers would be discarded.",
-    "05-user-flows": "**Current flows — v0.1.0**\nEntry -> first available item -> questions in original exam order; empty competitions -> message only; list failure -> manual Retry.\nSelect -> Answer -> pending -> confirmed and locked OR not confirmed (retain selection; safe retry without duplicate evaluation).\nPage/competition change -> discard answers; page scroll resets. Exit -> discard. Desktop collapsed trigger stays visible; hover/focus adds feedback; phone opens overlay drawer; dismissal preserves context. The Ghost trigger stays visible on all input devices. Preserve context on collapse/expand. Portuguese and English interface. Technical validation remains.\n\nHide pagination when the list fits on one page. Show a nonmodal warning near page and competition navigation only when selected or evaluated answers would be discarded."
+    "01-product": "**Current product decisions — v0.1.0**\nAutomatically select the first available competition on entry. Browse ten questions per page; when there is more than one page, pagination follows the last question and resets scroll to the top. Select one option and explicitly submit with Answer. Correct and incorrect feedback identifies the correct choice and, when wrong, the user's choice. A confirmed answer is read-only on the current page. Changing page or competition, or closing the application, discards responses. Hide pagination when the list fits on one page. Show a nonmodal warning near page and competition navigation only when selected or evaluated answers would be discarded. On submission failure keep the choice and allow another submission; prevent duplicates while pending. Retry reloads a failed question list. A Ghost sidebar trigger is available across workspace states. The collapsed rail shows a provisional Exam App mark at rest. On hover-capable desktop, reveal the expand action on hover or keyboard focus while keeping its target fixed. Reserve the expanded header for the future Exam App logo. Final identity remains pending. Keep the control visible on touch and no-hover devices. The phone drawer open and close controls occupy the same position. Provide a localized accessible action name and expose expanded state. Use a desktop hover and focus tooltip as supplementary help. Hover adds subtle surface feedback and keyboard focus adds a visible outline without moving the layout. Explicit activation opens or closes navigation. Collapse/expand preserves current page, selection, scroll context and answers. Questions follow original exam order. If no competitions are available, show an empty-state message without an action button. On phones, navigation opens as a drawer over the question content rather than shifting it. If competition-list loading fails, show an error and manual Retry. If an answer outcome cannot be confirmed, retain the selected option and permit a safe retry without duplicate evaluation. Support the application interface in Brazilian Portuguese and English.\n\n**Technical validation**\nThe six owner decisions are resolved. Exact responsive breakpoint, competition-list data source, safe-retry implementation and locale detection/English fallback verification require technical design and prototype validation. Exam-content translation is not implied. The navigation loading treatment remains a visual study. High-Fidelity structural and visual review, runtime, usability and accessibility validation remain pending.",
+    "05-information-architecture": "**Current workspace — v0.1.0**\nOne destination: competition sidebar and scrolling question list. Original exam order; 10 questions/page. First available competition selected automatically. Name · Year · Position/exam; desktop ellipsis and tooltip; phone labels wrap. Desktop Ghost trigger visible at rest; hover/focus feedback; phones use an overlay drawer. Empty competition list shows a message only; navigation failure offers manual Retry. Interface: Brazilian Portuguese and English. Use the device language when supported and fall back to English otherwise. No additional routes. Verify the final breakpoint, data source and locale detection in the prototype.\n\nHide pagination when the list fits on one page. Show a nonmodal warning near page and competition navigation only when selected or evaluated answers would be discarded.",
+    "06-screen-inventory": "**Current inventory — 21 variants**\nCore: unanswered, list end, selected, correct, incorrect, question loading, empty list, load failure, submitting, submission failure/uncertainty, middle/last page, long content, empty competitions and navigation failure.\nStudies: narrow expanded/collapsed, hover, keyboard focus, phone closed/open overlay, navigation loading. Component studies: no-hover rail, localized phone, footer boundaries, tooltip and long-option feedback. Six owner decisions resolved. Mid-Fidelity approved; High-Fidelity selects representative scenarios; component specimens are not separate workspace variants.\n\nHide pagination when the list fits on one page. Show a nonmodal warning near page and competition navigation only when selected or evaluated answers would be discarded.",
+    "07-user-flows": "**Current flows — v0.1.0**\nEntry -> first available item -> questions in original exam order; empty competitions -> message only; list failure -> manual Retry.\nSelect -> Answer -> pending -> confirmed and locked OR not confirmed (retain selection; safe retry without duplicate evaluation).\nPage/competition change -> discard answers; page scroll resets. Exit -> discard. Desktop collapsed trigger stays visible; hover/focus adds feedback; phone opens overlay drawer; dismissal preserves context. The Ghost trigger stays visible on all input devices. Preserve context on collapse/expand. Portuguese and English interface. Technical validation remains.\n\nHide pagination when the list fits on one page. Show a nonmodal warning near page and competition navigation only when selected or evaluated answers would be discarded."
   },
-  "stageNote": "**v0.1.0 — In progress**\nProduct, Information Architecture, Screen Inventory and User Flows: synchronized; six owner decisions resolved. Technical validation remains.\nSketch: complete for progression (94072ce; 8 variants).\nLow-Fidelity Wireframe: complete for progression (e70dbaf; 9 variants).\nMid-Fidelity Wireframe: complete for progression (21 variants; owner approved 2026-11-27).\nHigh-Fidelity Wireframe: in progress (4 representative structural specimens); review pending.\nMockup, Interactive Prototype and Usability Testing: not started.\nVisual identity: reset; no logo, palette, typography or design system selected.\nSource: docs/releases/v0.1.0/current-state.json",
+  "stageNote": "**v0.1.0 — In progress**\nProduct, Information Architecture, Screen Inventory and User Flows: synchronized; six owner decisions resolved. Technical validation remains.\nSketch: complete for progression (94072ce; 8 variants).\nLow-Fidelity Wireframe: complete for progression (e70dbaf; 9 variants).\nMid-Fidelity Wireframe: complete for progression (21 variants; owner approved 2026-11-27).\nHigh-Fidelity Wireframe: in progress (4 representative structural specimens); review pending.\nBrand Strategy, Brand Exploration, Brand System, Motion Design, Mockup, Pages, Interactive Prototype and Usability Testing: not started.\nVisual identity: reset; no logo, palette, typography or design system selected.\nSource: docs/releases/v0.1.0/current-state.json",
   "stages": [
     {
       "name": "Product",
       "status": "In progress · synchronized",
-      "board": "02-product",
+      "board": "01-product",
       "artifactId": "art_examappproductv010"
+    },
+    {
+      "name": "Brand Strategy",
+      "status": "Not started",
+      "board": null,
+      "artifactId": null
+    },
+    {
+      "name": "Brand Exploration",
+      "status": "Not started",
+      "board": null,
+      "artifactId": null
+    },
+    {
+      "name": "Brand System",
+      "status": "Not started",
+      "board": null,
+      "artifactId": null
     },
     {
       "name": "Information Architecture",
       "status": "In progress · synchronized",
-      "board": "03-information-architecture",
+      "board": "05-information-architecture",
       "artifactId": "art_examappinformationarchitecturev010"
     },
     {
       "name": "Screen Inventory",
       "status": "In progress · 21 variants",
-      "board": "04-screen-inventory",
+      "board": "06-screen-inventory",
       "artifactId": "art_examappscreeninventoryv010"
     },
     {
       "name": "User Flows",
       "status": "In progress · synchronized",
-      "board": "05-user-flows",
+      "board": "07-user-flows",
       "artifactId": "art_examappuserflowsv010"
     },
     {
       "name": "Sketch",
       "status": "Complete for progression · 8 variants",
-      "board": "06-sketch",
+      "board": "08-sketch",
       "artifactId": "art_examappsketchv010"
     },
     {
       "name": "Low-Fidelity Wireframe",
       "status": "Complete for progression · 9 variants",
-      "board": "07-low-fidelity-wireframe",
+      "board": "09-low-fidelity-wireframe",
       "artifactId": "art_examapplowfidelityv010"
     },
     {
       "name": "Mid-Fidelity Wireframe",
       "status": "Complete for progression · 21 variants",
-      "board": "08-mid-fidelity-wireframe",
+      "board": "10-mid-fidelity-wireframe",
       "artifactId": "art_examappmidfidelityv010"
     },
     {
       "name": "High-Fidelity Wireframe",
       "status": "In progress · 4 specimens",
-      "board": "09-high-fidelity-wireframe",
+      "board": "11-high-fidelity-wireframe",
       "artifactId": "art_examapphighfidelityv010"
     },
     {
+      "name": "Design System",
+      "status": "Provisional supporting study",
+      "board": null,
+      "artifactId": "art_0mx3341mq8755ed254178b3d7"
+    },
+    {
+      "name": "Motion Design",
+      "status": "Not started",
+      "board": null,
+      "artifactId": null
+    },
+    {
       "name": "Mockup",
+      "status": "Not started",
+      "board": null,
+      "artifactId": null
+    },
+    {
+      "name": "Pages",
       "status": "Not started",
       "board": null,
       "artifactId": null
