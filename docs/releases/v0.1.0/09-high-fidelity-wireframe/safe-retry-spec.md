@@ -2,7 +2,7 @@
 
 Status: Technical specification (High-Fidelity Wireframe stage; prototype validation pending).
 Baseline commit: `17bc17e923551288b8a6510f6197b8881cd7dfb1`
-Related documents: [High-Fidelity Wireframe](README.md) · [User Flows](../user-flows/README.md) · [Product Decisions](../product/README.md) · [Release State](../current-state.json) · [Motion Study](../../../../designs/exam-app-workspace-motion/) · [Mockup Canvas](../../../../designs/exam-app-workspace-mockup/)
+Related documents: [High-Fidelity Wireframe](README.md) · [User Flows](../05-user-flows/README.md) · [Product Decisions](../02-product/README.md) · [Release State](../current-state.json) · [Motion Study](../../../../designs/exam-app-workspace-motion/) · [Mockup Canvas](../../../../designs/exam-app-workspace-mockup/)
 
 ## 1. Scope and Product Invariants
 

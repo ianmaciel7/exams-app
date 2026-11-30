@@ -5,7 +5,7 @@ import { writeFileSync, mkdirSync, rmSync, readdirSync, existsSync } from 'node:
 import { join } from 'node:path';
 import { markerElement } from './marker-sketch.mjs';
 
-const ROOT_DIR = 'docs/releases/v0.1.0/sketch';
+const ROOT_DIR = 'docs/releases/v0.1.0/06-sketch';
 const DB_DIR = join(ROOT_DIR, 'db');
 const ELEMS_DIR = join(DB_DIR, 'elements');
 const BOARD_DIR = join(DB_DIR, 'board');

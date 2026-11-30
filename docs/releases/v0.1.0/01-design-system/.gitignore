@@ -1,0 +1,6 @@
+# Open Artifact: this machine's state, not the artifact.
+.artifact*
+.sharing.json
+*.log
+*.tmp
+.DS_Store

@@ -32,13 +32,17 @@ The fallback daemon uses an isolated project-local home with OPEN_ARTIFACT_WORKS
 
 ## Existing boards and viewer boundaries
 
-The canonical editable files are the eleven board folders under docs/boards and docs/releases/v0.1.0; current stage is in current-state.json. Use `node scripts/open-boards.mjs` for standalone native board viewing and the upstream whiteboard CLI for scoped reads/checks. The standalone viewer and the daemon library are distinct registries. For full Shell collaboration, the owner may run the following from their own terminal with the official native daemon running:
+The canonical editable files are the eleven board folders under docs/boards and docs/releases/v0.1.0; current stage is in current-state.json. Use `node scripts/open-boards.mjs` for standalone native board viewing and the release Design System at `docs/releases/v0.1.0/01-design-system`; the launcher prints a separate Design System URL. Use the upstream whiteboard CLI for scoped board reads/checks. The standalone viewer and the daemon library are distinct registries. For full Shell collaboration, the owner may run the following from their own terminal with the official native daemon running:
 
 ```sh
 node scripts/open-artifact-library.mjs catalog
 node scripts/open-artifact-library.mjs status
+node scripts/open-artifact-library.mjs status-design-system
 node scripts/open-artifact-library.mjs register --apply
+node scripts/open-artifact-library.mjs register-design-system --apply
 ```
+
+The Design System command validates the existing native marker and relocates the stale local record to the release folder. It leaves the former folder untouched if present. Run it yourself, then open the native artifact with the installed Open Artifact CLI, for example on PowerShell: `node "$env:USERPROFILE/.agents/skills/open-artifact/scripts/open-artifact.mjs" open art_0mx3341mq8755ed254178b3d7`. Open the Shell URL returned by that command; the standalone Design System URL does not include the Shell's artifact menu. Verify the Shell menu and board navigation after registration.
 
 The catalog lists the eleven canonical paths. The status command is read-only. Registration calls the official local Library API for existing folders, checks runtime version, refuses conflicts and automatic cloud publishing, and is idempotent by canonical root. It never transfers ownership. The daemon assigns its own native IDs; it cannot be forced to reuse project preview IDs through its supported add API. The command returns the native mapping; the standalone viewer/Pages links use the stable preview IDs, and are not assumed to work unchanged in the shared native Shell. Use the native library navigation until an explicit, validated link strategy exists. Machine-local `.artifact.json` markers are ignored; do not commit them. The owner can choose the owning session in Ask. Do not create a duplicate board or transfer another session's ownership without authorization. GitHub Pages Playground is a static browser-memory preview, not a connected or persistent host; agent delivery is intentionally disabled.
 

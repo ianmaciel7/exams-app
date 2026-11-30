@@ -1,8 +1,8 @@
 # Low-Fidelity Wireframe — v0.1.0
 
-**Historical approved snapshot:** complete for progression at `e70dbaf` (9 variants). Earlier open questions and pending capture references below are retained as revision history; the current status and approved decisions are in [release state](../current-state.json) and [Mid-Fidelity](../mid-fidelity-wireframe/README.md). Native board remains unchanged.
+**Historical approved snapshot:** complete for progression at `e70dbaf` (9 variants). Earlier open questions and pending capture references below are retained as revision history; the current status and approved decisions are in [release state](../current-state.json) and [Mid-Fidelity](../08-mid-fidelity-wireframe/README.md). Native board remains unchanged.
 
-Status: complete for progression; owner approved moving to Mid-Fidelity. Owner approved moving on from the [Sketch](../sketch/README.md) at [94072ce](https://github.com/ianmaciel7/exams-app/commit/94072ce2af79ceac651dbc121822f8fc1ae39aa4). The historical Sketch board remains unchanged.
+Status: complete for progression; owner approved moving to Mid-Fidelity. Owner approved moving on from the [Sketch](../06-sketch/README.md) at [94072ce](https://github.com/ianmaciel7/exams-app/commit/94072ce2af79ceac651dbc121822f8fc1ae39aa4). The historical Sketch board remains unchanged.
 
 ## Purpose
 
@@ -18,7 +18,7 @@ Eight inherited states: top, end, selected, correct, incorrect, loading, empty a
 
 ## Review questions
 
-See [Product decision register](../product/README.md#open-product-decisions). Answer lifecycle: retain evaluated choices on page/entry revisit? Allow resubmission? Narrow viewport: evaluate the proposed split before choosing a responsive strategy. Page size and ordering remain deferred. Submission pending/error and keyboard/focus/accessible state semantics belong to later behavior validation; the static board cannot test them.
+See [Product decision register](../02-product/README.md#open-product-decisions). Answer lifecycle: retain evaluated choices on page/entry revisit? Allow resubmission? Narrow viewport: evaluate the proposed split before choosing a responsive strategy. Page size and ordering remain deferred. Submission pending/error and keyboard/focus/accessible state semantics belong to later behavior validation; the static board cannot test them.
 
 Proposed comment anchors: correct_note (answer lifecycle), narrow_note (responsive layout). Native comment creation is not available through the current connected workflow; these are proposed anchors, not fabricated comment threads. Existing Sketch threads remain intact.
 
@@ -40,4 +40,4 @@ The first available item in the sidebar's displayed order is selected on every e
 
 ## Stage closure — 2026-11-27
 
-The owner approved progression from `e70dbaf`; the nine individual native captures from CI run 45988678206 were visually reviewed in both themes. The previous Low-Fidelity board is preserved. Further component details and the remaining proposals belong to [Mid-Fidelity Wireframe](../mid-fidelity-wireframe/README.md). This is not functional validation or approval of pending behavior.
+The owner approved progression from `e70dbaf`; the nine individual native captures from CI run 45988678206 were visually reviewed in both themes. The previous Low-Fidelity board is preserved. Further component details and the remaining proposals belong to [Mid-Fidelity Wireframe](../08-mid-fidelity-wireframe/README.md). This is not functional validation or approval of pending behavior.

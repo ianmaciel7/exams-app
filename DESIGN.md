@@ -4,7 +4,7 @@
 
 Current stage: High-Fidelity Wireframe — in progress; structural specification and visual review pending.
 
-Operate mode: question content is primary; navigation supports the task. The active reference is [High-Fidelity](docs/releases/v0.1.0/high-fidelity-wireframe/README.md); the [approved Mid-Fidelity](docs/releases/v0.1.0/mid-fidelity-wireframe/README.md) is its preserved baseline. No production visual identity, typography, palette or design tokens are established.
+Operate mode: question content is primary; navigation supports the task. The active reference is [High-Fidelity](docs/releases/v0.1.0/09-high-fidelity-wireframe/README.md); the [approved Mid-Fidelity](docs/releases/v0.1.0/08-mid-fidelity-wireframe/README.md) is its preserved baseline. No production visual identity, typography, palette or design tokens are established.
 
 ## Layout and components
 
@@ -22,7 +22,7 @@ Neutral grayscale structural study; semantic result labels do not rely on color 
 
 The six owner decisions are resolved. Exact responsive breakpoint, competition-list data source, safe-retry implementation and locale detection/English fallback verification require technical design and prototype validation. Exam-content translation is not implied. The navigation loading treatment remains a visual study. High-Fidelity structural and visual review, runtime, usability and accessibility validation remain pending.
 
-The [responsive navigation decision](docs/releases/v0.1.0/product/README.md#responsive-navigation-decision) specifies the modal drawer and its focus and dismissal behavior. Prototype testing starts at 1024 CSS px.
+The [responsive navigation decision](docs/releases/v0.1.0/02-product/README.md#responsive-navigation-decision) specifies the modal drawer and its focus and dismissal behavior. Prototype testing starts at 1024 CSS px.
 
 ## History and evidence
 
@@ -64,7 +64,7 @@ References: [W3C Focus Visible](https://www.w3.org/WAI/WCAG22/Understanding/focu
 
 Desktop labels use one-line ellipsis with full-label discovery by hover/focus; phone drawer labels wrap. The drawer overlays the same question workspace. Width budgets cover `320` (`20` inset, `280` content, `264` drawer), `390` (`20` inset, `350` content, `304` drawer), `768` proposal (`240` sidebar + `24` inset + `480` content + `24` inset), `1024` initial prototype test threshold (`64` rail or `272` sidebar), and `1280` (`272` sidebar, `40` inset, `740` max content). Component studies cover first/middle/last pagination, single-page omission, identical-width (`390`) English/pt-BR workspace geometry, desktop and mobile nonmodal answer-loss warnings (shown only when selected or evaluated answers would be discarded), and feedback below wrapped alternatives. The collapsed rail shows only the provisional app mark at rest and swaps the expand glyph into the exact same slot on desktop hover, keyboard focus, or press. The trigger stays visible on touch and no-hover devices. These are static design specimens, not additional workspace variants or functional validation.
 
-The [active wireframe](docs/releases/v0.1.0/high-fidelity-wireframe/README.md) owns the detailed geometry and review history; [current state](docs/releases/v0.1.0/current-state.json) records capture provenance. High-Fidelity visual approval remains pending.
+The [active wireframe](docs/releases/v0.1.0/09-high-fidelity-wireframe/README.md) owns the detailed geometry and review history; [current state](docs/releases/v0.1.0/current-state.json) records capture provenance. High-Fidelity visual approval remains pending.
 
 ## Fidelity boundary
 

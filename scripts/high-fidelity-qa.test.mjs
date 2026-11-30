@@ -7,7 +7,7 @@ import { MAX_BOARD_ELEMENTS } from './check-boards.mjs';
 
 const require = createRequire(import.meta.url);
 const CURRENT_STATE_PATH = 'docs/releases/v0.1.0/current-state.json';
-const HF_META_PATH = 'docs/releases/v0.1.0/high-fidelity-wireframe/db/board/meta.json';
+const HF_META_PATH = 'docs/releases/v0.1.0/09-high-fidelity-wireframe/db/board/meta.json';
 
 function loadBaselineFixture() {
   const state = JSON.parse(readFileSync(CURRENT_STATE_PATH, 'utf8'));

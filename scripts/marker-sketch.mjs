@@ -94,7 +94,7 @@ export function applyMarkerSketch(board,{write=false}={}) {
   return changed;
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href){
-  const board=resolve(process.argv[2]??'docs/releases/v0.1.0/sketch');
+  const board=resolve(process.argv[2]??'docs/releases/v0.1.0/06-sketch');
   const write=process.argv.includes('--write');
   console.log('Marker sketch: '+applyMarkerSketch(board,{write})+' elements '+(write?'updated':'would change'));
 }

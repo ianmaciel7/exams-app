@@ -4,7 +4,7 @@ This starter system is an exploratory proposal, not an approved visual identity.
 
 The workspace prioritizes readable questions, restrained navigation and feedback that identifies both the correct answer and the user's incorrect selection without relying on color alone. Controls must support keyboard focus, pending, disabled, error and recovery states. The app supports Portuguese and English.
 
-Sources: `DESIGN.md`, `PRODUCT.md`, and `docs/releases/v0.1.0/product/README.md` in the Exam App repository. No logo, font or component library is approved; none is supplied here. The structural wireframe values are not production specifications.
+Sources: `DESIGN.md`, `PRODUCT.md`, and `docs/releases/v0.1.0/02-product/README.md` in the Exam App repository. No logo, font or component library is approved; none is supplied here. The structural wireframe values are not production specifications.
 
 <!-- open-artifact:usage (generated, do not edit) -->
 ## Consuming this system (generated — do not edit)

@@ -1,6 +1,6 @@
 # Mid-Fidelity Wireframe — v0.1.0
 
-Historical approved snapshot: complete for progression on 2026-11-27 (21 variants). The owner explicitly approved the reviewed Mid-Fidelity baseline; the current stage is [High-Fidelity Wireframe](../high-fidelity-wireframe/README.md). Earlier review statements below are historical, not current blockers. Baseline: [Low-Fidelity Wireframe](../low-fidelity-wireframe/README.md) at [e70dbaf](https://github.com/ianmaciel7/exams-app/commit/e70dbafbebe942753c54a061adb35d3a61bb73f0). Preserve the historical Sketch and Low-Fidelity boards.
+Historical approved snapshot: complete for progression on 2026-11-27 (21 variants). The owner explicitly approved the reviewed Mid-Fidelity baseline; the current stage is [High-Fidelity Wireframe](../09-high-fidelity-wireframe/README.md). Earlier review statements below are historical, not current blockers. Baseline: [Low-Fidelity Wireframe](../07-low-fidelity-wireframe/README.md) at [e70dbaf](https://github.com/ianmaciel7/exams-app/commit/e70dbafbebe942753c54a061adb35d3a61bb73f0). Preserve the historical Sketch and Low-Fidelity boards.
 
 ## Purpose
 
@@ -19,7 +19,7 @@ Eight inherited states: list start, end/pagination, selected, correct, incorrect
 
 ## Open decisions
 
-The six owner decisions are now resolved; see current-state.json for technical validation. Answer lifecycle, page size and recovery are approved below. The displayed first item is always selected on workspace entry if available; this decision is resolved. See [product](../product/README.md#open-decisions).
+The six owner decisions are now resolved; see current-state.json for technical validation. Answer lifecycle, page size and recovery are approved below. The displayed first item is always selected on workspace entry if available; this decision is resolved. See [product](../02-product/README.md#open-decisions).
 
 Suggested native comment anchors: narrow_note and collapsed_note (responsive treatment), no-items_note (empty sidebar), submit-failure_note (ambiguous server outcomes). Native comment creation is unavailable in this connected workflow; do not fabricate threads. These are notes and proposed anchors only.
 
@@ -65,7 +65,7 @@ The previous eighteen variants are preserved and three studies are added. Shared
 
 Align sidebar icons and text to a shared optical row center; align the Ghost trigger and workspace title to the header axis. Use a 36-unit row, 42-unit cadence, 16-unit icons and an 8-unit icon-to-label gap as provisional canvas geometry. Keep the selected background without a left indicator, preserve the flush internal seam, and distinguish selected from hover. Center the entire pagination group in the main region with equal page slots and explicit gaps between chevrons and labels; keep disabled boundary controls visually distinct. Align option feedback with the associated option; keep result and lock text consistently positioned. Preserve the 28-unit single-line choice cadence, line-dependent height, hanging labels, and 32-unit gap between question groups. These are board-specific measurements, not universal UI rules or final design tokens.
 
-All 21 variants remain. The state categories are explicit in [Screen Inventory](../screen-inventory/README.md); keep the horizontal arrangement of variants of one screen, not separate routes. The shared source now includes header/title, selection/hover surfaces, icons and labels, pagination, answer feedback and long-content layout. The alignment review at `45e695c` is historical; consult the current-state record for the latest reviewed capture. The six owner decisions are resolved. Exact responsive breakpoint, competition-list data source, safe-retry implementation and locale selection/default behavior require technical design and prototype validation. Exam-content translation is not implied. The navigation loading treatment remains a visual study. Native visual review, runtime, usability and accessibility validation remain pending.
+All 21 variants remain. The state categories are explicit in [Screen Inventory](../04-screen-inventory/README.md); keep the horizontal arrangement of variants of one screen, not separate routes. The shared source now includes header/title, selection/hover surfaces, icons and labels, pagination, answer feedback and long-content layout. The alignment review at `45e695c` is historical; consult the current-state record for the latest reviewed capture. The six owner decisions are resolved. Exact responsive breakpoint, competition-list data source, safe-retry implementation and locale selection/default behavior require technical design and prototype validation. Exam-content translation is not implied. The navigation loading treatment remains a visual study. Native visual review, runtime, usability and accessibility validation remain pending.
 
 The canonical [current state](../current-state.json) and planning boards were synchronized. Prior stage boards are preserved as historical snapshots.
 
@@ -143,4 +143,4 @@ Stage question: are realistic content, density, state feedback, wrapping and cri
 
 ## Owner approval and progression — 2026-11-27
 
-The owner explicitly approved Mid-Fidelity and authorized High-Fidelity. The reviewed native board geometry at [ec20139](https://github.com/ianmaciel7/exams-app/commit/ec20139c96062542fc7eabb7424333b4fec6412f) remains unchanged. The 21 variants and existing notes are preserved; their approved scope is inherited by the [High-Fidelity stage](../high-fidelity-wireframe/README.md). Approval is not functional or accessibility validation.
+The owner explicitly approved Mid-Fidelity and authorized High-Fidelity. The reviewed native board geometry at [ec20139](https://github.com/ianmaciel7/exams-app/commit/ec20139c96062542fc7eabb7424333b4fec6412f) remains unchanged. The 21 variants and existing notes are preserved; their approved scope is inherited by the [High-Fidelity stage](../09-high-fidelity-wireframe/README.md). Approval is not functional or accessibility validation.

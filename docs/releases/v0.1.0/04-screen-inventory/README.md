@@ -34,7 +34,7 @@ Automatically select the first available competition on entry. Browse ten questi
 
 The six owner decisions are resolved. Exact responsive breakpoint, competition-list data source, safe-retry implementation and locale detection/English fallback verification require technical design and prototype validation. Exam-content translation is not implied. The navigation loading treatment remains a visual study. High-Fidelity structural and visual review, runtime, usability and accessibility validation remain pending.
 
-[Current state](../current-state.json) · [Mid-Fidelity](../mid-fidelity-wireframe/README.md)
+[Current state](../current-state.json) · [Mid-Fidelity](../08-mid-fidelity-wireframe/README.md)
 
 Historical decisions, source links and prior geometry are preserved in the [pre-reconciliation revision](https://github.com/ianmaciel7/exams-app/tree/165f554320d9077545296c0e252189bb5d0f22e6/docs/releases/v0.1.0). They are not current requirements.
 

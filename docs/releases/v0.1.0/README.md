@@ -10,14 +10,14 @@ Automatically select the first available competition on entry. Browse ten questi
 
 | Stage | Current status |
 | --- | --- |
-| [Product](product/README.md) | In progress · synchronized |
-| [Information Architecture](information-architecture/README.md) | In progress · synchronized |
-| [Screen Inventory](screen-inventory/README.md) | In progress · 21 variants |
-| [User Flows](user-flows/README.md) | In progress · synchronized |
-| [Sketch](sketch/README.md) | Complete for progression · 8 variants |
-| [Low-Fidelity Wireframe](low-fidelity-wireframe/README.md) | Complete for progression · 9 variants |
-| [Mid-Fidelity Wireframe](mid-fidelity-wireframe/README.md) | Complete for progression · 21 variants |
-| [High-Fidelity Wireframe](high-fidelity-wireframe/README.md) | In progress · 4 specimens |
+| [Product](02-product/README.md) | In progress · synchronized |
+| [Information Architecture](03-information-architecture/README.md) | In progress · synchronized |
+| [Screen Inventory](04-screen-inventory/README.md) | In progress · 21 variants |
+| [User Flows](05-user-flows/README.md) | In progress · synchronized |
+| [Sketch](06-sketch/README.md) | Complete for progression · 8 variants |
+| [Low-Fidelity Wireframe](07-low-fidelity-wireframe/README.md) | Complete for progression · 9 variants |
+| [Mid-Fidelity Wireframe](08-mid-fidelity-wireframe/README.md) | Complete for progression · 21 variants |
+| [High-Fidelity Wireframe](09-high-fidelity-wireframe/README.md) | In progress · 4 specimens |
 | Mockup | Not started |
 | Interactive Prototype | Not started |
 | Usability Testing | Not started |
@@ -54,7 +54,7 @@ Historical decisions, source links and prior geometry are preserved in the [pre-
 
 ## Supporting design study
 
-The visual identity and all companion design studies were reset at the owner's request. No identity is selected. Mockup has not started.
+The visual identity and all companion design studies were reset at the owner's request. No identity is selected. Mockup has not started. The [Design System](01-design-system/project/README.md) is a provisional supporting artifact.
 
 ## Responsive navigation decision
 

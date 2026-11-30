@@ -18,10 +18,10 @@ Competition labels use `Name · Year · Position/exam`, with desktop ellipsis an
 
 The six owner decisions are resolved. Exact responsive breakpoint, competition-list data source, safe-retry implementation and locale detection/English fallback verification require technical design and prototype validation. Exam-content translation is not implied. The navigation loading treatment remains a visual study. High-Fidelity structural and visual review, runtime, usability and accessibility validation remain pending.
 
-The owner approved a modal drawer when the expanded sidebar and readable questions cannot fit side by side. See the [responsive navigation decision](docs/releases/v0.1.0/product/README.md#responsive-navigation-decision).
+The owner approved a modal drawer when the expanded sidebar and readable questions cannot fit side by side. See the [responsive navigation decision](docs/releases/v0.1.0/02-product/README.md#responsive-navigation-decision).
 
 ## Sources
 
-[Release record](docs/releases/v0.1.0/README.md) · [Product decision register](docs/releases/v0.1.0/product/README.md) · [Current state](docs/releases/v0.1.0/current-state.json) · [Active wireframe](docs/releases/v0.1.0/high-fidelity-wireframe/README.md) · [Design direction](DESIGN.md) · [Ideas Board](docs/boards/overview/README.md).
+[Release record](docs/releases/v0.1.0/README.md) · [Product decision register](docs/releases/v0.1.0/02-product/README.md) · [Current state](docs/releases/v0.1.0/current-state.json) · [Active wireframe](docs/releases/v0.1.0/09-high-fidelity-wireframe/README.md) · [Design direction](DESIGN.md) · [Ideas Board](docs/boards/overview/README.md).
 
 Historical candidates and earlier planning are preserved in [the archive branch](https://github.com/ianmaciel7/exams-app/tree/archive/v0.1.0-before-reset-20261126) and [the preceding revision](https://github.com/ianmaciel7/exams-app/blob/45e695cbdcb450c3851d603eee05aa8f62e066ac/PRODUCT.md).

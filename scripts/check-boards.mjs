@@ -35,12 +35,12 @@ export function checkBoard(root) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  const boards = ['docs/boards/overview', 'docs/boards/project-hub', 'docs/boards/release-stages', ...['product', 'information-architecture', 'screen-inventory', 'user-flows', 'sketch', 'low-fidelity-wireframe', 'mid-fidelity-wireframe', 'high-fidelity-wireframe'].map((name) => `docs/releases/v0.1.0/${name}`)];
+  const boards = ['docs/boards/overview', 'docs/boards/project-hub', 'docs/boards/release-stages', ...['02-product', '03-information-architecture', '04-screen-inventory', '05-user-flows', '06-sketch', '07-low-fidelity-wireframe', '08-mid-fidelity-wireframe', '09-high-fidelity-wireframe'].map((name) => `docs/releases/v0.1.0/${name}`)];
   let failed = false;
   for (const board of boards) {
     const errors = checkBoard(board);
-    if (board.endsWith('/mid-fidelity-wireframe') && errors.length === 0) errors.push(...checkMidFidelityComponents());
-    if (board.endsWith('/high-fidelity-wireframe') && errors.length === 0) errors.push(...syncHighFidelity());
+    if (board.endsWith('/08-mid-fidelity-wireframe') && errors.length === 0) errors.push(...checkMidFidelityComponents());
+    if (board.endsWith('/09-high-fidelity-wireframe') && errors.length === 0) errors.push(...syncHighFidelity());
     console.log(`${board}: ${errors.length ? errors.join('; ') : 'OK'}`);
     failed ||= errors.length > 0;
   }

@@ -34,6 +34,7 @@ async function prepareWhiteboardAssets(cli) {
   const assets = join(cache, 'assets');
   mkdirSync(join(assets, 'editors'), { recursive: true });
   cpSync(join(source, 'editors', 'whiteboard'), join(assets, 'editors', 'whiteboard'), { recursive: true, force: true });
+  cpSync(join(source, 'editors', 'design-system'), join(assets, 'editors', 'design-system'), { recursive: true, force: true });
   cpSync(join(source, 'shell'), join(assets, 'shell'), { recursive: true, force: true });
   cpSync(join(source, 'support.js'), join(assets, 'support.js'));
   const index = join(assets, 'editors', 'whiteboard', 'index.html');
@@ -82,6 +83,12 @@ try {
     routes[`/a/${id}`] = new URL(opened.url).pathname;
   }
 
+  const designSystemRoot = join(projectRoot, 'docs', 'releases', 'v0.1.0', '01-design-system');
+  if (!existsSync(join(designSystemRoot, 'project', 'design-system.json'))) throw new Error(`Design System not found: ${designSystemRoot}`);
+  const designSystemCli = join(resolveRuntime().vendor, 'artifact-types', 'design-system', 'scripts', 'cli.mjs');
+  const designSystem = JSON.parse(call(designSystemCli, ['open', designSystemRoot, '--type', 'design-system', '--json']));
+  urls['design-system'] = designSystem.url;
+
   // Native links open /a/<id> through the shell. The standalone server serves board
   // URLs directly, so translate those routes in the local viewer before opening.
   writeFileSync(linksScript, `(() => {
@@ -98,9 +105,17 @@ try {
       return open.call(this, url, ...options);
     };
   })();\n`);
-  console.log('\nExam App boards are ready:');
-  for (const [name, url] of Object.entries(urls)) console.log(`${name}: ${url}`);
-  console.log('\nOpen the overview (Ideas Board) URL in your browser. Run this launcher again after the local server stops.');
+  console.log('\nExam App boards are ready:\n\nProject boards:');
+  for (const [index, name] of ['overview', 'releases', 'hub'].entries()) console.log(`${String(index + 1).padStart(2, '0')} ${name}: ${urls[name]}`);
+  const release = JSON.parse(readFileSync(join(projectRoot, 'docs', 'releases', 'v0.1.0', 'current-state.json'), 'utf8'));
+  console.log(`\nRelease v0.1.0:\n01 design-system (supporting artifact): ${urls['design-system']}`);
+  for (const [index, stage] of release.stages.entries()) {
+    if (!stage.board) continue;
+    const match = Object.entries(boards).find(([, [, path]]) => path === `docs/releases/v0.1.0/${stage.board}`);
+    if (!match) throw new Error(`Missing board for stage: ${stage.name}`);
+    console.log(`${String(index + 2).padStart(2, '0')} ${match[0]}: ${urls[match[0]]}`);
+  }
+  console.log('\nOpen the overview (Ideas Board) or design-system URL in your browser. Run this launcher again after the local server stops.');
 } catch (error) {
   console.error(`Could not open the boards: ${error.message}`);
   process.exitCode = 1;
