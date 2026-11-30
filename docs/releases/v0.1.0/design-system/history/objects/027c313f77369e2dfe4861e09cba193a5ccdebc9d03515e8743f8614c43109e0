@@ -1,0 +1,67 @@
+/* Exam App Design System — generated from tokens.json */
+:root, [data-theme="light"] {
+  --surface: #ffffff; /* Proposed reading surface. */
+  --surface-muted: #f1f1f1; /* Proposed navigation surface. */
+  --surface-disabled: #e5e5e5; /* Proposed disabled surface; validate in context. */
+  --ink: #191919; /* Proposed primary text on surface. */
+  --ink-muted: #555555; /* Proposed secondary text on surface. */
+  --action: #333333; /* Proposed action surface with white text. */
+}
+:root {
+  --space-1: 4px; /* Proposed small gap. */
+  --space-2: 8px; /* Proposed related-item gap. */
+  --space-3: 16px; /* Proposed control spacing. */
+  --space-4: 32px; /* Proposed section spacing. */
+  --radius-square: 0px; /* Proposed shell seams. */
+  --radius-control: 6px; /* Proposed controls. */
+  --radius-overlay: 12px; /* Proposed floating surfaces. */
+  --font-sans: system-ui, sans-serif;
+  --text-display: 700 32px/40px var(--font-sans);
+  --text-heading: 700 24px/32px var(--font-sans);
+  --text-subheading: 600 20px/28px var(--font-sans);
+  --text-body: 400 16px/24px var(--font-sans);
+  --text-label: 600 14px/20px var(--font-sans);
+  --text-caption: 400 14px/20px var(--font-sans);
+}
+.display {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.heading {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.subheading {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.caption {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
