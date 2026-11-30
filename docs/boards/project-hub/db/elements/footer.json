@@ -1,9 +1,1 @@
-{
-  "type": "text",
-  "x": 0,
-  "y": 1160,
-  "text": "Native board links require the Open Artifact viewer. Historical boards are preserved.",
-  "size": "small",
-  "color": "ink",
-  "wrap": 1450
-}
+{"type":"text","x":0,"y":1160,"text":"Native Shell navigation and registration: see docs/agent-access.md. Preview board links may not work in the native Shell. Historical boards are preserved.","size":"small","color":"ink","wrap":1450}
