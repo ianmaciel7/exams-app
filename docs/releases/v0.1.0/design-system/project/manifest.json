@@ -1,0 +1,17 @@
+{
+  "manifestVersion": 3,
+  "name": "Exam App Design System",
+  "namespace": "ExamApp",
+  "files": [
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [],
+  "assetGroups": [],
+  "lastChange": {
+    "by": "Codex",
+    "at": "2026-11-30T12:00:00Z",
+    "via": "Codex",
+    "note": "Create exploratory starter foundations."
+  }
+}
