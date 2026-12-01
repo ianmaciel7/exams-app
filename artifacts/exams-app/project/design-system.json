@@ -1,0 +1,25 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-01T11:12:49.123Z"
+  },
+  "title": "Exams App",
+  "namespace": "ExamsApp",
+  "libraries": [],
+  "sections": {},
+  "groups": [],
+  "assetGroups": {},
+  "blobs": {},
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "lastChange": {
+    "by": "Ian",
+    "via": "Codex",
+    "at": "2026-12-01T11:12:49.124Z",
+    "note": "Mirror of the existing Claude brand proposal."
+  }
+}
