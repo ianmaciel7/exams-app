@@ -639,26 +639,22 @@
           <span>SPECIMEN · DATAPREV 2026 (FGV) · PT-BR</span>
           <span>15px / 1.60 · 65ch measure</span>
         </div>
-        <p class="spec-stem">Considere a tabela de benefícios previdenciários abaixo, armazenada em um banco relacional compatível com SQL ANSI. Um analista executa a consulta a seguir para auditar lotes ativos por competência:</p>
+        <p class="spec-stem">Na tabela BENEFICIO, como listar, do maior para o menor total, os titulares cujos benefícios ativos somam mais de R$ 5.000,00?</p>
         <div class="spec-split">
-          <pre class="code-block">SELECT competencia, COUNT(*) AS total
-FROM beneficios_lote
-WHERE status = 'ATIVO'
-GROUP BY competencia
-HAVING COUNT(*) &gt; 100;</pre>
-          <table class="mini-table">
-            <thead><tr><th>Coluna</th><th>Tipo</th></tr></thead>
-            <tbody>
-              <tr><td>competencia</td><td>CHAR(6)</td></tr>
-              <tr><td>status</td><td>VARCHAR(12)</td></tr>
-              <tr><td>valor_lote</td><td>NUMERIC(12,2)</td></tr>
-            </tbody>
-          </table>
+          <pre class="code-block">SELECT cpf_titular, SUM(valor_mensal) AS total_ativo
+FROM BENEFICIO
+WHERE situacao = 'ATIVO'
+GROUP BY cpf_titular
+HAVING SUM(valor_mensal) &gt; 5000
+ORDER BY total_ativo DESC;</pre>
+          <table class="mini-table"><thead><tr><th>Coluna</th><th>Tipo</th></tr></thead><tbody><tr><td>cpf_titular</td><td>CHAR(11)</td></tr><tr><td>valor_mensal</td><td>DECIMAL(10,2)</td></tr><tr><td>situacao</td><td>VARCHAR(16)</td></tr></tbody></table>
         </div>
         <div class="options-list">
-          <div class="opt"><span class="opt-key">A</span><span>Filtra linhas individuais da tabela antes da execução do agrupamento.</span></div>
-          <div class="opt"><span class="opt-key">B</span><span>Restringe os grupos após a agregação, mantendo apenas competências com mais de 100 registros ativos.</span></div>
-          <div class="opt"><span class="opt-key">C</span><span>Substitui a cláusula WHERE durante a ordenação final da consulta.</span></div>
+          <div class="opt"><span class="opt-key">A</span><span>Filtrar em WHERE, agrupar por titular e filtrar a soma em HAVING.</span></div>
+          <div class="opt"><span class="opt-key">B</span><span>Filtrar a soma em WHERE antes de agrupar.</span></div>
+          <div class="opt"><span class="opt-key">C</span><span>Usar DISTINCT no lugar de GROUP BY e manter HAVING.</span></div>
+          <div class="opt"><span class="opt-key">D</span><span>Filtrar o total agregado em ORDER BY.</span></div>
+          <div class="opt"><span class="opt-key">E</span><span>Agrupar por benefício e titular, sem filtrar os ativos em WHERE.</span></div>
         </div>
       </div>
     </div>

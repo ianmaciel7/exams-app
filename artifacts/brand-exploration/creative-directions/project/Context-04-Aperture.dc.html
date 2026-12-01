@@ -526,23 +526,21 @@
             <span class="q-pos">Question 14 of 70</span>
           </div>
 
-          <p class="q-stem">Considere a tabela de benefícios previdenciários abaixo, armazenada em um banco de dados relacional compatível com SQL ANSI. Um analista executa a seguinte consulta para auditar os lotes ativos por competência:</p>
+          <p class="q-stem">Na tabela BENEFICIO, como listar, do maior para o menor total, os titulares cujos benefícios ativos somam mais de R$ 5.000,00?</p>
 
-          <pre class="q-code">SELECT competencia, COUNT(*) AS total_ativos
-FROM beneficios_lote
-WHERE status = 'ATIVO'
-GROUP BY competencia
-HAVING COUNT(*) &gt; 100
-ORDER BY competencia DESC;</pre>
-
-          <p class="q-stem">Assinale a alternativa que descreve corretamente o comportamento da cláusula <strong>HAVING</strong> nessa consulta.</p>
+          <pre class="q-code">SELECT cpf_titular, SUM(valor_mensal) AS total_ativo
+FROM BENEFICIO
+WHERE situacao = 'ATIVO'
+GROUP BY cpf_titular
+HAVING SUM(valor_mensal) &gt; 5000
+ORDER BY total_ativo DESC;</pre>
 
           <div class="q-options">
-            <div class="q-opt"><span class="q-letter">A</span><span>Filtra as linhas individuais da tabela antes da execução do agrupamento definido por GROUP BY.</span></div>
-            <div class="q-opt"><span class="q-letter">B</span><span>Restringe os grupos resultantes após a agregação, retornando apenas competências com mais de 100 registros ativos.</span></div>
-            <div class="q-opt"><span class="q-letter">C</span><span>Substitui a cláusula WHERE, descartando registros com status diferente de ATIVO apenas na ordenação final.</span></div>
-            <div class="q-opt"><span class="q-letter">D</span><span>Ordena os resultados em ordem decrescente de total_ativos antes de aplicar a contagem de linhas.</span></div>
-            <div class="q-opt"><span class="q-letter">E</span><span>Impede que valores nulos na coluna competencia sejam contabilizados pela função COUNT(*).</span></div>
+            <div class="q-opt"><span class="q-letter">A</span><span>Filtrar em WHERE, agrupar por titular e filtrar a soma em HAVING.</span></div>
+            <div class="q-opt"><span class="q-letter">B</span><span>Filtrar a soma em WHERE antes de agrupar.</span></div>
+            <div class="q-opt"><span class="q-letter">C</span><span>Usar DISTINCT no lugar de GROUP BY e manter HAVING.</span></div>
+            <div class="q-opt"><span class="q-letter">D</span><span>Filtrar o total agregado em ORDER BY.</span></div>
+            <div class="q-opt"><span class="q-letter">E</span><span>Agrupar por benefício e titular, sem filtrar os ativos em WHERE.</span></div>
           </div>
 
           <div class="q-nav">
@@ -575,20 +573,19 @@ ORDER BY competencia DESC;</pre>
 
         <div class="p-body">
           <div class="p-exam-tag">DATAPREV 2026 · FGV · QUESTION 14 OF 70</div>
-          <p class="p-stem">Considere a tabela de benefícios previdenciários abaixo, armazenada em SQL ANSI. Um analista executa a consulta:</p>
-          <pre class="p-code">SELECT competencia, COUNT(*) AS total_ativos
-FROM beneficios_lote
-WHERE status = 'ATIVO'
-GROUP BY competencia
-HAVING COUNT(*) &gt; 100
-ORDER BY competencia DESC;</pre>
-          <p class="p-stem">Sobre a cláusula <strong>HAVING</strong>, assinale a alternativa correta:</p>
+          <p class="p-stem">Na tabela BENEFICIO, como listar, do maior para o menor total, os titulares cujos benefícios ativos somam mais de R$ 5.000,00?</p>
+          <pre class="p-code">SELECT cpf_titular, SUM(valor_mensal) AS total_ativo
+FROM BENEFICIO
+WHERE situacao = 'ATIVO'
+GROUP BY cpf_titular
+HAVING SUM(valor_mensal) &gt; 5000
+ORDER BY total_ativo DESC;</pre>
           <div class="p-options">
-            <div class="p-opt"><span class="p-letter">A</span><span>Filtra linhas individuais antes da execução de GROUP BY.</span></div>
-            <div class="p-opt"><span class="p-letter">B</span><span>Restringe grupos após a agregação, mantendo competências com mais de 100 ativos.</span></div>
-            <div class="p-opt"><span class="p-letter">C</span><span>Substitui WHERE descartando status diferente de ATIVO na ordenação.</span></div>
-            <div class="p-opt"><span class="p-letter">D</span><span>Ordena total_ativos em ordem decrescente antes da contagem.</span></div>
-            <div class="p-opt"><span class="p-letter">E</span><span>Impede nulos em competencia de entrar em COUNT(*).</span></div>
+            <div class="p-opt"><span class="p-letter">A</span><span>Filtrar em WHERE, agrupar por titular e filtrar a soma em HAVING.</span></div>
+            <div class="p-opt"><span class="p-letter">B</span><span>Filtrar a soma em WHERE antes de agrupar.</span></div>
+            <div class="p-opt"><span class="p-letter">C</span><span>Usar DISTINCT no lugar de GROUP BY e manter HAVING.</span></div>
+            <div class="p-opt"><span class="p-letter">D</span><span>Filtrar o total agregado em ORDER BY.</span></div>
+            <div class="p-opt"><span class="p-letter">E</span><span>Agrupar por benefício e titular, sem filtrar os ativos em WHERE.</span></div>
           </div>
         </div>
 
