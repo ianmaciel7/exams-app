@@ -3,9 +3,14 @@ window.EXAMS = (window.EXAMS||[]).concat([
  "id": "dataprev-2026",
  "name": "DATAPREV 2026",
  "banca": "FGV",
+ "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
  "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+ "prova": "Prova objetiva — Tipo 1 (tarde)",
+ "year": 2026,
  "date": "2026-10-11",
  "optionsCount": 5,
+ "answerKeySource": "Gabarito definitivo oficial (dataprev-2026-gabarito-definitivo.pdf), Desenvolvimento de Software, Tipo 1",
+ "answerKeyNote": "Q4 mudou de B (gabarito preliminar) para A (definitivo). Q58 anulada no definitivo (preliminar: A).",
  "supports": {
   "s9": {
    "text": "ATENÇÃO: O texto a seguir refere-se às duas próximas questões.\nLeia o texto abaixo, sobre gestão e governança.\nA governança não se confunde com gestão: enquanto a gestão executa atividades e processos, a governança direciona, define políticas, estabelece prioridades e supervisiona resultados, garantindo que os objetivos organizacionais da empresa sejam alcançados de forma ética e eficiente . Ela envolve a definição de responsabilidades, a alocação de recursos e a criação de mecanismos de controle de atividades e monitoramento.",
@@ -32,10 +37,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
    ]
   }
  },
+ "statistics": {
+  "available": false,
+  "note": "Nenhuma fonte oficial de estatísticas por questão (percentual de acerto, distribuição de respostas) nos documentos. O app deve exibir apenas o desempenho registrado pelo próprio usuário."
+ },
  "questions": [
   {
+   "id": "dataprev-2026-q01",
    "n": 1,
-   "subject": "Língua Portuguesa",
+   "number": 1,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Interpretação de texto",
+   "subassunto": "Análise de afirmações sobre o texto",
+   "classificacaoFonte": "inferida",
    "text": "Leia com atenção o texto a seguir. Processamento de dados é a conversão de dados brutos em informações úteis por meio de etapas estruturadas, como coleta, preparação, análise e armazenamento de dados . As organizações podem ter insights praticáveis e informar a tomada de decisão processando dados de forma eficaz. Historicamente, as empresas dependiam de processamento de dados e calculadoras para gerenciar conjuntos de dados menores. Como as empresas geravam volumes cada vez maiores de dados, tornaram-se essenciais os métodos avançados de processamento de dados.\nKRANTZ, Tom. JONKER, Alexandra. O que é processamento de dados? IBM.2025.\nAs opções a seguir apresentam observações corretas sobre esse pequeno texto, à exceção de uma. Assinale-a.",
    "images": [],
    "tables": [],
@@ -61,11 +80,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "O advérbio “historicamente” se refere a realidades passadas no terreno do processamento de dados."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q02",
    "n": 2,
-   "subject": "Língua Portuguesa",
+   "number": 2,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Interpretação de texto",
+   "subassunto": "Análise linguística de trecho",
+   "classificacaoFonte": "inferida",
    "text": "Leia com atenção o trecho a seguir.\n“Se os navios geralmente vão melhor do que os Estados, isso ocorre pela única razão de que naqueles cada um aceita a parte que lhe compete, enquanto nestes, na maioria das vezes, quanto menos se sabe, mais se tem o desejo de comandar.”\nSobre esse trecho, assinale a afirmativa correta.",
    "images": [],
    "tables": [],
@@ -91,11 +123,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Enquanto o demonstrativo “isso” se refere a algo já dito, o pronome “cada um” se refere a algo futuro do trecho."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q03",
    "n": 3,
-   "subject": "Língua Portuguesa",
+   "number": 3,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Gramática",
+   "subassunto": "Pronomes demonstrativos",
+   "classificacaoFonte": "inferida",
    "text": "No texto a seguir, os pronomes demonstrativos sublinhados estão bem empregados.\nSe os navios geralmente vão melhor do que os Estados, isso ocorre pela única razão de que naqueles cada um aceita a parte que lhe compete, enquanto nestes, na maioria das vezes, quanto menos se sabe, mais se tem o desejo de comandar.\nAssinale a opção que mostra a frase em que o demonstrativo está erradamente empregado.",
    "images": [],
    "tables": [],
@@ -121,11 +166,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Para os que não conseguem governar a própria casa nem os povos, uma boa desculpa é dizer que estes são ingovernáveis."
     }
    ],
-   "annulled": false
+   "answer": "D",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q04",
    "n": 4,
-   "subject": "Língua Portuguesa",
+   "number": 4,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Interpretação de texto",
+   "subassunto": "Análise linguística",
+   "classificacaoFonte": "inferida",
    "text": "Leia o texto a seguir.\nQuem governa uma instituição pública ou privada é sempre objeto do ódio e das queixas dos governados. Os homens estão sempre descontentes porque estão sempre infelizes. Por isso ficam descontentes com o próprio Estado, e também por isso ficam descontentes com quem o governa... Entretanto, no que concerne ao ato de governar, infelizmente existem apenas duas alternativas realmente sensatas: ou abster-se do governo, seja ele público ou privado, ou administrá-lo totalmente em vantagem própria e não dos governados.\nLeopardi, Giácomo. Ensaísta italiano. As opções a seguir apresentam observações de caráter linguístico sobre o texto.\nAssinale a única observação incorreta.",
    "images": [],
    "tables": [],
@@ -151,11 +209,34 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "O termo “Entretanto” traz o valor de oposição."
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "answerHistory": [
+    {
+     "stage": "gabarito preliminar",
+     "answer": "B"
+    },
+    {
+     "stage": "gabarito definitivo",
+     "answer": "A"
+    }
+   ],
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q05",
    "n": 5,
-   "subject": "Língua Portuguesa",
+   "number": 5,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Gramática",
+   "subassunto": "Correção gramatical",
+   "classificacaoFonte": "inferida",
    "text": "Os que trabalham em espaços profissionais em que inserem textos devem preocupar-se com a correção gramatical.\nEntre as frases a seguir, assinale a que se mostra integralmente correta.",
    "images": [],
    "tables": [],
@@ -181,11 +262,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "As autoridades interviram nos problemas políticos surgidos na semana passada."
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q06",
    "n": 6,
-   "subject": "Língua Portuguesa",
+   "number": 6,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Coesão e coerência",
+   "subassunto": "Texto coerente",
+   "classificacaoFonte": "inferida",
    "text": "Assinale a opção que apresenta o único texto coerente.",
    "images": [],
    "tables": [],
@@ -211,11 +305,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Ela não sabia desde que momento de sua vida ela trazia aquela marca de nascença na testa."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q07",
    "n": 7,
-   "subject": "Língua Portuguesa",
+   "number": 7,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Coesão e coerência",
+   "subassunto": "Referenciação",
+   "classificacaoFonte": "inferida",
    "text": "As frases a seguir mostram um termo sublinhado que se refere a um termo anterior, estabelecendo coesão na frase.\nAssinale a opção em que a identificação do antecedente do termo sublinhado está correta.",
    "images": [],
    "tables": [],
@@ -241,11 +348,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Qual pode ser a vida que começa pelos gritos da mãe, que a dá, e os choros do filho que a recebe. / a vida."
     }
    ],
-   "annulled": false
+   "answer": "C",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q08",
    "n": 8,
-   "subject": "Língua Portuguesa",
+   "number": 8,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Semântica e estilo",
+   "subassunto": "Repetição de palavras",
+   "classificacaoFonte": "inferida",
    "text": "As opções a seguir apresentam frases em que há a repetição de uma mesma palavra.\nAssinale aquela em que as palavras mostram sentidos diferentes.",
    "images": [],
    "tables": [],
@@ -271,15 +391,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Quarenta anos é uma idade terrível. Porque é a idade em que chegamos a ser o que somos."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q09",
    "n": 9,
-   "subject": "Língua Portuguesa",
+   "number": 9,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Estrutura do texto",
+   "subassunto": "Organização textual",
+   "classificacaoFonte": "inferida",
    "text": "Sobre a estruturação desse texto, assinale a afirmativa correta.",
+   "supportId": "s9",
    "images": [],
    "tables": [],
-   "supportId": "s9",
    "options": [
     {
      "key": "A",
@@ -302,15 +435,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "O texto indica uma série de atividades da governança em ordem cronológica, montando um texto narrativo."
     }
    ],
-   "annulled": false
+   "answer": "C",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q10",
    "n": 10,
-   "subject": "Língua Portuguesa",
+   "number": 10,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Sintaxe",
+   "subassunto": "Funções sintáticas",
+   "classificacaoFonte": "inferida",
    "text": "Nas opções a seguir, assinale aquela que traz uma função diferente do conectivo de.",
+   "supportId": "s9",
    "images": [],
    "tables": [],
-   "supportId": "s9",
    "options": [
     {
      "key": "A",
@@ -333,15 +479,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "controle de atividades."
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q11",
    "n": 11,
-   "subject": "Língua Portuguesa",
+   "number": 11,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Tipologia textual",
+   "subassunto": "Classificação quanto à estrutura",
+   "classificacaoFonte": "inferida",
    "text": "Pela sua estrutura, esse pequeno texto deve ser classificado, quanto ao seu tipo, como",
+   "supportId": "s11",
    "images": [],
    "tables": [],
-   "supportId": "s11",
    "options": [
     {
      "key": "A",
@@ -364,15 +523,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "argumentativo e expositivo."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q12",
    "n": 12,
-   "subject": "Língua Portuguesa",
+   "number": 12,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Morfologia",
+   "subassunto": "Adjetivos",
+   "classificacaoFonte": "inferida",
    "text": "Entre os adjetivos que aparecem nas opções abaixo, assinale aquele que mostra uma opinião do enunciador, indicando uma qualidade.",
+   "supportId": "s11",
    "images": [],
    "tables": [],
-   "supportId": "s11",
    "options": [
     {
      "key": "A",
@@ -395,15 +567,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "empresas modernas."
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q13",
    "n": 13,
-   "subject": "Língua Inglesa",
+   "number": 13,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Inglesa",
+   "assunto": "Reading comprehension",
+   "subassunto": "Text I",
+   "classificacaoFonte": "inferida",
    "text": "Based on Text I, mark the statements below as true (T) or false (F).\n( ) The first paragraph refers to authors who assert that writing is an easy task. ( ) At times, the tone of LLM-generated prose can be rather inappropriate.\n( ) It is argued that nowadays editing has lost its relevance.\nThe statements are, respectively,",
+   "supportId": "s13",
    "images": [],
    "tables": [],
-   "supportId": "s13",
    "options": [
     {
      "key": "A",
@@ -426,15 +611,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "F – T – F."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q14",
    "n": 14,
-   "subject": "Língua Inglesa",
+   "number": 14,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Inglesa",
+   "assunto": "Reading comprehension",
+   "subassunto": "Text I",
+   "classificacaoFonte": "inferida",
    "text": "In the expression “bout of some painful illness” (1st paragraph), “bout” can be replaced, without significant change in meaning, by",
+   "supportId": "s13",
    "images": [],
    "tables": [],
-   "supportId": "s13",
    "options": [
     {
      "key": "A",
@@ -457,15 +655,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "diagnosis."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q15",
    "n": 15,
-   "subject": "Língua Inglesa",
+   "number": 15,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Inglesa",
+   "assunto": "Reading comprehension",
+   "subassunto": "Text I",
+   "classificacaoFonte": "inferida",
    "text": "In the first paragraph, the sentence “Now AI has come to the rescue” means that LLMs can",
+   "supportId": "s13",
    "images": [],
    "tables": [],
-   "supportId": "s13",
    "options": [
     {
      "key": "A",
@@ -488,15 +699,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "avoid using personal input."
     }
    ],
-   "annulled": false
+   "answer": "D",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q16",
    "n": 16,
-   "subject": "Língua Inglesa",
+   "number": 16,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Inglesa",
+   "assunto": "Reading comprehension",
+   "subassunto": "Figuras de linguagem",
+   "classificacaoFonte": "inferida",
    "text": "“For human writers this is a blessing and a curse” (2nd paragraph) contains a(n)",
+   "supportId": "s13",
    "images": [],
    "tables": [],
-   "supportId": "s13",
    "options": [
     {
      "key": "A",
@@ -519,15 +743,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "solution."
     }
    ],
-   "annulled": false
+   "answer": "D",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q17",
    "n": 17,
-   "subject": "Língua Inglesa",
+   "number": 17,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Inglesa",
+   "assunto": "Reading comprehension",
+   "subassunto": "Vocabulário",
+   "classificacaoFonte": "inferida",
    "text": "The word “like” in “bot-busting tools like Pangram are good at spotting” (2nd paragraph) is used in the same way as in",
+   "supportId": "s13",
    "images": [],
    "tables": [],
-   "supportId": "s13",
    "options": [
     {
      "key": "A",
@@ -550,15 +787,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "LLMs like to use predictable figurative expressions."
     }
    ],
-   "annulled": false
+   "answer": "C",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q18",
    "n": 18,
-   "subject": "Língua Inglesa",
+   "number": 18,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Inglesa",
+   "assunto": "Reading comprehension",
+   "subassunto": "Vocabulário",
+   "classificacaoFonte": "inferida",
    "text": "In the sentence “Anglo-Saxon words are often punchier” (5th paragraph), “punchier” indicates that these words tend to be more",
+   "supportId": "s13",
    "images": [],
    "tables": [],
-   "supportId": "s13",
    "options": [
     {
      "key": "A",
@@ -581,11 +831,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "ambiguous and confusing."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q19",
    "n": 19,
-   "subject": "Língua Inglesa",
+   "number": 19,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Inglesa",
+   "assunto": "Vocabulary",
+   "subassunto": "Phrasal verbs",
+   "classificacaoFonte": "inferida",
    "text": "The action mentioned in “skip the exclamation marks” (6th paragraph) is semantically equivalent to",
    "images": [],
    "tables": [],
@@ -611,15 +874,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "move around."
     }
    ],
-   "annulled": false
+   "answer": "D",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q20",
    "n": 20,
-   "subject": "Língua Inglesa",
+   "number": 20,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Inglesa",
+   "assunto": "Reading comprehension",
+   "subassunto": "Text II",
+   "classificacaoFonte": "inferida",
    "text": "As regards the pros and cons of cloud computing, analyse the assertions below:\nI. It may adjust resources depending on the needs.\nII. It can reduce spending according to usage.\nIII. It is immune to all types of cyberattacks.\nChoose the correct answer.",
+   "supportId": "s20",
    "images": [],
    "tables": [],
-   "supportId": "s20",
    "options": [
     {
      "key": "A",
@@ -642,15 +918,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "All three assertions are correct."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q21",
    "n": 21,
-   "subject": "Língua Inglesa",
+   "number": 21,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Inglesa",
+   "assunto": "Vocabulary",
+   "subassunto": "Vocabulário em contexto",
+   "classificacaoFonte": "inferida",
    "text": "The term “vendor lock-in” indicates the customer is in a situation that is",
+   "supportId": "s20",
    "images": [],
    "tables": [],
-   "supportId": "s20",
    "options": [
     {
      "key": "A",
@@ -673,15 +962,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "unrestricted."
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q22",
    "n": 22,
-   "subject": "Língua Inglesa",
+   "number": 22,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Inglesa",
+   "assunto": "Reading comprehension",
+   "subassunto": "Text III",
+   "classificacaoFonte": "inferida",
    "text": "The saying that best expresses the point of this cartoon is",
+   "supportId": "s22",
    "images": [],
    "tables": [],
-   "supportId": "s22",
    "options": [
     {
      "key": "A",
@@ -704,15 +1006,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "old is gold."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q23",
    "n": 23,
-   "subject": "Língua Inglesa",
+   "number": 23,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Inglesa",
+   "assunto": "Vocabulary",
+   "subassunto": "Phrasal verbs",
+   "classificacaoFonte": "inferida",
    "text": "The phrasal verb “looking for” can be replaced, without significant change of meaning, by",
+   "supportId": "s22",
    "images": [],
    "tables": [],
-   "supportId": "s22",
    "options": [
     {
      "key": "A",
@@ -735,15 +1050,28 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "surveying."
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q24",
    "n": 24,
-   "subject": "Língua Inglesa",
+   "number": 24,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Língua Inglesa",
+   "assunto": "Vocabulary",
+   "subassunto": "Vocabulário em contexto",
+   "classificacaoFonte": "inferida",
    "text": "In the cartoon, the adjective “non-hackable” refers to a system that cannot be",
+   "supportId": "s22",
    "images": [],
    "tables": [],
-   "supportId": "s22",
    "options": [
     {
      "key": "A",
@@ -766,11 +1094,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "brought back."
     }
    ],
-   "annulled": false
+   "answer": "D",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q25",
    "n": 25,
-   "subject": "Raciocínio lógico-matemático",
+   "number": 25,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Raciocínio lógico-matemático",
+   "assunto": "Lógica proposicional",
+   "subassunto": "Equivalências",
+   "classificacaoFonte": "inferida",
    "text": "Em determinado período de monitoramento, a equipe responsável por um centro de processamento adotou a regra a seguir.\n“Se a taxa de ocupação dos servidores for superior a 80%, então as rotinas não prioritárias serão transferidas para o período noturno.”\nConsiderando a lógica proposicional, essa regra é logicamente equivalente a",
    "images": [],
    "tables": [],
@@ -796,11 +1137,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Se as rotinas não prioritárias forem transferidas para o período noturno, então a taxa de ocupação dos servidores será superior a 80%."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q26",
    "n": 26,
-   "subject": "Raciocínio lógico-matemático",
+   "number": 26,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Raciocínio lógico-matemático",
+   "assunto": "Lógica",
+   "subassunto": "Argumentação condicional",
+   "classificacaoFonte": "inferida",
    "text": "Em relação às alterações processadas por determinada organização, considere verdadeiras as seguintes afirmações:\n• toda alteração classificada como emergencial foi implantada no mesmo dia em que foi autorizada;\n• toda alteração implantada no mesmo dia em que foi autorizada foi submetida a uma revisão posterior.\nUma dessas alterações, denominada Alfa, não foi submetida a uma revisão posterior.\nCom base exclusivamente nessas informações, conclui-se necessariamente que a alteração Alfa",
    "images": [],
    "tables": [],
@@ -826,11 +1180,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "foi classificada como emergencial, mas não foi implantada no mesmo dia em que foi autorizada."
     }
    ],
-   "annulled": false
+   "answer": "C",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q27",
    "n": 27,
-   "subject": "Raciocínio lógico-matemático",
+   "number": 27,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Raciocínio lógico-matemático",
+   "assunto": "Raciocínio matemático",
+   "subassunto": "Problemas de contagem",
+   "classificacaoFonte": "inferida",
    "text": "Um sistema utiliza um contador que apresenta inicialmente o número 1. A cada comando executado, o número exibido é substituído por um dos seguintes valores:\n• o número exibido acrescido de uma unidade;\n• o dobro do número exibido.\nO menor número de comandos necessários para que o contador passe a exibir o número 100 é",
    "images": [],
    "tables": [],
@@ -856,11 +1223,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "10."
     }
    ],
-   "annulled": false
+   "answer": "C",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q28",
    "n": 28,
-   "subject": "Raciocínio lógico-matemático",
+   "number": 28,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Raciocínio lógico-matemático",
+   "assunto": "Lógica proposicional",
+   "subassunto": "Tradução simbólica",
+   "classificacaoFonte": "inferida",
    "text": "Um sistema de monitoramento utiliza dois sensores e pode operar em modo de manutenção.\nConsidere as proposições:\n• p: o sensor A detecta uma anomalia;\n• q: o sensor B detecta uma anomalia; e\n• r: o modo de manutenção está ativado.\nO sistema aciona um alerta quando pelo menos um dos sensores detecta uma anomalia e o modo de manutenção não está ativado, ou quando ambos os sensores detectam uma anomalia.\nA proposição que representa o acionamento do alerta é",
    "images": [],
    "tables": [],
@@ -886,11 +1266,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "[(p∨q)∧¬r]∧(p∨q)"
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q29",
    "n": 29,
-   "subject": "Raciocínio lógico-matemático",
+   "number": 29,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Raciocínio lógico-matemático",
+   "assunto": "Lógica",
+   "subassunto": "Negação de proposições quantificadas",
+   "classificacaoFonte": "inferida",
    "text": "Considere o conjunto não vazio dos equipamentos examinados durante uma conferência patrimonial. Ao término do procedimento, foi apresentada a afirmação a seguir.\n“Todos os equipamentos examinados receberam etiqueta patrimonial e tiveram sua localização registrada no inventário.”\nAssinale a opção que apresenta a negação lógica dessa afirmação.",
    "images": [],
    "tables": [],
@@ -916,11 +1309,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Pelo menos um equipamento examinado não recebeu etiqueta patrimonial ou não teve sua localização registrada no inventário."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q30",
    "n": 30,
-   "subject": "Atualidades e Inteligência Artificial",
+   "number": 30,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Atualidades e Inteligência Artificial",
+   "assunto": "Atualidades",
+   "subassunto": "Impactos ambientais de data centers",
+   "classificacaoFonte": "inferida",
    "text": "A expansão dos modelos de inteligência artificial tem impulsionado a construção de data centers de grande porte. Isso tem suscitado conflitos em razão dos impactos socioambientais desses empreendimentos, sobretudo quando instalados em regiões vulneráveis ou próximas a comunidades tradicionais.\nAssinale a opção que identifica o impacto ambiental mais diretamente relacionado aos data centers.",
    "images": [],
    "tables": [],
@@ -946,11 +1352,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "A pressão sobre a disponibilidade de água e energia, demandadas pelo processamento contínuo e por certos sistemas de refrigeração."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q31",
    "n": 31,
-   "subject": "Atualidades e Inteligência Artificial",
+   "number": 31,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Atualidades e Inteligência Artificial",
+   "assunto": "Atualidades",
+   "subassunto": "Geopolítica",
+   "classificacaoFonte": "inferida",
    "text": "Em 28 de fevereiro de 2026, os Estados Unidos e Israel iniciaram uma ofensiva militar conjunta contra o Irã. No centro do conflito está o Estreito de Ormuz, passagem marítima utilizada por importantes exportadores de petróleo e gás do Golfo Pérsico e com poucas rotas alternativas.\nAssinale a opção que apresenta o impacto imediato dessa situação sobre o comércio internacional de energia.",
    "images": [],
    "tables": [],
@@ -976,11 +1395,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "A compensação imediata da oferta pelos demais membros da OPEP, que ampliaram a produção para estabilizar o mercado internacional."
     }
    ],
-   "annulled": false
+   "answer": "C",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q32",
    "n": 32,
-   "subject": "Atualidades e Inteligência Artificial",
+   "number": 32,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Atualidades e Inteligência Artificial",
+   "assunto": "Atualidades",
+   "subassunto": "Comércio internacional",
+   "classificacaoFonte": "inferida",
    "text": "Em julho de 2026, o Brasil acionou a Organização Mundial do Comércio (OMC) para contestar as tarifas impostas pelos Estados Unidos a produtos brasileiros. Os norte-americanos aceitaram participar da fase de consultas, e a China solicitou ingresso nessa etapa por considerar que também possui interesses comerciais afetados.\nNesse caso, a atuação da OMC pode",
    "images": [],
    "tables": [],
@@ -1006,11 +1438,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "cancelar as tarifas norte-americanas e restabelecer as condições comerciais vigentes antes da decisão do governo."
     }
    ],
-   "annulled": false
+   "answer": "C",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q33",
    "n": 33,
-   "subject": "Atualidades e Inteligência Artificial",
+   "number": 33,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Atualidades e Inteligência Artificial",
+   "assunto": "Inteligência Artificial",
+   "subassunto": "Conceitos de IA",
+   "classificacaoFonte": "inferida",
    "text": "Acerca dos conceitos de Inteligência Artificial (IA), analise as afirmativas a seguir.\nI. As redes neurais artificiais são sistemas computacionais distribuídos compostos de unidades de processamento interconectadas que computam funções matemáticas.\nII. No contexto de IA, o processamento de linguagem natural envolve o desenvolvimento de métodos computacionais para permitir que sistemas reproduzam a habilidade humana de compreender a linguagem falada ou escrita.\nIII. O teste de Turing é uma metodologia utilizada para medir a capacidade de processamento numérico e a velocidade de cálculo de um sistema de IA.\nEstá correto o que se afirma em",
    "images": [],
    "tables": [],
@@ -1036,11 +1481,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "I, II e III."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q34",
    "n": 34,
-   "subject": "Atualidades e Inteligência Artificial",
+   "number": 34,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Atualidades e Inteligência Artificial",
+   "assunto": "Inteligência Artificial",
+   "subassunto": "Modelos de linguagem (LLM)",
+   "classificacaoFonte": "inferida",
    "text": "No contexto da Inteligência Artificial (IA), os modelos de linguagem de grande porte (Large Language Models) pertencem à categoria dos modelos generativos.\nO funcionamento básico desses modelos, com objetivo de geração de textos, fundamenta-se em",
    "images": [],
    "tables": [],
@@ -1066,11 +1524,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "executar um escaneamento do disco rígido do computador do usuário, para identificar preferências pessoais e replicar o estilo de escrita do proprietário da máquina."
     }
    ],
-   "annulled": false
+   "answer": "D",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q35",
    "n": 35,
-   "subject": "Atualidades e Inteligência Artificial",
+   "number": 35,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Atualidades e Inteligência Artificial",
+   "assunto": "Inteligência Artificial",
+   "subassunto": "Aprendizado de máquina",
+   "classificacaoFonte": "inferida",
    "text": "Sobre métodos de Aprendizado de Máquina, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n( ) Na aprendizagem bayesiana, as previsões sobre um dado novo são feitas considerando todo o espaço de hipóteses, ponderadas por suas probabilidades. ( ) No aprendizado por reforço ativo, o agente deve decidir autonomamente quais ações tomar em cada estado para minimizar sua função de utilidade a longo prazo. ( ) No aprendizado profundo, as hipóteses são estruturadas como redes complexas de funções algébricas interconectadas por pesos numéricos ajustáveis.\nAs afirmativas são, respectivamente,",
    "images": [],
    "tables": [],
@@ -1096,11 +1567,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "F – F – V."
     }
    ],
-   "annulled": false
+   "answer": "C",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q36",
    "n": 36,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 36,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "assunto": "Legislação",
+   "subassunto": "Acesso à informação e LGPD",
+   "classificacaoFonte": "inferida",
    "text": "Uma universidade federal, visando modernizar e dar celeridade ao processo de inscrição de seu novo concurso público, decidiu desenvolver um sistema de inscrição inteligente. O objetivo é que o candidato digite apenas o seu CPF e, a partir de uma integração de banco de dados, o sistema preencha automaticamente informações cadastrais básicas, como nome completo e data de nascimento, oriundas do Cadastro Base do Cidadão (ou da base da Receita Federal).\nConsiderando as normativas de compartilhamento de dados na Administração Pública, a Lei de Acesso à Informação (Lei nº 12.527/2011) e a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), assinale a opção que indica corretamente como a universidade deve proceder para ter acesso a esses dados para o seu sistema.",
    "images": [],
    "tables": [],
@@ -1126,11 +1610,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Deve ser concedido, de forma ampla e irrestrita, o acesso ao banco de dados a todos os servidores da universidade, sob a justificativa de que, por serem dados geridos pelo Estado, aplica-se o princípio constitucional da publicidade absoluta sobre qualquer informação não classificada como ultrassecreta."
     }
    ],
-   "annulled": false
+   "answer": "D",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q37",
    "n": 37,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 37,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "assunto": "Legislação",
+   "subassunto": "Crimes cibernéticos (Lei 12.737/2012)",
+   "classificacaoFonte": "inferida",
    "text": "Roberto é Analista de Tecnologia da Informação em um órgão federal e, em razão de seu cargo, possui credenciais legítimas (login, senha e token) com autorização expressa para acessar, consultar e gerir o banco de dados sigiloso de licitações do órgão. Aproveitando-se de seu acesso regular e cotidiano, Roberto extraiu dados sigilosos de propostas comerciais de empresas concorrentes e os vendeu para uma organização criminosa, visando fraudar um certame.\nConsiderando estritamente a tipificação do crime de \"Invasão de Dispositivo Informático\" (Art. 154-A do Código Penal), introduzido pela Lei nº 12.737/2012, sobre a conduta de Roberto assinale a afirmativa correta.",
    "images": [],
    "tables": [],
@@ -1156,11 +1653,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "A conduta de Roberto não configura o crime de invasão de dispositivo informático (Art. 154-A do CP), pois a elementar do tipo penal exige que a ação ocorra \"sem autorização expressa ou tácita\". Como Roberto possuía acesso legítimo, ele responderá por outros crimes (como violação de sigilo funcional) mas não por este, amparado na Lei nº 12.737/2012."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q38",
    "n": 38,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 38,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "assunto": "Legislação",
+   "subassunto": "Marco Civil da Internet",
+   "classificacaoFonte": "inferida",
    "text": "Nos termos do Marco Civil da Internet (Lei nº 12.965/2014), a lei estabelece obrigações claras sobre a guarda de dados dos usuários para equilibrar a privacidade e a segurança.\nSobre os deveres de retenção de dados aplicáveis aos diferentes tipos de provedores (conexão e aplicação), assinale a afirmativa correta.",
    "images": [],
    "tables": [],
@@ -1186,11 +1696,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Para facilitar investigações criminais, o Marco Civil da Internet unificou as regras, determinando que tanto provedores de conexão quanto de aplicação guardem todos os registros de uso e conexão pelo prazo comum de 5 (cinco) anos."
     }
    ],
-   "annulled": false
+   "answer": "D",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q39",
    "n": 39,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 39,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "assunto": "Legislação",
+   "subassunto": "LGPD",
+   "classificacaoFonte": "inferida",
    "text": "Um órgão federal está organizando um concurso público para provimento de cargos de nível superior e precisa publicar o resultado preliminar das provas objetivas e a lista de candidatos que concorrem às vagas reservadas para Pessoas com Deficiência (PcD), bem como daqueles que solicitaram atendimento especial por razões de saúde. De forma a garantir a transparência do certame, a Comissão do Concurso planejou publicar na internet uma planilha contendo o nome completo, o número completo do CPF, o relatório médico detalhado e o diagnóstico CID (Classificação Internacional de Doenças) de cada candidato aprovado nessa cota.\nO Encarregado pelo Tratamento de Dados Pessoais (DPO) do órgão interveio, ressaltando que o diagnóstico de saúde constitui dado pessoal sensível e que a exposição integral de dados de identificação extrapola o limite necessário para a finalidade de controle social do concurso.\nConsiderando os preceitos da Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 – LGPD), assinale a opção que apresenta a solução correta que o órgão deve adotar para conciliar a transparência do concurso com a proteção de dados dos candidatos:",
    "images": [],
    "tables": [],
@@ -1216,11 +1739,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "O órgão deve promover a anonimização irreversível e definitiva de todos os dados dos candidatos na lista pública e no sistema interno do concurso, de modo que nem mesmo a comissão examinadora consiga vincular a nota do exame ao indivíduo titular."
     }
    ],
-   "annulled": false
+   "answer": "C",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q40",
    "n": 40,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 40,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "assunto": "Legislação",
+   "subassunto": "LGPD",
+   "classificacaoFonte": "inferida",
    "text": "Com base na Lei Geral de Proteção de Dados Pessoais – LGPD, (Lei nº 13.709/2018), no que diz respeito à segurança e às boas práticas, à fiscalização e à Autoridade Nacional de Proteção de Dados (ANPD), analise as afirmativas a seguir.\nI. Os controladores e operadores podem formular regras de boas práticas e de governança relacionadas ao tratamento de dados pessoais.\nII. Compete à ANPD, entre outras atribuições previstas na LGPD, zelar pela proteção dos dados pessoais, fiscalizar e aplicar sanções nos casos de tratamento realizado em descumprimento à legislação e promover o conhecimento sobre proteção de dados pessoais e privacidade.\nIII. Na aplicação das sanções administrativas, a ANPD considera a gravidade da infração e o dano causado, desconsiderando a adoção de mecanismos internos de prevenção e de medidas corretivas pelo infrator.\nEstá correto o que se afirma em",
    "images": [],
    "tables": [],
@@ -1246,11 +1782,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "I, II e III."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q41",
    "n": 41,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 41,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Segurança da informação",
+   "subassunto": "Incidentes e controles",
+   "classificacaoFonte": "inferida",
    "text": "Um Analista de Segurança da Informação registrou dois incidentes relacionados aos sistemas da sociedade empresária.\nI. Após um volume anormal de requisições simultâneas, um sistema utilizado para prestação de serviços aos cidadãos permaneceu inacessível aos usuários legítimos durante várias horas, sem evidências de alteração dos dados armazenados.\nII. Um relatório com dados cadastrais e financeiros confidenciais foi enviado por falha operacional e acessado por destinatários que não possuíam nível de permissão para visualizá-lo, embora o conteúdo do documento não tenha sofrido qualquer modificação.\nConsiderando os princípios fundamentais da Segurança da Informação, os incidentes I e II violaram, respectivamente, os princípios de",
    "images": [],
    "tables": [],
@@ -1276,11 +1825,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "disponibilidade e autenticidade."
     }
    ],
-   "annulled": false
+   "answer": "C",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q42",
    "n": 42,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 42,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Segurança da informação",
+   "subassunto": "ISO/IEC 27001 e 27002",
+   "classificacaoFonte": "inferida",
    "text": "Uma sociedade empresária está revisando seu Sistema de Gestão de Segurança da Informação (SGSI) com base nas normas ABNT NBR ISO/IEC 27001:2022 e ABNT NBR ISO/IEC 27002:2022.\nConsiderando as disposições das referidas normas, assinale a afirmativa correta.",
    "images": [],
    "tables": [],
@@ -1306,11 +1868,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Os controles necessários ao tratamento dos riscos devem ser comparados com os do Anexo A da ABNT NBR ISO/IEC 27001:2022, a fim de verificar possíveis omissões e subsidiar a Declaração de Aplicabilidade."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q43",
    "n": 43,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 43,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e SSO",
+   "classificacaoFonte": "inferida",
    "text": "Um analista de redes do DATAPREV está avaliando a implementação de mecanismos de controle de acesso para um portal governamental com uma arquitetura de software distribuída.\nNesse contexto, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n( ) Uma vez implementado o mecanismo de Single Sign-On, as aplicações cliente que o utilizam precisam manter seu próprio banco de dados de credenciais de usuários finais e implementar formulários de login.\n( ) O OAuth 2.0 é um framework de autorização que opera sobre HTTP/HTTPS, permitindo que uma aplicação cliente obtenha acesso limitado aos recursos de um proprietário de recurso mediante delegação de autorização. ( ) Com o Single Sign-On implementado, a responsabilidade de autenticar o usuário final e gerenciar sua sessão é delegada a cada servidor de aplicação.\nAs afirmativas são, respectivamente,",
    "images": [],
    "tables": [],
@@ -1336,11 +1911,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "F – V – V."
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q44",
    "n": 44,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 44,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Segurança da informação",
+   "subassunto": "OWASP Top 10",
+   "classificacaoFonte": "inferida",
    "text": "Com a crescente adoção de softwares altamente configuráveis, a categoria Security Misconfiguration subiu da 5ª para a 2ª posição no OWASP Top 10:2025, um documento padrão de conscientização que apresenta os maiores riscos de segurança para aplicações web.\nDiante desse cenário, analise as afirmativas a seguir.\nI. Os dados fornecidos pelo usuário não são validados, filtrados ou higienizados pelo aplicativo.\nII. Funcionalidades desnecessárias estão instaladas ou habilitadas (ex.: portas, serviços, contas, frameworks de teste ou privilégios desnecessários).\nIII. Contas-padrão e suas respectivas senhas permanecem habilitadas e inalteradas.\nDe acordo com a OWASP Top 10:2025, assinale a opção que indica, corretamente, os itens que são apresentados como condições que podem caracterizar Security Misconfiguration.",
    "images": [],
    "tables": [],
@@ -1366,11 +1954,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "I, II e III."
     }
    ],
-   "annulled": false
+   "answer": "D",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q45",
    "n": 45,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 45,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Segurança da informação",
+   "subassunto": "Testes de segurança (SAST)",
+   "classificacaoFonte": "inferida",
    "text": "No contexto do desenvolvimento seguro de software, ferramentas de análise de segurança, como Static Application Security Testing (SAST) e Dynamic Application Security Testing (DAST), são utilizadas para identificar vulnerabilidades em diferentes momentos do ciclo de desenvolvimento, contribuindo para a redução dos riscos de segurança das aplicações.\nCom base nesse cenário, assinale a afirmativa correta.",
    "images": [],
    "tables": [],
@@ -1396,11 +1997,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "SAST analisa código-fonte, bytecode ou binários para identificar vulnerabilidades de segurança, geralmente no início do ciclo de vida de desenvolvimento de software."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q46",
    "n": 46,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 46,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Banco de dados",
+   "subassunto": "Normalização (2FN)",
+   "classificacaoFonte": "inferida",
    "text": "Considere a tabela Projeto_Engenheiro com a seguinte estrutura de colunas: CodigoEngenheiro, CodigoProjeto, HorasAlocadas, NomeEngenheiro e EspecialidadeEngenheiro.\nSabe-se que a chave primária da tabela é composta conjuntamente por (CodigoEngenheiro, CodigoProjeto). Ao analisar as dependências funcionais, verifica-se que NomeEngenheiro e EspecialidadeEngenheiro são funcionalmente determinados apenas por CodigoEngenheiro, que corresponde à parte da chave primária composta.\nAssinale a opção que avalia corretamente a adequação dessa estrutura à 2ª Forma Normal (2FN).",
    "images": [],
    "tables": [],
@@ -1426,11 +2040,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "A tabela já se encontra na 2FN, dado que a única exigência estrutural desse nível de normalização é a existência de uma chave primária composta bem definida."
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q47",
    "n": 47,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 47,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Banco de dados",
+   "subassunto": "Integridade referencial (SQL)",
+   "classificacaoFonte": "inferida",
    "text": "Considere as tabelas Cliente e Pedido, em que Cliente.CodigoCliente é a chave primária e Pedido.CodigoCliente é uma chave estrangeira que referencia essa coluna.\nAnalise as duas definições a seguir:\nI - FOREIGN KEY (CodigoCliente)\n    REFERENCES Cliente(CodigoCliente)\n    ON DELETE CASCADE\nII - FOREIGN KEY (CodigoCliente)\n    REFERENCES Cliente(CodigoCliente)\n    ON DELETE NO ACTION\nAssinale a opção que apresenta corretamente a diferença entre os comportamentos das duas definições.",
    "images": [],
    "tables": [],
@@ -1456,11 +2083,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Na definição I, a exclusão de um cliente provoca a exclusão dos pedidos que o referenciam; na definição II, a exclusão do cliente é impedida enquanto existirem pedidos que o referenciem."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q48",
    "n": 48,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 48,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Banco de dados",
+   "subassunto": "Metadados em data warehouse",
+   "classificacaoFonte": "inferida",
    "text": "Uma organização possui um data warehouse, que é usado para produzir indicadores financeiros a partir de dados provenientes de diferentes sistemas operacionais.\nDurante uma auditoria, a equipe responsável analisou algumas informações relacionadas ao ambiente.\nI. A tabela FATO_VENDAS possui o atributo valor_liquido, definido como um número decimal com duas casas decimais, e esse atributo não pode receber valores nulos.\nII. O indicador “venda líquida” representa o valor bruto das vendas após a dedução dos descontos e das devoluções, conforme a regra estabelecida pela organização.\nIII. O processo de carga da tabela FATO_VENDAS é executado diariamente às 2h. Na última execução, foram extraídos 1.253.428 registros, dos quais 1.251.936 foram carregados com sucesso.\nConsiderando as características dos metadados em ambientes de data warehouse, assinale a opção que apresenta a classificação correta das informações I, II e III, respectivamente.",
    "images": [],
    "tables": [],
@@ -1486,11 +2126,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "técnico; de processo; de negócio."
     }
    ],
-   "annulled": false
+   "answer": "D",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q49",
    "n": 49,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 49,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Banco de dados",
+   "subassunto": "Modelo dimensional",
+   "classificacaoFonte": "inferida",
    "text": "Considere um modelo dimensional destinado à análise de vendas, composto pelas tabelas FatoVenda, DimProduto, DimCliente e DimData.\nA tabela FatoVenda possui as colunas: CodigoProduto, CodigoCliente, CodigoData, Quantidade e ValorVenda. As três primeiras colunas referenciam, respectivamente, as chaves das tabelas DimProduto, DimCliente e DimData.\nSobre a forma como os relacionamentos entre a tabela fato e as dimensões são materializados nesse modelo, assinale a afirmativa correta.",
    "images": [],
    "tables": [],
@@ -1516,11 +2169,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Deve ser criada uma tabela associativa para cada relacionamento entre FatoVenda e uma dimensão, contendo as chaves primárias das duas tabelas relacionadas."
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q50",
    "n": 50,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 50,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Banco de dados",
+   "subassunto": "NoSQL",
+   "classificacaoFonte": "inferida",
    "text": "Uma instituição pretende implantar uma aplicação projetada para armazenar informações sobre os itens pertencentes ao seu patrimônio. Os itens pertencem a diferentes categorias e podem apresentar conjuntos distintos de atributos.\nAlém disso, novos tipos de itens e novos atributos podem ser incorporados frequentemente, sem que seja desejável modificar continuamente a estrutura global do banco de dados.\nA aplicação realizará principalmente operações de inserção, consulta e atualização de itens completos, sendo conveniente recuperar as informações de cada item como uma unidade de dados.\nConsiderando essas características, assinale a opção que apresenta a abordagem de banco de dados mais adequada ao cenário descrito.",
    "images": [],
    "tables": [],
@@ -1546,11 +2212,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Relacional, utilizando uma tabela única para os produtos, com colunas opcionais para acomodar os atributos específicos de cada categoria."
     }
    ],
-   "annulled": false
+   "answer": "D",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q51",
    "n": 51,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 51,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL (UPDATE com subconsulta)",
+   "classificacaoFonte": "inferida",
    "text": "Considere o modelo relacional de uma transportadora composto pelas tabelas Veiculo e Viagem.\nA tabela Veiculo possui as colunas CodigoVeiculo (PK) e KmAtual, contendo 50 veículos cadastrados. O atributo kmAtual aceita valores nulos. Já a tabela Viagem possui as colunas CodigoViagem (PK), CodigoVeiculo (FK) e KmFinal, contendo os registros de viagens finalizadas.\nSabe-se que apenas 30 desses veículos possuem registros na tabela Viagem (os outros 20 são veículos recém-adquiridos que nunca viajaram).\nUm desenvolvedor executou a seguinte instrução SQL no banco de dados:\nUPDATE Veiculo V\nSET KmAtual =\n(SELECT MAX(Vi.KmFinal)\nFROM Viagem Vi\nWHERE Vi.CodigoVeiculo = V.CodigoVeiculo\n);\nAssinale a alternativa que descreve corretamente o resultado da execução dessa instrução.",
    "images": [],
    "tables": [],
@@ -1576,11 +2255,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Os 30 veículos que possuem registros na tabela Viagem receberão a sua maior quilometragem, enquanto os 20 veículos restantes receberão automaticamente o valor 0 (zero) na coluna KmAtual, pois MAX() converte o resultado de um conjunto vazio para zero durante uma operação UPDATE."
     }
    ],
-   "annulled": false
+   "answer": "D",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q52",
    "n": 52,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 52,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Banco de dados",
+   "subassunto": "Modelagem conceitual",
+   "classificacaoFonte": "inferida",
    "text": "A modelagem conceitual de bancos de dados é uma representação abstrata do negócio que visa identificar as entidades envolvidas e os relacionamentos entre elas.\nNo mapeamento de um relacionamento N:M identificado no modelo conceitual para o modelo relacional, deve-se",
    "images": [],
    "tables": [],
@@ -1606,11 +2298,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "mesclar os atributos das duas entidades em uma única tabela para eliminar a necessidade de relacionamento."
     }
    ],
-   "annulled": false
+   "answer": "C",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q53",
    "n": 53,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 53,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Engenharia de software",
+   "subassunto": "Kanban",
+   "classificacaoFonte": "inferida",
    "text": "Uma equipe de TI, diante do acúmulo de demandas em andamento, adota o método Kanban para visualizar o fluxo de trabalho e estabelecer limites de trabalho em andamento (WIP).\nSobre o método Kanban, assinale a afirmativa correta.",
    "images": [],
    "tables": [],
@@ -1636,11 +2341,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "O estabelecimento de limites de WIP restringe a quantidade de itens que podem permanecer simultaneamente em determinadas etapas do fluxo, contribuindo para evidenciar gargalos e favorecer a conclusão do trabalho iniciado."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q54",
    "n": 54,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 54,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Engenharia de software",
+   "subassunto": "Engenharia de requisitos",
+   "classificacaoFonte": "inferida",
    "text": "A Engenharia de Requisitos compreende atividades relacionadas à descoberta, análise, documentação, avaliação e evolução dos requisitos de um sistema, sendo comum que algumas dessas atividades se sobreponham ao longo do processo.\nDurante o desenvolvimento de um sistema de gestão acadêmica, a equipe já havia realizado a elicitação e produzido uma especificação dos requisitos. Em seguida, antes que esses requisitos servissem de base às etapas posteriores do desenvolvimento, foram realizadas revisões com os stakeholders, construído um protótipo das principais interfaces para avaliação pelos usuários e elaborados casos de teste a partir dos requisitos. O objetivo era identificar problemas relacionados à validade, consistência, completude, ambiguidade, realismo e verificabilidade do conjunto de requisitos documentados.\nNesse contexto, assinale a opção que indica a atividade do processo de Engenharia de Requisitos caracterizada pelas atividades descritas.",
    "images": [],
    "tables": [],
@@ -1666,11 +2384,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Validação de requisitos, destinada a avaliar se os requisitos documentados representam adequadamente o sistema necessário e apresentam qualidade suficiente para fundamentar o desenvolvimento."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q55",
    "n": 55,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 55,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Engenharia de software",
+   "subassunto": "Elicitação de requisitos",
+   "classificacaoFonte": "inferida",
    "text": "A seleção de uma técnica de elicitação deve considerar características como o número e a distribuição dos stakeholders, o tipo de informação pretendida, os recursos disponíveis e a forma de análise dos dados obtidos.\nUma organização pública com atuação em todo o território nacional pretende levantar requisitos para um novo sistema de atendimento ao cidadão. Os principais usuários são aproximadamente dois mil atendentes, distribuídos em centenas de unidades nos diversos estados. A equipe de requisitos dispõe de prazo curto e orçamento limitado para deslocamentos e necessita, nessa etapa inicial, obter, de forma padronizada, a opinião dos atendentes sobre um conjunto preliminar de funcionalidades candidatas, de modo que os resultados possam ser tabulados e comparados estatisticamente.\nConsiderando especificamente essas condições, assinale a opção que indica a técnica de elicitação de requisitos mais adequada, bem como à justificativa do uso.",
    "images": [],
    "tables": [],
@@ -1696,11 +2427,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Entrevista aberta, por permitir que cada atendente apresente livremente suas necessidades e que o entrevistador aprofunde individualmente os temas identificados durante o diálogo."
     }
    ],
-   "annulled": false
+   "answer": "D",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q56",
    "n": 56,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 56,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Engenharia de software",
+   "subassunto": "Práticas ágeis (TDD/BDD)",
+   "classificacaoFonte": "inferida",
    "text": "No contexto das práticas de desenvolvimento de software, considere o fluxo de trabalho a seguir.\n• Escreva uma lista dos cenários de teste que você deseja cobrir;\n• Transforme exatamente um item da lista em um teste real, concreto e executável;\n• Altere o código para fazer o teste (e todos os testes anteriores) passar;\n• Opcionalmente, refatore para melhorar o design da implementação; e\n• Até que a lista esteja vazia, volte ao passo 2.\nO fluxo de trabalho descrito corresponde à abordagem denominada",
    "images": [],
    "tables": [],
@@ -1726,11 +2470,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "RESTful."
     }
    ],
-   "annulled": false
+   "answer": "C",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q57",
    "n": 57,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 57,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Engenharia de software",
+   "subassunto": "Análise estática de código",
+   "classificacaoFonte": "inferida",
    "text": "No contexto do desenvolvimento seguro de software, a equipe de sistemas da DATAPREV decidiu incorporar ferramentas de análise estática de código ao processo de desenvolvimento, com o objetivo de identificar vulnerabilidades e problemas de qualidade antes da execução das aplicações.\nConsiderando as características da análise estática de código, assinale a afirmativa correta.",
    "images": [],
    "tables": [],
@@ -1756,11 +2513,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Apresenta como técnicas características a análise de fluxo de dados (data flow analysis) e análise de contaminação (taint analysis)."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q58",
    "n": 58,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 58,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Arquitetura de software",
+   "subassunto": "SOA",
+   "classificacaoFonte": "inferida",
    "text": "As aplicações baseadas em SOA (Arquitetura Orientada a Serviços) organizam o software em blocos independentes, ou serviços.\nAs opções a seguir apresentam características de serviços SOA, à exceção de uma. Assinale-a.",
    "images": [],
    "tables": [],
@@ -1786,11 +2556,35 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Os serviços empregam um barramento centralizado para gerenciar a comunicação e a troca de mensagens."
     }
    ],
-   "annulled": true
+   "answer": null,
+   "annulled": true,
+   "answerSource": "oficial",
+   "answerHistory": [
+    {
+     "stage": "gabarito preliminar",
+     "answer": "A"
+    },
+    {
+     "stage": "gabarito definitivo",
+     "answer": null,
+     "note": "anulada"
+    }
+   ],
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q59",
    "n": 59,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 59,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes unitários com JUnit",
+   "classificacaoFonte": "inferida",
    "text": "Considere a seguinte classe Java:\npublic class CartaoService {\n    public double realizarCompra(double limite, double valor) {\n        if (valor > limite) {\n            throw new IllegalArgumentException(\"Limite insuficiente\");\n        }\n        return limite - valor;\n    }\n}\nUm desenvolvedor deseja criar um teste utilizando JUnit para verificar que uma compra de valor superior ao limite disponível produz uma IllegalArgumentException, e que a mensagem da exceção é \"Limite insuficiente\".\nO teste foi iniciado da seguinte forma:\nimport static org.junit.jupiter.api.Assertions.*;\nimport org.junit.jupiter.api.*;\nclass CartaoServiceTest {\n    private final CartaoService service = new CartaoService();\n    @__________\n    void deveRejeitarCompraAcimaDoLimite() {\n        var excecao = __________(\n                IllegalArgumentException.class,\n                () -> service.realizarCompra(1000, 1500));\n        __________(\"Limite insuficiente\", excecao.getMessage());\n    }\n}\nAssinale a opção que apresenta, respectivamente, os termos que preenchem as lacunas para que o teste esteja correto.",
    "images": [],
    "tables": [],
@@ -1816,11 +2610,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Test — assertEquals — assertThrows"
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q60",
    "n": 60,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 60,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Desenvolvimento Java",
+   "subassunto": "JPA e Hibernate",
+   "classificacaoFonte": "inferida",
    "text": "Um desenvolvedor de software da DATAPREV está definindo a pilha tecnológica para um novo sistema corporativo desenvolvido em Java.\nAo propor o uso de ferramentas de Mapeamento Objeto- Relacional (ORM) para a persistência de dados, surgiu um debate na equipe de arquitetura sobre as diferenças conceituais e de implementação entre a JPA e o Hibernate.\nConsiderando as características e a relação entre essas duas tecnologias, assinale a afirmativa correta.",
    "images": [],
    "tables": [],
@@ -1846,11 +2653,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "JPA define uma especificação padronizada para persistência de dados e mapeamento objeto-relacional em aplicações Java, ao passo que o Hibernate é um framework que, além de implementar essa especificação, oferece recursos e anotações específicas que vão além do padrão."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q61",
    "n": 61,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 61,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Desenvolvimento Java",
+   "subassunto": "Expressões lambda",
+   "classificacaoFonte": "inferida",
    "text": "Analise o código Java a seguir:\npublic class ExemploDataprev {\n    public static void main(String[] args) {\n        int limite = 10;\n        Runnable r = () -> System.out.println(limite);\n        limite = 20;\n        r.run();\n    }\n}\nConsiderando as regras da linguagem Java para expressões lambda, assinale a afirmativa correta.",
    "images": [],
    "tables": [],
@@ -1876,11 +2696,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "O código compila, mas a chamada r.run() provoca uma exceção em tempo de execução, porque o valor de limite foi alterado após a criação da expressão lambda."
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q62",
    "n": 62,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 62,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Business Intelligence",
+   "subassunto": "Indicadores e mineração de dados",
+   "classificacaoFonte": "inferida",
    "text": "No acompanhamento de serviços e processos corporativos, a DATAPREV pode utilizar recursos de Business Intelligence (BI) para transformar dados disponíveis em informações úteis à gestão.\nNesse contexto, indicadores, técnicas de descoberta de padrões e recursos de apresentação de informações cumprem funções distintas no processo analítico.\nRelacione os conceitos listados a seguir às respectivas características.\n1. Business Intelligence (BI)\n2. Indicador-chave de desempenho (KPI)\n3. Data Mining\n4. Relatório gerencial ( ) Medida utilizada para acompanhar o desempenho de uma atividade, um processo ou um serviço em relação a determinado objetivo ou resultado esperado. ( ) Aplicação de técnicas de análise sobre conjuntos de dados com o propósito de identificar padrões, associações, tendências ou relações potencialmente úteis. ( ) Conjunto de métodos, processos e tecnologias empregados para transformar dados em informações que apoiem análises e decisões. ( ) Forma estruturada de apresentação de informações destinada a comunicar resultados, ocorrências ou desempenho aos responsáveis pela gestão.\nAssinale a opção que indica a relação correta, segundo a ordem apresentada.",
    "images": [],
    "tables": [],
@@ -1906,11 +2739,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "4 – 3 – 2 – 1."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q63",
    "n": 63,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 63,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Business Intelligence",
+   "subassunto": "ETL e data warehouse",
+   "classificacaoFonte": "inferida",
    "text": "Em uma rotina diária de Extração, Transformação e Carga (ETL) destinada à atualização de um Data Warehouse (DW) da DATAPREV, foram extraídos 120.000 registros de um sistema de atendimento e 80.000 registros de um sistema de gestão de serviços.\nDurante a etapa de transformação, 10% do total de registros extraídos foram identificados como duplicados e eliminados. Em seguida, 5% dos registros restantes foram rejeitados por não atenderem às regras de validação estabelecidas.\nDos registros válidos ao final dessas etapas, 30% correspondem a registros já existentes no DW e são atualizados, enquanto os demais são inseridos como novos registros.\nO número de novos registros inseridos no Data Warehouse, ao final da execução do ETL, é de",
    "images": [],
    "tables": [],
@@ -1936,11 +2782,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "171000."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q64",
    "n": 64,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 64,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Business Intelligence",
+   "subassunto": "Regras de associação",
+   "classificacaoFonte": "inferida",
    "text": "Na análise de 10.000 registros de incidentes de serviços de TIC da DATAPREV, foi usada a técnica de regras de associação para identificar ocorrências que aparecem conjuntamente nos registros. A equipe deseja avaliar a regra A → B.\nDentre os registros, destacam-se:\n• 2.000 incidentes apresentaram a ocorrência A;\n• 1.500 incidentes apresentaram a ocorrência B; e\n• 1.200 incidentes apresentaram as ocorrências A e B, simultaneamente.\nConsiderando as métricas empregadas em regras de associação, os valores de suporte e confiança para a\nregra A → B são, respectivamente,",
    "images": [],
    "tables": [],
@@ -1966,11 +2825,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "15% e 80%."
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q65",
    "n": 65,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 65,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Processos de negócio",
+   "subassunto": "Gestão e modelagem",
+   "classificacaoFonte": "inferida",
    "text": "Em relação aos conceitos de gestão e modelagem de processos de negócio, assinale a afirmativa correta.",
    "images": [],
    "tables": [],
@@ -1996,11 +2868,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Na notação BPMN (Business Process Model and Notation), os gateways são utilizados para controlar a divergência e a convergência do fluxo de sequência, enquanto as lanes subdividem um pool, permitindo organizar as atividades de acordo com funções ou papéis desempenhados no processo."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q66",
    "n": 66,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 66,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Processos de negócio",
+   "subassunto": "BPMN",
+   "classificacaoFonte": "inferida",
    "text": "Uma organização utiliza a BPMN para modelar o tratamento de incidentes de segurança da informação. Após a classificação, o fluxo segue caminhos distintos conforme a criticidade do incidente.\nConsiderando os elementos da notação BPMN, assinale a afirmativa correta.",
    "images": [],
    "tables": [],
@@ -2026,11 +2911,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Um fluxo de mensagem deve ser utilizado para representar caminhos alternativos dentro de um mesmo participante, ainda que não exista troca de mensagens entre participantes distintos."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q67",
    "n": 67,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 67,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Gestão de projetos",
+   "subassunto": "PMBOK",
+   "classificacaoFonte": "inferida",
    "text": "O PMBOK constitui um conjunto de melhores práticas em gerenciamento de projetos e define projeto como um esforço temporário empreendido para criar um produto, serviço ou resultado exclusivo.\nDe acordo com o PMBOK, analise as afirmativas a seguir.\nI. Em um portfólio, todos os programas e os projetos que o compõem devem ser interdependentes.\nII. A entrega de valor deve ser feita de acordo com as expectativas das partes interessadas. O gerente do projeto deve ter a sensibilidade necessária para identificar as partes interessadas, gerenciar conflitos e se comunicar de forma eficaz.\nIII. Todos os riscos que podem acontecer em um projeto devem ser identificados, no início do projeto, por meio de reuniões, entrevistas, pesquisas e análise de documentos da sociedade empresária.\nEstá correto o que se afirma em",
    "images": [],
    "tables": [],
@@ -2056,11 +2954,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "I, II e III."
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q68",
    "n": 68,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 68,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Governança de TI",
+   "subassunto": "ITIL 4",
+   "classificacaoFonte": "inferida",
    "text": "Fornecer serviços de TI de forma eficiente requer boas práticas e processos bem definidos. A ITIL v4 é um framework de boas práticas amplamente utilizadas que ajudam milhares de organizações a entregar valor a seus clientes.\nDe acordo com a ITIL v4, analise as afirmativas a seguir.\nI. Na ITIL v4, as práticas de gerenciamento de serviços estão divididas em três categorias: práticas de gerenciamento geral, práticas de gerenciamento de serviço e práticas de gerenciamento técnico.\nII. A estrutura ITIL v4 possui quatro dimensões: organizações e pessoas, informação e tecnologia, parceiros e fornecedores, fluxo de valor e processos.\nIII. A ITIL v4 introduz o conceito de Sistema de Valor de Serviço (SVS) para impulsionar a geração de valor via produtos e serviços, retirando o foco excessivo do mapeamento engessado de processos para o entendimento integral dos fatores que geram valor de ponta a ponta.\nEstá correto o que se afirma em",
    "images": [],
    "tables": [],
@@ -2086,11 +2997,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "I, II e III."
     }
    ],
-   "annulled": false
+   "answer": "E",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q69",
    "n": 69,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 69,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Governança de TI",
+   "subassunto": "COBIT, ITIL e PMBOK",
+   "classificacaoFonte": "inferida",
    "text": "Para melhorar a governança e a gestão de TI de uma organização, é importante adotar normas e boas práticas reconhecidas internacionalmente. Uma boa opção é o framework COBIT 2019.\nSobre esse framework, assinale a afirmativa correta.",
    "images": [],
    "tables": [],
@@ -2116,11 +3040,24 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "Todos os processos de negócio podem ser baseados em boas práticas fornecidas no COBIT, incluindo como serão os fornecimentos de serviço de TI e as vendas de softwares."
     }
    ],
-   "annulled": false
+   "answer": "B",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   },
   {
+   "id": "dataprev-2026-q70",
    "n": 70,
-   "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "number": 70,
+   "year": 2026,
+   "banca": "FGV",
+   "orgao": "DATAPREV — Empresa de Tecnologia e Informações da Previdência",
+   "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
+   "prova": "Prova objetiva — Tipo 1 (tarde)",
+   "disciplina": "Conhecimentos Específicos",
+   "assunto": "Gestão de riscos de TI",
+   "subassunto": "Conceitos básicos",
+   "classificacaoFonte": "inferida",
    "text": "Maria, que trabalha no departamento de TI de um órgão público, faz parte de uma equipe que foi designada para adquirir novos equipamentos de rede para serem integrados àqueles já existentes no datacenter do órgão.\nCom base em conceitos básicos de gestão de riscos em TI, analise as afirmativas a seguir.\nI. As estratégias de gestão dos riscos que por ventura possam surgir em uma contratação/aquisição isolada não precisam estar integrados à Política de Gestão de Riscos da organização.\nII. Identificação, análise e planejamento de respostas aos riscos são etapas do gerenciamento de riscos.\nIII. Os riscos identificados em uma contratação/aquisição devem estar registrados no Mapa de Gerenciamento de Riscos, todavia, as estratégias de mitigação não devem estar no Mapa.\nEstá correto o que se afirma em",
    "images": [],
    "tables": [],
@@ -2146,7 +3083,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
      "text": "I, II e III."
     }
    ],
-   "annulled": false
+   "answer": "A",
+   "annulled": false,
+   "answerSource": "oficial",
+   "statistics": null
   }
  ]
 }
