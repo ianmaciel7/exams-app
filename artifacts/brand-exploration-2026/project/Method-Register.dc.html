@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Method and evidence register</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.eb{font:500 12px/1.2 'IBM Plex Mono',monospace;letter-spacing:.09em;text-transform:uppercase;color:#5B5B55;margin:0}
+h1{margin:0;font-size:40px;line-height:1.1;font-weight:600;letter-spacing:-.02em}
+h2{margin:0;font-size:22px;line-height:1.2;font-weight:600}
+p{margin:0;font-size:16px;line-height:1.6;color:#2E2E2B}
+.sm{font-size:13px;line-height:1.5;color:#55554F;margin:0}
+a{color:#1747B5}a:hover{color:#0E2F7D}
+.chip{display:inline-block;font:500 11px/1 'IBM Plex Mono',monospace;padding:6px 9px;border-radius:999px;border:1px solid #CFCEC6;color:#3A3A36;background:#fff;white-space:nowrap}
+.k-off{background:#E8F0FE;border-color:#A9C1F2;color:#12347A}
+.k-pro{background:#F3ECFA;border-color:#CDB6E6;color:#4A2377}
+.k-case{background:#EAF5EC;border-color:#A8D1B0;color:#1B5230}
+.k-obs{background:#FFF3D6;border-color:#E5C770;color:#5A4300}
+.k-gap{background:#FBE9E7;border-color:#E3A59C;color:#7A1E12}
+.row{display:grid;grid-template-columns:230px 150px 1fr 1fr;gap:24px;padding:18px 0;border-top:1px solid #E3E2DC;align-items:start}
+.row p{font-size:14px;line-height:1.5}
+.row .t{font-size:15px;font-weight:600;line-height:1.35}
+</style>
+</helmet>
+<div style="width:1440px;height:1710px;box-sizing:border-box;padding:72px 80px;background:#FAFAF7;color:#171717;font-family:'Inter',system-ui,sans-serif;display:flex;flex-direction:column;gap:32px">
+
+<div style="display:flex;flex-direction:column;gap:14px">
+<p class="eb">00 · Method and evidence register</p>
+<h1>What we studied, and what we took from it</h1>
+<p style="max-width:900px">Each source is labelled by what kind of evidence it is. Professional branding practice, company case studies and Anthropic’s official guidance are different things, and only the last one is a recommendation Anthropic makes. Every source also says what was <i>not</i> taken, so no reference is used only for its look.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<span class="chip k-off">Official Anthropic</span>
+<span class="chip k-pro">Professional practice</span>
+<span class="chip k-case">Company case</span>
+<span class="chip k-obs">Product observation</span>
+<span class="chip k-gap">Gap</span>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column">
+<div class="row" style="border-top:2px solid #171717;padding:10px 0"><p class="eb">Source</p><p class="eb">Kind · checked</p><p class="eb">Reasoning we took</p><p class="eb">Not taken</p></div>
+
+<div class="row"><div><p class="t">AI-native SDLC playbook, as applied in the approved Spec</p><p class="sm"><a href="https://claude.com/resources/articles/the-ai-native-sdlc-playbook">claude.com/resources/articles</a></p></div><div style="display:flex;flex-direction:column;gap:6px"><span class="chip k-off">Official Anthropic</span><p class="sm">Via approved Spec; not re-fetched</p></div><p>Design is one stage; its internal approval points are a documented adaptation requested by Ian. Nothing advances without explicit approval.</p><p>No extra stages. The ten pages here are an internal organisation of the exploration, not new stages.</p></div>
+
+<div class="row"><div><p class="t">Design Artifact type instructions</p><p class="sm">In-product, read 2026-12-01</p></div><div style="display:flex;flex-direction:column;gap:6px"><span class="chip k-off">Official Anthropic</span><p class="sm">Read in this session</p></div><p>Native pages, one editable HTML board per file, an index file (<code>canvas.json</code>) holding pages and frames. This is what makes the work editable and portable.</p><p>Export formats were not verified yet. That check is scheduled for Phase 3 and will cite the official documentation only.</p></div>
+
+<div class="row"><div><p class="t">Designing Brand Identity, Alina Wheeler and Rob Meyerson</p><p class="sm">Five-phase process</p></div><div style="display:flex;flex-direction:column;gap:6px"><span class="chip k-pro">Professional practice</span><p class="sm">4th ed. text and a chapter summary; newest edition not opened</p></div><p>Order of work: research, then strategy and a brand brief, then identity design, then applications. Positioning before form; focus before options.</p><p>Touchpoint and asset-management phases. They concern launch and governance, outside this prototype.</p></div>
+
+<div class="row"><div><p class="t">The Futur, Stylescapes</p><p class="sm"><a href="https://thefutur.com/content/how-to-design-brand-identity-stylescapes">thefutur.com</a></p></div><div style="display:flex;flex-direction:column;gap:6px"><span class="chip k-pro">Professional practice</span><p class="sm">Public article, 2026-12-01</p></div><p>Gather ingredients, tell a story, make it artful. Offer contrasting options so the viewer can point at what they want. Stylescapes are described as neither moodboards nor mockups.</p><p>Client-approval workflow and the paid course, which were not accessed.</p></div>
+
+<div class="row"><div><p class="t">Apple, WWDC26 session 251 “Communicate your brand identity on iOS”, and the WWDC26 Design guide</p><p class="sm"><a href="https://developer.apple.com/videos/play/wwdc2026/251/">developer.apple.com</a></p></div><div style="display:flex;flex-direction:column;gap:6px"><span class="chip k-case">Company case</span><p class="sm">Session dated 2026-06-08</p></div><p>Keep navigation familiar; express the brand in the content layer; use colour with restraint; keep type readable and scalable; keep logos unobtrusive.</p><p>Liquid Glass as a visual signature. It is Apple’s platform material, not an identity we can borrow. The prototype is not a native iOS app.</p></div>
+
+<div class="row"><div><p class="t">xAI, “Designing Grok Bot for a world of persistent agents”</p><p class="sm"><a href="https://x.ai/news/designing-grok-bot">x.ai/news</a></p></div><div style="display:flex;flex-direction:column;gap:6px"><span class="chip k-case">Company case</span><p class="sm">Dated 3 Sep 2026 on the page</p></div><p>Presence shown through a character whose motion changes with state; a consistent basic construction with controlled variation; avoiding the generic three dots.</p><p>Agents, bot roster, workspace and takeover concepts. No AI features enter the app. The character itself is not copied.</p></div>
+
+<div class="row"><div><p class="t">Google Design, “Gemini AI Visual Design”, and the Art&amp;Graft Gemini case</p><p class="sm"><a href="https://design.google/library/gemini-ai-visual-design">design.google</a></p></div><div style="display:flex;flex-direction:column;gap:6px"><span class="chip k-case">Company case</span><p class="sm">No date on the page; Art&amp;Graft date not verified</p></div><p>Softness builds trust when a system is hard to approach; deliberately avoiding established AI tropes; a quiet mode and an active mode for the same system.</p><p>Four-colour gradients, particle systems and the Gemini mark.</p></div>
+
+<div class="row"><div><p class="t">Rive case studies, and Brilliant’s Koji</p><p class="sm"><a href="https://rive.app/blog/brilliant-builds-its-math-and-coding-tutor-character-with-rive">rive.app/blog</a></p></div><div style="display:flex;flex-direction:column;gap:6px"><span class="chip k-case">Company case</span><p class="sm">Koji post dated 2026-06-04</p></div><p>A learning product’s character covers the arc of a session in a few states, works without a mouth, and ships as one rig for every platform.</p><p>A tutor persona. The Intent excludes AI. Rive itself is a tool for a later Motion approval, not for this phase.</p></div>
+
+<div class="row"><div><p class="t">Eight product captures, page 02</p><p class="sm">Apple, Grok, Capacities, Notion, Linear, Claude, ChatGPT, Gemini</p></div><div style="display:flex;flex-direction:column;gap:6px"><span class="chip k-obs">Product observation</span><p class="sm">Captured 2026-12-01</p></div><p>What each identity actually looks like on its public page today, observed by eye and cited with URL and date.</p><p>Logged-out pages only. Apple’s page shows a holiday campaign, ChatGPT’s a signed-out start screen. Neither is a full picture of the product.</p></div>
+
+<div class="row"><div><p class="t">Behance, Dribbble, Awwwards</p><p class="sm">Requested by Ian</p></div><div style="display:flex;flex-direction:column;gap:6px"><span class="chip k-gap">Gap</span><p class="sm">Not verified</p></div><p>None. A Dribbble tag page was readable but showed no dates, so no 2026 project could be confirmed.</p><p>Nothing cited from these sites. A later pass can add named projects once dates are visible.</p></div>
+</div>
+
+<div style="margin-top:auto;display:flex;justify-content:space-between;border-top:1px solid #E3E2DC;padding-top:14px"><p class="sm">Exams App — Brand Exploration · Phase 1 · Proposal, nothing approved</p><p class="sm">Page 00</p></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1710}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Context, status and gaps</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.eb{font:500 12px/1.2 'IBM Plex Mono',monospace;letter-spacing:.09em;text-transform:uppercase;color:#5B5B55;margin:0}
+h1{margin:0;font-size:52px;line-height:1.05;font-weight:600;letter-spacing:-.025em}
+h2{margin:0;font-size:24px;line-height:1.2;font-weight:600;letter-spacing:-.01em}
+h3{margin:0;font-size:16px;line-height:1.3;font-weight:600}
+p{margin:0;font-size:16px;line-height:1.6;color:#2E2E2B}
+.sm{font-size:13px;line-height:1.5;color:#55554F}
+ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:7px;font-size:15px;line-height:1.5;color:#2E2E2B}
+a{color:#1747B5}a:hover{color:#0E2F7D}
+.card{background:#fff;border:1px solid #E3E2DC;border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.chip{display:inline-block;font:500 12px/1 'IBM Plex Mono',monospace;padding:7px 11px;border-radius:999px;border:1px solid #CFCEC6;color:#3A3A36;background:#fff}
+.chip.warn{background:#FFF3D6;border-color:#E5C770;color:#5A4300}
+</style>
+</helmet>
+<div style="width:1440px;height:1600px;box-sizing:border-box;padding:72px 80px;background:#FAFAF7;color:#171717;font-family:'Inter',system-ui,sans-serif;display:flex;flex-direction:column;gap:40px">
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p class="eb">Exams App · Stage 2 — Design · Brand exploration</p>
+<h1>Brand Exploration</h1>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<span class="chip warn">Proposal — nothing is approved</span>
+<span class="chip">Phases 1–3 · pages 00–10</span>
+<span class="chip">Evidence verified 2026-12-01</span>
+</div>
+<p style="max-width:860px">This canvas reorganises the identity exploration around the work that should come before any logo: discovery, research, moodboards and creative territories. Each page has one job. Pages 05 to 08 hold symbol, character, visual language and brand-in-use studies for the four territories, and pages 09 and 10 compare them and keep the history. Nothing is selected.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
+<div class="card">
+<h2>How to read this canvas</h2>
+<ul>
+<li><b>00</b> Context, method, evidence register (this page)</li>
+<li><b>01</b> Discovery &amp; brand strategy, grounded in Intent and Spec</li>
+<li><b>02</b> Visual research &amp; benchmark, with dated captures</li>
+<li><b>03</b> Four moodboards, atmosphere only, no logo</li>
+<li><b>04</b> Four creative territories and stylescapes</li>
+</ul>
+<p class="sm">Use the page switcher to move between pages 00 to 10.</p>
+</div>
+<div class="card">
+<h2>What lives where</h2>
+<p><b>In this Design Artifact:</b> every board, image capture and note you see. It is the editable working source during the exploration.</p>
+<p><b>In the repository (dev):</b> the committed copy under <code>artifacts/brand-exploration-2026</code>, versioned by pull request. The earlier <code>artifacts/brand-exploration</code> folder is left untouched. The PR into dev carries it for your review; nothing is merged without your decision.</p>
+<p class="sm">Approved Intent and Spec stay at <code>intent/intent.md</code> and <code>intent/spec.md</code>. This work does not change either.</p>
+</div>
+<div class="card">
+<h2>Consulted at the start</h2>
+<ul>
+<li>Branch <code>dev</code> of ianmaciel7/exams-app at commit <code>0f7f48b</code> (PR #34)</li>
+<li><code>AGENTS.md</code> and <code>CLAUDE.md</code></li>
+<li>Intent v0.1.0 and Spec, both approved 2026-12-01</li>
+<li>Existing Artifacts in Claude, kept untouched</li>
+<li>Native Open Artifact folders under <code>artifacts/</code></li>
+</ul>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:16px">
+<h2>Divergences, gaps and limits</h2>
+<p class="sm" style="margin-top:-6px">Recorded instead of improvised. Where memory and the repository disagreed, <code>dev</code> wins.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px">
+<div class="card"><h3>G1 · Research brief not found</h3><p class="sm">“Exams App — Design Direction &amp; Research Brief 2026” is not in <code>dev</code> and not among the Artifacts listed for this account. Page 01 therefore rests on Intent and Spec only. If the brief exists elsewhere, it should be reconciled with page 01.</p></div>
+<div class="card"><h3>G2 · dev moved past recorded state</h3><p class="sm">Project notes record <code>ad6d477</code> (PR #33). The branch is now at <code>0f7f48b</code> (PR #34, “Explore three Exams App brand directions”). This page follows the branch.</p></div>
+<div class="card"><h3>G3 · Repository holds 4 boards, Claude holds 5</h3><p class="sm">The committed folder <code>artifacts/brand-exploration</code> lists Main, Identity-in-use, Mono and Intervalo-e-Dobra. The Design “Leia no seu ritmo” is described as having five boards. Registered on page 10. Nothing was changed or deleted.</p></div>
+<div class="card"><h3>G4 · Behance, Dribbble, Awwwards</h3><p class="sm">Dribbble listings were readable but showed no publication dates, so no individual 2026 project could be verified. Behance and Awwwards were not reached. They are excluded rather than cited loosely.</p></div>
+<div class="card"><h3>G5 · Image rights</h3><p class="sm">Benchmark images are low-resolution captures of public pages with source and date, kept for private research. Remove or replace them before the product is shown to anyone else.</p></div>
+<div class="card"><h3>G6 · Expressive behaviour vs approved scope</h3><p class="sm">Spec R11 forbids states for features that do not exist, and Motion is its own approval point. Behaviour is therefore explored as brand character only, never as product functionality. Rendering was checked with a local browser render of the raw board files; the Claude viewer needs sign-in and was not reachable from this session, so the final look in that viewer is not confirmed.</p></div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:12px">
+<h2>Phases</h2>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
+<div style="border:1.5px solid #171717;border-radius:12px;padding:16px 18px;background:#fff"><p class="eb">Phase 1 · done, reviewed</p><p style="margin-top:6px">Context, research, pages 01 to 04. Approved to continue.</p></div>
+<div style="border:1.5px solid #171717;border-radius:12px;padding:16px 18px;background:#fff"><p class="eb">Phase 2 · done, awaiting your review</p><p style="margin-top:6px">05 Symbol &amp; logo · 06 Character &amp; living identity · 07 Visual language · 08 Brand in use.</p></div>
+<div style="border:1.5px solid #171717;border-radius:12px;padding:16px 18px;background:#fff"><p class="eb">Phase 3 · done, awaiting your review</p><p style="margin-top:6px">09 Comparison &amp; review · 10 Previous explorations · render check · Open Artifact equivalence · PR to dev.</p></div>
+</div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1600}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
