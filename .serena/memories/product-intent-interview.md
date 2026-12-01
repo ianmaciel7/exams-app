@@ -1,12 +1,14 @@
 ---
 name: product-intent-interview
-description: Ian's answers in the Exams App Product Intent interview (started 2026-12-01), so questions are not asked again
+description: Ian's answers in the Exams App Product Intent interview (2026-12-01); intent/intent.md later superseded by native Open Artifact Docs, now at Stage 2 Brand Exploration Block A
 metadata:
   type: project
-  modified: 2026-12-01T00:49:57.755Z
+  modified: 2026-12-01T18:46:42Z
 ---
 
-See [[ai-native-sdlc]]. Answers so far (Ian's words, summarized):
+**Current status annotation:** The interview answers below remain the foundational product context, so these questions do not need to be asked again. However, the early `intent/intent.md` file (PR #27) referenced in item 6 was **superseded** by the approved native Open Artifact Docs in `artifacts/intent/` (Stage 1 Intent) and `artifacts/spec/` (Stage 2 Spec). The project is now in **Stage 2 (Design) -> Brand Exploration -> Block A: Research, Benchmark & Brand Strategy** (`artifacts/brand-exploration/research-strategy/` and `artifacts/brand-exploration/visual-benchmark/`), awaiting explicit owner approval before Creative Directions. See [[ai-native-sdlc]].
+
+Answers from the Product Intent interview (Ian's words, summarized):
 
 1. Problem: studying for public-service exams (concursos) involves disconnected activities (gathering official documents, looking up questions, checking answer keys, tracking results, understanding mistakes, deciding what to restudy) scattered across PDFs, exam-board sites, question platforms, note apps and AI. There is no link between wrong questions, missing knowledge, notes, materials and future reviews. Examples: PPSA 2025 and DATAPREV 2026. He does not want just to solve questions nor just to store documents: he wants each exam to help build knowledge progressively without losing history and context. There have already been several earlier attempts to build the product.
 
@@ -17,6 +19,6 @@ See [[ai-native-sdlc]]. Answers so far (Ian's words, summarized):
 4. Needs / first prototype flow (minimum): open app → see exams in the sidebar → choose DATAPREV 2026 or PPSA 2025 → see real questions (statement, alternatives, visual elements) → navigate between questions. Focus: Brand Guidelines, Design System, Motion, layout, responsiveness, basic navigation. OUT: filters, search, solving questions, grading, mock exams, timer, reports, notes. (This replaces the earlier mention of "question solving" in Screens and Whole Flow.)
 
 5. Prototype approval criteria: see and select DATAPREV 2026 and PPSA 2025 in the sidebar; read and navigate the questions of both; statements, alternatives, images and tables faithful to the original exam; works well on desktop and mobile; visual identity, Design System, layout and animations consistent and approved by Ian; walk the whole flow in the interactive prototype.
-RULE (2026-12-01): follow EXCLUSIVELY the AI-native SDLC playbook and the official Claude Design guidance; do not introduce stages, documents or methodologies outside the official documentation; no new features. Hence: intent.md in the official template (Problem, Proposed outcome, Affected users and systems, Constraints, Open questions) in intent/.
+Historical rule note (2026-12-01): follow the AI-native SDLC playbook and official Claude Design guidance without introducing unapproved stages, documents, or features. Initially produced `intent.md` in `intent/` (later migrated to native Open Artifact Docs per `AGENTS.md`).
 
-6. Reference exams: DATAPREV 2026 IT Analyst, Software Development, FGV, Type 1, 70 questions (A–E), 2026-10-11; PPSA 2025 IT Analyst, Systems Development, code 303, IDCAP, 60 questions (A–D), 2025-06-29. Official documents only. Decision: write intent.md directly (without Open Artifact). Editable source = Claude Doc "Intent" (version v0.1.0 in the text) https://claude.ai/artifact/DtArvvmabd2fkLPXrRnDiw (Ian wants a document, not a .md). Approved on 2026-12-01; exported to intent/intent.md, PR 27 merged into dev on 2026-12-01 (intent accepted). Next: Design stage, only with Ian's explicit approval.
+6. Reference exams: DATAPREV 2026 IT Analyst, Software Development, FGV, Type 1, 70 questions (A–E), 2026-10-11; PPSA 2025 IT Analyst, Systems Development, code 303, IDCAP, 60 questions (A–D), 2025-06-29. Official documents only. Historical note: originally authored in Claude Doc "Intent" (v0.1.0), approved on 2026-12-01, and exported to `intent/intent.md` (PR #27, merged into `dev`); subsequently superseded by the native Open Artifact Docs in `artifacts/intent/` and `artifacts/spec/`.

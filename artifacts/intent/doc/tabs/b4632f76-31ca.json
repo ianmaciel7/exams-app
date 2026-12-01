@@ -20,22 +20,15 @@
       "inline": [
         {
           "id": "zvr2qsf92de.4474",
-          "text": "Historical reference only. The current Spec is the separate Spec doc ("
-        },
-        {
-          "id": "zvr2qsf92de.4544",
-          "text": "https://claude.ai/artifact/84pyAZyZ9rd2AGe5Ct8eJm",
-          "marks": {
-            "link": "https://claude.ai/artifact/84pyAZyZ9rd2AGe5Ct8eJm"
-          }
+          "text": "Historical reference only. The current Spec is the separate Claude Doc \"Spec\""
         },
         {
           "id": "zvr2qsf92de.4593",
-          "text": "); the approved version is "
+          "text": "; the approved version is "
         },
         {
           "id": "zvr2qsf92de.4620",
-          "text": "intent/spec.md",
+          "text": "artifacts/spec/",
           "marks": {
             "code": true
           }
@@ -63,7 +56,7 @@
       "inline": [
         {
           "id": "zvr2qsf92de.4643",
-          "text": "From: the Intent tab, v0.1.0 (merged into "
+          "text": "From: the Intent tab, v0.1.0 (originally merged into "
         },
         {
           "id": "zvr2qsf92de.4685",
@@ -85,7 +78,7 @@
         },
         {
           "id": "zvr2qsf92de.4708",
-          "text": "). Author: Claude. Approver: Ian. Date: 2026-12-01. Status: approved by Ian on 2026-12-01. Stage 2 (Design) of Anthropic's AI-native SDLC playbook. No longer the editable source: this tab of the Intent doc, next to the Intent tab, is kept for history only."
+          "text": ", now tracked natively at artifacts/intent/). Author: Claude. Approver: Ian. Date: 2026-12-01. Status: approved by Ian on 2026-12-01. Stage 2 (Design) of Anthropic's AI-native SDLC playbook. No longer the editable source: this tab of the Intent doc, next to the Intent tab, is kept for history only."
         }
       ]
     },

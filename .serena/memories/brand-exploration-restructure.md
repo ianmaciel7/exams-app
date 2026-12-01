@@ -1,14 +1,22 @@
 ---
 name: brand-exploration-restructure
-description: Design Artifact "Exams App — Brand Exploration" (pages 00–10 ready, 2026-12-01) and PR #36 on dev; state and gaps
+description: Historical / Superseded note on the pre-reset Brand Exploration artifact (PR #36, deleted in PR #37 reset); replaced by Block A research-strategy and visual-benchmark
 metadata:
   type: project
-  modified: 2026-12-01T13:53:26.065Z
+  modified: 2026-12-01T18:46:42Z
 ---
 
-Artifact: https://claude.ai/artifact/FcPJErU9Pmvk5yp3ysuSeG (private, v12). Pages 00–10 published; Phases 1–3 completed, awaiting Ian's review. Nothing approved/selected. PR #36 (https://github.com/ianmaciel7/exams-app/pull/36) in artifacts/brand-exploration-2026 (new folder; artifacts/brand-exploration from PR #34 untouched). Benchmark images (8 third-party captures) were NOT committed: the Open Artifact 0.17.0 check (design/scripts/cli.mjs check) gives 8 errors only for /_blob; everything else passes.
+**Status: Historical / Superseded.**
 
-Gaps: "Design Direction & Research Brief 2026" not found; Behance/Dribbble/Awwwards without verified 2026 projects; dev has 4 boards vs 5 in the Design "Read at your own pace" (unresolved); the Claude viewer requires login on the thread, so real rendering was not validated (used local Playwright). dev was at 0f7f48b at the start and at the end.
+On 2026-12-01, Ian deleted the earlier private brand artifacts in Claude (including the deleted historical Claude Design artifact "Exams App — Brand Exploration", v12, pages 00–10) and PR #37 removed the old repository folders (`artifacts/exams-app`, `artifacts/brand-exploration`, and `artifacts/brand-exploration-2026`, recoverable only via Git history).
 
-**Why:** Ian wants a professional, traceable process, without choosing the visual identity unilaterally.
-**How to apply:** the next step depends on Ian's decision (choose/combine directions, folder name, images); do not start Brand Guidelines/DS/Motion without a request. See [[ai-native-sdlc]].
+**What replaced it (current state on `dev`):**
+Stage 2 (Design) -> Brand Exploration -> **Block A: Research, Benchmark & Brand Strategy**, awaiting explicit owner approval before Creative Directions:
+- `artifacts/brand-exploration/research-strategy/` (native Open Artifact Docs)
+- `artifacts/brand-exploration/visual-benchmark/` (native Open Artifact Design: 14 artboards across 4 pages, 11 MIT-licensed specimens stored via native `/_blob/<id>`, passing `check` with 0 errors)
+
+**Historical context (pre-reset PR #36):**
+Before the PR #37 reset, PR #36 (`artifacts/brand-exploration-2026`) held an earlier 11-page Brand Exploration draft where 8 third-party benchmark captures were uncommitted (causing 8 `/_blob` check errors) and several research gaps remained unresolved. That work is no longer active.
+
+**Why:** Ian wants a professional, traceable process without choosing the visual identity unilaterally.
+**How to apply:** Do not revive pre-reset folders or artifacts. Wait for Ian's explicit approval on Block A before starting Creative Directions, Brand Guidelines, Design System, or Motion. See [[ai-native-sdlc]].
