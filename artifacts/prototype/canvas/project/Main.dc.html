@@ -112,8 +112,8 @@ body{margin:0}
 .ex .grid{right:10px;bottom:10px}
 }
 .ex .ui-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.ex{--ok:#15803d;--ok-bg:#e6f7ec;--bad:#c62828;--bad-bg:#fdeaea;--info-bg:#eaf1ff}
-.ex[data-theme=dark]{--ok:#4ade80;--ok-bg:#12301d;--bad:#f87171;--bad-bg:#3a1717;--info-bg:#17283f}
+.ex{--ex-ok:#15803d;--ex-ok-bg:#e6f7ec;--ex-bad:#c62828;--ex-bad-bg:#fdeaea;--info-bg:#eaf1ff}
+.ex[data-theme=dark]{--ex-ok:#4ade80;--ex-ok-bg:#12301d;--ex-bad:#f87171;--ex-bad-bg:#3a1717;--info-bg:#17283f}
 .ex .auto{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 12px;border-radius:999px;background:var(--ex-bubble);font-size:13px;font-weight:550}
 .ex .auto:hover{background:var(--ex-surface-3)}
 .ex .sw{width:32px;height:18px;border-radius:999px;display:block;position:relative;transition:background .25s}
@@ -121,13 +121,13 @@ body{margin:0}
 .ex .meta{padding:6px 20px 0;font-size:12.5px;color:var(--ex-text-2)}
 .ex .uid{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:11.5px}
 .ex .stat{margin-left:auto;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--ex-bubble);color:var(--ex-text-2)}
-.ex .stat.ok{background:var(--ok-bg);color:var(--ok)}.ex .stat.bad{background:var(--bad-bg);color:var(--bad)}.ex .stat.ans{background:var(--info-bg);color:var(--ex-link)}
+.ex .stat.ok{background:var(--ex-ok-bg);color:var(--ex-ok)}.ex .stat.bad{background:var(--ex-bad-bg);color:var(--ex-bad)}.ex .stat.ans{background:var(--info-bg);color:var(--ex-link)}
 .ex .orow{display:flex;align-items:stretch;gap:8px;list-style:none}
 .ex .orow .opt{flex:1;grid-template-columns:1.4em 1fr auto;align-items:center}
 .ex .opt .ot{min-width:0}
 .ex .opt.sel{background:var(--ex-ink);color:var(--ex-on-ink)}.ex .opt.sel .k{color:var(--ex-on-ink)}
-.ex .opt.ok{background:var(--ok-bg);color:var(--ex-text);box-shadow:inset 0 0 0 2px var(--ok)}.ex .opt.ok .oi,.ex .opt.ok .k{color:var(--ok)}
-.ex .opt.bad{background:var(--bad-bg);color:var(--ex-text);box-shadow:inset 0 0 0 2px var(--bad)}.ex .opt.bad .oi,.ex .opt.bad .k{color:var(--bad)}
+.ex .opt.ok{background:var(--ex-ok-bg);color:var(--ex-text);box-shadow:inset 0 0 0 2px var(--ex-ok)}.ex .opt.ok .oi,.ex .opt.ok .k{color:var(--ex-ok)}
+.ex .opt.bad{background:var(--ex-bad-bg);color:var(--ex-text);box-shadow:inset 0 0 0 2px var(--ex-bad)}.ex .opt.bad .oi,.ex .opt.bad .k{color:var(--ex-bad)}
 .ex .opt.el{opacity:.5}.ex .opt.el .ot{text-decoration:line-through}
 .ex .opt.dis{opacity:.55;cursor:default}.ex .opt.dis:not(.ok):not(.bad):not(.sel):hover{transform:none;background:var(--ex-bubble)}.ex .opt.dis:hover{transform:none}
 .ex .opt.ok.dis,.ex .opt.bad.dis{opacity:1}
@@ -140,8 +140,8 @@ body{margin:0}
 .ex .redo{height:44px;padding:0 18px;border-radius:999px;background:var(--ex-bubble);font-weight:550;font-size:14px}.ex .redo:hover{background:var(--ex-surface-3)}
 .ex .fb2{display:flex;gap:12px;align-items:flex-start;margin-top:14px;padding:14px 16px;border-radius:18px;animation:exrise .4s var(--ease) both}
 .ex .fb2 b{display:block;font-size:15px}.ex .fb2 span{font-size:14px}.ex .fb2 svg{flex:none;margin-top:1px}
-.ex .fb2.ok{background:var(--ok-bg);color:var(--ok)}.ex .fb2.ok span{color:var(--ex-text)}
-.ex .fb2.bad{background:var(--bad-bg);color:var(--bad)}.ex .fb2.bad span{color:var(--ex-text)}
+.ex .fb2.ok{background:var(--ex-ok-bg);color:var(--ex-ok)}.ex .fb2.ok span{color:var(--ex-text)}
+.ex .fb2.bad{background:var(--ex-bad-bg);color:var(--ex-bad)}.ex .fb2.bad span{color:var(--ex-text)}
 .ex .fb2.info{background:var(--info-bg);color:var(--ex-link)}.ex .fb2.info span{color:var(--ex-text)}
 .ex .fb2.an{background:var(--ex-warn-bg);color:var(--ex-warn)}.ex .fb2.an span{color:var(--ex-text)}
 .ex .stats{margin-top:12px;padding:12px 16px;background:var(--ex-bubble);border-radius:16px;animation:exrise .3s var(--ease) both}
@@ -158,7 +158,7 @@ body{margin:0}
 .ex .jump input{width:84px;height:36px;border-radius:999px;border:1px solid var(--ex-line);background:var(--ex-surface);color:inherit;font:inherit;padding:0 12px}
 .ex .gnums{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px;overflow:auto;max-height:260px}
 .ex .grid button.g,.ex .g{height:40px;border-radius:12px;background:var(--ex-bubble);font-size:13px;font-weight:550;display:block}
-.ex .g.ok{background:var(--ok-bg);color:var(--ok)}.ex .g.bad{background:var(--bad-bg);color:var(--bad)}.ex .g.ans{background:var(--info-bg);color:var(--ex-link)}
+.ex .g.ok{background:var(--ex-ok-bg);color:var(--ex-ok)}.ex .g.bad{background:var(--ex-bad-bg);color:var(--ex-bad)}.ex .g.ans{background:var(--info-bg);color:var(--ex-link)}
 .ex .g.an{text-decoration:line-through;color:var(--ex-warn);background:var(--ex-warn-bg)}
 .ex .g.cur{box-shadow:inset 0 0 0 2px var(--ex-ink)}
 .ex .legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11.5px;color:var(--ex-text-2)}.ex .legend span{display:flex;align-items:center;gap:5px}.ex .legend .g{width:12px;height:12px;border-radius:4px;display:inline-block}
@@ -359,7 +359,7 @@ class Component extends DCLogic {
       toggleGrid: () => this.setState({ grid: !gridOpen }),
       toggleAuto: () => this.upd({ auto: !auto }),
       autoAria: auto ? 'true' : 'false',
-      swStyle: 'background:' + (auto ? 'var(--ok)' : 'var(--ex-surface-3)'),
+      swStyle: 'background:' + (auto ? 'var(--ex-ok)' : 'var(--ex-surface-3)'),
       knobStyle: 'left:' + (auto ? '16px' : '2px'),
       cur: { name: '', cargo: '', banca: '', meta: '', count: 0, color: '#8b5cf6', persona: 'curious' },
       cards: [], pager: [], gridItems: [], pageNum: 1, pageCount: 1, rangeA: 0, rangeB: 0, prevOp: 1, nextOp: 1, prev: () => {}, next: () => {}, gridOpen,
@@ -379,11 +379,11 @@ class Component extends DCLogic {
     const w = (x) => (eligible ? (x / eligible * 100) : 0).toFixed(2) + '%';
     out.st = {
       pct, pctW: pct + '%', answered, eligible,
-      segs: [{ style: 'width:' + w(hits) + ';background:var(--ok)' }, { style: 'width:' + w(miss) + ';background:var(--bad)' }, { style: 'width:' + w(noKey) + ';background:var(--ex-blue)' }],
+      segs: [{ style: 'width:' + w(hits) + ';background:var(--ex-ok)' }, { style: 'width:' + w(miss) + ';background:var(--ex-bad)' }, { style: 'width:' + w(noKey) + ';background:var(--ex-blue)' }],
       tiles: [
         { label: 'Total de questões', value: N, style: '' }, { label: 'Respondidas', value: answered, style: '' },
         { label: 'Não respondidas', value: unanswered, style: '' }, { label: 'Anuladas', value: annulled, style: 'color:var(--ex-warn)' },
-        { label: 'Acertos', value: hits, style: 'color:var(--ok)' }, { label: 'Erros', value: miss, style: 'color:var(--bad)' },
+        { label: 'Acertos', value: hits, style: 'color:var(--ex-ok)' }, { label: 'Erros', value: miss, style: 'color:var(--ex-bad)' },
         { label: 'Conclusão', value: pct + '%', style: '' }, { label: 'Aproveitamento', value: corrected ? Math.round(hits / corrected * 100) + '%' : '—', style: '' }
       ],
       line: answered + ' respondidas · ' + hits + ' acertos · ' + miss + ' erros · ' + annulled + ' anuladas · ' + pct + '% concluído' + (corrected ? ' · ' + Math.round(hits / corrected * 100) + '% de acerto' : ''),
