@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Benchmark map and criteria</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.eb{font:500 12px/1.2 'IBM Plex Mono',monospace;letter-spacing:.09em;text-transform:uppercase;color:#5B5B55;margin:0}
+h1{margin:0;font-size:44px;line-height:1.08;font-weight:600;letter-spacing:-.022em}
+h2{margin:0;font-size:24px;line-height:1.2;font-weight:600}
+h3{margin:0;font-size:16px;line-height:1.3;font-weight:600}
+p{margin:0;font-size:16px;line-height:1.6;color:#2E2E2B}
+.sm{font-size:13px;line-height:1.5;color:#55554F;margin:0}
+ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:7px;font-size:15px;line-height:1.5;color:#2E2E2B}
+.card{background:#fff;border:1px solid #E3E2DC;border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:12px}
+a{color:#1747B5}
+.r{display:grid;grid-template-columns:170px 1fr 1fr;gap:20px;padding:12px 0;border-top:1px solid #E3E2DC}
+.r p{font-size:14px;line-height:1.45}
+</style>
+</helmet>
+<div style="width:1440px;height:1230px;box-sizing:border-box;padding:72px 80px;background:#FAFAF7;color:#171717;font-family:'Inter',system-ui,sans-serif;display:flex;flex-direction:column;gap:36px">
+
+<div style="display:flex;flex-direction:column;gap:14px">
+<p class="eb">02 · Visual research &amp; benchmark · overview</p>
+<h1>Eight products, read for reasoning rather than looks</h1>
+<p style="max-width:920px">Every source on the following boards gets a dated capture, an honest description of what is on screen, what we could apply to Exams App and what we should not. Pages are captured logged out, so they show public identity, not the full product.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+<div class="card"><h2>What each source is read for</h2>
+<ul>
+<li><b>Mark</b> · what the symbol is built from and how small it can live</li>
+<li><b>Colour</b> · how much, where, and what it signals</li>
+<li><b>Type</b> · voice, serif or sans, scale and tracking</li>
+<li><b>Density</b> · how much is shown and how it is organised</li>
+<li><b>Imagery</b> · what the pictures say about the audience</li>
+<li><b>Behaviour</b> · where the identity moves or responds</li>
+</ul>
+<p class="sm">Colour and type were judged by eye from the captures. Exact values would need the product’s own tokens and are not claimed here.</p></div>
+
+<div class="card" style="gap:10px"><h2>Where they sit against our guiding line</h2>
+<svg viewBox="0 0 560 320" width="100%" role="img" aria-label="Sketch placing eight products by how loud their appearance is and how expressive their behaviour is; the target is quiet appearance with expressive behaviour" style="display:block">
+<rect x="0.5" y="0.5" width="559" height="319" rx="10" fill="#FAFAF7" stroke="#D8D7D0"/>
+<rect x="8" y="8" width="256" height="150" rx="8" fill="#EEF6F0" stroke="#B9D9C1" stroke-dasharray="4 4"/>
+<text x="16" y="26" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1B5230">TARGET · QUIET LOOK, EXPRESSIVE BEHAVIOUR</text>
+<line x1="280" y1="20" x2="280" y2="300" stroke="#C9C8C0" stroke-dasharray="3 4"/>
+<line x1="20" y1="160" x2="540" y2="160" stroke="#C9C8C0" stroke-dasharray="3 4"/>
+<text x="280" y="314" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#5B5B55">APPEARANCE: QUIET ← → LOUD</text>
+<text x="14" y="300" font-family="IBM Plex Mono, monospace" font-size="10" fill="#5B5B55">STATIC</text>
+<text x="14" y="176" font-family="IBM Plex Mono, monospace" font-size="10" fill="#5B5B55">EXPRESSIVE ↑</text>
+<circle cx="130" cy="88" r="7" fill="#171717"/><text x="142" y="92" font-family="Inter, sans-serif" font-size="12" fill="#171717">Grok Bot</text>
+<circle cx="440" cy="96" r="7" fill="#8D8C84"/><text x="452" y="100" font-family="Inter, sans-serif" font-size="12" fill="#3A3A36">Gemini</text>
+<circle cx="400" cy="230" r="7" fill="#8D8C84"/><text x="412" y="234" font-family="Inter, sans-serif" font-size="12" fill="#3A3A36">Apple</text>
+<circle cx="170" cy="232" r="7" fill="#8D8C84"/><text x="182" y="236" font-family="Inter, sans-serif" font-size="12" fill="#3A3A36">Linear</text>
+<circle cx="110" cy="262" r="7" fill="#8D8C84"/><text x="122" y="266" font-family="Inter, sans-serif" font-size="12" fill="#3A3A36">ChatGPT</text>
+<circle cx="226" cy="268" r="7" fill="#8D8C84"/><text x="238" y="272" font-family="Inter, sans-serif" font-size="12" fill="#3A3A36">Claude</text>
+<circle cx="316" cy="206" r="7" fill="#8D8C84"/><text x="328" y="210" font-family="Inter, sans-serif" font-size="12" fill="#3A3A36">Notion</text>
+<circle cx="352" cy="262" r="7" fill="#8D8C84"/><text x="364" y="266" font-family="Inter, sans-serif" font-size="12" fill="#3A3A36">Capacities</text>
+</svg>
+<p class="sm">Judgement from the captures and the cited design write-ups. Only Grok Bot lands in the target corner, which is why it is studied for process and not for its look.</p></div>
+</div>
+
+<div style="display:flex;flex-direction:column">
+<div class="r" style="border-top:2px solid #171717;padding:10px 0"><p class="eb">Source</p><p class="eb">Most useful lesson</p><p class="eb">Main risk if copied</p></div>
+<div class="r"><p><b>Apple</b></p><p>One strict grid and one action colour hold a loud campaign together.</p><p>Campaign saturation reads as retail, not study.</p></div>
+<div class="r"><p><b>Grok Bot</b></p><p>A simple, consistent construction whose motion states presence.</p><p>Importing agent and roster ideas the Intent excludes.</p></div>
+<div class="r"><p><b>Capacities, Notion, Linear</b></p><p>Neutral surfaces let content lead; one hand-made detail adds warmth.</p><p>Dense product screenshots and dark-only moods.</p></div>
+<div class="r"><p><b>Claude, ChatGPT, Gemini</b></p><p>Serif plus warm paper feels literate; empty space shows confidence; softness builds trust.</p><p>Generic AI gloss, which we explicitly avoid.</p></div>
+</div>
+
+<div style="margin-top:auto;display:flex;justify-content:space-between;border-top:1px solid #E3E2DC;padding-top:14px"><p class="sm">Exams App — Brand Exploration · Phase 1 · Proposal, nothing approved</p><p class="sm">Page 02 · overview</p></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1230}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
