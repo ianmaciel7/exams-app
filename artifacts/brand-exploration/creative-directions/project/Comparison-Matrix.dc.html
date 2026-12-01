@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>4-Direction Comparison Matrix</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #F6F5F2;
+      color: #161614;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      padding: 28px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      height: 920px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+    }
+    .eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #5C5B55;
+    }
+    h1 {
+      margin: 5px 0 0;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+    .sub {
+      margin: 5px 0 0;
+      font-size: 13px;
+      color: #4A4943;
+      line-height: 1.45;
+    }
+    .legend-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      background: #EAE8E0;
+      color: #2E2D29;
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .matrix-shell {
+      background: #FFFFFF;
+      border: 1px solid #DFDDD5;
+      border-radius: 12px;
+      overflow: hidden;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      flex: 1;
+    }
+    thead th {
+      background: #FAF9F6;
+      border-bottom: 1px solid #DFDDD5;
+      padding: 13px 14px;
+      text-align: left;
+      vertical-align: bottom;
+    }
+    th + th, td + td {
+      border-left: 1px solid #ECEAE3;
+    }
+    tbody tr + tr td, tbody tr + tr th {
+      border-top: 1px solid #ECEAE3;
+    }
+    .col-dim { width: 168px; }
+    .th-dim {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #64635C;
+    }
+    .th-dir {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .th-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      color: #6B6A63;
+      display: block;
+    }
+    .th-name {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: #161614;
+      letter-spacing: -0.015em;
+    }
+    tbody th {
+      background: #FCFBF9;
+      padding: 11px 14px;
+      text-align: left;
+      vertical-align: top;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #2C2B27;
+      line-height: 1.35;
+    }
+    .dim-sub {
+      display: block;
+      margin-top: 2px;
+      font-size: 10.5px;
+      font-weight: 400;
+      color: #6B6A63;
+    }
+    tbody td {
+      padding: 11px 14px;
+      vertical-align: top;
+      font-size: 12px;
+      line-height: 1.42;
+      color: #2E2D29;
+    }
+    .mono-scale {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 5px;
+    }
+    .scale-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 6px;
+      border-radius: 5px;
+      background: #F4F3EF;
+      border: 1px solid #E5E3DC;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      color: #4E4D47;
+    }
+    .palette-pair {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .pal-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: #3D3C37;
+    }
+    .chip {
+      width: 16px;
+      height: 16px;
+      border-radius: 3px;
+      border: 1px solid rgba(0, 0, 0, 0.18);
+      flex-shrink: 0;
+    }
+    .type-sample {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #161614;
+      margin-bottom: 3px;
+    }
+    .type-stack {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: #5C5B55;
+    }
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 4px;
+    }
+    .tag {
+      font-size: 10px;
+      font-weight: 500;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: #F1F0EB;
+      color: #383732;
+      border: 1px solid #E2E0D8;
+    }
+    .footer-bar {
+      background: #1B1B19;
+      color: #E7E6E0;
+      border-radius: 10px;
+      padding: 11px 16px;
+      font-size: 11.5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .footer-bar strong { color: #FFFFFF; }
+  </style>
+</helmet>
+<div class="wrap">
+  <div class="header">
+    <div>
+      <div class="eyebrow">Overview · Fair Side-by-Side Comparison</div>
+      <h1>4-Direction Comparison Matrix</h1>
+      <p class="sub">Apples-to-apples evaluation across visual identity, typography, WCAG 2.2 AA Light/Dark palettes, static-first recognition, and optional motion behaviour.</p>
+    </div>
+    <span class="legend-pill">All 4 directions pass static-first 16px monochrome test</span>
+  </div>
+
+  <div class="matrix-shell">
+    <table>
+      <colgroup>
+        <col class="col-dim">
+        <col>
+        <col>
+        <col>
+        <col>
+      </colgroup>
+      <thead>
+        <tr>
+          <th class="th-dim">Dimension</th>
+          <th>
+            <div class="th-dir">
+              <div>
+                <span class="th-code">01 · ARCHIVAL EDITORIAL</span>
+                <span class="th-name" style="font-family:'Newsreader', Georgia, serif;">Folio &amp; Ink</span>
+              </div>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-label="Folio and Ink mark">
+                <path d="M5 3H15L20 8V21H5V3Z" fill="none" stroke="#1B4D3E" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M15 3V8H20" fill="none" stroke="#1B4D3E" stroke-width="1.8" stroke-linejoin="round"/>
+                <line x1="8.5" y1="16" x2="16.5" y2="16" stroke="#1B4D3E" stroke-width="2"/>
+              </svg>
+            </div>
+          </th>
+          <th>
+            <div class="th-dir">
+              <div>
+                <span class="th-code">02 · SWISS INSTRUMENT</span>
+                <span class="th-name" style="font-family:'IBM Plex Sans', sans-serif;">Lattice</span>
+              </div>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-label="Lattice mark">
+                <rect x="3" y="3" width="7.5" height="7.5" rx="1.2" fill="#1D4ED8"/>
+                <rect x="13.5" y="3" width="7.5" height="7.5" rx="1.2" fill="none" stroke="#1D4ED8" stroke-width="2"/>
+                <rect x="3" y="13.5" width="7.5" height="7.5" rx="1.2" fill="none" stroke="#1D4ED8" stroke-width="2"/>
+                <rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.2" fill="none" stroke="#1D4ED8" stroke-width="2"/>
+              </svg>
+            </div>
+          </th>
+          <th>
+            <div class="th-dir">
+              <div>
+                <span class="th-code">03 · WARM MODERNIST</span>
+                <span class="th-name" style="font-family:'Plus Jakarta Sans', sans-serif;">Meridian</span>
+              </div>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-label="Meridian mark">
+                <line x1="3" y1="18" x2="21" y2="18" stroke="#9A3F20" stroke-width="2" stroke-linecap="round"/>
+                <path d="M5 18A7 7 0 0 1 19 18" fill="none" stroke="#9A3F20" stroke-width="2"/>
+                <circle cx="12" cy="6.5" r="2.2" fill="#9A3F20"/>
+              </svg>
+            </div>
+          </th>
+          <th>
+            <div class="th-dir">
+              <div>
+                <span class="th-code">04 · QUIET MONOCHROME</span>
+                <span class="th-name" style="font-family:'Space Grotesk', sans-serif;">Aperture</span>
+              </div>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-label="Aperture mark">
+                <polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" fill="none" stroke="#4338CA" stroke-width="2" stroke-linejoin="round"/>
+                <polygon points="12,7.5 16.5,12 12,16.5 7.5,12" fill="#4338CA"/>
+              </svg>
+            </div>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>Concept Thesis<span class="dim-sub">Core visual metaphor</span></th>
+          <td>Scholarly archive &amp; reference monograph; transforms past exams into durable, calm study editions.</td>
+          <td>Calibrated Swiss measurement instrument; brings structural rigor to dense technical code and tables.</td>
+          <td>Unhurried daylight reading sanctuary; warm stone cadence engineered for multi-hour concentration.</td>
+          <td>Achromatic precision studio with an optional geometric living presence confined to chrome.</td>
+        </tr>
+        <tr>
+          <th>Static Brandmark<span class="dim-sub">16px · 24px · 32px mono</span></th>
+          <td>
+            <div class="mono-scale">
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M5 3H15L20 8V21H5V3Z" fill="none" stroke="#161614" stroke-width="2.2" stroke-linejoin="round"/><path d="M15 3V8H20" fill="none" stroke="#161614" stroke-width="2"/><line x1="8.5" y1="16" x2="16.5" y2="16" stroke="#161614" stroke-width="2.2"/></svg>16</span>
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 3H15L20 8V21H5V3Z" fill="none" stroke="#161614" stroke-width="2" stroke-linejoin="round"/><path d="M15 3V8H20" fill="none" stroke="#161614" stroke-width="1.8"/><line x1="8.5" y1="16" x2="16.5" y2="16" stroke="#161614" stroke-width="2"/></svg>24</span>
+            </div>
+            <strong>Folded Folio Notch</strong> — crisp page corner + baseline; high legibility at favicon scale.
+          </td>
+          <td>
+            <div class="mono-scale">
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="14" height="14"><rect x="3" y="3" width="7.5" height="7.5" rx="1" fill="#161614"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1" fill="none" stroke="#161614" stroke-width="2.2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#161614" stroke-width="2.2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#161614" stroke-width="2.2"/></svg>16</span>
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="3" width="7.5" height="7.5" rx="1" fill="#161614"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1" fill="none" stroke="#161614" stroke-width="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#161614" stroke-width="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#161614" stroke-width="2"/></svg>24</span>
+            </div>
+            <strong>2x2 Calibration Grid</strong> — pixel-snapped quadrant matrix with one active datum cell.
+          </td>
+          <td>
+            <div class="mono-scale">
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="14" height="14"><line x1="3" y1="18" x2="21" y2="18" stroke="#161614" stroke-width="2.2" stroke-linecap="round"/><path d="M5 18A7 7 0 0 1 19 18" fill="none" stroke="#161614" stroke-width="2.2"/><circle cx="12" cy="6.5" r="2.3" fill="#161614"/></svg>16</span>
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="18" height="18"><line x1="3" y1="18" x2="21" y2="18" stroke="#161614" stroke-width="2" stroke-linecap="round"/><path d="M5 18A7 7 0 0 1 19 18" fill="none" stroke="#161614" stroke-width="2"/><circle cx="12" cy="6.5" r="2.2" fill="#161614"/></svg>24</span>
+            </div>
+            <strong>Meridian Arc</strong> — horizon line, rising arc, and zenith point; calm optical balance.
+          </td>
+          <td>
+            <div class="mono-scale">
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="14" height="14"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" fill="none" stroke="#161614" stroke-width="2.2" stroke-linejoin="round"/><polygon points="12,7.5 16.5,12 12,16.5 7.5,12" fill="#161614"/></svg>16</span>
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="18" height="18"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" fill="none" stroke="#161614" stroke-width="2" stroke-linejoin="round"/><polygon points="12,7.5 16.5,12 12,16.5 7.5,12" fill="#161614"/></svg>24</span>
+            </div>
+            <strong>Chamfered Focus Aperture</strong> — octagonal optical frame + lozenge; zero eyes or mascot cues.
+          </td>
+        </tr>
+        <tr>
+          <th>Light &amp; Dark Palette<span class="dim-sub">WCAG 2.2 AA verified</span></th>
+          <td>
+            <div class="palette-pair">
+              <div class="pal-row"><span class="chip" style="background:#FAF8F4;"></span><span class="chip" style="background:#1B4D3E;"></span>Light #FAF8F4 / #1B4D3E</div>
+              <div class="pal-row"><span class="chip" style="background:#141413;"></span><span class="chip" style="background:#6EC4A7;"></span>Dark #141413 / #6EC4A7</div>
+            </div>
+          </td>
+          <td>
+            <div class="palette-pair">
+              <div class="pal-row"><span class="chip" style="background:#F7F9FB;"></span><span class="chip" style="background:#1D4ED8;"></span>Light #F7F9FB / #1D4ED8</div>
+              <div class="pal-row"><span class="chip" style="background:#0B111B;"></span><span class="chip" style="background:#60A5FA;"></span>Dark #0B111B / #60A5FA</div>
+            </div>
+          </td>
+          <td>
+            <div class="palette-pair">
+              <div class="pal-row"><span class="chip" style="background:#F9F7F5;"></span><span class="chip" style="background:#9A3F20;"></span>Light #F9F7F5 / #9A3F20</div>
+              <div class="pal-row"><span class="chip" style="background:#171513;"></span><span class="chip" style="background:#E8926C;"></span>Dark #171513 / #E8926C</div>
+            </div>
+          </td>
+          <td>
+            <div class="palette-pair">
+              <div class="pal-row"><span class="chip" style="background:#F8F8FA;"></span><span class="chip" style="background:#4338CA;"></span>Light #F8F8FA / #4338CA</div>
+              <div class="pal-row"><span class="chip" style="background:#111116;"></span><span class="chip" style="background:#818CF8;"></span>Dark #111116 / #818CF8</div>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <th>Typography Stack<span class="dim-sub">Regular (400)+ body</span></th>
+          <td>
+            <div class="type-sample" style="font-family:'Newsreader', Georgia, serif;">Questão 14 · Arquitetura</div>
+            <div class="type-stack">Newsreader (prose) + Inter (UI) + JetBrains Mono (code)</div>
+          </td>
+          <td>
+            <div class="type-sample" style="font-family:'IBM Plex Sans', sans-serif;">Questão 14 · Arquitetura</div>
+            <div class="type-stack">IBM Plex Sans (prose/UI) + IBM Plex Mono (code/indices)</div>
+          </td>
+          <td>
+            <div class="type-sample" style="font-family:'Plus Jakarta Sans', sans-serif;">Questão 14 · Arquitetura</div>
+            <div class="type-stack">Plus Jakarta Sans (head) + Source Sans 3 (body) + Fira Code</div>
+          </td>
+          <td>
+            <div class="type-sample" style="font-family:'Space Grotesk', sans-serif;">Questão 14 · Arquitetura</div>
+            <div class="type-stack">Space Grotesk (head) + Inter (body/UI) + JetBrains Mono</div>
+          </td>
+        </tr>
+        <tr>
+          <th>Reading Ergonomics<span class="dim-sub">Prose, options, code</span></th>
+          <td>Warm paper luminance reduces glare; serif rhythm excels on long FGV/IDCAP Portuguese stems.</td>
+          <td>Uniform stroke contrast &amp; tabular numerals align SQL/Java blocks, truth tables, and option markers.</td>
+          <td>Generous humanist counters and warm neutral contrast prevent eye strain during long sessions.</td>
+          <td>Zero chromatic distraction in reading pane; crisp 1px hairlines separate prose from code listings.</td>
+        </tr>
+        <tr>
+          <th>Animated Identity<span class="dim-sub">Conceptual (Block B)</span></th>
+          <td><strong>Page-Turn / Index-Settle</strong> — subtle corner crease settle on exam switch; silent idle.</td>
+          <td><strong>Coordinate Detent Snap</strong> — crisp 1-cell shift on question index change; mechanical precision.</td>
+          <td><strong>Orientation Sweep</strong> — gentle arc alignment on exam/section transition; calm cadence.</td>
+          <td><strong>5-Layer State Presence</strong> — chamfered aperture breathes/focuses in chrome on real events.</td>
+        </tr>
+        <tr>
+          <th>Personality Emphasis<span class="dim-sub">From 10 Block A traits</span></th>
+          <td>
+            <div class="tag-row">
+              <span class="tag">Knowledge</span>
+              <span class="tag">Serenity</span>
+              <span class="tag">Trust</span>
+              <span class="tag">Concentration</span>
+            </div>
+          </td>
+          <td>
+            <div class="tag-row">
+              <span class="tag">Precision</span>
+              <span class="tag">Intelligence</span>
+              <span class="tag">Functional Sophistication</span>
+            </div>
+          </td>
+          <td>
+            <div class="tag-row">
+              <span class="tag">Serenity</span>
+              <span class="tag">Autonomy</span>
+              <span class="tag">Intellectual Evolution</span>
+            </div>
+          </td>
+          <td>
+            <div class="tag-row">
+              <span class="tag">Curiosity</span>
+              <span class="tag">Concentration</span>
+              <span class="tag">Functional Sophistication</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <th>Key Trade-Off<span class="dim-sub">Block E watchpoint</span></th>
+          <td>Serif stems feel deeply editorial; verify technical code-to-serif visual weight balance.</td>
+          <td>Maximum technical rigor; watch against feeling overly clinical during non-code prose exams.</td>
+          <td>Highest warmth and comfort; ensure terracotta accent stays restrained in dark mode.</td>
+          <td>Strongest expressive ceiling; must prove restraint so living presence never feels gimmicky.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="footer-bar">
+    <span><strong>Fair Comparison Protocol:</strong> All 4 Context Preview boards render identical DATAPREV 2026 (FGV, A–E) &amp; PPSA 2025 (IDCAP, A–D) content at 1280px desktop and 390px phone.</span>
+    <span><strong>Motion Gate:</strong> All animated concepts require played Block D verification.</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":920}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>
