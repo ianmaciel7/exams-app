@@ -34,60 +34,12 @@
    "w": 1180,
    "h": 780,
    "title": "Desktop: in\u00edcio"
-  },
-  "DesktopReading.dc.html": {
-   "x": 1260,
-   "y": 1100,
-   "w": 1180,
-   "h": 780,
-   "title": "Desktop: leitura"
-  },
-  "DesktopAnnulled.dc.html": {
-   "x": 2520,
-   "y": 1100,
-   "w": 1180,
-   "h": 780,
-   "title": "Desktop: quest\u00e3o anulada"
-  },
-  "DesktopDark.dc.html": {
-   "x": 3780,
-   "y": 1100,
-   "w": 1180,
-   "h": 780,
-   "title": "Desktop: modo escuro"
-  },
-  "PhoneList.dc.html": {
-   "x": 0,
-   "y": 2200,
-   "w": 390,
-   "h": 844,
-   "title": "Celular: concursos"
-  },
-  "PhoneReading.dc.html": {
-   "x": 470,
-   "y": 2200,
-   "w": 390,
-   "h": 844,
-   "title": "Celular: leitura"
-  },
-  "PhoneDark.dc.html": {
-   "x": 940,
-   "y": 2200,
-   "w": 390,
-   "h": 844,
-   "title": "Celular: modo escuro"
   }
  },
  "order": [
   "Main.dc.html",
   "Phone.dc.html",
-  "DesktopStart.dc.html",
-  "DesktopReading.dc.html",
-  "DesktopAnnulled.dc.html",
-  "DesktopDark.dc.html",
-  "PhoneList.dc.html",
-  "PhoneReading.dc.html",
-  "PhoneDark.dc.html"
+  "DesktopStart.dc.html"
  ],
  "notes": {
   "t1": {
@@ -100,16 +52,9 @@
   "t2": {
    "x": 0,
    "y": 880,
-   "text": "Telas desktop",
+   "text": "Home",
    "kind": "title1",
-   "maxW": 5000
-  },
-  "t3": {
-   "x": 0,
-   "y": 1970,
-   "text": "Telas celular",
-   "kind": "title1",
-   "maxW": 1300
+   "maxW": 1180
   }
  },
  "designSystems": [
