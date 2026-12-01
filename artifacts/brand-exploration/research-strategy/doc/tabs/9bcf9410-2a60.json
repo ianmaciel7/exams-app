@@ -1,0 +1,2032 @@
+{
+  "rev": 2,
+  "blocks": [
+    {
+      "id": "nhv93etb74e.1",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 1
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.2",
+          "text": "Research & Benchmark"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.22",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "nhv93etb74e.23",
+          "text": "Project:",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.31",
+          "text": " Exams App (v0.1.0 prototype) · "
+        },
+        {
+          "id": "nhv93etb74e.63",
+          "text": "Stage:",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.69",
+          "text": " Stage 2 (Design) — Brand Exploration, Block A · "
+        },
+        {
+          "id": "nhv93etb74e.118",
+          "text": "Status:",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.125",
+          "text": " Draft for owner review."
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.149",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "nhv93etb74e.150",
+          "text": "This document synthesizes the approved product constraints, verifies real tool compatibility between Claude and Open Artifact, and records benchmark research for visual and behavioural exploration."
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.347",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.348",
+          "text": "1. Approved Scope & Brand Constraints"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.385",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "nhv93etb74e.386",
+          "text": "From "
+        },
+        {
+          "id": "nhv93etb74e.391",
+          "text": "intent/intent.md",
+          "marks": {
+            "code": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.407",
+          "text": " (v0.1.0) and "
+        },
+        {
+          "id": "nhv93etb74e.421",
+          "text": "intent/spec.md",
+          "marks": {
+            "code": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.435",
+          "text": ":"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.436",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "nhv93etb74e.437",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.438",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.439",
+                  "text": "Core flow:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.449",
+                  "text": " open app → see "
+                },
+                {
+                  "id": "nhv93etb74e.465",
+                  "text": "DATAPREV 2026",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.478",
+                  "text": " (70 questions, FGV, options A–E) and "
+                },
+                {
+                  "id": "nhv93etb74e.516",
+                  "text": "PPSA 2025",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.525",
+                  "text": " (60 questions, IDCAP, options A–D) in the sidebar → select exam → read one question at a time with faithful statements, options, shared base texts, images, tables, and SQL/Java/algorithm code → navigate between questions."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.747",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.748",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.749",
+                  "text": "Explicit exclusions:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.769",
+                  "text": " no filters, search, answering, answer checking, mock exams, timer, reports, notes, memory of last question, authentication, database, or AI features inside the prototype."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.940",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.941",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.942",
+                  "text": "Responsive requirement:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.965",
+                  "text": " must work cleanly on both desktop and phone-width screens (R9), where the sidebar collapses without covering the question while reading."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.1102",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.1103",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.1104",
+                  "text": "Brand implication:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.1122",
+                  "text": " the identity cannot rely on gamification, noisy dashboards, decorative chrome, or multi-feature clutter. It must sustain long-form technical reading while expressing distinct character through behaviour."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.1326",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.1327",
+          "text": "2. Claude & Open Artifact Compatibility Matrix"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.1373",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "nhv93etb74e.1374",
+          "text": "Verified against the installed "
+        },
+        {
+          "id": "nhv93etb74e.1405",
+          "text": "Open Artifact 0.17.0",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.1425",
+          "text": " runtime ("
+        },
+        {
+          "id": "nhv93etb74e.1435",
+          "text": "Artifact {action: \"list\", scope: \"types\"}",
+          "marks": {
+            "code": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.1476",
+          "text": ") and Anthropic's current platform constraints (standalone Claude Design shuts down on 2026-12-14):"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.1575",
+      "type": "table",
+      "children": [
+        {
+          "id": "nhv93etb74e.1576",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.1577",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.1578",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.1579",
+                      "text": "Native Type"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.1590",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.1591",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.1592",
+                      "text": "Capabilities"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.1604",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.1605",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.1606",
+                      "text": "Real Limitations & Compatibility Notes"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.1644",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.1645",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.1646",
+                      "text": "Role in Brand Exploration"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.1671",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.1672",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.1673",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.1674",
+                      "text": "docs",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.1678",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.1679",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.1680",
+                      "text": "Multi-tab living documents ("
+                    },
+                    {
+                      "id": "nhv93etb74e.1708",
+                      "text": "doc/doc.json",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.1720",
+                      "text": "), headings, tables, images, comments, suggestions, history; exports to "
+                    },
+                    {
+                      "id": "nhv93etb74e.1792",
+                      "text": "md",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.1794",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.1796",
+                      "text": "docx",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.1800",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.1802",
+                      "text": "pdf",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.1805",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.1807",
+                      "text": "html",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.1811",
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.1812",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.1813",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.1814",
+                      "text": "Not a visual artboard canvas. Fully compatible with Markdown export/diffing per "
+                    },
+                    {
+                      "id": "nhv93etb74e.1894",
+                      "text": "AGENTS.md",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.1903",
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.1904",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.1905",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.1906",
+                      "text": "Block A",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.1913",
+                      "text": " (Research & Strategy) and "
+                    },
+                    {
+                      "id": "nhv93etb74e.1940",
+                      "text": "Block E",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.1947",
+                      "text": " (Evaluation & Selection)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.1973",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.1974",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.1975",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.1976",
+                      "text": "design",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.1982",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.1983",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.1984",
+                      "text": "Canvas of live HTML artboards with notes and pages; exports "
+                    },
+                    {
+                      "id": "nhv93etb74e.2044",
+                      "text": "png",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2047",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.2049",
+                      "text": "jpeg",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2053",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.2055",
+                      "text": "pdf",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2058",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.2060",
+                      "text": "html",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2064",
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.2065",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.2066",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.2067",
+                      "text": "Artboards are visual/structural (no video timeline export). Does not auto-sync with "
+                    },
+                    {
+                      "id": "nhv93etb74e.2151",
+                      "text": "docs",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2155",
+                      "text": " — decisions must be cross-referenced."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.2193",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.2194",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.2195",
+                      "text": "Block B",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2202",
+                      "text": " (Creative Directions / Stylescapes) and "
+                    },
+                    {
+                      "id": "nhv93etb74e.2243",
+                      "text": "Block C",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2250",
+                      "text": " (Visual Exploration & Context Validation)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.2293",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.2294",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.2295",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.2296",
+                      "text": "motion",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.2302",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.2303",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.2304",
+                      "text": "Scene-based HTML/CSS/JS animations as a pure function of time; timeline playback, spot comments; exports "
+                    },
+                    {
+                      "id": "nhv93etb74e.2409",
+                      "text": "mp4",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2412",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.2414",
+                      "text": "gif",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2417",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.2419",
+                      "text": "html",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2423",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.2425",
+                      "text": "zip",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2428",
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.2429",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.2430",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.2431",
+                      "text": "Separate artifact from "
+                    },
+                    {
+                      "id": "nhv93etb74e.2454",
+                      "text": "design",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2460",
+                      "text": "; suited for short animated brand studies, not full app navigation prototypes."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.2538",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.2539",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.2540",
+                      "text": "Block D",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2547",
+                      "text": " (Brand Motion Exploration — animated mark / living identity study, if applicable)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.2630",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.2631",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.2632",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.2633",
+                      "text": "page",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.2637",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.2638",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.2639",
+                      "text": "Standalone interactive HTML/CSS/JS document ("
+                    },
+                    {
+                      "id": "nhv93etb74e.2684",
+                      "text": "index.html",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2694",
+                      "text": ")."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.2696",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.2697",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.2698",
+                      "text": "Single-page scope; useful only when interactive hover/focus/state behaviour cannot be evaluated in static "
+                    },
+                    {
+                      "id": "nhv93etb74e.2804",
+                      "text": "design",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2810",
+                      "text": " or timed "
+                    },
+                    {
+                      "id": "nhv93etb74e.2820",
+                      "text": "motion",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2826",
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.2827",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.2828",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.2829",
+                      "text": "Block D",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2836",
+                      "text": " (interactive micro-behaviour probe, only if needed)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.2889",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.2890",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.2891",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.2892",
+                      "text": "design-system",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.2905",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.2906",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.2907",
+                      "text": "Tokens, brand book README, component previews, fonts, asset groups; consumed by "
+                    },
+                    {
+                      "id": "nhv93etb74e.2987",
+                      "text": "design",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.2993",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.2995",
+                      "text": "slides",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.3001",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.3003",
+                      "text": "data",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.3007",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.3009",
+                      "text": "motion",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.3015",
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.3016",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.3017",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.3018",
+                      "text": "Not used in Brand Exploration.",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.3048",
+                      "text": " Reserved for the Design System approval point after Brand Guidelines."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.3118",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.3119",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.3120",
+                      "text": "Out of scope here."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.3138",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.3139",
+          "text": "3. Research & Benchmark"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.3162",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "nhv93etb74e.3163",
+          "text": "The "
+        },
+        {
+          "id": "nhv93etb74e.3167",
+          "text": "Design Direction & Research Brief 2026",
+          "marks": {
+            "italic": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.3205",
+          "text": " serves as an "
+        },
+        {
+          "id": "nhv93etb74e.3219",
+          "text": "investigative starting point",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.3247",
+          "text": ", not a mandatory checklist. Below is the critical synthesis of the reference systems and adjacent reading/study products."
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.3369",
+      "type": "table",
+      "children": [
+        {
+          "id": "nhv93etb74e.3370",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.3371",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.3372",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.3373",
+                      "text": "Reference"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.3382",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.3383",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.3384",
+                      "text": "Core Visual & Behavioural Pattern"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.3417",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.3418",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.3419",
+                      "text": "What to Explore for Exams App"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.3448",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.3449",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.3450",
+                      "text": "What to Reject / Caution"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.3474",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.3475",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.3476",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.3477",
+                      "text": "Apple Human Interface Guidelines (HIG)",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.3515",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.3516",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.3517",
+                      "text": "Clarity, Deference, Depth.",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.3543",
+                      "text": " Typography-led hierarchy (Dynamic Type), invisible/receding chrome in reading views, strict 2D flatness on prolonged reading text."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.3674",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.3675",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.3676",
+                      "text": "Deference in the reading viewport; keeping long exam statements and code blocks completely flat, sharp, and distraction-free; clear spatial hierarchy between sidebar and reading plane."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.3860",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.3861",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.3862",
+                      "text": "Over-reliance on generic OS chrome or heavy translucency/blur that reduces contrast on dense tables and code."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.3971",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.3972",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.3973",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.3974",
+                      "text": "Google Gemini Visual Design (",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.4003",
+                      "text": "Neural Expressive",
+                      "marks": {
+                        "bold": true,
+                        "italic": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.4020",
+                      "text": ")",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.4021",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.4022",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.4023",
+                      "text": "Minimalism + Expressiveness.",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.4051",
+                      "text": " Clean, uncluttered containers paired with a living catalyst ("
+                    },
+                    {
+                      "id": "nhv93etb74e.4113",
+                      "text": "the Spark",
+                      "marks": {
+                        "italic": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.4122",
+                      "text": "), tactile scaling, and fluid morphing/state feedback."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.4176",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.4177",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.4178",
+                      "text": "Balancing calm, uncluttered surfaces with a clear, responsive focal signal that communicates state changes smoothly ("
+                    },
+                    {
+                      "id": "nhv93etb74e.4295",
+                      "text": "minimalism in appearance, expressiveness in behaviour",
+                      "marks": {
+                        "italic": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.4348",
+                      "text": ")."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.4350",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.4351",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.4352",
+                      "text": "Multi-color glowing gradients or oversized decorative cards that compete with technical exam content."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.4453",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.4454",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.4455",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.4456",
+                      "text": "xAI Grok Bot",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.4468",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.4469",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.4470",
+                      "text": "Extreme contrast minimalism + living 2D mark.",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.4515",
+                      "text": " Strict black/white/gray workspace paired with simple 2D circular/dot-eye motifs readable at tiny sidebar scales and ambient lifecycle motion."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.4657",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.4658",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.4659",
+                      "text": "Testing whether a minimal geometric mark or subtle living indicator stays legible at 16–24px in the sidebar and expresses calm presence without clutter."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.4811",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.4812",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.4813",
+                      "text": "Anthropomorphic/chat-bot tropes or playful distractions that undermine serious exam focus."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.4903",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.4904",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.4905",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.4906",
+                      "text": "Readwise Reader / Linear / Notion",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.4939",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.4940",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.4941",
+                      "text": "Content-first workspaces.",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.4966",
+                      "text": " Monochromatic/low-saturation canvas, typography as structure instead of heavy borders, warm paper-inspired tones, fast frame-accurate transitions."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.5113",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.5114",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.5115",
+                      "text": "Typographic discipline for long-form reading + code/tables; subtle 1px structural boundaries; fast, weightless navigation feel."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.5242",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.5243",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.5244",
+                      "text": "Dark-mode sci-fi aesthetics (Linear) or block-editing chrome (Notion) that imply authoring tools not in v0.1.0."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.5355",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.5356",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.5357",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.5358",
+                      "text": "Designing Brand Identity (Wheeler & Meyerson) & The Futur",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.5415",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.5416",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.5417",
+                      "text": "Research → Strategy → Identity → Touchpoints → Guidelines; "
+                    },
+                    {
+                      "id": "nhv93etb74e.5476",
+                      "text": "Stylescapes",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.5487",
+                      "text": " to test concept, type, color, and context together before locking final assets."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.5567",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.5568",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.5569",
+                      "text": "Conceptually distinct directions (different theses and personalities, not mere intensity variations); recording discarded alternatives and rationale."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.5718",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.5719",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.5720",
+                      "text": "Agency-scale multi-touchpoint bloat (packaging, merch, marketing sites) irrelevant to a personal study prototype."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.5833",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.5834",
+          "text": "4. Recorded Sources"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.5853",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "nhv93etb74e.5854",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.5855",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.5856",
+                  "text": "Anthropic AI-Native SDLC & Artifacts:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.5893",
+                  "text": " Anthropic documentation on Intent/Spec/Plan/Build artifact workflows, Claude Projects ("
+                },
+                {
+                  "id": "nhv93etb74e.5981",
+                  "text": "CLAUDE.md",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.5990",
+                  "text": "), and built-in Artifact types ("
+                },
+                {
+                  "id": "nhv93etb74e.6022",
+                  "text": "Docs",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6026",
+                  "text": ", "
+                },
+                {
+                  "id": "nhv93etb74e.6028",
+                  "text": "Design",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6034",
+                  "text": ", "
+                },
+                {
+                  "id": "nhv93etb74e.6036",
+                  "text": "Whiteboards",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6047",
+                  "text": ", "
+                },
+                {
+                  "id": "nhv93etb74e.6049",
+                  "text": "Code/Interactive",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6065",
+                  "text": ")."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.6067",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.6068",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.6069",
+                  "text": "Open Artifact 0.17.0 Runtime:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6098",
+                  "text": " Local type registry ("
+                },
+                {
+                  "id": "nhv93etb74e.6120",
+                  "text": "Artifact {action: \"list\", scope: \"types\"}",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6161",
+                  "text": ") verifying "
+                },
+                {
+                  "id": "nhv93etb74e.6173",
+                  "text": "docs",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6177",
+                  "text": ", "
+                },
+                {
+                  "id": "nhv93etb74e.6179",
+                  "text": "design",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6185",
+                  "text": ", "
+                },
+                {
+                  "id": "nhv93etb74e.6187",
+                  "text": "motion",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6193",
+                  "text": ", "
+                },
+                {
+                  "id": "nhv93etb74e.6195",
+                  "text": "page",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6199",
+                  "text": ", "
+                },
+                {
+                  "id": "nhv93etb74e.6201",
+                  "text": "whiteboard",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6211",
+                  "text": ", "
+                },
+                {
+                  "id": "nhv93etb74e.6213",
+                  "text": "sheets",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6219",
+                  "text": ", "
+                },
+                {
+                  "id": "nhv93etb74e.6221",
+                  "text": "data",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6225",
+                  "text": ", "
+                },
+                {
+                  "id": "nhv93etb74e.6227",
+                  "text": "slides",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6233",
+                  "text": ", "
+                },
+                {
+                  "id": "nhv93etb74e.6235",
+                  "text": "design-system",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6248",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.6249",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.6250",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.6251",
+                  "text": "Alina Wheeler & Rob Meyerson:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6280",
+                  "text": " "
+                },
+                {
+                  "id": "nhv93etb74e.6281",
+                  "text": "Designing Brand Identity: A Comprehensive Guide to the World of Brands and Branding",
+                  "marks": {
+                    "italic": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6364",
+                  "text": " (6th ed., Wiley) — 5-phase methodology."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.6404",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.6405",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.6406",
+                  "text": "The Futur (Chris Do):",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6427",
+                  "text": " Stylescapes methodology for visual direction alignment prior to final identity production."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.6518",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.6519",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.6520",
+                  "text": "Apple:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6526",
+                  "text": " "
+                },
+                {
+                  "id": "nhv93etb74e.6527",
+                  "text": "Human Interface Guidelines",
+                  "marks": {
+                    "italic": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6553",
+                  "text": " — Clarity, Deference, Depth, and typography/2D flatness rules for prolonged reading."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.6638",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.6639",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.6640",
+                  "text": "Google:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6647",
+                  "text": " "
+                },
+                {
+                  "id": "nhv93etb74e.6648",
+                  "text": "Gemini Visual Design / Neural Expressive",
+                  "marks": {
+                    "italic": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6688",
+                  "text": " — Spark catalyst, tactile minimalism, and expressive motion."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.6749",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.6750",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.6751",
+                  "text": "xAI:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6755",
+                  "text": " "
+                },
+                {
+                  "id": "nhv93etb74e.6756",
+                  "text": "Grok Bot",
+                  "marks": {
+                    "italic": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6764",
+                  "text": " design & motion notes — high-contrast monochrome workspace, small-scale 2D mark legibility, and ambient lifecycle behaviour."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.6889",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.6890",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.6891",
+                  "text": "Readwise Reader, Linear, Notion:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.6923",
+                  "text": " Comparative analysis of distraction-free reading, typographic hierarchy, and low-chrome workspaces."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

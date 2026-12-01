@@ -1,0 +1,22 @@
+{
+  "format": "open-artifact-docs",
+  "version": 1,
+  "id": "f671b8bd-06b7-4896-9277-2a0154bc81ed",
+  "name": "Brand Exploration",
+  "created": "2026-12-01T15:54:30.349Z",
+  "updated": "2026-12-01T15:56:58.885Z",
+  "head": 5,
+  "tabs": {
+    "9bcf9410-2a60": {
+      "name": "Research & Benchmark",
+      "order": "V",
+      "node": "bda9a856-a33f"
+    },
+    "e97da94f-b382": {
+      "name": "Brand Strategy & Criteria",
+      "order": "k",
+      "node": "ecb2d99b-1ad0"
+    }
+  },
+  "enums": {}
+}

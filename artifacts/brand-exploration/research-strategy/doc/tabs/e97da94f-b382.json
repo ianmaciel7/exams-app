@@ -1,0 +1,1108 @@
+{
+  "rev": 1,
+  "blocks": [
+    {
+      "id": "nhv93etb74e.7023",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 1
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.7024",
+          "text": "Brand Strategy & Decision Criteria"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.7058",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "nhv93etb74e.7059",
+          "text": "Project:",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.7067",
+          "text": " Exams App (v0.1.0 prototype) · "
+        },
+        {
+          "id": "nhv93etb74e.7099",
+          "text": "Stage:",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.7105",
+          "text": " Stage 2 (Design) — Brand Exploration, Block A · "
+        },
+        {
+          "id": "nhv93etb74e.7154",
+          "text": "Status:",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.7161",
+          "text": " Draft for owner review."
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.7185",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.7186",
+          "text": "1. Brand Positioning"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.7206",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "nhv93etb74e.7207",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.7208",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.7209",
+                  "text": "Who it is for:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.7223",
+                  "text": " A personal, high-focus study environment for technical public-service exams (starting with DATAPREV 2026 and PPSA 2025)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.7344",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.7345",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.7346",
+                  "text": "What it replaces:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.7363",
+                  "text": " Scattered PDFs, noisy exam portals, and ad-hoc note windows that break concentration and lose visual continuity."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.7476",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.7477",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.7478",
+                  "text": "Positioning statement:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.7500",
+                  "text": " "
+                },
+                {
+                  "id": "nhv93etb74e.7501",
+                  "text": "Exams App is a calm, precision-built reading and exam-study environment that stays visually quiet so technical questions take center stage, while expressing intelligence and care through crisp, purposeful behaviour.",
+                  "marks": {
+                    "italic": true
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.7716",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.7717",
+          "text": "2. Personality & Brand Attributes"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.7750",
+      "type": "table",
+      "children": [
+        {
+          "id": "nhv93etb74e.7751",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.7752",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.7753",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.7754",
+                      "text": "Attribute"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.7763",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.7764",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.7765",
+                      "text": "Meaning in Practice"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.7784",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.7785",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.7786",
+                      "text": "What It Is NOT"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.7800",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.7801",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.7802",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.7803",
+                      "text": "Focused (Focado)",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.7819",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.7820",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.7821",
+                      "text": "Uncluttered reading plane, generous breathing room, zero decorative noise."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.7895",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.7896",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.7897",
+                      "text": "Sterile, cramped, or spreadsheet-like."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.7935",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.7936",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.7937",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.7938",
+                      "text": "Precise (Preciso)",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.7955",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.7956",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.7957",
+                      "text": "Faithful typography for prose, tables, diagrams, and SQL/Java code; clear structural boundaries."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.8053",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.8054",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.8055",
+                      "text": "Loose, approximate, or overly artistic at the expense of legibility."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.8123",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.8124",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.8125",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.8126",
+                      "text": "Calm (Sereno)",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.8139",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.8140",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.8141",
+                      "text": "Balanced Light and Dark modes designed for multi-hour reading sessions without eye strain."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.8231",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.8232",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.8233",
+                      "text": "Harsh neon contrast or gamified urgency."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.8273",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.8274",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.8275",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.8276",
+                      "text": "Expressive in Behaviour (Expressivo no Comportamento)",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.8329",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.8330",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.8331",
+                      "text": "Responsive, intentional micro-feedback and an optional living/animated brand signature that feels attentive without distracting."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.8459",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.8460",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.8461",
+                      "text": "Static deadness or gratuitous bounce/confetti animations."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.8518",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.8519",
+          "text": "3. Core Creative Principle"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.8545",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "nhv93etb74e.8546",
+          "text": "Minimalism in appearance, expressiveness in behaviour.",
+          "marks": {
+            "bold": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.8600",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "nhv93etb74e.8601",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.8602",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.8603",
+                  "text": "Static identity vs. Animated identity:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.8641",
+                  "text": " Every creative direction will be evaluated both as a "
+                },
+                {
+                  "id": "nhv93etb74e.8695",
+                  "text": "static mark/system",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.8713",
+                  "text": " (at small sizes like 16–24px favicons/sidebar headers and in print/export) and for its "
+                },
+                {
+                  "id": "nhv93etb74e.8801",
+                  "text": "animated potential",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.8819",
+                  "text": " (how the mark or brand signature behaves in idle, active, or transition states). Neither a character nor animation is mandatory—they must earn their place by strengthening clarity and personality without distracting from reading."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.9049",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.9050",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.9051",
+                  "text": "Separation from Product Motion System:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.9089",
+                  "text": " Brand Motion Exploration (Block D) studies the "
+                },
+                {
+                  "id": "nhv93etb74e.9137",
+                  "text": "brand's own expressive signature",
+                  "marks": {
+                    "italic": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.9169",
+                  "text": ". The product's UI "
+                },
+                {
+                  "id": "nhv93etb74e.9188",
+                  "text": "Motion System",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.9201",
+                  "text": " (question navigation transitions, mobile sidebar collapse, "
+                },
+                {
+                  "id": "nhv93etb74e.9261",
+                  "text": "prefers-reduced-motion",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.9283",
+                  "text": " rules) will be defined later in its dedicated Stage 2 approval point after the Design System."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.9377",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.9378",
+          "text": "4. Exploration & Documentation Rules (Blocks B–E)"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.9427",
+      "type": "list",
+      "attrs": {
+        "kind": "ordered"
+      },
+      "children": [
+        {
+          "id": "nhv93etb74e.9428",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.9429",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.9430",
+                  "text": "Conceptually distinct directions (Block B):",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.9473",
+                  "text": " Creative directions must represent genuinely different concepts, personalities, and visual languages — not intensity variations ("
+                },
+                {
+                  "id": "nhv93etb74e.9603",
+                  "text": "Mild / Medium / Bold",
+                  "marks": {
+                    "italic": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.9623",
+                  "text": ") of a single idea."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.9642",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.9643",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.9644",
+                  "text": "Visual-first experimentation (Blocks B–D):",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.9686",
+                  "text": " All research synthesis, sketches, discarded alternatives, Light/Dark palettes, typography specimens, and context validations must be presented "
+                },
+                {
+                  "id": "nhv93etb74e.9830",
+                  "text": "visually",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.9838",
+                  "text": " in "
+                },
+                {
+                  "id": "nhv93etb74e.9842",
+                  "text": "design",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.9848",
+                  "text": " (and "
+                },
+                {
+                  "id": "nhv93etb74e.9854",
+                  "text": "motion",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.9860",
+                  "text": "/"
+                },
+                {
+                  "id": "nhv93etb74e.9861",
+                  "text": "page",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.9865",
+                  "text": " where applicable), not only described in prose."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.9913",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.9914",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.9915",
+                  "text": "Traceable evolution:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.9935",
+                  "text": " Record concept evolution, including early sketches, discarded directions, and the rationale behind key pivots or refinements."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.10061",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.10062",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.10063",
+                  "text": "Iterative flow:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.10078",
+                  "text": " Blocks A–E may iterate non-linearly whenever visual testing reveals a gap in strategy or vice versa."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.10179",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.10180",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.10181",
+                  "text": "Context validation boundary (Block C):",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.10219",
+                  "text": " Sample applications in the Exams App layout (sidebar with "
+                },
+                {
+                  "id": "nhv93etb74e.10278",
+                  "text": "DATAPREV 2026",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.10291",
+                  "text": " / "
+                },
+                {
+                  "id": "nhv93etb74e.10294",
+                  "text": "PPSA 2025",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.10303",
+                  "text": " + 1 real question) exist "
+                },
+                {
+                  "id": "nhv93etb74e.10329",
+                  "text": "strictly to validate the visual identity",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.10369",
+                  "text": ", without anticipating Design System tokens, final screen specs, or the interactive prototype."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.10463",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.10464",
+          "text": "5. Evaluation & Selection Criteria (Block E)"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.10508",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "nhv93etb74e.10509",
+          "text": "Every candidate direction will be scored and compared in "
+        },
+        {
+          "id": "nhv93etb74e.10566",
+          "text": "Block E — Evaluation & Selection",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.10598",
+          "text": " (added as a tab in this "
+        },
+        {
+          "id": "nhv93etb74e.10623",
+          "text": "docs",
+          "marks": {
+            "code": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.10627",
+          "text": " Artifact) against these "
+        },
+        {
+          "id": "nhv93etb74e.10652",
+          "text": "8 required criteria",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.10671",
+          "text": ":"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.10672",
+      "type": "list",
+      "attrs": {
+        "kind": "ordered"
+      },
+      "children": [
+        {
+          "id": "nhv93etb74e.10673",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.10674",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.10675",
+                  "text": "Originality",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.10686",
+                  "text": " — Distinct from generic exam-prep platforms and derivative clones of reference apps."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.10771",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.10772",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.10773",
+                  "text": "Small-Size Recognition",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.10795",
+                  "text": " — Logo/symbol remains crisp and unmistakable at 16px–24px (favicon, app icon, compact sidebar)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.10891",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.10892",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.10893",
+                  "text": "Legibility",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.10903",
+                  "text": " — Typography and hierarchy sustain long-form Portuguese exam statements, alternatives A–E, tables, and SQL/Java code without fatigue."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.11037",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.11038",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.11039",
+                  "text": "Accessibility",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.11052",
+                  "text": " — Strong contrast in both "
+                },
+                {
+                  "id": "nhv93etb74e.11079",
+                  "text": "Light Mode and Dark Mode",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.11103",
+                  "text": ", never relying on color alone to convey meaning."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.11152",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.11153",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.11154",
+                  "text": "Personality",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.11165",
+                  "text": " — Authentic alignment with the 4 Brand Attributes ("
+                },
+                {
+                  "id": "nhv93etb74e.11217",
+                  "text": "Focused, Precise, Calm, Expressive in Behaviour",
+                  "marks": {
+                    "italic": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.11264",
+                  "text": ")."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.11266",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.11267",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.11268",
+                  "text": "Expressiveness",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.11282",
+                  "text": " — Realizes "
+                },
+                {
+                  "id": "nhv93etb74e.11294",
+                  "text": "\"minimalism in appearance, expressiveness in behaviour\"",
+                  "marks": {
+                    "italic": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.11349",
+                  "text": " coherently across static and animated studies."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.11396",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.11397",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.11398",
+                  "text": "Timelessness",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.11410",
+                  "text": " — Avoids short-lived visual trends and scales cleanly as the product grows beyond v0.1.0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.11500",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.11501",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.11502",
+                  "text": "Study-Context Fit",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.11519",
+                  "text": " — Inspires concentration, trust, and technical clarity appropriate for high-stakes exam preparation."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

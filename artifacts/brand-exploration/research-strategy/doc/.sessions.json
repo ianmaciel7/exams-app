@@ -1,0 +1,45 @@
+{
+  "sessions": {
+    "nhv93etb74e": {
+      "next": 11620,
+      "kind": "cli",
+      "created": "2026-12-01T15:54:30.350Z"
+    },
+    "llb2col6nzm": {
+      "next": 0,
+      "kind": "page",
+      "created": "2026-12-01T15:54:39.362Z"
+    },
+    "v5b2g9kbvpp": {
+      "next": 0,
+      "kind": "page",
+      "created": "2026-12-01T15:54:57.749Z"
+    },
+    "eoa47j5i4u2": {
+      "next": 0,
+      "kind": "page",
+      "created": "2026-12-01T15:56:07.818Z"
+    },
+    "yb107lumh3v": {
+      "next": 0,
+      "kind": "page",
+      "created": "2026-12-01T15:56:20.032Z"
+    },
+    "pc3khe1tuxc": {
+      "next": 0,
+      "kind": "page",
+      "created": "2026-12-01T15:57:09.056Z"
+    },
+    "irsd496uhdu": {
+      "next": 0,
+      "kind": "page",
+      "created": "2026-12-01T15:57:23.740Z"
+    },
+    "md6gdg6x9s7": {
+      "next": 0,
+      "kind": "page",
+      "created": "2026-12-01T16:00:02.881Z"
+    }
+  },
+  "cli": "nhv93etb74e"
+}
