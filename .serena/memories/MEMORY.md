@@ -1,0 +1,6 @@
+- [Prototypes GitHub ↔ Claude sync](prototypes-github-claude-sync.md) — branch `prototypes` and the Claude artifacts must always match
+- [AGENTS.md cross-tool setup](agents-md-cross-tool.md) — shared instructions and run scripts for Claude, Codex, Antigravity
+- [Cross-tool session recovery](cross-tool-session-recovery.md) — where Claude, Codex, and Gemini store transcripts, indexes, caches, and memories
+- [Serena ↔ Claude memory sync](serena-claude-memory-sync.md) — .serena/memories and Claude memories must always match
+- [Serena global: agents-cli scope](serena-global-agents-cli-global-scope.md) — mirrored copy of Serena global memory
+- [Serena global: agy conversation export](serena-global-agy-conversation-export.md) — mirrored copy of Serena global memory
