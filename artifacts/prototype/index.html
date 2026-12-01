@@ -4,15 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Exams App Prototype</title>
+<link rel="stylesheet" href="../design-system/tokens.css">
+<link rel="stylesheet" href="../design-system/motion.css">
 <style>
 :root{
-  --bg1:#eaf3ff;--bg2:#a9cdfb;--bg3:#6aa6f5;
-  --surface:#fff;--side:#f6f6f8;--line:#e8e8ed;--hover:#ececf1;--sel:#e7e8ee;
-  --ink:#111114;--ink2:#6b6b76;--ink3:#9a9aa6;
-  --accent:#2f7df6;--accent-soft:#e6f0ff;--black:#0e0e10;--bubble:#f1f1f4;
-  --warn:#b4540a;--warn-bg:#fff1e2;
+  --bg1:var(--ex-canvas);--bg2:#a9cdfb;--bg3:#6aa6f5;
+  --surface:var(--ex-surface);--side:var(--ex-surface-2);--line:var(--ex-line);--hover:var(--ex-surface-3);--sel:var(--ex-surface-3);
+  --ink:var(--ex-text);--ink2:var(--ex-text-2);--ink3:#9a9aa6;
+  --accent:var(--ex-blue);--accent-soft:#e6f0ff;--black:var(--ex-ink);--bubble:#f1f1f4;
+  --warn:var(--ex-annulled-fg);--warn-bg:var(--ex-annulled-bg);
   --r:18px;--ease:cubic-bezier(.22,1,.36,1);--spring:cubic-bezier(.34,1.56,.64,1);
-  font-family:ui-sans-serif,-apple-system,"SF Pro Text","Inter","Segoe UI",system-ui,sans-serif;
+  font-family:var(--ex-font);
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){
   --bg1:#0f1b2e;--bg2:#17335c;--bg3:#1f4f94;--surface:#17171b;--side:#1d1d22;--line:#2a2a31;--hover:#26262d;--sel:#2c2c35;
@@ -47,7 +49,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .top{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid var(--line);min-height:64px}
 .top .blob{width:30px;height:30px}
 .top h1{font-size:16px;font-weight:620;letter-spacing:-.01em;line-height:1.2}
-.top h1 small{display:block;font-size:12.5px;font-weight:450;color:var(--ink2)}
+.top h1{min-width:0}.top h1 small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block;font-size:12.5px;font-weight:450;color:var(--ink2)}
 .back{display:none;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;margin-left:-8px}
 .back:hover{background:var(--hover)}
 .sp{flex:1}
@@ -78,6 +80,7 @@ tr:last-child td{border-bottom:0}tr:first-child td{font-weight:600;background:va
 .opt:hover{background:var(--hover);transform:translateX(3px)}
 .opt .k{width:30px;height:30px;border-radius:50%;background:var(--surface);display:grid;place-items:center;font-weight:650;font-size:13.5px;box-shadow:0 0 0 1px var(--line)}
 .opt img{max-width:100%;display:block;margin-top:8px;border-radius:8px}
+.sup{background:var(--bubble);border-radius:var(--r);padding:4px 16px;margin-bottom:22px}.sup summary{cursor:pointer;font-weight:600;font-size:13.5px;color:var(--ink2);padding:10px 0;list-style:none;display:flex;justify-content:space-between}.sup summary::after{content:'▾';transition:transform .25s var(--spring)}.sup[open] summary::after{transform:rotate(180deg)}.sup .text{font-size:15.5px;margin-bottom:12px;max-height:240px;overflow:auto;padding-right:6px}.sup figure{background:var(--surface)}
 .note{margin-top:22px;color:var(--ink2);font-size:14px;background:var(--warn-bg);padding:12px 16px;border-radius:14px;color:var(--warn)}
 .nav{display:flex;align-items:center;gap:10px;padding:12px 20px;border-top:1px solid var(--line);background:var(--surface)}
 .nav .count{flex:1;text-align:center;font-size:13.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
@@ -131,12 +134,11 @@ tr:last-child td{border-bottom:0}tr:first-child td{font-weight:600;background:va
   <section class="main" id="main"></section>
 </div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-  <g id="b-drop"><path d="M24 3C31 14 42 22 42 31a18 18 0 0 1-36 0C6 22 17 14 24 3Z" fill="#2f7df6"/><ellipse class="eye" cx="18" cy="31" rx="2.3" ry="3.4" fill="#fff"/><ellipse class="eye" cx="27.5" cy="31" rx="2.3" ry="3.4" fill="#fff"/></g>
-  <g id="b-cloud"><path d="M14 38a10 10 0 0 1-2-19.8A12 12 0 0 1 35 15a11 11 0 0 1 2 22Z" fill="#16b364"/><ellipse class="eye" cx="19" cy="28" rx="2.3" ry="3.6" fill="#fff"/><ellipse class="eye" cx="29" cy="28" rx="2.3" ry="3.6" fill="#fff"/></g>
+  <g id="b-drop"><path d="M24 3C31 14 42 22 42 31a18 18 0 0 1-36 0C6 22 17 14 24 3Z" fill="#3b8cf5"/><ellipse class="eye" cx="18" cy="31" rx="2.3" ry="3.4" fill="#fff"/><ellipse class="eye" cx="27.5" cy="31" rx="2.3" ry="3.4" fill="#fff"/></g>
+  <g id="b-cloud"><path d="M14 38a10 10 0 0 1-2-19.8A12 12 0 0 1 35 15a11 11 0 0 1 2 22Z" fill="#22c55e"/><ellipse class="eye" cx="19" cy="28" rx="2.3" ry="3.6" fill="#fff"/><ellipse class="eye" cx="29" cy="28" rx="2.3" ry="3.6" fill="#fff"/></g>
 </defs></svg>
-<script src="data/provisional.js"></script>
-<script src="data/dataprev-2026.js" onerror="void 0"></script>
-<script src="data/ppsa-2025.js" onerror="void 0"></script>
+<script src="data/dataprev-2026.js" ></script>
+<script src="data/ppsa-2025.js" ></script>
 <script>
 (function(){
 const EX=(window.EXAMS||[]).slice();
@@ -157,7 +159,7 @@ function welcome(){
 function open(id,n=0){
   cur=EX.find(e=>e.id===id);if(!cur)return;idx=n;gridOpen=false;
   app.classList.add('reading');renderList();
-  main.innerHTML=`<div class="top"><button class="back" aria-label="Concursos" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>${blob(cur)}<h1>${esc(cur.name)}<small>${esc(cur.cargo)} · ${esc(cur.banca)}${cur.date?' · '+esc(cur.date):''}</small></h1><span class="sp"></span></div><div class="bar"><i id="prog"></i></div><div class="stage" id="stage"></div><div class="grid" id="grid" hidden></div><div class="nav"><button class="pill" id="prev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m15 5-7 7 7 7"/></svg>Anterior</button><button class="pill count" id="cnt" aria-label="Ir para questão"></button><button class="pill next" id="next">Próxima<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button></div>`;
+  main.innerHTML=`<div class="top"><button class="back" aria-label="Concursos" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>${blob(cur)}<h1>${esc(cur.name)}<small>${esc(cur.cargo)} · ${esc(cur.banca)}${cur.date?' · '+esc(cur.date.split('-').reverse().join('/')):''}</small></h1><span class="sp"></span></div><div class="bar"><i id="prog"></i></div><div class="stage" id="stage"></div><div class="grid" id="grid" hidden></div><div class="nav"><button class="pill" id="prev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m15 5-7 7 7 7"/></svg>Anterior</button><button class="pill count" id="cnt" aria-label="Ir para questão"></button><button class="pill next" id="next">Próxima<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button></div>`;
   $('#grid').innerHTML=cur.questions.map((q,i)=>`<button data-i="${i}" class="${q.annulled?'an':''}">${q.n}</button>`).join('');
   show(0);
 }
@@ -166,8 +168,10 @@ function show(dir){
   const imgs=(q.images||[]).map(s=>`<figure><img src="${esc(s)}" alt="Figura da questão ${q.n}" loading="lazy"></figure>`).join('');
   const tbls=(q.tables||[]).map(t=>`<div class="tbl"><table>${t.caption?`<caption>${esc(t.caption)}</caption>`:''}${t.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`).join('');
   const opts=(q.options||[]).map((o,i)=>`<li class="opt" style="--i:${i}"><span class="k">${esc(o.key)}</span><div>${esc(o.text)}${(o.images||[]).map(s=>`<img src="${esc(s)}" alt="">`).join('')}</div></li>`).join('');
+  const sp=q.supportId&&cur.supports&&cur.supports[q.supportId];
+  const supHtml=sp?`<details class="sup" open><summary>Texto de apoio</summary><div class="text">${esc(sp.text)}</div>${(sp.images||[]).map(s=>`<figure><img src="${esc(s)}" alt="Figura de apoio" loading="lazy"></figure>`).join('')}</details>`:'';
   const st=$('#stage');
-  st.innerHTML=`<article class="q ${dir>0?'in-next':dir<0?'in-prev':''}"><div class="meta"><span class="qn">Questão ${q.n}</span>${q.subject?`<span class="chip">${esc(q.subject)}</span>`:''}${q.annulled?'<span class="chip warn">Anulada</span>':''}</div><div class="text">${esc(q.text)}</div>${imgs}${tbls}<ol class="opts">${opts}</ol>${q.annulled?'<p class="note">Questão anulada pela banca organizadora.</p>':''}</article>`;
+  st.innerHTML=`<article class="q ${dir>0?'in-next':dir<0?'in-prev':''}"><div class="meta"><span class="qn">Questão ${q.n}</span>${q.subject?`<span class="chip">${esc(q.subject)}</span>`:''}${q.annulled?'<span class="chip warn">Anulada</span>':''}</div>${supHtml}<div class="text">${esc(q.text)}</div>${imgs}${tbls}<ol class="opts">${opts}</ol>${q.annulled?'<p class="note">Questão anulada pela banca organizadora.</p>':''}</article>`;
   st.scrollTop=0;
   $('#prog').style.width=((idx+1)/N*100)+'%';
   $('#cnt').textContent=`${idx+1} / ${N}`;
