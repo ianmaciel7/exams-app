@@ -144,6 +144,20 @@ tr:last-child td{border-bottom:0}tr:first-child td{font-weight:600;background:va
 @keyframes av-hop{0%,55%,100%{transform:translateY(0) scale(1)}15%{transform:translateY(-6px) scale(.96,1.05)}30%{transform:translateY(0) scale(1.08,.9)}}
 @keyframes av-wiggle{0%{transform:rotate(0)}25%{transform:rotate(-14deg) scale(1.1)}55%{transform:rotate(10deg) scale(1.1)}80%{transform:rotate(-4deg)}100%{transform:none}}
 @keyframes av-dblink{0%,86%,100%{transform:scaleY(1)}88%,92%{transform:scaleY(.1)}90%,94%{transform:scaleY(1)}}
+
+.qcard{padding:0;overflow:hidden}
+.qhead{display:flex;align-items:center;gap:10px;background:var(--c,var(--ex-violet));color:#fff;padding:10px 20px;font-size:14px}
+.qhead b{font-weight:650}.qhead i{margin-left:auto;font-weight:450;opacity:.95;text-align:right}.qhead .an{background:rgba(255,255,255,.22);padding:2px 10px;border-radius:999px;font-size:12px}
+.qcard>*:not(.qhead){margin-left:20px;margin-right:20px}.qcard>.qhead+*{margin-top:18px}.qcard>*:last-child{margin-bottom:20px}
+.titlebox{border:1px solid var(--line);border-radius:var(--ex-r-lg);padding:16px 20px;text-align:center;margin-bottom:20px;display:grid;gap:2px}
+.titlebox b{font-size:17px;font-weight:650}.titlebox span{color:var(--ink2);font-size:13px}.titlebox strong{font-size:14px;margin-top:4px}
+.foot2{display:grid;gap:12px;padding:6px 0 10px}
+.vp{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--ink2)}
+.vbar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}.vbar i{display:block;height:100%;background:var(--ex-green);border-radius:4px;transition:width .5s var(--ease)}
+.fb{display:flex;justify-content:space-between;gap:12px}
+.next2{height:44px;padding:0 22px;border-radius:999px;background:var(--ex-green);color:#fff;font-weight:600;font-size:14px;transition:transform .25s var(--spring),filter .2s}
+.next2:hover{transform:translateY(-2px);filter:brightness(1.05)}.next2:active{transform:scale(.96)}.next2[disabled]{opacity:.35;pointer-events:none}
+.fb .pill{height:44px;padding:0 20px}
 @media (max-width:760px){
   body{padding:0;display:block}
   .app{height:100dvh;width:100%;border-radius:0;display:block;position:relative;animation:none}
@@ -228,7 +242,7 @@ function welcome(){cur=null;app.classList.remove('reading');renderList();
  main.innerHTML=`<div class="hero">${av('dataprev-2026')}<h1>Escolha um concurso</h1><p>Selecione uma prova na barra lateral para ler as questões originais.</p><div class="cards">${EX.map(e=>`<button class="card" data-id="${e.id}">${av(e.id)}<span><b>${esc(e.name)}</b><small>${esc(e.cargo)}</small></span></button>`).join('')}</div></div>`}
 function open(id,pg=0){cur=EX.find(e=>e.id===id);if(!cur)return;app.classList.add('reading');renderList();
  const chev=d=>`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="${d}"/></svg>`;
- main.innerHTML=`<div class="top"><button class="back" aria-label="Concursos" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>${av(cur.id)}<h1>${esc(cur.name)}<small>${esc(cur.cargo)} · ${esc(cur.banca)}${cur.date?' · '+esc(cur.date.split('-').reverse().join('/')):''}</small></h1><span class="sp"></span><button class="pill" id="cnt">Questões</button></div><div class="bar"><i id="prog"></i></div><div class="stage" id="stage"></div><div class="grid" id="grid" hidden></div><div class="nav"><button class="pill" id="prev">${chev('m15 5-7 7 7 7')}<span>Anteriores</span></button><button class="pill next" id="next">Próximas${chev('m9 5 7 7-7 7')}</button></div>`;
+ main.innerHTML=`<div class="top"><button class="back" aria-label="Concursos" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>${av(cur.id)}<h1>${esc(cur.name)}<small>${esc(cur.cargo)} · ${esc(cur.banca)}${cur.date?' · '+esc(cur.date.split('-').reverse().join('/')):''}</small></h1><span class="sp"></span><button class="pill" id="cnt">Questões</button></div><div class="bar"><i id="prog"></i></div><div class="stage" id="stage"></div><div class="grid" id="grid" hidden></div>`;
  $('#grid').innerHTML=cur.questions.map((q,i)=>`<button data-q="${i}" class="${q.annulled?'an':''}">${q.n}</button>`).join('');
  show(pg,0)}
 const card=(q,i)=>{const sp=q.supportId&&cur.supports&&cur.supports[q.supportId];
@@ -236,17 +250,17 @@ const card=(q,i)=>{const sp=q.supportId&&cur.supports&&cur.supports[q.supportId]
  const imgs=(q.images||[]).map(s=>`<figure><img src="${esc(s)}" alt="Figura da questão ${q.n}" loading="lazy"></figure>`).join('');
  const tb=(q.tables||[]).map(t=>`<div class="tbl"><table>${t.caption?`<caption>${esc(t.caption)}</caption>`:''}${t.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`).join('');
  const op=(q.options||[]).map((o,k)=>`<li class="opt"><span class="k">${esc(o.key)}</span><div>${esc(o.text)}${(o.images||[]).map(s=>`<img src="${esc(s)}" alt="">`).join('')}</div></li>`).join('');
- return `<article class="qcard" id="q${i}" style="transition-delay:${(i%PER)*40}ms"><div class="meta"><span class="qn">Questão ${q.n}</span>${q.subject?`<span class="chip">${esc(q.subject)}</span>`:''}${q.annulled?'<span class="chip warn">Anulada</span>':''}</div>${sup}<div class="text">${esc(q.text)}</div>${imgs}${tb}<ol class="opts">${op}</ol>${q.annulled?'<p class="note">Questão anulada pela banca organizadora.</p>':''}</article>`};
+ return `<article class="qcard" id="q${i}" style="transition-delay:${(i%PER)*40}ms"><header class="qhead" style="--c:${COLOR[cur.id]}"><b>Questão #${q.n}</b>${q.annulled?'<span class="an">Anulada</span>':''}<i>${esc(q.subject||'')}</i></header>${sup}<div class="text">${esc(q.text)}</div>${imgs}${tb}<ol class="opts">${op}</ol>${q.annulled?'<p class="note">Questão anulada pela banca organizadora.</p>':''}</article>`};
 let io;
 function show(pg,dir,focus){page=pg;const N=cur.questions.length,a=pg*PER,b=Math.min(a+PER,N);
  const st=$('#stage');
  const pager=Array.from({length:pages()},(_,p)=>`<button data-p="${p}" class="${p===pg?'on':''}" aria-label="Página ${p+1}">${p+1}</button>`).join('');
- st.innerHTML=`<div class="q ${dir>0?'in-next':dir<0?'in-prev':''}"><div class="pagehead"><b>Questões ${a+1} a ${b}</b><span>de ${N}</span></div>${cur.questions.slice(a,b).map((q,k)=>card(q,a+k)).join('')}<div class="pager">${pager}</div></div>`;
+ st.innerHTML=`<div class="q ${dir>0?'in-next':dir<0?'in-prev':''}"><div class="titlebox"><b>${esc(cur.name)} · Questões da prova</b><span>${esc(cur.cargo)} · ${esc(cur.banca)}</span><strong>${N} questões</strong></div>${cur.questions.slice(a,b).map((q,k)=>card(q,a+k)).join('')}<footer class="foot2"><div class="vp"><span>Página ${pg+1} de ${pages()}</span><span>Questões ${a+1}-${b} de ${N}</span></div><div class="vbar"><i style="width:${(b/N*100).toFixed(1)}%"></i></div><div class="pager">${pager}</div><div class="fb"><button class="pill" id="prev" ${pg===0?'disabled':''}>← Anteriores</button><button class="next2" id="next" ${pg===pages()-1?'disabled':''}>Próximas questões →</button></div></footer></div>`;
  st.scrollTop=0;
  if(io)io.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{root:st,threshold:.05});
  st.querySelectorAll('.qcard').forEach(c=>io.observe(c));
  $('#prog').style.width=((pg+1)/pages()*100)+'%';
- $('#prev').disabled=pg===0;$('#next').disabled=pg===pages()-1;
+ 
  document.querySelectorAll('#grid button').forEach(x=>x.classList.toggle('on',+x.dataset.q>=a&&+x.dataset.q<b));
  history.replaceState(null,'','#'+JSON.stringify({e:cur.id,p:pg}));
  if(focus!=null){const c=$('#q'+focus);if(c)setTimeout(()=>c.scrollIntoView({behavior:'smooth',block:'start'}),60)}}
