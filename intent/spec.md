@@ -1,6 +1,6 @@
 # Spec: Exams App first-release prototype
 
-From: the Intent doc, v0.1.0 (exported at `artifacts/intent/intent.md`). Author: Claude. Approver: Ian. Date: 2026-12-01. Status: approved by Ian on 2026-12-01. Stage 2 (Design) of Anthropic's AI-native SDLC playbook. Editable source: the "Spec" tab of the "Intent" doc in Claude; this file is its export at `artifacts/spec/spec.md`.
+From: the Intent doc, v0.1.0 (exported at `intent/intent.md`). Author: Claude. Approver: Ian. Date: 2026-12-01. Status: approved by Ian on 2026-12-01. Stage 2 (Design) of Anthropic's AI-native SDLC playbook. Editable source: the separate "Spec" doc in Claude; this file is its export at `intent/spec.md`.
 
 Skills applied: none. The playbook expects organization skills for brand, security, compliance and UX, and this project has none yet. See Areas of concern, item 2, for the skills that are available and applicable.
 
@@ -50,7 +50,7 @@ Skills applied: none. The playbook expects organization skills for brand, securi
 | Architecture and implementation only after the prototype is approved; nothing implemented with Claude Code before | Stage 3 (Build) is not started. The prototype stays in Artifacts until Ian approves it. |
 | Process follows the playbook, no extra stages, each stage moves only on Ian's explicit approval | One Stage 2. The internal approval points are an adaptation requested by Ian and are labeled as such. Each needs his explicit approval before the next starts. |
 | Design tool: Artifacts built into Claude | Design stage section, Tools. |
-| Traceability: the editable source is the document, exported once to git after approval | This doc is the source. On approval it is exported to `artifacts/spec/spec.md`. |
+| Traceability: the editable source is the document, exported once to git after approval | This doc is the source. On approval it is exported to `intent/spec.md`. |
 
 ## Open questions from the intent
 
