@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Benchmark Overview</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f7f7f5; color: #161615; }
+    .wrap { padding: 40px 44px; display: flex; flex-direction: column; gap: 28px; }
+    .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #64645f; }
+    h1 { margin: 6px 0 0; font-size: 30px; line-height: 1.15; letter-spacing: -0.02em; }
+    .sub { margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: #4a4a46; max-width: 700px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .card { background: #ffffff; border: 1px solid #e4e4e0; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+    .tag { display: inline-block; align-self: flex-start; font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 999px; background: #efefeb; color: #363632; }
+    .card h2 { margin: 0; font-size: 16px; }
+    .card p { margin: 0; font-size: 13px; line-height: 1.45; color: #4a4a46; }
+    .scope-bar { background: #161615; color: #f7f7f5; border-radius: 10px; padding: 14px 18px; font-size: 12.5px; line-height: 1.45; display: flex; justify-content: space-between; gap: 16px; }
+  </style>
+</helmet>
+<div class="wrap">
+  <div>
+    <div class="eyebrow">Stage 2 · Brand Exploration · Visual Benchmark</div>
+    <h1>Reference Landscape &amp; Visual Evidence</h1>
+    <p class="sub">Comparative visual analysis of existing systems and products to inform Exams App's core principle: <strong>minimalism in appearance, expressiveness in behaviour</strong>.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <span class="tag">Platform &amp; Reading Ergonomics</span>
+      <h2>Apple Human Interface Guidelines</h2>
+      <p>Clarity, Deference, and 2D flatness for prolonged reading text. Keeps UI chrome receding behind content.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Expressive AI &amp; Living Mark</span>
+      <h2>Google Gemini · Neural Expressive</h2>
+      <p>Minimalist containers anchored by a responsive focal mark (the Spark) that signals active state through motion.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Small-Scale Mark &amp; Idle Behaviour</span>
+      <h2>xAI Grok Bot</h2>
+      <p>High-contrast monochrome workspace paired with simple 2D marks readable at 16–24px and calm lifecycle states.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Focused Study &amp; Reading Workspaces</span>
+      <h2>Readwise Reader · Linear · Notion</h2>
+      <p>Typography-led hierarchy, 1px structural boundaries, paper-inspired highlights, and zero-friction keyboard flow.</p>
+    </div>
+  </div>
+
+  <div class="scope-bar">
+    <span><strong>Boundary:</strong> Visual Benchmark analyzes existing references only — original concepts belong to Creative Directions.</span>
+    <span><strong>Aligned with:</strong> artifacts/brand-exploration/research-strategy</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":960,"height":640}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>
