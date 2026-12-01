@@ -6,7 +6,8 @@
  },
  "title": "Exams App Screens and Prototype",
  "launch": {
-  "view": "canvas"
+  "view": "focused",
+  "file": "Main.dc.html"
  },
  "pages": [],
  "boards": {
@@ -16,7 +17,8 @@
    "w": 1180,
    "h": 780,
    "title": "Prot\u00f3tipo desktop",
-   "is_interactive": true
+   "is_interactive": true,
+   "expand": "fill"
   },
   "Phone.dc.html": {
    "x": 1260,
