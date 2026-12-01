@@ -1,0 +1,122 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-01T22:40:00Z"
+ },
+ "title": "Exams App Screens and Prototype",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1180,
+   "h": 780,
+   "title": "Prot\u00f3tipo desktop",
+   "is_interactive": true
+  },
+  "Phone.dc.html": {
+   "x": 1260,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Prot\u00f3tipo celular",
+   "is_interactive": true
+  },
+  "DesktopStart.dc.html": {
+   "x": 0,
+   "y": 1100,
+   "w": 1180,
+   "h": 780,
+   "title": "Desktop: in\u00edcio"
+  },
+  "DesktopReading.dc.html": {
+   "x": 1260,
+   "y": 1100,
+   "w": 1180,
+   "h": 780,
+   "title": "Desktop: leitura"
+  },
+  "DesktopAnnulled.dc.html": {
+   "x": 2520,
+   "y": 1100,
+   "w": 1180,
+   "h": 780,
+   "title": "Desktop: quest\u00e3o anulada"
+  },
+  "DesktopDark.dc.html": {
+   "x": 3780,
+   "y": 1100,
+   "w": 1180,
+   "h": 780,
+   "title": "Desktop: modo escuro"
+  },
+  "PhoneList.dc.html": {
+   "x": 0,
+   "y": 2200,
+   "w": 390,
+   "h": 844,
+   "title": "Celular: concursos"
+  },
+  "PhoneReading.dc.html": {
+   "x": 470,
+   "y": 2200,
+   "w": 390,
+   "h": 844,
+   "title": "Celular: leitura"
+  },
+  "PhoneDark.dc.html": {
+   "x": 940,
+   "y": 2200,
+   "w": 390,
+   "h": 844,
+   "title": "Celular: modo escuro"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Phone.dc.html",
+  "DesktopStart.dc.html",
+  "DesktopReading.dc.html",
+  "DesktopAnnulled.dc.html",
+  "DesktopDark.dc.html",
+  "PhoneList.dc.html",
+  "PhoneReading.dc.html",
+  "PhoneDark.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -260,
+   "text": "Prot\u00f3tipo interativo",
+   "kind": "title1",
+   "maxW": 1650
+  },
+  "t2": {
+   "x": 0,
+   "y": 880,
+   "text": "Telas desktop",
+   "kind": "title1",
+   "maxW": 5000
+  },
+  "t3": {
+   "x": 0,
+   "y": 1970,
+   "text": "Telas celular",
+   "kind": "title1",
+   "maxW": 1300
+  }
+ },
+ "designSystems": [
+  {
+   "title": "Exams App",
+   "namespace": "exams-app",
+   "artifact": "https://claude.ai/artifact/F6BLU5mntDWF94zXg7xs9P",
+   "version": "1796163776-0575",
+   "copiedAt": "2026-12-01T22:40:00Z"
+  }
+ ]
+}
