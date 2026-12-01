@@ -1,0 +1,15 @@
+{
+  "next": 2,
+  "versions": [
+    {
+      "n": 1,
+      "rev": 2,
+      "first": "2026-12-01T11:12:52.381Z",
+      "at": "2026-12-01T11:12:52.381Z",
+      "by": "agent",
+      "user": "owner",
+      "sess": "m0f8g0ettgs",
+      "call": "8def788f-51ae-4fb2-af2b-29ac1e5a83eb"
+    }
+  ]
+}
