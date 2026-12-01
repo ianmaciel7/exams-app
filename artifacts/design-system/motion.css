@@ -1,23 +1,16 @@
-/* Exams App motion v0.1 — requires tokens.css. All motion respects reduced-motion. */
-@keyframes ex-rise   { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
-@keyframes ex-pop    { 0% { transform: scale(.9) } 60% { transform: scale(1.06) } 100% { transform: scale(1) } }
-@keyframes ex-blink  { 0%, 92%, 100% { transform: scaleY(1) } 96% { transform: scaleY(.1) } }
-@keyframes ex-bob    { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-2px) } }
-@keyframes ex-slide-in { from { opacity: 0; transform: translateX(14px) } to { opacity: 1; transform: none } }
-
-.ex-rise  { animation: ex-rise var(--ex-dur-slow) var(--ex-ease-out) both; animation-delay: calc(var(--i, 0) * 40ms) }
-.ex-slide { animation: ex-slide-in var(--ex-dur-base) var(--ex-ease-out) both }  /* question change */
-.ex-press { transition: transform var(--ex-dur-fast) var(--ex-ease-out), background var(--ex-dur-base) }
-.ex-press:hover  { background: var(--ex-surface-3) }
-.ex-press:active { transform: scale(.97) }
-.ex-avatar { transition: transform var(--ex-dur-base) var(--ex-ease-spring) }
-.ex-avatar:hover { transform: scale(1.08) rotate(-4deg) }
-.ex-avatar .ex-eye { transform-origin: center; animation: ex-blink 5s infinite }
-.ex-selected .ex-avatar { animation: ex-pop var(--ex-dur-slow) var(--ex-ease-spring) }
-.ex-option { transition: border-color var(--ex-dur-base), background var(--ex-dur-base), transform var(--ex-dur-fast) var(--ex-ease-out) }
-.ex-option:hover { transform: translateX(2px) }
-:focus-visible { outline: 2px solid var(--ex-focus); outline-offset: 2px }
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important }
-}
+/* Exams App motion v0.3 (proposal, not approved). Requires tokens.css. See motion.md. */
+@keyframes ex-blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+/* Motion (proposal, not approved). Utilities use the motion tokens. */
+@keyframes ex-rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes ex-pop{0%{transform:scale(.9)}60%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes ex-slide-in{from{opacity:0;transform:translateX(var(--ex-from,14px))}to{opacity:1;transform:none}}
+@keyframes ex-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.ex-rise{animation:ex-rise var(--ex-dur-slow) var(--ex-ease-out) both;animation-delay:calc(var(--i,0) * 40ms)}
+.ex-pop{animation:ex-pop var(--ex-dur-slow) var(--ex-ease-spring) both}
+.ex-slide{animation:ex-slide-in var(--ex-dur-base) var(--ex-ease-out) both}
+.ex-bob{animation:ex-bob 3s var(--ex-ease-in-out) infinite}
+.ex-press{transition:transform var(--ex-dur-fast) var(--ex-ease-out),background var(--ex-dur-base)}.ex-press:active{transform:scale(.97)}
+.ex-reduce *,.ex-reduce *::before,.ex-reduce *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+@keyframes ex-squash{0%{transform:scale(1,1)}30%{transform:scale(1.15,.85)}60%{transform:scale(.92,1.1) translateY(-4px)}100%{transform:scale(1,1)}}
+.ex-squash{animation:ex-squash var(--ex-dur-slow) var(--ex-ease-out)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}

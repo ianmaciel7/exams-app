@@ -1,0 +1,18 @@
+<!-- @dsCard group="Motion" height=430 page -->
+<style>body{margin:0;font-family:var(--ex-font);color:var(--ex-text);font-size:15px}.p{padding:16px;display:grid;gap:12px;max-width:760px}.tag{display:inline-block;font-size:12px;font-weight:600;background:var(--ex-annulled-bg);color:var(--ex-annulled-fg);border-radius:999px;padding:2px 10px}.m{color:var(--ex-text-2);font-size:13px}.box{background:var(--ex-surface-2);border-radius:var(--ex-r-md);padding:12px}.btn{border:0;background:var(--ex-bubble);color:var(--ex-text);border-radius:999px;padding:8px 16px;font:inherit;cursor:pointer}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center}
+.ch{cursor:pointer;transition:transform var(--ex-dur-slow) var(--ex-ease-spring)}.ch:hover{transform:scale(1.1) rotate(-5deg)}.ch .b{animation:ex-bob 3.4s var(--ex-ease-in-out) infinite;transform-box:fill-box;transform-origin:center}.eye{transform-box:fill-box;transform-origin:center;animation:ex-blink 5s infinite;transition:transform var(--ex-dur-base)}.g{transition:transform var(--ex-dur-fast) var(--ex-ease-out)}
+@keyframes ex-blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.thinking .eye{animation:none;transform:scaleY(.4) translateY(1px)}.thinking .b{animation-duration:1.2s}.happy .eye{transform:scaleY(.55) translateY(2px)}.happy .b{animation:ex-squash 900ms var(--ex-ease-out) infinite}</style>
+<div class="p"><span class="tag">Proposal · not approved</span>
+<h3 style="margin:0">Animated brand identity</h3>
+<p class="m" style="margin:0">Simple round characters, one color per exam. They bob, blink, follow the pointer, squash when clicked and change state. Exploration only; the brand direction is not approved.</p>
+<div class="box"><div class="row" id="ch" style="gap:28px"></div>
+<div class="row" style="margin-top:12px"><button class="btn" data-s="idle">Idle</button><button class="btn" data-s="thinking">Thinking</button><button class="btn" data-s="happy">Happy</button></div></div></div>
+<script>
+var C=["#8b5cf6","#3b8cf5","#22c55e","#f97316","#ec4899","#14b8a6"];
+C.forEach(function(c,i){var s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("viewBox","0 0 48 48");s.setAttribute("width","64");s.setAttribute("height","64");s.setAttribute("class","ch");
+s.innerHTML="<g class=\"b\" style=\"animation-delay:"+i*0.5+"s\"><circle cx=\"24\" cy=\"24\" r=\"21\" fill=\""+c+"\"/><g class=\"g\"><ellipse class=\"eye\" cx=\"18\" cy=\"22\" rx=\"2.8\" ry=\"4\" fill=\"#fff\" transform=\"rotate(-12 18 22)\"/><ellipse class=\"eye\" cx=\"30\" cy=\"21\" rx=\"2.8\" ry=\"4\" fill=\"#fff\" transform=\"rotate(-12 30 21)\"/></g></g>";
+s.onclick=function(){s.classList.remove("ex-squash");void s.getBoundingClientRect();s.classList.add("ex-squash")};ch.appendChild(s)});
+document.addEventListener("pointermove",function(e){[].forEach.call(document.querySelectorAll(".ch"),function(s){var r=s.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),m=Math.max(1,Math.hypot(dx,dy)),k=Math.min(2.5,m/40);s.querySelector(".g").style.transform="translate("+dx/m*k+"px,"+dy/m*k+"px)"})});
+[].forEach.call(document.querySelectorAll("[data-s]"),function(b){b.onclick=function(){ch.className="row "+b.dataset.s}});
+</script>

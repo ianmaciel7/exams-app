@@ -1,4 +1,4 @@
-/* Exams App design tokens v0.2. Hand-kept mirror of tokens.json (same names) plus layout and motion. */
+/* Exams App design tokens v0.3. Hand-kept mirror of tokens.json (same names) plus layout. */
 :root {
   --ex-violet: #8b5cf6;
   --ex-violet-ink: #6d3fd6;
@@ -22,8 +22,7 @@
   --ex-annulled-fg: #b45309;
   --ex-bubble: #efeff1;
   --ex-teal: #14b8a6;
-  --ex-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, system-ui, sans-serif;  --ex-font-mono: ui-monospace, "SF Mono", Menlo, monospace;
-  --font-sans: var(--ex-font);
+  --ex-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, system-ui, sans-serif;  --ex-font-mono: ui-monospace, "SF Mono", Menlo, monospace;  --font-sans: var(--ex-font);
   --ex-1: 4px;
   --ex-2: 8px;
   --ex-3: 12px;
@@ -35,10 +34,18 @@
   --ex-r-md: 12px;
   --ex-r-lg: 18px;
   --ex-r-full: 999px;
+  --ex-dur-instant: 80ms;
+  --ex-dur-fast: 120ms;
+  --ex-dur-base: 220ms;
+  --ex-dur-slow: 380ms;
+  --ex-dur-morph: 480ms;
+  --ex-ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ex-ease-in: cubic-bezier(.64, 0, .78, 0);
+  --ex-ease-in-out: cubic-bezier(.65, 0, .35, 1);
+  --ex-ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+  --ex-ease-spring-soft: linear(0, 0.16, 0.49, 0.81, 1.02, 1.12, 1.13, 1.1, 1.06, 1.02, 0.99, 0.98, 0.98, 0.99, 0.99, 1, 1, 1, 1);
   --ex-shadow-1: 0 1px 2px rgba(0,0,0,0.06);
   --ex-shadow-2: 0 8px 30px rgba(20,40,90,0.12);
   --ex-sidebar-w: 320px; --ex-content-max: 760px; --ex-bp-mobile: 760px;
-  --ex-ease-out: cubic-bezier(.22, 1, .36, 1); --ex-ease-spring: cubic-bezier(.34, 1.56, .64, 1);
-  --ex-dur-fast: 120ms; --ex-dur-base: 220ms; --ex-dur-slow: 380ms;
 }
 body{font-family:var(--ex-font)}
