@@ -10,7 +10,7 @@
 <helmet>
   <style>
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif; background: #fbfbfa; color: #1d1d1f; }
-    .wrap { padding: 32px 38px; display: flex; flex-direction: column; gap: 16px; }
+    .wrap { padding: 20px 32px; display: flex; flex-direction: column; gap: 9px; }
     .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 1px solid #e5e5e7; padding-bottom: 12px; }
     .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #6e6e73; }
     h1 { margin: 4px 0 0; font-size: 23px; letter-spacing: -0.02em; }
@@ -19,10 +19,19 @@
     .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     .box { background: #ffffff; border: 1px solid #e5e5e7; border-radius: 10px; padding: 15px 17px; display: flex; flex-direction: column; gap: 6px; }
     .box h2 { margin: 0; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.04em; color: #6e6e73; }
-    .box p, .box li { margin: 0; font-size: 12px; line-height: 1.45; color: #2c2c2e; }
+    .box p, .box li { margin: 0; font-size: 11px; line-height: 1.45; color: #2c2c2e; }
     .box ul { margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 4px; }
     .ev { background: #f2f4f8; border: 1px solid #dce2ee; border-radius: 10px; padding: 13px 16px; font-size: 12px; line-height: 1.45; color: #1d1d1f; }
     .ev a { color: #0066cc; font-weight: 600; }
+
+    .lg { font-size: 10.5px; line-height: 1.4; color: #4a4a45; margin: 0; }
+    .lb { display: inline-block; font-size: 9px; font-weight: 700; padding: 1px 5px; border-radius: 4px; margin-right: 3px; text-transform: uppercase; letter-spacing: 0.03em; }
+    .lb.doc { background: #e3eefb; color: #174a85; }
+    .lb.obs { background: #e8f5e9; color: #1b5e20; }
+    .lb.inf { background: #fff3d6; color: #7a4b00; }
+    .lb.unv { background: #fdecea; color: #8c1d18; }
+    .tc { background: #ffffff; border: 1px dashed #b9b5aa; border-radius: 10px; padding: 9px 14px; font-size: 11px; line-height: 1.4; color: #2d2d29; }
+    .tc ul { margin: 3px 0 0; padding-left: 16px; }
   </style>
 </helmet>
 <div class="wrap">
@@ -32,33 +41,40 @@
       <h1>Apple Human Interface Guidelines (HIG)</h1>
     </div>
     <div class="meta">
-      <div><strong>Author:</strong> Apple Inc. · Continuous (2025–2026)</div>
-      <div><strong>Status:</strong> Documented Principles</div>
+      <div><strong>Author:</strong> Apple Inc. · living documentation, no per-page publish date shown</div>
+      <div><strong>Read:</strong> 2026-12-01 · text extraction, no pixel render · Layout change-log entry: Sep 9, 2026</div>
     </div>
   </div>
 
   <div class="ev">
-    <strong>Direct Visual Evidence &amp; Limitation:</strong>
-    <a href="https://developer.apple.com/design/human-interface-guidelines/typography" target="_blank" rel="noopener">HIG: Typography</a> ·
-    <a href="https://developer.apple.com/design/human-interface-guidelines/materials" target="_blank" rel="noopener">HIG: Materials</a> ·
-    <a href="https://developer.apple.com/design/human-interface-guidelines/layout" target="_blank" rel="noopener">HIG: Layout</a>.
-    <em>Limitation:</em> Official Apple documentation screenshots/assets are copyrighted; linked directly instead of redistributed.
+    <strong>Source ledger (links only, no Apple media redistributed; rights: all rights reserved):</strong>
+    <a href="https://developer.apple.com/design/human-interface-guidelines/typography" target="_blank" rel="noopener">Typography</a> ·
+    <a href="https://developer.apple.com/design/human-interface-guidelines/layout" target="_blank" rel="noopener">Layout</a> ·
+    <a href="https://developer.apple.com/design/human-interface-guidelines/materials" target="_blank" rel="noopener">Materials</a>.
+    Platform scope: iOS, iPadOS, macOS, tvOS, visionOS, watchOS. There is no web guidance, so transfer to Exams App is by analogy. Illustrations on these pages were not inspected; only text was read. Product version, viewport and theme: not applicable.
   </div>
 
   <div class="grid">
     <div class="box">
-      <h2>Documented Principles</h2>
+      <h2>Documented (read 2026-12-01)</h2>
       <ul>
-        <li><strong>Clarity &amp; Deference:</strong> Chrome recedes so content owns the viewport.</li>
-        <li><strong>Prolonged Reading Flatness:</strong> Text meant for extended reading stays strictly 2D and sharp, avoiding 3D distortion or thin/ultralight weights.</li>
-        <li><strong>Dynamic Type &amp; Reading Order:</strong> Scales cleanly across desktop and mobile.</li>
+        <li><span class="lb doc">Documented</span> <strong>Typography:</strong> default / minimum text size is 17 / 11 pt on iOS and iPadOS and 13 / 10 pt on macOS. &ldquo;In general, avoid light font weights&rdquo;: prefer Regular, Medium, Semibold or Bold over Ultralight, Thin and Light. Text styles support Dynamic Type; layouts should not truncate at larger sizes.</li>
+        <li><span class="lb doc">Documented</span> <strong>Layout:</strong> order content by importance, with reading order top to bottom and leading to trailing. System layout guides &ldquo;restrict the width of text for optimal readability&rdquo;. Determine layout by size class, not device type.</li>
+        <li><span class="lb doc">Documented</span> <strong>Materials:</strong> Liquid Glass is for the controls and navigation layer, and standard materials are for the content layer. The regular variant suits components with much text such as sidebars. Thicker materials give better contrast for fine text; avoid quaternary on thin or ultraThin.</li>
       </ul>
     </div>
     <div class="box">
-      <h2>Learnings &amp; Applicability</h2>
-      <p>Directly anchors R3, R6, and R9: 70 DATAPREV and 60 PPSA questions stay crisp and distraction-free across desktop and phone-width screens.</p>
-      <h2 style="margin-top:8px;">Limitations &amp; What to Avoid</h2>
-      <p>Do not copy OS-specific blur/translucency (Liquid Glass) behind dense tables or SQL/Java code blocks where contrast drops.</p>
+      <h2>Corrections to the earlier board</h2>
+      <ul>
+        <li><span class="lb unv">Unverified</span> The earlier claims &ldquo;strictly 2D&rdquo; and &ldquo;avoiding 3D distortion&rdquo; for reading text were not found on these three pages. The only 3D text guidance read is visionOS (keep text facing the viewer), so the claim is dropped.</li>
+        <li><span class="lb unv">Unverified</span> &ldquo;Clarity &amp; Deference&rdquo; is not stated on the three pages read. Treat it as unverified until its source page is opened.</li>
+      </ul>
+      <h2 style="margin-top:6px;">Applicability to a reading-only prototype</h2>
+      <ul>
+        <li><span class="lb inf">Inferred</span> Weight and size floors map to question prose and code. Test Regular weight or heavier at body size and no clipped text at 200% zoom.</li>
+        <li><span class="lb inf">Inferred</span> Keeping translucency off the question and table layer follows the controls-vs-content split, but the pages do not mention exam content. Avoid blur behind dense SQL, Java or tables.</li>
+        <li>R3, R6, R9 links to project requirements are the project's own mapping, not Apple statements.</li>
+      </ul>
     </div>
   </div>
 </div>

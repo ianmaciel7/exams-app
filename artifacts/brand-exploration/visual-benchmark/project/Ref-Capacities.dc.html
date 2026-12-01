@@ -10,7 +10,7 @@
 <helmet>
   <style>
     body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f8f7f5; color: #191918; }
-    .wrap { padding: 32px 38px; display: flex; flex-direction: column; gap: 16px; }
+    .wrap { padding: 20px 32px; display: flex; flex-direction: column; gap: 9px; }
     .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 1px solid #e4e2dc; padding-bottom: 12px; }
     .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #67655e; }
     h1 { margin: 4px 0 0; font-size: 23px; letter-spacing: -0.02em; }
@@ -18,44 +18,75 @@
     .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     .box { background: #ffffff; border: 1px solid #e4e2dc; border-radius: 10px; padding: 15px 17px; display: flex; flex-direction: column; gap: 6px; }
     .box h2 { margin: 0; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.04em; color: #67655e; }
-    .box p, .box li { margin: 0; font-size: 12px; line-height: 1.45; color: #363531; }
+    .box p, .box li { margin: 0; font-size: 11px; line-height: 1.45; color: #363531; }
     .box ul { margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 4px; }
-    .ev { background: #efede7; border: 1px solid #dedad0; border-radius: 10px; padding: 13px 16px; font-size: 12px; line-height: 1.45; color: #191918; }
+    .ev { background: #efede7; border: 1px solid #dedad0; border-radius: 10px; padding: 9px 14px; font-size: 11px; line-height: 1.45; color: #191918; }
     .ev a { color: #1f5f8b; font-weight: 600; }
+
+    .lg { font-size: 10.5px; line-height: 1.4; color: #4a4a45; margin: 0; }
+    .lb { display: inline-block; font-size: 9px; font-weight: 700; padding: 1px 5px; border-radius: 4px; margin-right: 3px; text-transform: uppercase; letter-spacing: 0.03em; }
+    .lb.doc { background: #e3eefb; color: #174a85; }
+    .lb.obs { background: #e8f5e9; color: #1b5e20; }
+    .lb.inf { background: #fff3d6; color: #7a4b00; }
+    .lb.unv { background: #fdecea; color: #8c1d18; }
+    .tc { background: #ffffff; border: 1px dashed #b9b5aa; border-radius: 10px; padding: 9px 14px; font-size: 11px; line-height: 1.4; color: #2d2d29; }
+    .tc ul { margin: 3px 0 0; padding-left: 16px; }
   </style>
 </helmet>
 <div class="wrap">
   <div class="head">
     <div>
       <div class="eyebrow">Visual Reference 05 · Contextual Workspace &amp; Structural Hierarchy</div>
-      <h1>Capacities Redesign</h1>
+      <h1>Capacities</h1>
     </div>
     <div class="meta">
-      <div><strong>Author:</strong> Capacities Team · 2025–2026</div>
-      <div><strong>Status:</strong> Documented Redesign Case Study</div>
+      <div><strong>Source A:</strong> &ldquo;Our first redesign&rdquo; by Michael (co-founder), <strong>April 7, 2022</strong></div>
+      <div><strong>Source B:</strong> Release 60 side panel · date not shown on page (unverified)</div>
     </div>
   </div>
 
   <div class="ev">
-    <strong>Direct Visual Evidence &amp; Limitation:</strong>
-    <a href="https://capacities.io/blog/redesign" target="_blank" rel="noopener">capacities.io/blog/redesign (official redesign article &amp; UI comparisons)</a>.
-    <em>Limitation:</em> Official Capacities UI captures are copyrighted; linked directly instead of redistributed or reconstructed as fake screenshots.
+    <strong>Source ledger (links only; Capacities media is not rehosted; rights status: not established).</strong>
+    Article text read 2026-12-01 via page extraction; the image files were listed by the page but their pixels were not re-inspected here.
+    A (historical, 2022): <a href="https://capacities.io/blog/redesign" target="_blank" rel="noopener">article</a> · media
+    <a href="https://capacities.io/_ipx/q_75/blog/redesign/page.jpg" target="_blank" rel="noopener">light page</a>,
+    <a href="https://capacities.io/_ipx/q_75/blog/redesign/page_dark.jpg" target="_blank" rel="noopener">dark page</a>
+    (listed in the article; direct fetch blocked by this environment's proxy).
+    B (newer, kept separate): <a href="https://capacities.io/whats-new/release-60" target="_blank" rel="noopener">release 60</a>.
+    The earlier &ldquo;2025&ndash;2026&rdquo; attribution is corrected: source A is from 2022 and is not the current UI. Theme: light and dark both shown in A. Viewport, product version: not stated.
   </div>
 
   <div class="grid">
     <div class="box">
-      <h2>Observed &amp; Documented Characteristics</h2>
+      <h2>Documented in source A (2022)</h2>
       <ul>
-        <li><strong>Two-Region Clarity:</strong> Contextual sidebar remains calm and subordinate to the primary reading/content pane.</li>
-        <li><strong>Semantic Color Restraint:</strong> Color identifies object meaning rather than decorating chrome.</li>
+        <li><span class="lb doc">Documented</span> Content is lifted above the UI: rounded corners, a small margin, a shadow, and a slightly darker surround. The authors say this puts content at the centre of attention.</li>
+        <li><span class="lb doc">Documented</span> Dark mode: &ldquo;Shadows don&rsquo;t really work in dark mode so the contrast with the background is stronger.&rdquo;</li>
+        <li><span class="lb doc">Documented</span> &ldquo;Less lines and separators&rdquo;; calm gray surfaces combined with colourful accents; paper-on-desk metaphor.</li>
+        <li><span class="lb doc">Documented</span> Semantic colour: create is green, reuse blue, delete red, emoji violet, tags orange. Tags otherwise start with a random colour, so colour is not fully restrained.</li>
+      </ul>
+      <h2 style="margin-top:6px;">Documented in source B (release 60)</h2>
+      <ul>
+        <li><span class="lb doc">Documented</span> Static right sidebar (search, AI chat, backlinks) and up to three stacked side-panel tabs; object sidebar shows the document outline.</li>
       </ul>
     </div>
     <div class="box">
-      <h2>Learnings &amp; Applicability</h2>
-      <p>Informs Exams App's sidebar-to-question-pane hierarchy (`R1`, `R2`) and clean visual separation.</p>
-      <h2 style="margin-top:8px;">Limitations &amp; What to Avoid</h2>
-      <p>Strictly exclude PKM object graphs, backlinks, daily notes, and multi-panel editing chrome (`R11`).</p>
+      <h2>Tradeoffs and what to take</h2>
+      <ul>
+        <li><span class="lb inf">Inferred</span> Useful for a reading-only prototype: one raised content pane over a quieter surround and few separators. Shadow works as a separator in light mode but weakens in dark mode, so dark needs a tonal step.</li>
+        <li><span class="lb inf">Inferred</span> Costs: rounded raised panels add chrome and consume width at phone size. Semantic colours need one meaning each, so reserve them for exam state only if required.</li>
+        <li><span class="lb inf">Inferred</span> Do not import: PKM objects, backlinks, AI chat, multi-tab side panels, whiteboards (requirement R11).</li>
+        <li><span class="lb unv">Unverified</span> No claim is made about fatigue or performance; neither source measures them.</li>
+      </ul>
     </div>
+  </div>
+
+  <div class="tc">
+    <strong>Test criteria for the prototype:</strong>
+    <ul>
+      <li>Question pane stays distinguishable from the surround in light and dark with a shadow-free fallback.</li>
+      <li>No more than one divider style on the question screen; check each line still earns its place.</li>
+    </ul>
   </div>
 </div>
 </x-dc>
