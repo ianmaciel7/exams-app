@@ -1,0 +1,1 @@
+Answer alternative with its letter (A–E). Hover nudges 2px and tints the border violet; selected shows a violet border and tint. The prototype never grades: selection is visual only. Show alternatives exactly as in the original exam.

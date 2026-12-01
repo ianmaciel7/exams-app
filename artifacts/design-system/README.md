@@ -1,0 +1,27 @@
+# Exams App
+
+Design system for the Exams App prototype: a calm, colorful way to read real exam questions (DATAPREV 2026, PPSA 2025) on desktop and phone. The question is always the hero; color and character live in the exam avatars and small moments.
+
+## Direction (Brand Exploration, closed)
+
+Decision from Ian, 2026-12-01: a light, friendly direction inspired by light chat apps with colorful character avatars, with an identity of our own. No third-party names, mascots or exact shapes. Reference image: `References/design/grok-bot/grok-bot-color-reference.png` (inspiration only). Prior evidence remains in `artifacts/brand-exploration`.
+
+## Brand Guidelines
+
+**Principles**
+- Calm focus: chrome stays quiet; the question leads.
+- Friendly, not childish: character and color appear in avatars and small details.
+- Faithful content: statements, tables and images appear exactly as in the original exam. Annulled questions show as annulled, without an answer key.
+- Alive but gentle: motion confirms actions and never delays reading.
+
+**Content fundamentals.** UI copy is short, direct Portuguese ("Escolha um concurso", "Próxima"). Project documents are in English. Use the exam's own numbering and wording.
+
+**Visual foundations.** Light surfaces (`ex-surface`, `ex-surface-2` sidebar) on a soft blue canvas. Vivid violet, blue, green, orange and pink are for avatars and accents, never large text blocks. Ink (`ex-ink`) carries the question-number pill and primary buttons. Radii are generous (14 rows, 22 cards, pill buttons). Shadows are soft and used only on the app window. Type is Inter; scale 12/14/16/18/24/32. Spacing follows a 4px grid.
+
+**Characters.** Each exam gets a simple colored shape (blob, drop, cloud, …) with two eyes that blink. Eyes are the only face detail. Do not add mouths, limbs or third-party mascots.
+
+**Iconography.** Simple 1.5px line icons (search, chevron, close) in `ex-text-2`; avatars are the only filled color shapes.
+
+**Contrast.** Text meets 4.5:1: use `ex-violet-ink` and `ex-link` for colored text on white, never `ex-violet` or `ex-blue`.
+
+**Layout.** Sidebar 320px with exams; content column up to 760px. Under 760px the sidebar becomes a top sheet. Questions, options, tables and images stack in one column.
