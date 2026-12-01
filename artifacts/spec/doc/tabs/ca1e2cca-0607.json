@@ -1,5 +1,5 @@
 {
-  "rev": 2,
+  "rev": 3,
   "blocks": [
     {
       "id": "m0f8g0ettgs.1",
@@ -302,6 +302,22 @@
                 {
                   "id": "m0f8g0ettgs.2632",
                   "text": "This spec."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.8024",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.8025",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.8026",
+                  "text": "Brand Exploration (Research, Benchmark & Brand Strategy; Creative Directions; Visual Exploration & Context Validation; Brand Motion Exploration; Evaluation & Selection). Iterative across blocks, using the minimum necessary native Artifacts, presenting research and experimentation visually as well as in docs, recording concept evolution and discarded alternatives, investigating static and animated identity without mandating a character or animation, and verifying real Claude/Open Artifact compatibility."
                 }
               ]
             }
@@ -1014,7 +1030,11 @@
               "inline": [
                 {
                   "id": "m0f8g0ettgs.5359",
-                  "text": "How should the Design stage be split into approval points? Answered: one Stage 2 with separate internal approval points for Brand Guidelines, Design System, Motion, Screens and the Interactive Prototype (Design section)."
+                  "text": "How should the Design stage be split into approval points? Answered: one Stage 2 with separate internal approval points "
+                },
+                {
+                  "id": "m0f8g0ettgs.8533",
+                  "text": "for Brand Exploration, Brand Guidelines, Design System, Motion, Screens and the Interactive Prototype (Design section)."
                 }
               ]
             }

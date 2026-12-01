@@ -23,11 +23,12 @@ Skills applied: none. The playbook expects organization skills for brand, securi
 **One Stage 2 (Design), with separate internal approval points.** The playbook treats Design as one stage. At Ian's request this spec keeps one stage and adds internal approvals, each given explicitly before the next piece of work starts. This is an adaptation, not part of the playbook. In order:
 
 1. This spec.
-2. Brand Guidelines.
-3. Design System.
-4. Motion.
-5. Screens and the whole flow.
-6. Interactive prototype, then Design Review against the intent's approval criteria.
+2. Brand Exploration (Research, Benchmark & Brand Strategy; Creative Directions; Visual Exploration & Context Validation; Brand Motion Exploration; Evaluation & Selection). Iterative across blocks, using the minimum necessary native Artifacts, presenting research and experimentation visually as well as in docs, recording concept evolution and discarded alternatives, investigating static and animated identity without mandating a character or animation, and verifying real Claude/Open Artifact compatibility.
+3. Brand Guidelines.
+4. Design System.
+5. Motion.
+6. Screens and the whole flow.
+7. Interactive prototype, then Design Review against the intent's approval criteria.
 
 **Tools.** Per the intent, standalone Claude Design shuts down on 2026-12-14, so the Design System and prototype are made with the Artifacts built into Claude: a Design System artifact for tokens and components, and Design artifacts for screens and the prototype.
 
@@ -55,7 +56,7 @@ Skills applied: none. The playbook expects organization skills for brand, securi
 ## Open questions from the intent
 
 - How does exam content move from the PDF into the prototype while staying faithful? Answered: content is taken from the official files and every question is verified directly against them (R5 to R8).
-- How should the Design stage be split into approval points? Answered: one Stage 2 with separate internal approval points for Brand Guidelines, Design System, Motion, Screens and the Interactive Prototype (Design section).
+- How should the Design stage be split into approval points? Answered: one Stage 2 with separate internal approval points for Brand Exploration, Brand Guidelines, Design System, Motion, Screens and the Interactive Prototype (Design section).
 
 ## Areas of concern
 
