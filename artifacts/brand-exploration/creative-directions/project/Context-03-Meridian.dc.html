@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Context · 03 Meridian</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #F1ECE6;
+      color: #1E1B18;
+      font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+    }
+    .board {
+      width: 1280px;
+      min-height: 940px;
+      padding: 26px 32px 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      background: #F1ECE6;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #D9CFC3;
+    }
+    .eyebrow {
+      font-family: 'Fira Code', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #9A3F20;
+    }
+    h1 {
+      margin: 4px 0 0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #1E1B18;
+    }
+    .r11-pill {
+      font-family: 'Fira Code', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      color: #1E1B18;
+      border: 1px solid #D9CFC3;
+    }
+
+    .stage {
+      display: grid;
+      grid-template-columns: 1fr 390px;
+      gap: 24px;
+      align-items: start;
+      flex: 1;
+    }
+    .viewport-col {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .vp-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Fira Code', monospace;
+      font-size: 11px;
+      color: #5C554E;
+    }
+    .vp-label strong { color: #1E1B18; font-weight: 500; }
+
+    /* Desktop Light Shell */
+    .desktop-frame {
+      background: #F9F7F5;
+      border: 1px solid #D9CFC3;
+      border-radius: 14px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      min-height: 760px;
+    }
+    .d-sidebar {
+      background: #F1ECE6;
+      border-right: 1px solid #E2DAD0;
+      padding: 18px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .d-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 2px 6px 12px;
+      border-bottom: 1px solid #E2DAD0;
+    }
+    .d-brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: #1E1B18;
+    }
+    .d-nav-label {
+      font-family: 'Fira Code', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #5C554E;
+      padding: 0 6px;
+      margin-bottom: 6px;
+    }
+    .exam-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .exam-item {
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .exam-item-active {
+      background: #FFFFFF;
+      border-color: #E2DAD0;
+      border-left: 3px solid #9A3F20;
+    }
+    .exam-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .exam-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: #1E1B18;
+    }
+    .active-tag {
+      font-family: 'Fira Code', monospace;
+      font-size: 9.5px;
+      font-weight: 500;
+      color: #9A3F20;
+      background: #F9EFEA;
+      padding: 2px 6px;
+      border-radius: 999px;
+    }
+    .exam-role {
+      font-size: 12px;
+      line-height: 1.35;
+      color: #5C554E;
+    }
+    .exam-meta {
+      font-family: 'Fira Code', monospace;
+      font-size: 10.5px;
+      color: #5C554E;
+      margin-top: 2px;
+    }
+
+    .d-main {
+      background: #FFFFFF;
+      padding: 24px 32px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #EFEAE3;
+    }
+    .q-exam {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: #9A3F20;
+    }
+    .q-pos {
+      font-family: 'Fira Code', monospace;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: #5C554E;
+    }
+    .q-stem {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.58;
+      color: #1E1B18;
+    }
+    .q-code {
+      margin: 0;
+      padding: 12px 15px;
+      background: #F9F7F5;
+      border: 1px solid #E2DAD0;
+      border-left: 3px solid #9A3F20;
+      border-radius: 8px;
+      font-family: 'Fira Code', monospace;
+      font-size: 12px;
+      line-height: 1.52;
+      color: #1E1B18;
+      white-space: pre;
+    }
+    .q-options {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 2px;
+    }
+    .q-opt {
+      display: flex;
+      align-items: baseline;
+      gap: 11px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: #F9F7F5;
+      border: 1px solid #EFEAE3;
+      font-size: 13.5px;
+      line-height: 1.42;
+      color: #1E1B18;
+    }
+    .q-letter {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #9A3F20;
+      width: 18px;
+      flex-shrink: 0;
+    }
+    .q-nav {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid #EFEAE3;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .nav-btn {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid #E2DAD0;
+      background: #F9F7F5;
+      color: #1E1B18;
+    }
+    .nav-btn-next {
+      background: #9A3F20;
+      border-color: #9A3F20;
+      color: #FFFFFF;
+    }
+    .nav-count {
+      font-family: 'Fira Code', monospace;
+      font-size: 11.5px;
+      color: #5C554E;
+    }
+
+    /* Phone Dark Shell (390px) */
+    .phone-frame {
+      width: 390px;
+      min-height: 760px;
+      background: #171513;
+      color: #F5F1EC;
+      border: 1px solid #342F2A;
+      border-radius: 22px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .p-topbar {
+      background: #12100E;
+      border-bottom: 1px solid #342F2A;
+      padding: 13px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .p-menu-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 10px;
+      border-radius: 7px;
+      background: #211E1B;
+      border: 1px solid #342F2A;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      color: #F5F1EC;
+    }
+    .p-brand {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: #F5F1EC;
+    }
+    .p-counter {
+      font-family: 'Fira Code', monospace;
+      font-size: 11px;
+      color: #AEA69C;
+    }
+    .p-body {
+      padding: 16px 18px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+    .p-exam-tag {
+      font-family: 'Fira Code', monospace;
+      font-size: 10.5px;
+      color: #E8926C;
+      letter-spacing: 0.04em;
+    }
+    .p-stem {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.52;
+      color: #F5F1EC;
+    }
+    .p-code {
+      margin: 0;
+      padding: 10px 12px;
+      background: #211E1B;
+      border: 1px solid #342F2A;
+      border-left: 3px solid #E8926C;
+      border-radius: 7px;
+      font-family: 'Fira Code', monospace;
+      font-size: 10.8px;
+      line-height: 1.48;
+      color: #F5F1EC;
+      white-space: pre;
+      overflow: hidden;
+    }
+    .p-options {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .p-opt {
+      display: flex;
+      gap: 9px;
+      align-items: baseline;
+      padding: 7px 10px;
+      border-radius: 7px;
+      background: #211E1B;
+      border: 1px solid #342F2A;
+      font-size: 12.5px;
+      line-height: 1.38;
+      color: #F5F1EC;
+    }
+    .p-letter {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #E8926C;
+      width: 14px;
+      flex-shrink: 0;
+    }
+    .p-nav {
+      margin-top: auto;
+      background: #12100E;
+      border-top: 1px solid #342F2A;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .p-btn {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 7px;
+      border: 1px solid #342F2A;
+      background: #211E1B;
+      color: #F5F1EC;
+    }
+    .p-btn-next {
+      background: #E8926C;
+      border-color: #E8926C;
+      color: #171513;
+    }
+  </style>
+</helmet>
+
+<div class="board">
+  <header class="top-bar">
+    <div>
+      <div class="eyebrow">Reading Surface Context Preview · Direction 03 of 04</div>
+      <h1>Context · 03 Meridian</h1>
+    </div>
+    <span class="r11-pill">Spec R1–R11 Strict · Read-Only · 2 Exams · Prev/Next Only</span>
+  </header>
+
+  <div class="stage">
+    <div class="viewport-col">
+      <div class="vp-label">
+        <strong>Desktop · Light Mode (1280px proportional)</strong>
+        <span>Raised white reading surface · Warm stone sidebar</span>
+      </div>
+
+      <div class="desktop-frame">
+        <aside class="d-sidebar">
+          <div class="d-brand">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-label="Meridian Arc mark">
+              <line x1="3" y1="18" x2="21" y2="18" stroke="#1E1B18" stroke-width="2" stroke-linecap="round"/>
+              <path d="M5 18A7 7 0 0 1 19 18" stroke="#1E1B18" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="12" cy="6.5" r="2.2" fill="#9A3F20"/>
+            </svg>
+            <span class="d-brand-name">Exams App</span>
+          </div>
+
+          <div>
+            <div class="d-nav-label">Exams (2)</div>
+            <div class="exam-list">
+              <div class="exam-item exam-item-active">
+                <div class="exam-top">
+                  <span class="exam-title">DATAPREV 2026</span>
+                  <span class="active-tag">Active</span>
+                </div>
+                <div class="exam-role">IT Analyst · Software Development</div>
+                <div class="exam-meta">FGV · 70 questions</div>
+              </div>
+
+              <div class="exam-item">
+                <div class="exam-top">
+                  <span class="exam-title">PPSA 2025</span>
+                </div>
+                <div class="exam-role">IT Analyst · Systems Development</div>
+                <div class="exam-meta">IDCAP · 60 questions</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <main class="d-main">
+          <div class="q-header">
+            <span class="q-exam">DATAPREV 2026 · IT Analyst (Software Development)</span>
+            <span class="q-pos">Question 14 of 70</span>
+          </div>
+
+          <p class="q-stem">Considere a tabela de benefícios previdenciários abaixo, armazenada em um banco de dados relacional compatível com SQL ANSI. Um analista executa a seguinte consulta para auditar os lotes ativos por competência:</p>
+
+          <pre class="q-code">SELECT competencia, COUNT(*) AS total_ativos
+FROM beneficios_lote
+WHERE status = 'ATIVO'
+GROUP BY competencia
+HAVING COUNT(*) &gt; 100
+ORDER BY competencia DESC;</pre>
+
+          <p class="q-stem">Assinale a alternativa que descreve corretamente o comportamento da cláusula <strong>HAVING</strong> nessa consulta.</p>
+
+          <div class="q-options">
+            <div class="q-opt"><span class="q-letter">A</span><span>Filtra as linhas individuais da tabela antes da execução do agrupamento definido por GROUP BY.</span></div>
+            <div class="q-opt"><span class="q-letter">B</span><span>Restringe os grupos resultantes após a agregação, retornando apenas competências com mais de 100 registros ativos.</span></div>
+            <div class="q-opt"><span class="q-letter">C</span><span>Substitui a cláusula WHERE, descartando registros com status diferente de ATIVO apenas na ordenação final.</span></div>
+            <div class="q-opt"><span class="q-letter">D</span><span>Ordena os resultados em ordem decrescente de total_ativos antes de aplicar a contagem de linhas.</span></div>
+            <div class="q-opt"><span class="q-letter">E</span><span>Impede que valores nulos na coluna competencia sejam contabilizados pela função COUNT(*).</span></div>
+          </div>
+
+          <div class="q-nav">
+            <span class="nav-btn">Previous question</span>
+            <span class="nav-count">14 / 70</span>
+            <span class="nav-btn nav-btn-next">Next question</span>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <div class="viewport-col">
+      <div class="vp-label">
+        <strong>Phone · Dark Mode (390px)</strong>
+        <span>Collapsible sidebar (R9)</span>
+      </div>
+
+      <div class="phone-frame">
+        <div class="p-topbar">
+          <span class="p-menu-btn">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><line x1="2" y1="4" x2="14" y2="4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><line x1="2" y1="12" x2="14" y2="12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            Exams
+          </span>
+          <div class="p-brand">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><line x1="3" y1="18" x2="21" y2="18" stroke="#F5F1EC" stroke-width="2" stroke-linecap="round"/><path d="M5 18A7 7 0 0 1 19 18" stroke="#F5F1EC" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="6.5" r="2.2" fill="#E8926C"/></svg>
+            <span>Exams App</span>
+          </div>
+          <span class="p-counter">14 / 70</span>
+        </div>
+
+        <div class="p-body">
+          <div class="p-exam-tag">DATAPREV 2026 · FGV · QUESTION 14 OF 70</div>
+          <p class="p-stem">Considere a tabela de benefícios previdenciários abaixo, armazenada em SQL ANSI. Um analista executa a consulta:</p>
+          <pre class="p-code">SELECT competencia, COUNT(*) AS total_ativos
+FROM beneficios_lote
+WHERE status = 'ATIVO'
+GROUP BY competencia
+HAVING COUNT(*) &gt; 100
+ORDER BY competencia DESC;</pre>
+          <p class="p-stem">Sobre a cláusula <strong>HAVING</strong>, assinale a alternativa correta:</p>
+          <div class="p-options">
+            <div class="p-opt"><span class="p-letter">A</span><span>Filtra linhas individuais antes da execução de GROUP BY.</span></div>
+            <div class="p-opt"><span class="p-letter">B</span><span>Restringe grupos após a agregação, mantendo competências com mais de 100 ativos.</span></div>
+            <div class="p-opt"><span class="p-letter">C</span><span>Substitui WHERE descartando status diferente de ATIVO na ordenação.</span></div>
+            <div class="p-opt"><span class="p-letter">D</span><span>Ordena total_ativos em ordem decrescente antes da contagem.</span></div>
+            <div class="p-opt"><span class="p-letter">E</span><span>Impede nulos em competencia de entrar em COUNT(*).</span></div>
+          </div>
+        </div>
+
+        <div class="p-nav">
+          <span class="p-btn">Previous</span>
+          <span class="p-counter">14 / 70</span>
+          <span class="p-btn p-btn-next">Next</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":940}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>
