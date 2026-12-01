@@ -1,5 +1,5 @@
 ---
-name: product-intent-entrevista
+name: product-intent-interview
 description: Ian's answers in the Exams App Product Intent interview (started 2026-12-01), so questions are not asked again
 metadata:
   type: project
