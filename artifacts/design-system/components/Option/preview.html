@@ -1,2 +1,12 @@
-<!-- @dsCard group="Question" height=230 -->
-<div id="r" style="padding:16px;max-width:420px;font-family:var(--ex-font)"></div><script>var U=window.ExamsUI,h=React.createElement;function A(){var s=React.useState(1)[0],t=React.useState(1);return h("div",{style:{display:"grid",gap:8}},["A","B","C"].map(function(l,i){return h(U.Option,{key:l,letter:l,selected:t[0]===i,onClick:function(){t[1](i)}},"Alternativa "+l)}))}ReactDOM.createRoot(r).render(h(A))</script>
+<!-- @dsCard group="Question" height=470 -->
+<div id="r" style="padding:16px;max-width:460px;font-family:var(--ex-font);color:var(--ex-text)"></div>
+<script>var U=window.ExamsUI,h=React.createElement;
+var S=["idle","selected","correct","incorrect","eliminated","disabled"];
+function A(){var s=React.useState(null),c=s[0];
+return h("div",{style:{display:"grid",gap:10}},
+h("div",{style:{fontSize:13,color:"var(--ex-text-2)"}},"All states (not selected, selected, correct, incorrect, eliminated, disabled)"),
+S.map(function(x,i){return h(U.Option,{key:x,letter:"ABCDEF"[i],state:x},"Alternativa "+x)}),
+h("div",{style:{fontSize:13,color:"var(--ex-text-2)",marginTop:6}},"Try it: pick an answer (correct is B)"),
+["A","B","C"].map(function(l){var st=c===null?"idle":(l==="B"?"correct":(c===l?"incorrect":"disabled"));return h(U.Option,{key:l,letter:l,state:st,onClick:function(){if(c===null)s[1](l)}},"Alternativa "+l)}),
+h("button",{className:"ex-btn",onClick:function(){s[1](null)}},"Reset"))}
+ReactDOM.createRoot(r).render(h(A))</script>

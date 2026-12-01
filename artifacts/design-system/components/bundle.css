@@ -34,3 +34,14 @@
 .ex-theme-btn .moon{transition:transform var(--ex-dur-slow) var(--ex-ease-spring)}.ex-theme-btn .rays{transform-origin:12px 12px;transition:transform var(--ex-dur-slow) var(--ex-ease-spring),opacity var(--ex-dur-base)}
 [data-theme="dark"] .ex-theme-btn .rays{transform:rotate(90deg) scale(.4);opacity:0}[data-theme="dark"] .ex-theme-btn .moon{transform:translate(-5px,-4px)}
 .ex-live .b,.ex-live .ex-eye{animation:none!important}.ex-live .ex-look{transition:none}
+/* Option states: idle (default), selected, correct, incorrect, eliminated, disabled. State is never color-only: correct and incorrect add a mark, eliminated strikes the text. */
+.ex-opt .ex-ot{flex:1}.ex-opt .ex-flag{font-weight:700;margin-left:auto}
+.ex-opt[data-state=correct]{background:var(--ex-ok-bg);color:var(--ex-text);box-shadow:inset 0 0 0 2px var(--ex-ok)}.ex-opt[data-state=correct] i,.ex-opt[data-state=correct] .ex-flag{color:var(--ex-ok)}
+.ex-opt[data-state=incorrect]{background:var(--ex-bad-bg);color:var(--ex-text);box-shadow:inset 0 0 0 2px var(--ex-bad)}.ex-opt[data-state=incorrect] i,.ex-opt[data-state=incorrect] .ex-flag{color:var(--ex-bad)}
+.ex-opt[data-state=correct]:hover,.ex-opt[data-state=incorrect]:hover{transform:none}
+.ex-opt[data-state=eliminated]{opacity:.5;cursor:default}.ex-opt[data-state=eliminated] .ex-ot{text-decoration:line-through}
+.ex-opt[data-state=disabled]{opacity:.55;cursor:default}
+.ex-opt[data-state=eliminated]:hover,.ex-opt[data-state=disabled]:hover{transform:none;background:var(--ex-bubble)}
+@keyframes ex-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}50%{transform:translateX(4px)}75%{transform:translateX(-2px)}}
+.ex-opt[data-state=correct]{animation:ex-pop var(--ex-dur-slow) var(--ex-ease-spring)}.ex-opt[data-state=incorrect]{animation:ex-shake 240ms var(--ex-ease-out)}
+.ex-ok{color:var(--ex-ok)}.ex-bad{color:var(--ex-bad)}.ex-warn{color:var(--ex-warn)}
