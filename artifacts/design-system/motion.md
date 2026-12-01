@@ -1,17 +1,127 @@
 # Motion
 
-Microinteractions are simple, short and calm. Only `transform` and `opacity` animate. Motion never blocks reading or navigation.
+> **Status: proposal, not approved.** The project is still at the Brand Exploration approval point. Everything in this section is an experiment built from the existing tokens and components. Nothing here is a final brand decision.
 
-| Moment | Effect | Duration and easing |
+Each pattern below has a live, interactive demo in the **Motion** group of the Components view, with reusable code and behavior notes in that component's README. All values come from `tokens.json` (`duration`, `easing`) and the utilities in `components/bundle.css`.
+
+| Pattern | Demo (component) | What it shows |
 | --- | --- | --- |
-| List load | Rows rise 8px and fade in, staggered 40ms | 380ms, ease-out `cubic-bezier(.22,1,.36,1)` |
-| Row hover or press | Background fades; press scales to .97 | 120–220ms |
-| Exam selected | Avatar pops (.9 → 1.06 → 1) | 380ms, spring `cubic-bezier(.34,1.56,.64,1)` |
-| Avatar idle | Eyes blink every 5s; hover rotates −4° and scales 1.08 | 220ms |
-| Question change | Content slides in 14px from the right (from the left when going back) | 220ms, ease-out |
-| Option hover | 2px nudge and violet border | 120–220ms |
-| Option selected | Violet border and tint fade in | 220ms |
+| Motion Principles | `MotionPrinciples` | Four principles, each with a tiny working example |
+| Motion Tokens | `MotionTokens` | Every duration and easing token, playable |
+| Duration, Easing, Spring Physics | `EasingSpring` | Token easings plus a real spring simulation with curve |
+| Shape Morphing | `ShapeMorph` | Avatar forms morphing through one shared path |
+| Microinteractions | `Microinteractions` | Row, option and button feedback |
+| Component Transitions | `ComponentTransitions` | Question change, list load, mobile sheet |
+| Animated Brand Identity | `AnimatedBrand` | Round characters that bob, blink, follow the pointer, squash and change state |
+| Reduced Motion and accessibility | `ReducedMotion` | Simulated and real reduced motion, with rules |
 
-**Reduced motion.** With `prefers-reduced-motion: reduce` every animation stops and transitions drop to about 0ms; state changes remain visible through color and border.
+## Principles
 
-**Tokens.** `--ex-ease-out`, `--ex-ease-spring`, `--ex-dur-fast` (120ms), `--ex-dur-base` (220ms), `--ex-dur-slow` (380ms). Keyframes `ex-rise`, `ex-pop`, `ex-blink`, `ex-slide-in` live in `motion.css` in the repository.
+1. **Calm.** Only `transform` and `opacity` animate; nothing moves while someone reads.
+2. **Confirm, never block.** Feedback is at most 220ms. Navigation is never delayed by an animation.
+3. **Character, not decoration.** Personality lives in the exam avatars (blink, pop, tilt), not in the chrome.
+4. **Always optional.** Every pattern has a reduced-motion fallback; state never depends on motion alone.
+
+## Tokens
+
+| Token | Value | Use |
+| --- | --- | --- |
+| `--ex-dur-instant` | 80ms | Color and opacity feedback |
+| `--ex-dur-fast` | 120ms | Press, hover nudge |
+| `--ex-dur-base` | 220ms | Row, option, question transitions |
+| `--ex-dur-slow` | 380ms | List load, pop |
+| `--ex-dur-morph` | 480ms | Shape morph |
+| `--ex-ease-out` | `cubic-bezier(.22,1,.36,1)` | Default: entering and settling |
+| `--ex-ease-in` | `cubic-bezier(.64,0,.78,0)` | Leaving |
+| `--ex-ease-in-out` | `cubic-bezier(.65,0,.35,1)` | Moving between resting places |
+| `--ex-ease-spring` | `cubic-bezier(.34,1.56,.64,1)` | Playful overshoot (avatar pop) |
+| `--ex-ease-spring-soft` | CSS `linear()` spring | Spring settle, stiffness 170, damping 14 |
+
+## Duration, easing and spring physics
+
+Pick duration by distance and importance, not by habit: 80–120ms for state feedback, 220ms for content changes, 380–480ms for entrances and morphs. Enter with `ease-out`, leave with `ease-in`, move with `ease-in-out`. Use the spring only for playful character moments.
+
+Spring physics (mass `m`, stiffness `k`, damping `c`) integrates `a = (−k(x−1) − c·v)/m`. The damping ratio is `c / (2√(k·m))`: below 1 the value overshoots and settles; at 1 or above it does not overshoot. The default (170, 14, 1) has ratio 0.54.
+
+```js
+// Reusable spring simulation: returns positions from 0 toward 1.
+function spring(k = 170, c = 14, m = 1, seconds = 1.2, dt = 1 / 120) {
+  let x = 0, v = 0; const out = [];
+  for (let t = 0; t <= seconds; t += dt) { v += ((-k * (x - 1) - c * v) / m) * dt; x += v * dt; out.push(x); }
+  return out;
+}
+```
+
+## Shape morphing
+
+All avatar shapes use the same path structure (one start point and four cubic segments), so any shape interpolates into any other by tweening the 26 numbers. Eyes stay in place and scale up by about 8% mid-morph.
+
+```js
+function morph(el, from, to, ms = 480, ease = t => 1 - Math.pow(1 - t, 3)) {
+  const t0 = performance.now();
+  (function frame(now) {
+    const t = Math.min(1, (now - t0) / ms), e = ease(t);
+    const a = from.map((v, i) => v + (to[i] - v) * e);
+    let d = `M${a[0]} ${a[1]}`; for (let i = 2; i < a.length; i += 6) d += `C${a.slice(i, i + 6).join(' ')}`;
+    el.setAttribute('d', d + 'Z'); if (t < 1) requestAnimationFrame(frame);
+  })(t0);
+}
+```
+
+## Microinteractions
+
+| Element | Trigger | Effect | Timing |
+| --- | --- | --- | --- |
+| Exam row | Hover | Background to `ex-surface-3`; avatar scales 1.08 and tilts −4° | 220ms, spring |
+| Exam row, button | Press | Scale to .97 | 120ms, ease-out |
+| Option | Hover | 2px nudge | 120ms |
+| Option | Select | Bubble turns black, text white | 220ms |
+| Avatar | Idle | Eyes blink every 5s | scaleY to .1 at 96% |
+
+## Component transitions
+
+| Transition | Behavior |
+| --- | --- |
+| Question change | New card slides in 14px (from the right going forward, from the left going back) with fade, 220ms ease-out |
+| List load | Rows rise 8px and fade in, staggered 40ms, 380ms ease-out |
+| Mobile sheet | Slides up from the bottom, 220ms ease-out; closing uses ease-in |
+
+```css
+.ex-slide { animation: ex-slide-in var(--ex-dur-base) var(--ex-ease-out) both; }  /* set --ex-from: -14px when going back */
+.ex-rise  { animation: ex-rise var(--ex-dur-slow) var(--ex-ease-out) both; animation-delay: calc(var(--i, 0) * 40ms); }
+```
+
+## Animated brand identity
+
+The standard exam avatar is a simple round character (a "dot") in one vivid color, with two slanted white eyes. It is always alive and always gentle:
+
+| Behavior | Effect | Timing |
+| --- | --- | --- |
+| Idle | Gentle 3px bob, each avatar offset so they never move in sync | 3.4s, ease-in-out, loop |
+| Blink | Eyes squash to 10% height | 5s loop, blink at 96% |
+| Look | Eyes move up to 2.5px toward the pointer (`ExamsUI.lookAt()`) | 120ms |
+| Hover | Scale 1.1 and tilt −5° | 380ms, spring |
+| Click or select | Squash and stretch, or pop on selection | 380ms |
+| Thinking | Eyes narrow, bob speeds up | state class |
+| Happy | Eyes become happy arcs, repeated squash | state class |
+
+Characters never gain mouths or limbs, and no third-party mascot is copied. Alternate silhouettes (`blob`, `drop`, `cloud`, `square`) remain available. This is an exploration of the direction, not an approved identity.
+
+```js
+// Pointer-follow eyes for every .ex-av on the page.
+const stop = ExamsUI.lookAt(document);  // call stop() to detach
+```
+
+## Reduced motion and accessibility
+
+- With `prefers-reduced-motion: reduce`, keyframes stop and transitions drop to about 0ms; the `.ex-reduce` class does the same for demos and tests.
+- Question changes switch content instantly; state is still shown by color, border and text.
+- No flashing and no motion faster than 3 times per second.
+- The focus ring (2px `ex-focus`, 2px offset) appears instantly.
+- Nothing essential is animation-only.
+
+```css
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
+```

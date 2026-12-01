@@ -1,0 +1,1 @@
+Exam characters that blink, bob, follow the pointer and change state (idle, thinking, happy). Proposal, not approved: this explores the direction and is not an approved identity. No mouths, limbs or third-party mascots. Reuse the `.eye` blink keyframes and the `ex-bob` utility.
