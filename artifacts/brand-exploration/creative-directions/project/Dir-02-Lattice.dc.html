@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>02 · Lattice</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+      background: #F7F9FB;
+      color: #0F172A;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+    }
+    .artboard {
+      width: 1120px;
+      height: 1320px;
+      padding: 36px 42px 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      background: #F7F9FB;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 28px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid #CBD5E1;
+    }
+    .eyebrow {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #1D4ED8;
+    }
+    .title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      margin-top: 6px;
+    }
+    h1 {
+      margin: 0;
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      color: #0F172A;
+    }
+    .archetype {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: #475569;
+      padding: 3px 9px;
+      border: 1px solid #CBD5E1;
+      border-radius: 4px;
+      background: #EEF2F6;
+    }
+    .thesis {
+      margin: 8px 0 0;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #475569;
+      max-width: 680px;
+    }
+    .thesis strong {
+      color: #0F172A;
+      font-weight: 600;
+    }
+    .traits-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 6px;
+      max-width: 320px;
+    }
+    .pill {
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 4px 9px;
+      border-radius: 4px;
+      background: #EEF2F6;
+      color: #0F172A;
+      border: 1px solid #CBD5E1;
+    }
+    .pill-accent {
+      background: #1D4ED8;
+      color: #FFFFFF;
+      border-color: #1D4ED8;
+    }
+    .anti-note {
+      font-size: 11.5px;
+      color: #475569;
+      text-align: right;
+    }
+
+    /* Section chrome */
+    .section-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #475569;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .section-label span.meta {
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      text-transform: none;
+      color: #475569;
+    }
+
+    /* Row 1: Brandmark + Scale Test */
+    .brand-grid {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 18px;
+    }
+    .panel {
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      padding: 18px 20px;
+    }
+    .hero-mark-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      padding: 18px 20px;
+    }
+    .hero-mark-stage {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px 18px;
+      background: #F7F9FB;
+      border: 1px solid #CBD5E1;
+      border-radius: 6px;
+    }
+    .wordmark-lockup {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .wordmark-title {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #0F172A;
+      line-height: 1.1;
+    }
+    .wordmark-sub {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      color: #475569;
+      letter-spacing: 0.05em;
+    }
+    .mark-rationale {
+      font-size: 12.5px;
+      line-height: 1.48;
+      color: #475569;
+      margin: 0;
+    }
+
+    .scale-matrix {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .scale-tile {
+      border-radius: 6px;
+      padding: 14px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      border: 1px solid #CBD5E1;
+    }
+    .tile-mono-light { background: #FFFFFF; color: #0F172A; }
+    .tile-mono-dark { background: #0B111B; color: #F1F5F9; border-color: #243247; }
+    .tile-brand-light { background: #F7F9FB; color: #1D4ED8; }
+    .tile-brand-dark { background: #131C2B; color: #60A5FA; border-color: #243247; }
+    .tile-head {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      opacity: 0.85;
+    }
+    .size-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 4px 2px;
+    }
+    .size-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+    .size-cap {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9.5px;
+      opacity: 0.78;
+    }
+    .lockup-strip {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid #CBD5E1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .mini-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 5px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .mini-light { background: #EEF2F6; color: #0F172A; border: 1px solid #CBD5E1; }
+    .mini-dark { background: #080D15; color: #F1F5F9; border: 1px solid #243247; }
+    .mini-favicon {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      color: #475569;
+    }
+    .fav-chip {
+      width: 24px;
+      height: 24px;
+      border-radius: 4px;
+      background: #1D4ED8;
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Row 2: Color Palette Light & Dark */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .palette-box {
+      border-radius: 8px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .pal-light {
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      color: #0F172A;
+    }
+    .pal-dark {
+      background: #0B111B;
+      border: 1px solid #243247;
+      color: #F1F5F9;
+    }
+    .pal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .pal-wcag {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+    .pal-light .pal-wcag { background: #EEF2F6; color: #1D4ED8; }
+    .pal-dark .pal-wcag { background: #131C2B; color: #60A5FA; }
+    .swatch-row {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .swatch {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .swatch-chip {
+      height: 36px;
+      border-radius: 5px;
+      border: 1px solid rgba(100, 116, 139, 0.35);
+    }
+    .swatch-name {
+      font-size: 10.5px;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+    .swatch-hex {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9.5px;
+      opacity: 0.78;
+    }
+    .contrast-strip {
+      display: flex;
+      gap: 10px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10.5px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(100, 116, 139, 0.28);
+    }
+    .contrast-strip span { opacity: 0.9; }
+
+    /* Row 3: Typography Specimen */
+    .typo-panel {
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      padding: 18px 22px;
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      gap: 24px;
+    }
+    .font-stack-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      border-right: 1px solid #CBD5E1;
+      padding-right: 20px;
+    }
+    .font-card {
+      padding: 11px 12px;
+      border-radius: 6px;
+      background: #F7F9FB;
+      border: 1px solid #CBD5E1;
+    }
+    .font-role {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #1D4ED8;
+      font-weight: 500;
+    }
+    .font-sample-sans {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: #0F172A;
+      margin-top: 4px;
+    }
+    .font-sample-mono {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 14.5px;
+      font-weight: 500;
+      color: #0F172A;
+      margin-top: 4px;
+    }
+    .font-meta {
+      font-size: 11px;
+      color: #475569;
+      margin-top: 4px;
+      line-height: 1.38;
+    }
+    .grid-rule-note {
+      padding: 10px 12px;
+      border-radius: 6px;
+      background: #EEF2F6;
+      border: 1px solid #CBD5E1;
+      font-size: 11.5px;
+      line-height: 1.42;
+      color: #0F172A;
+    }
+
+    .specimen-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .spec-meta-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      color: #475569;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #CBD5E1;
+    }
+    .spec-stem {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 14.5px;
+      line-height: 1.56;
+      color: #0F172A;
+      margin: 0;
+    }
+    .spec-split {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 14px;
+      align-items: start;
+    }
+    .code-block {
+      margin: 0;
+      padding: 11px 13px;
+      border-radius: 6px;
+      background: #F7F9FB;
+      border: 1px solid #CBD5E1;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11.5px;
+      line-height: 1.5;
+      color: #0F172A;
+      white-space: pre;
+    }
+    .kw { color: #1D4ED8; font-weight: 600; }
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11.5px;
+    }
+    .spec-table th {
+      text-align: left;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #475569;
+      padding: 6px 8px;
+      border-bottom: 1px solid #CBD5E1;
+      background: #F7F9FB;
+    }
+    .spec-table td {
+      padding: 6px 8px;
+      border-bottom: 1px solid #E2E8F0;
+      color: #0F172A;
+      font-variant-numeric: tabular-nums;
+    }
+    .options-mini {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 14px;
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: #0F172A;
+    }
+    .opt-item {
+      display: flex;
+      gap: 8px;
+      align-items: baseline;
+    }
+    .opt-key {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: #1D4ED8;
+      flex-shrink: 0;
+    }
+
+    /* Row 4: Conceptual Behavioural Expressiveness */
+    .motion-bar {
+      background: #EEF2F6;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      padding: 16px 20px;
+      display: grid;
+      grid-template-columns: 240px 1fr 220px;
+      gap: 20px;
+      align-items: center;
+    }
+    .motion-title {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: #0F172A;
+      margin: 4px 0 0;
+      letter-spacing: -0.015em;
+    }
+    .motion-desc {
+      font-size: 12.5px;
+      line-height: 1.48;
+      color: #475569;
+      margin: 0;
+    }
+    .motion-desc strong { color: #0F172A; font-weight: 600; }
+    .motion-badge {
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 6px;
+      padding: 10px 12px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10.5px;
+      line-height: 1.45;
+      color: #0F172A;
+    }
+    .motion-badge strong { color: #1D4ED8; }
+  </style>
+</helmet>
+<div class="artboard">
+  <!-- Header -->
+  <div class="header">
+    <div>
+      <div class="eyebrow">Direction 02 · Stage 2 Brand Exploration · Creative Directions</div>
+      <div class="title-row">
+        <h1>Lattice</h1>
+        <span class="archetype">Swiss Technical Instrument</span>
+      </div>
+      <p class="thesis">
+        Frames exam preparation as a <strong>calibrated engineering instrument</strong>. Unified IBM Plex typography, crisp 1px hairlines, and Cobalt precision accents elevate SQL, schemas, and long-form Portuguese stems without visual noise.
+      </p>
+    </div>
+    <div class="traits-col">
+      <div class="pill-row">
+        <span class="pill pill-accent">Precision</span>
+        <span class="pill">Intelligence</span>
+        <span class="pill">Autonomy</span>
+        <span class="pill">Functional Sophistication</span>
+      </div>
+      <div class="anti-note">Avoids ornamental styling, soft ambiguity &amp; heavy card chrome</div>
+    </div>
+  </div>
+
+  <!-- Brandmark & Scale Test -->
+  <div>
+    <div class="section-label">
+      <span>01 · Static Brandmark — Calibration Grid (2x2)</span>
+      <span class="meta">Tested monochrome-first at 16px, 24px, 32px in Light &amp; Dark Mode</span>
+    </div>
+    <div class="brand-grid">
+      <div class="hero-mark-card">
+        <div class="hero-mark-stage">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" aria-label="Lattice Calibration Grid mark" style="color:#1D4ED8; flex-shrink:0;">
+            <rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/>
+            <rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/>
+            <rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/>
+            <rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/>
+          </svg>
+          <div class="wordmark-lockup">
+            <span class="wordmark-title">Exams App</span>
+            <span class="wordmark-sub">2x2 CALIBRATION GRID · 24px</span>
+          </div>
+        </div>
+        <p class="mark-rationale">
+          One active cell locked against three structural reference cells. Reads cleanly at 16px in pure monochrome and signals structured technical focus.
+        </p>
+      </div>
+
+      <div class="panel">
+        <div class="scale-matrix">
+          <div class="scale-tile tile-mono-light">
+            <div class="tile-head">Mono · Light</div>
+            <div class="size-row">
+              <div class="size-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/></svg>
+                <span class="size-cap">16px</span>
+              </div>
+              <div class="size-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/></svg>
+                <span class="size-cap">24px</span>
+              </div>
+              <div class="size-item">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/></svg>
+                <span class="size-cap">32px</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="scale-tile tile-mono-dark">
+            <div class="tile-head">Mono · Dark</div>
+            <div class="size-row">
+              <div class="size-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/></svg>
+                <span class="size-cap">16px</span>
+              </div>
+              <div class="size-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/></svg>
+                <span class="size-cap">24px</span>
+              </div>
+              <div class="size-item">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/></svg>
+                <span class="size-cap">32px</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="scale-tile tile-brand-light">
+            <div class="tile-head">Light · Cobalt</div>
+            <div class="size-row">
+              <div class="size-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/></svg>
+                <span class="size-cap">16px</span>
+              </div>
+              <div class="size-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/></svg>
+                <span class="size-cap">24px</span>
+              </div>
+              <div class="size-item">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/></svg>
+                <span class="size-cap">32px</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="scale-tile tile-brand-dark">
+            <div class="tile-head">Dark · Sky</div>
+            <div class="size-row">
+              <div class="size-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/></svg>
+                <span class="size-cap">16px</span>
+              </div>
+              <div class="size-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/></svg>
+                <span class="size-cap">24px</span>
+              </div>
+              <div class="size-item">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.8"/></svg>
+                <span class="size-cap">32px</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lockup-strip">
+          <div class="mini-lockup mini-light">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="color:#1D4ED8;"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/></svg>
+            <span>Exams App</span>
+            <span style="font-size:11px;font-weight:400;color:#475569;">Sidebar Rail · Light</span>
+          </div>
+          <div class="mini-lockup mini-dark">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="color:#60A5FA;"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/></svg>
+            <span>Exams App</span>
+            <span style="font-size:11px;font-weight:400;color:#94A3B8;">Sidebar Rail · Dark</span>
+          </div>
+          <div class="mini-favicon">
+            <span class="fav-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2.2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2.2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2.2"/></svg>
+            </span>
+            <span>App Icon / Favicon</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Color Palette -->
+  <div>
+    <div class="section-label">
+      <span>02 · Color System — Cool Slate &amp; Cobalt</span>
+      <span class="meta">One accent meaning (active coordinate &amp; focus) · Tonal dark elevation without drop shadows</span>
+    </div>
+    <div class="palette-grid">
+      <div class="palette-box pal-light">
+        <div class="pal-head">
+          <span>Light Mode · Daylight Instrument</span>
+          <span class="pal-wcag">WCAG 2.2 AA Verified</span>
+        </div>
+        <div class="swatch-row">
+          <div class="swatch"><div class="swatch-chip" style="background:#F7F9FB;"></div><div class="swatch-name">Ground</div><div class="swatch-hex">#F7F9FB</div></div>
+          <div class="swatch"><div class="swatch-chip" style="background:#FFFFFF;"></div><div class="swatch-name">Surface</div><div class="swatch-hex">#FFFFFF</div></div>
+          <div class="swatch"><div class="swatch-chip" style="background:#EEF2F6;"></div><div class="swatch-name">Sidebar</div><div class="swatch-hex">#EEF2F6</div></div>
+          <div class="swatch"><div class="swatch-chip" style="background:#0F172A;"></div><div class="swatch-name">Ink</div><div class="swatch-hex">#0F172A</div></div>
+          <div class="swatch"><div class="swatch-chip" style="background:#475569;"></div><div class="swatch-name">Muted</div><div class="swatch-hex">#475569</div></div>
+          <div class="swatch"><div class="swatch-chip" style="background:#1D4ED8;"></div><div class="swatch-name">Accent</div><div class="swatch-hex">#1D4ED8</div></div>
+          <div class="swatch"><div class="swatch-chip" style="background:#CBD5E1;"></div><div class="swatch-name">Rule</div><div class="swatch-hex">#CBD5E1</div></div>
+        </div>
+        <div class="contrast-strip">
+          <span>Ink/Ground: <strong>17.1:1</strong></span>
+          <span>Muted/Ground: <strong>7.2:1</strong></span>
+          <span>Accent/Ground: <strong>6.4:1</strong></span>
+        </div>
+      </div>
+
+      <div class="palette-box pal-dark">
+        <div class="pal-head">
+          <span>Dark Mode · Deep Slate Study</span>
+          <span class="pal-wcag">WCAG 2.2 AA Verified</span>
+        </div>
+        <div class="swatch-row">
+          <div class="swatch"><div class="swatch-chip" style="background:#0B111B;"></div><div class="swatch-name">Ground</div><div class="swatch-hex">#0B111B</div></div>
+          <div class="swatch"><div class="swatch-chip" style="background:#131C2B;"></div><div class="swatch-name">Surface</div><div class="swatch-hex">#131C2B</div></div>
+          <div class="swatch"><div class="swatch-chip" style="background:#080D15;"></div><div class="swatch-name">Sidebar</div><div class="swatch-hex">#080D15</div></div>
+          <div class="swatch"><div class="swatch-chip" style="background:#F1F5F9;"></div><div class="swatch-name">Ink</div><div class="swatch-hex">#F1F5F9</div></div>
+          <div class="swatch"><div class="swatch-chip" style="background:#94A3B8;"></div><div class="swatch-name">Muted</div><div class="swatch-hex">#94A3B8</div></div>
+          <div class="swatch"><div class="swatch-chip" style="background:#60A5FA;"></div><div class="swatch-name">Accent</div><div class="swatch-hex">#60A5FA</div></div>
+          <div class="swatch"><div class="swatch-chip" style="background:#243247;"></div><div class="swatch-name">Rule</div><div class="swatch-hex">#243247</div></div>
+        </div>
+        <div class="contrast-strip">
+          <span>Ink/Ground: <strong>17.0:1</strong></span>
+          <span>Muted/Ground: <strong>6.9:1</strong></span>
+          <span>Accent/Ground: <strong>7.3:1</strong></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Typography Specimen -->
+  <div>
+    <div class="section-label">
+      <span>03 · Typography Specimen — Unified IBM Plex Superfamily</span>
+      <span class="meta">Regular (400) minimum body weight · Shared x-height across prose, tables &amp; code</span>
+    </div>
+    <div class="typo-panel">
+      <div class="font-stack-col">
+        <div class="font-card">
+          <div class="font-role">Headings, UI &amp; Prose · IBM Plex Sans</div>
+          <div class="font-sample-sans">Questão 14 · DATAPREV 2026</div>
+          <div class="font-meta">400 / 500 / 600 / 700 · Engineered neutrality for Portuguese stems, options A–E, and dense technical terminology.</div>
+        </div>
+        <div class="font-card">
+          <div class="font-role">Code &amp; Indices · IBM Plex Mono</div>
+          <div class="font-sample-mono">GROUP BY cpf_titular</div>
+          <div class="font-meta">400 / 500 / 600 · Identical vertical metrics to Plex Sans so inline SQL aligns cleanly with body prose.</div>
+        </div>
+        <div class="grid-rule-note">
+          <strong>Structural discipline:</strong> 1px borders (#CBD5E1 / #243247) separate sidebar, code, and table cells without blur or decorative shadows.
+        </div>
+      </div>
+
+      <div class="specimen-col">
+        <div class="spec-meta-bar">
+          <span>DATAPREV 2026 · IT ANALYST (SOFTWARE DEVELOPMENT) · FGV</span>
+          <span>Q14 / 70</span>
+        </div>
+        <p class="spec-stem">
+          Considere a tabela <strong>BENEFICIO</strong> em um banco de dados relacional previdenciário. Um analista precisa listar os titulares cuja soma dos benefícios com situação ativa ultrapasse R$ 5.000,00, ordenados do maior para o menor valor consolidado.
+        </p>
+        <div class="spec-split">
+          <pre class="code-block"><span class="kw">SELECT</span> cpf_titular, <span class="kw">SUM</span>(valor_mensal) <span class="kw">AS</span> total_ativo
+<span class="kw">FROM</span> BENEFICIO
+<span class="kw">WHERE</span> situacao = 'ATIVO'
+<span class="kw">GROUP BY</span> cpf_titular
+<span class="kw">HAVING SUM</span>(valor_mensal) &gt; 5000.00
+<span class="kw">ORDER BY</span> total_ativo <span class="kw">DESC</span>;</pre>
+          <table class="spec-table">
+            <thead>
+              <tr><th>Coluna</th><th>Tipo</th><th>Restrição</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>id_beneficio</td><td>BIGINT</td><td>PRIMARY KEY</td></tr>
+              <tr><td>cpf_titular</td><td>CHAR(11)</td><td>NOT NULL</td></tr>
+              <tr><td>valor_mensal</td><td>DECIMAL(10,2)</td><td>&gt; 0</td></tr>
+              <tr><td>situacao</td><td>VARCHAR(16)</td><td>ATIVO | SUSP.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="options-mini">
+          <div class="opt-item"><span class="opt-key">A</span><span>Filtrar na cláusula WHERE, agrupar por titular e aplicar HAVING na soma.</span></div>
+          <div class="opt-item"><span class="opt-key">B</span><span>Aplicar a agregação SUM diretamente na cláusula WHERE antes do agrupamento.</span></div>
+          <div class="opt-item"><span class="opt-key">C</span><span>Substituir GROUP BY por DISTINCT mantendo a condição agregada em HAVING.</span></div>
+          <div class="opt-item"><span class="opt-key">D</span><span>Restringir o valor total agregado somente na cláusula ORDER BY final.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Conceptual Behavioural Expressiveness -->
+  <div class="motion-bar">
+    <div>
+      <div class="eyebrow">04 · Behavioural Concept</div>
+      <div class="motion-title">Coordinate Detent Snap</div>
+    </div>
+    <p class="motion-desc">
+      <strong>Static-first discipline:</strong> the filled quadrant inside the 2x2 Calibration Grid steps crisply (120ms cubic-out detent) when switching exams or navigating questions, echoing a mechanical vernier click. The <strong>reading plane remains strictly motion-free</strong>. Under <strong>prefers-reduced-motion</strong>, quadrant swaps are immediate.
+    </p>
+    <div class="motion-badge">
+      <strong>Status:</strong> Conceptual (Block B)<br>
+      Live played demo required in Block D before any motion approval.
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1120,"height":1320}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

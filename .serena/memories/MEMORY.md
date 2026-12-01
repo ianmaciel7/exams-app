@@ -8,12 +8,16 @@
 - Process: Anthropic's AI-native SDLC playbook (Plan, Design, Build, Test, Deploy, Maintain).
   - Stage 1 (Plan) Intent (`artifacts/intent/`): approved.
   - Stage 2 (Design) Spec (`artifacts/spec/`): approved.
-  - Current stage: Stage 2 (Design) -> Brand Exploration -> Block A: Research, Benchmark & Brand Strategy, awaiting explicit owner approval before Creative Directions.
+  - Stage 2 (Design) Brand Exploration -> Block A (Research, Benchmark & Brand Strategy): explicitly approved by Ian on 2026-12-01 (commit `7c8cffdd`).
+  - Current stage: Stage 2 (Design) -> Brand Exploration -> Block B: Creative Directions (`artifacts/brand-exploration/creative-directions/`), awaiting Ian's explicit approval before Brand Guidelines / Design System / Stage 3 Build.
   - Remaining Stage 2 sequence (project adaptation): Brand Exploration -> Brand Guidelines -> Design System -> Motion -> Screens -> Interactive Prototype -> Design Review. Stage 3+ (Build) blocked. Never advance without explicit approval. Distinguish official playbook steps from project adaptations. Do not invent official standards; no extra stages, documents or features.
 - Standalone Claude Design will be shut down on 2026-12-14: Design System and prototypes are built with Artifacts integrated into Claude.
-- Current Block A artifacts on `dev` (awaiting owner approval; nothing brand-related is approved yet):
-  - `artifacts/brand-exploration/research-strategy/` (native Open Artifact Docs)
-  - `artifacts/brand-exploration/visual-benchmark/` (native Open Artifact Design: 14 artboards across 4 pages, 11 MIT-licensed specimens via native `/_blob/<id>`)
+- Brand Exploration artifacts on `dev`:
+  - Block A (approved by Ian on 2026-12-01, commit `7c8cffdd`):
+    - `artifacts/brand-exploration/research-strategy/` (native Open Artifact Docs)
+    - `artifacts/brand-exploration/visual-benchmark/` (native Open Artifact Design: 14 artboards across 4 pages, 11 MIT-licensed specimens via native `/_blob/<id>`)
+  - Block B (awaiting Ian's explicit approval; no creative direction is approved yet):
+    - `artifacts/brand-exploration/creative-directions/` (native Open Artifact Design: 4 pages, 11 artboards exploring 4 original territories: *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*)
 - Historical reset (2026-12-01): Ian deleted the old brand artifacts in Claude and PR #37 removed the old `artifacts/exams-app`, `artifacts/brand-exploration`, and `artifacts/brand-exploration-2026` folders (recoverable via Git). Subsequent PRs on `dev` established the current Block A artifacts above.
 - Sources: approved = native Open Artifact Docs in `artifacts/intent/` and `artifacts/spec/` on `dev` (single versioned source; no duplicate Markdown in Git, only temporary exports via `open-artifact export`). Approved changes go in a PR to `dev`, then the matching Claude Docs are aligned to the merged commit. On divergence, `dev` wins.
 - Docs in Claude (review, comments, and history): Claude Doc "Intent" and Claude Doc "Spec" (private links kept out of Git). The `Spec (historical)` tab inside Intent is historical reference only and excluded from Intent exports.
@@ -33,7 +37,7 @@
 ## Related memories
 
 - [Current repository state and historical initial commit](repo-state.md)
-- [AI-native SDLC process and current Stage 2 Block A gate](ai-native-sdlc.md)
+- [AI-native SDLC process and current Stage 2 Block B gate](ai-native-sdlc.md)
 - [Historical superseded brand exploration restructure](brand-exploration-restructure.md)
 - [Product Intent interview answers and current status](product-intent-interview.md)
 - [Shared project instructions across Claude, Codex and Antigravity](agents-md-cross-tool.md)

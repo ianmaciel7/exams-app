@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Context · 02 Lattice</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+      background: #E6ECF2;
+      color: #0F172A;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+    }
+    .canvas {
+      width: 1280px;
+      height: 940px;
+      padding: 26px 32px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      background: #E6ECF2;
+    }
+
+    /* Artboard Header */
+    .board-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #CBD5E1;
+    }
+    .eyebrow {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #1D4ED8;
+    }
+    .board-title {
+      margin: 4px 0 0;
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: #0F172A;
+      letter-spacing: -0.02em;
+    }
+    .scope-pill {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      color: #475569;
+      background: #F7F9FB;
+      border: 1px solid #CBD5E1;
+      border-radius: 5px;
+      padding: 6px 12px;
+    }
+
+    /* Two-device stage */
+    .stage {
+      display: grid;
+      grid-template-columns: 1fr 390px;
+      gap: 24px;
+      flex: 1;
+      min-height: 0;
+    }
+    .device-col {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-height: 0;
+    }
+    .device-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10.5px;
+      color: #475569;
+    }
+    .device-caption strong { color: #0F172A; font-weight: 600; }
+
+    /* Desktop Light Frame */
+    .desktop-frame {
+      flex: 1;
+      background: #F7F9FB;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 232px 1fr;
+    }
+    .d-sidebar {
+      background: #EEF2F6;
+      border-right: 1px solid #CBD5E1;
+      padding: 20px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .d-brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #CBD5E1;
+    }
+    .d-brand-name {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: #0F172A;
+      letter-spacing: -0.02em;
+    }
+    .d-nav-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #475569;
+      margin-bottom: 8px;
+    }
+    .exam-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .exam-item {
+      padding: 11px 12px;
+      border-radius: 5px;
+      border: 1px solid transparent;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .exam-item.active {
+      background: #FFFFFF;
+      border-color: #CBD5E1;
+      border-left: 3px solid #1D4ED8;
+      padding-left: 10px;
+    }
+    .exam-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #0F172A;
+    }
+    .exam-item.active .exam-title {
+      color: #1D4ED8;
+    }
+    .exam-meta {
+      font-size: 11.5px;
+      line-height: 1.38;
+      color: #475569;
+    }
+    .exam-count {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10.5px;
+      color: #475569;
+      margin-top: 2px;
+    }
+
+    /* Desktop Reading Pane */
+    .d-main {
+      background: #FFFFFF;
+      padding: 24px 32px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #CBD5E1;
+    }
+    .q-exam-ref {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: #1D4ED8;
+      letter-spacing: 0.04em;
+    }
+    .q-index {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: #475569;
+    }
+    .q-body {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+    .q-stem {
+      margin: 0;
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 14.5px;
+      line-height: 1.56;
+      color: #0F172A;
+    }
+    .q-stem code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px;
+      background: #F7F9FB;
+      border: 1px solid #CBD5E1;
+      border-radius: 4px;
+      padding: 1px 5px;
+    }
+    .q-code {
+      margin: 0;
+      padding: 12px 15px;
+      background: #F7F9FB;
+      border: 1px solid #CBD5E1;
+      border-radius: 5px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px;
+      line-height: 1.52;
+      color: #0F172A;
+      white-space: pre;
+    }
+    .kw-l { color: #1D4ED8; font-weight: 600; }
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .opt-row {
+      display: flex;
+      gap: 11px;
+      align-items: baseline;
+      padding: 7px 10px;
+      border-radius: 5px;
+      border: 1px solid #E2E8F0;
+      background: #F7F9FB;
+      font-size: 13px;
+      line-height: 1.44;
+      color: #0F172A;
+    }
+    .opt-letter {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #1D4ED8;
+      flex-shrink: 0;
+      width: 16px;
+    }
+    .q-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+      border-top: 1px solid #CBD5E1;
+    }
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 5px;
+      font-size: 12.5px;
+      font-weight: 500;
+      border: 1px solid #CBD5E1;
+      background: #F7F9FB;
+      color: #0F172A;
+    }
+    .nav-btn-primary {
+      background: #1D4ED8;
+      border-color: #1D4ED8;
+      color: #FFFFFF;
+    }
+    .nav-center {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      color: #475569;
+    }
+
+    /* Phone 390px Dark Frame */
+    .phone-frame {
+      flex: 1;
+      width: 390px;
+      background: #0B111B;
+      border: 1px solid #243247;
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      color: #F1F5F9;
+    }
+    .p-topbar {
+      background: #080D15;
+      border-bottom: 1px solid #243247;
+      padding: 13px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .p-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .p-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #F1F5F9;
+    }
+    .p-sub {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10.5px;
+      color: #94A3B8;
+    }
+    .p-exams-btn {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      color: #60A5FA;
+      border: 1px solid #243247;
+      background: #131C2B;
+      padding: 4px 10px;
+      border-radius: 4px;
+    }
+    .p-body {
+      flex: 1;
+      padding: 16px 18px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      background: #0B111B;
+    }
+    .p-q-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .p-stem {
+      margin: 0;
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: #F1F5F9;
+    }
+    .p-code {
+      margin: 0;
+      padding: 10px 11px;
+      background: #131C2B;
+      border: 1px solid #243247;
+      border-radius: 5px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10.5px;
+      line-height: 1.48;
+      color: #F1F5F9;
+      white-space: pre;
+    }
+    .kw-d { color: #60A5FA; font-weight: 600; }
+    .p-options {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .p-opt {
+      display: flex;
+      gap: 8px;
+      align-items: baseline;
+      padding: 6px 9px;
+      border-radius: 5px;
+      background: #131C2B;
+      border: 1px solid #243247;
+      font-size: 11.5px;
+      line-height: 1.38;
+      color: #F1F5F9;
+    }
+    .p-opt-k {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: #60A5FA;
+      flex-shrink: 0;
+    }
+    .p-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 10px;
+      border-top: 1px solid #243247;
+    }
+    .p-btn {
+      padding: 7px 12px;
+      border-radius: 5px;
+      font-size: 11.5px;
+      font-weight: 500;
+      border: 1px solid #243247;
+      background: #131C2B;
+      color: #F1F5F9;
+    }
+    .p-btn-next {
+      background: #60A5FA;
+      border-color: #60A5FA;
+      color: #0B111B;
+      font-weight: 600;
+    }
+  </style>
+</helmet>
+<div class="canvas">
+  <div class="board-head">
+    <div>
+      <div class="eyebrow">Reading Context Preview · Direction 02 · Lattice</div>
+      <div class="board-title">Desktop Light &amp; 390px Phone Dark — Identical Spec R1–R11 Surface</div>
+    </div>
+    <div class="scope-pill">2-Exam Sidebar · Reading-Only Question · Prev/Next Only (R11 Strict)</div>
+  </div>
+
+  <div class="stage">
+    <!-- Desktop Light -->
+    <div class="device-col">
+      <div class="device-caption">
+        <span><strong>Desktop · Light Mode</strong> (Slate Sidebar #EEF2F6 + Instrument Surface #FFFFFF)</span>
+        <span>IBM Plex Sans 14.5px · IBM Plex Mono 12px</span>
+      </div>
+      <div class="desktop-frame">
+        <aside class="d-sidebar">
+          <div class="d-brand">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="color:#1D4ED8;flex-shrink:0;">
+              <rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/>
+              <rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.9"/>
+              <rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.9"/>
+              <rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.9"/>
+            </svg>
+            <span class="d-brand-name">Exams App</span>
+          </div>
+
+          <div>
+            <div class="d-nav-label">Exams (2)</div>
+            <div class="exam-list">
+              <div class="exam-item active">
+                <div class="exam-title">DATAPREV 2026</div>
+                <div class="exam-meta">IT Analyst · Software Development · FGV</div>
+                <div class="exam-count">70 questions</div>
+              </div>
+              <div class="exam-item">
+                <div class="exam-title">PPSA 2025</div>
+                <div class="exam-meta">IT Analyst · Systems Development · IDCAP</div>
+                <div class="exam-count">60 questions</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <main class="d-main">
+          <div class="q-body">
+            <div class="q-header">
+              <span class="q-exam-ref">DATAPREV 2026 · FGV</span>
+              <span class="q-index">Question 14 of 70</span>
+            </div>
+
+            <p class="q-stem">
+              Considere a tabela relacional <code>BENEFICIO(id_beneficio, cpf_titular, valor_mensal, situacao)</code>. Um analista de desenvolvimento precisa listar, em ordem decrescente de valor total, apenas os titulares cuja soma dos benefícios com situação <code>'ATIVO'</code> ultrapasse R$ 5.000,00. Qual estrutura SQL atende exatamente a esse requisito?
+            </p>
+
+            <pre class="q-code"><span class="kw-l">SELECT</span> cpf_titular, <span class="kw-l">SUM</span>(valor_mensal) <span class="kw-l">AS</span> total_ativo
+<span class="kw-l">FROM</span> BENEFICIO
+<span class="kw-l">WHERE</span> situacao = 'ATIVO'
+<span class="kw-l">GROUP BY</span> cpf_titular
+<span class="kw-l">HAVING SUM</span>(valor_mensal) &gt; 5000.00
+<span class="kw-l">ORDER BY</span> total_ativo <span class="kw-l">DESC</span>;</pre>
+
+            <ul class="options-list">
+              <li class="opt-row"><span class="opt-letter">A</span><span>Filtrar situacao = 'ATIVO' na cláusula WHERE, agrupar por cpf_titular, aplicar HAVING SUM(valor_mensal) &gt; 5000.00 e ordenar por total_ativo DESC.</span></li>
+              <li class="opt-row"><span class="opt-letter">B</span><span>Aplicar SUM(valor_mensal) &gt; 5000.00 na cláusula WHERE, agrupar por cpf_titular e ordenar por valor_mensal DESC.</span></li>
+              <li class="opt-row"><span class="opt-letter">C</span><span>Substituir GROUP BY cpf_titular por DISTINCT cpf_titular mantendo a restrição agregada na cláusula HAVING.</span></li>
+              <li class="opt-row"><span class="opt-letter">D</span><span>Utilizar WHERE situacao = 'ATIVO' após GROUP BY cpf_titular e restringir o total agregado por meio de ORDER BY.</span></li>
+              <li class="opt-row"><span class="opt-letter">E</span><span>Agrupar por id_beneficio e cpf_titular, aplicando HAVING situacao = 'ATIVO' sem filtro prévio na cláusula WHERE.</span></li>
+            </ul>
+          </div>
+
+          <div class="q-nav">
+            <div class="nav-btn">Previous · Q13</div>
+            <span class="nav-center">14 / 70</span>
+            <div class="nav-btn nav-btn-primary">Next · Q15</div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- Phone 390px Dark -->
+    <div class="device-col">
+      <div class="device-caption">
+        <span><strong>Phone 390px · Dark Mode</strong></span>
+        <span>First viewport: stem + options</span>
+      </div>
+      <div class="phone-frame">
+        <div class="p-topbar">
+          <div class="p-brand">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" style="color:#60A5FA;flex-shrink:0;">
+              <rect x="3" y="3" width="7.5" height="7.5" rx="1.5" fill="currentColor"/>
+              <rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/>
+              <rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/>
+              <rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            <div>
+              <div class="p-title">DATAPREV 2026</div>
+              <div class="p-sub">FGV · Question 14 of 70</div>
+            </div>
+          </div>
+          <div class="p-exams-btn">Exams</div>
+        </div>
+
+        <div class="p-body">
+          <div class="p-q-wrap">
+            <p class="p-stem">
+              Na tabela BENEFICIO(id_beneficio, cpf_titular, valor_mensal, situacao), um analista precisa listar em ordem decrescente apenas os titulares cuja soma dos benefícios com situação 'ATIVO' ultrapasse R$ 5.000,00. Qual estrutura SQL atende ao requisito?
+            </p>
+
+            <pre class="p-code"><span class="kw-d">SELECT</span> cpf_titular, <span class="kw-d">SUM</span>(valor_mensal) <span class="kw-d">AS</span> total_ativo
+<span class="kw-d">FROM</span> BENEFICIO
+<span class="kw-d">WHERE</span> situacao = 'ATIVO'
+<span class="kw-d">GROUP BY</span> cpf_titular
+<span class="kw-d">HAVING SUM</span>(valor_mensal) &gt; 5000.00
+<span class="kw-d">ORDER BY</span> total_ativo <span class="kw-d">DESC</span>;</pre>
+
+            <ul class="p-options">
+              <li class="p-opt"><span class="p-opt-k">A</span><span>Filtrar em WHERE, agrupar por cpf_titular, aplicar HAVING na soma e ordenar por total_ativo DESC.</span></li>
+              <li class="p-opt"><span class="p-opt-k">B</span><span>Aplicar SUM(valor_mensal) &gt; 5000.00 em WHERE, agrupar por cpf_titular e ordenar por valor_mensal DESC.</span></li>
+              <li class="p-opt"><span class="p-opt-k">C</span><span>Substituir GROUP BY por DISTINCT cpf_titular mantendo a restrição agregada na cláusula HAVING.</span></li>
+              <li class="p-opt"><span class="p-opt-k">D</span><span>Utilizar WHERE situacao = 'ATIVO' após GROUP BY e restringir o total agregado em ORDER BY.</span></li>
+              <li class="p-opt"><span class="p-opt-k">E</span><span>Agrupar por id_beneficio e cpf_titular, aplicando HAVING situacao = 'ATIVO' sem cláusula WHERE.</span></li>
+            </ul>
+          </div>
+
+          <div class="p-nav">
+            <div class="p-btn">Previous</div>
+            <span class="p-sub">14 / 70</span>
+            <div class="p-btn p-btn-next">Next</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":940}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

@@ -1,18 +1,19 @@
 ---
 name: repo-state
-description: Current state of the exams-app repo on dev (documents-only with 4 native Open Artifact folders, no app code/stack yet) plus historical initial-commit note
+description: Current state of the exams-app repo on dev (documents-only with 5 native Open Artifact folders, no app code/stack yet) plus historical initial-commit note
 metadata:
   type: project
-  modified: 2026-12-01T18:46:42Z
+  modified: 2026-12-01T19:36:56Z
 ---
 
 Current state on `dev`: `ianmaciel7/exams-app` is a **documents-only** repository with no application source code or decided tech stack yet. It contains:
 
-- 4 native Open Artifact folders (single versioned source of truth):
+- 5 native Open Artifact folders (single versioned source of truth):
   - `artifacts/intent/` (Docs — approved Stage 1 Intent)
   - `artifacts/spec/` (Docs — approved Stage 2 Spec)
-  - `artifacts/brand-exploration/research-strategy/` (Docs — Stage 2 Brand Exploration, Block A)
-  - `artifacts/brand-exploration/visual-benchmark/` (Design — Stage 2 Brand Exploration, Block A: 14 artboards across 4 pages, 11 MIT-licensed specimens via native `/_blob/<id>`)
+  - `artifacts/brand-exploration/research-strategy/` (Docs — Stage 2 Brand Exploration, Block A, approved 2026-12-01 at `7c8cffdd`)
+  - `artifacts/brand-exploration/visual-benchmark/` (Design — Stage 2 Brand Exploration, Block A, approved 2026-12-01 at `7c8cffdd`: 14 artboards across 4 pages, 11 MIT-licensed specimens via native `/_blob/<id>`)
+  - `artifacts/brand-exploration/creative-directions/` (Design — Stage 2 Brand Exploration, Block B, awaiting owner approval: 4 pages, 11 artboards exploring *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*)
 - Root agent instructions: `AGENTS.md` and `CLAUDE.md` (which imports `@AGENTS.md`).
 - Project memory mirror: `.serena/memories/`.
 - Reference index: `docs/references/exams/mapa-renomeacao.csv` (local reference PDFs under `docs/references/exams/` are gitignored via `docs/references/.gitignore`).

@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>04 · Aperture</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #F8F8FA;
+      color: #141418;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+    }
+    .board {
+      width: 1120px;
+      min-height: 1320px;
+      padding: 36px 42px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      background: #F8F8FA;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 28px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid #DCDCE5;
+    }
+    .eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #4338CA;
+    }
+    h1 {
+      margin: 6px 0 0;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: #141418;
+    }
+    .thesis {
+      margin: 8px 0 0;
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: #52525E;
+      max-width: 670px;
+    }
+    .traits-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      flex-shrink: 0;
+      max-width: 350px;
+    }
+    .trait-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+    .pill {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: #EFEFF4;
+      color: #141418;
+      border: 1px solid #DCDCE5;
+    }
+    .pill-accent {
+      background: #4338CA;
+      color: #FFFFFF;
+      border-color: #4338CA;
+    }
+    .anti-goal {
+      font-size: 12px;
+      line-height: 1.4;
+      color: #52525E;
+      text-align: right;
+    }
+
+    .section-grid-2 {
+      display: grid;
+      grid-template-columns: 440px 1fr;
+      gap: 20px;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid #DCDCE5;
+      border-radius: 12px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #ECECF2;
+    }
+    .card-head h2 {
+      margin: 0;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #141418;
+    }
+    .card-head span {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: #52525E;
+    }
+
+    /* Brandmark */
+    .mark-hero {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 14px 16px;
+      background: #F8F8FA;
+      border: 1px solid #DCDCE5;
+      border-radius: 10px;
+    }
+    .mark-hero-box {
+      width: 66px;
+      height: 66px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      border: 1px solid #DCDCE5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .mark-hero-text h3 {
+      margin: 0;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #141418;
+    }
+    .mark-hero-text p {
+      margin: 4px 0 0;
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: #52525E;
+    }
+
+    .scale-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .scale-tile {
+      border-radius: 9px;
+      padding: 11px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      border: 1px solid #DCDCE5;
+    }
+    .tile-mono-light { background: #FFFFFF; color: #141418; }
+    .tile-mono-dark { background: #111116; color: #F4F4F8; border-color: #2C2C38; }
+    .tile-brand-light { background: #EFEFF4; color: #141418; }
+    .tile-brand-dark { background: #1A1A22; color: #F4F4F8; border-color: #2C2C38; }
+    .scale-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      opacity: 0.85;
+    }
+    .scale-row {
+      display: flex;
+      align-items: flex-end;
+      gap: 16px;
+    }
+    .scale-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+    }
+    .scale-px {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      opacity: 0.72;
+    }
+    .mark-note {
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: #52525E;
+      margin: 0;
+    }
+
+    /* Palette */
+    .palette-split {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      flex: 1;
+    }
+    .theme-box {
+      border-radius: 10px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      border: 1px solid #DCDCE5;
+    }
+    .theme-light { background: #F8F8FA; color: #141418; }
+    .theme-dark { background: #111116; color: #F4F4F8; border-color: #2C2C38; }
+    .theme-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(130,130,150,0.28);
+    }
+    .theme-title span {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+    }
+    .swatch-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .swatch {
+      display: grid;
+      grid-template-columns: 28px 1fr auto;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+    }
+    .chip {
+      width: 28px;
+      height: 22px;
+      border-radius: 5px;
+      border: 1px solid rgba(130,130,150,0.35);
+    }
+    .sw-role { font-weight: 600; }
+    .sw-hex {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      opacity: 0.85;
+    }
+    .wcag-strip {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid rgba(130,130,150,0.25);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+    }
+    .wcag-tag {
+      padding: 2px 7px;
+      border-radius: 4px;
+      border: 1px solid rgba(130,130,150,0.35);
+    }
+
+    /* Typography */
+    .typo-grid {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 18px;
+    }
+    .type-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .font-row {
+      padding: 11px 14px;
+      border-radius: 9px;
+      background: #F8F8FA;
+      border: 1px solid #DCDCE5;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .font-meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      color: #4338CA;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .font-name-space {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: #141418;
+    }
+    .font-name-inter {
+      font-family: 'Inter', sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: #141418;
+    }
+    .font-name-jb {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14.5px;
+      font-weight: 500;
+      color: #141418;
+    }
+    .font-desc {
+      font-size: 12px;
+      line-height: 1.4;
+      color: #52525E;
+    }
+
+    .specimen-box {
+      background: #F8F8FA;
+      border: 1px solid #DCDCE5;
+      border-radius: 10px;
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .spec-meta {
+      display: flex;
+      justify-content: space-between;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: #52525E;
+    }
+    .spec-stem {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      font-size: 14.5px;
+      font-weight: 400;
+      line-height: 1.58;
+      color: #141418;
+    }
+    .spec-split {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 14px;
+      align-items: start;
+    }
+    .code-block {
+      margin: 0;
+      padding: 11px 13px;
+      background: #FFFFFF;
+      border: 1px solid #DCDCE5;
+      border-left: 3px solid #4338CA;
+      border-radius: 7px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: #141418;
+      white-space: pre;
+    }
+    .mini-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #FFFFFF;
+      border: 1px solid #DCDCE5;
+      border-radius: 7px;
+      overflow: hidden;
+      font-size: 12px;
+    }
+    .mini-table th, .mini-table td {
+      padding: 6.5px 9px;
+      text-align: left;
+      border-bottom: 1px solid #ECECF2;
+    }
+    .mini-table th {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      background: #EFEFF4;
+      color: #141418;
+    }
+    .mini-table tr:last-child td { border-bottom: none; }
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .opt {
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+      font-size: 13px;
+      line-height: 1.45;
+      color: #141418;
+    }
+    .opt-key {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      color: #4338CA;
+      width: 18px;
+      flex-shrink: 0;
+    }
+
+    /* 5-layer behavioral state strip */
+    .state-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .state-cell {
+      background: #F8F8FA;
+      border: 1px solid #DCDCE5;
+      border-radius: 10px;
+      padding: 12px 12px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .state-cell-dark {
+      background: #111116;
+      border-color: #2C2C38;
+      color: #F4F4F8;
+    }
+    .state-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .state-layer {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      font-weight: 500;
+      color: #4338CA;
+    }
+    .state-cell-dark .state-layer { color: #818CF8; }
+    .state-cell h3 {
+      margin: 0;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .state-cell p {
+      margin: 0;
+      font-size: 11.5px;
+      line-height: 1.4;
+      color: #52525E;
+    }
+    .state-cell-dark p { color: #A1A1B2; }
+
+    .footer-rule {
+      margin-top: auto;
+      padding: 11px 16px;
+      border-radius: 9px;
+      background: #EFEFF4;
+      border: 1px solid #DCDCE5;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: #52525E;
+    }
+    .footer-rule strong { color: #141418; }
+  </style>
+</helmet>
+
+<div class="board">
+  <header class="header">
+    <div>
+      <div class="eyebrow">Stage 2 · Brand Exploration · Direction 04 of 04</div>
+      <h1>04 · Aperture</h1>
+      <p class="thesis"><strong>Quiet Monochrome + Kinetic Geometric Focus.</strong> A cool, disciplined reading shell anchored by a single chamfered optical aperture whose precision lens dot communicates real workspace state without ever becoming a character or mascot.</p>
+    </div>
+    <div class="traits-col">
+      <div class="trait-row">
+        <span class="pill pill-accent">Optical Precision</span>
+        <span class="pill">Intelligence</span>
+        <span class="pill">Curiosity</span>
+        <span class="pill">Functional Sophistication</span>
+      </div>
+      <div class="anti-goal">Strict guardrail: zero eyes, zero face, zero Grok/Gemini silhouette similarity. Reading plane stays 100% static.</div>
+    </div>
+  </header>
+
+  <section class="section-grid-2">
+    <div class="card">
+      <div class="card-head">
+        <h2>Brandmark · Chamfered Focus Aperture</h2>
+        <span>STATIC-FIRST · 16–32 PX</span>
+      </div>
+
+      <div class="mark-hero">
+        <div class="mark-hero-box">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-label="Chamfered Focus Aperture mark">
+            <polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="#141418" stroke-width="1.9" stroke-linejoin="miter"/>
+            <polygon points="12,7.5 16.5,12 12,16.5 7.5,12" stroke="#141418" stroke-width="1.2" opacity="0.35"/>
+            <circle cx="13.4" cy="10.6" r="2.7" fill="#4338CA"/>
+          </svg>
+        </div>
+        <div class="mark-hero-text">
+          <h3>Chamfered Octagon + Off-Center Lens Dot</h3>
+          <p>An architectural aperture frame enclosing a single precision focal dot — optically distinct at 16px, unmistakably non-anthropomorphic.</p>
+        </div>
+      </div>
+
+      <div class="scale-grid">
+        <div class="scale-tile tile-mono-light">
+          <div class="scale-label">MONOCHROME · LIGHT</div>
+          <div class="scale-row">
+            <div class="scale-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="currentColor" stroke-width="2.2"/><circle cx="13.4" cy="10.6" r="2.9" fill="currentColor"/></svg>
+              <span class="scale-px">16px</span>
+            </div>
+            <div class="scale-item">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="currentColor" stroke-width="2"/><circle cx="13.4" cy="10.6" r="2.7" fill="currentColor"/></svg>
+              <span class="scale-px">24px</span>
+            </div>
+            <div class="scale-item">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="currentColor" stroke-width="1.9"/><circle cx="13.4" cy="10.6" r="2.7" fill="currentColor"/></svg>
+              <span class="scale-px">32px</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="scale-tile tile-mono-dark">
+          <div class="scale-label">MONOCHROME · DARK</div>
+          <div class="scale-row">
+            <div class="scale-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="currentColor" stroke-width="2.2"/><circle cx="13.4" cy="10.6" r="2.9" fill="currentColor"/></svg>
+              <span class="scale-px">16px</span>
+            </div>
+            <div class="scale-item">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="currentColor" stroke-width="2"/><circle cx="13.4" cy="10.6" r="2.7" fill="currentColor"/></svg>
+              <span class="scale-px">24px</span>
+            </div>
+            <div class="scale-item">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="currentColor" stroke-width="1.9"/><circle cx="13.4" cy="10.6" r="2.7" fill="currentColor"/></svg>
+              <span class="scale-px">32px</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="scale-tile tile-brand-light">
+          <div class="scale-label">BRAND · LIGHT (#4338CA)</div>
+          <div class="scale-row">
+            <div class="scale-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="#141418" stroke-width="2.2"/><circle cx="13.4" cy="10.6" r="2.9" fill="#4338CA"/></svg>
+              <span class="scale-px">16px</span>
+            </div>
+            <div class="scale-item">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="#141418" stroke-width="2"/><circle cx="13.4" cy="10.6" r="2.7" fill="#4338CA"/></svg>
+              <span class="scale-px">24px</span>
+            </div>
+            <div class="scale-item">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="#141418" stroke-width="1.9"/><circle cx="13.4" cy="10.6" r="2.7" fill="#4338CA"/></svg>
+              <span class="scale-px">32px</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="scale-tile tile-brand-dark">
+          <div class="scale-label">BRAND · DARK (#818CF8)</div>
+          <div class="scale-row">
+            <div class="scale-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="#F4F4F8" stroke-width="2.2"/><circle cx="13.4" cy="10.6" r="2.9" fill="#818CF8"/></svg>
+              <span class="scale-px">16px</span>
+            </div>
+            <div class="scale-item">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="#F4F4F8" stroke-width="2"/><circle cx="13.4" cy="10.6" r="2.7" fill="#818CF8"/></svg>
+              <span class="scale-px">24px</span>
+            </div>
+            <div class="scale-item">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="#F4F4F8" stroke-width="1.9"/><circle cx="13.4" cy="10.6" r="2.7" fill="#818CF8"/></svg>
+              <span class="scale-px">32px</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="mark-note">Outer chamfered silhouette stays invariant across every state; only the single inner focal dot shifts on real user navigation.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h2>Color System · Light &amp; Dark Mode</h2>
+        <span>WCAG 2.2 AA VERIFIED</span>
+      </div>
+
+      <div class="palette-split">
+        <div class="theme-box theme-light">
+          <div class="theme-title">Light Mode <span>COOL GALLERY NEUTRAL</span></div>
+          <div class="swatch-list">
+            <div class="swatch"><div class="chip" style="background:#F8F8FA"></div><span class="sw-role">Ground</span><span class="sw-hex">#F8F8FA</span></div>
+            <div class="swatch"><div class="chip" style="background:#FFFFFF"></div><span class="sw-role">Surface</span><span class="sw-hex">#FFFFFF</span></div>
+            <div class="swatch"><div class="chip" style="background:#EFEFF4"></div><span class="sw-role">Sidebar</span><span class="sw-hex">#EFEFF4</span></div>
+            <div class="swatch"><div class="chip" style="background:#141418"></div><span class="sw-role">Ink</span><span class="sw-hex">#141418</span></div>
+            <div class="swatch"><div class="chip" style="background:#52525E"></div><span class="sw-role">Muted</span><span class="sw-hex">#52525E</span></div>
+            <div class="swatch"><div class="chip" style="background:#4338CA"></div><span class="sw-role">Accent · Deep Indigo</span><span class="sw-hex">#4338CA</span></div>
+            <div class="swatch"><div class="chip" style="background:#DCDCE5"></div><span class="sw-role">Rule</span><span class="sw-hex">#DCDCE5</span></div>
+          </div>
+          <div class="wcag-strip">
+            <span class="wcag-tag">Ink/Surface 18.5:1</span>
+            <span class="wcag-tag">Muted/Ground 7.3:1</span>
+            <span class="wcag-tag">Accent/Surface 8.1:1</span>
+          </div>
+        </div>
+
+        <div class="theme-box theme-dark">
+          <div class="theme-title">Dark Mode <span>OBSIDIAN SLATE</span></div>
+          <div class="swatch-list">
+            <div class="swatch"><div class="chip" style="background:#111116"></div><span class="sw-role">Ground</span><span class="sw-hex">#111116</span></div>
+            <div class="swatch"><div class="chip" style="background:#1A1A22"></div><span class="sw-role">Surface</span><span class="sw-hex">#1A1A22</span></div>
+            <div class="swatch"><div class="chip" style="background:#0C0C10"></div><span class="sw-role">Sidebar</span><span class="sw-hex">#0C0C10</span></div>
+            <div class="swatch"><div class="chip" style="background:#F4F4F8"></div><span class="sw-role">Ink</span><span class="sw-hex">#F4F4F8</span></div>
+            <div class="swatch"><div class="chip" style="background:#A1A1B2"></div><span class="sw-role">Muted</span><span class="sw-hex">#A1A1B2</span></div>
+            <div class="swatch"><div class="chip" style="background:#818CF8"></div><span class="sw-role">Accent · Soft Indigo</span><span class="sw-hex">#818CF8</span></div>
+            <div class="swatch"><div class="chip" style="background:#2C2C38"></div><span class="sw-role">Rule</span><span class="sw-hex">#2C2C38</span></div>
+          </div>
+          <div class="wcag-strip">
+            <span class="wcag-tag">Ink/Surface 15.8:1</span>
+            <span class="wcag-tag">Muted/Ground 7.6:1</span>
+            <span class="wcag-tag">Accent/Surface 6.2:1</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="mark-note"><strong>Restrained monochrome core:</strong> 95% achromatic surfaces reserve Deep/Soft Indigo strictly for active selection and optical focus state.</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Typography Specimen · Portuguese Exam Prose, Table &amp; SQL</h2>
+      <span>REGULAR (400)+ BODY · CRISP TECHNICAL HIERARCHY</span>
+    </div>
+
+    <div class="typo-grid">
+      <div class="type-stack">
+        <div class="font-row">
+          <div class="font-meta">Display &amp; Structural Headers</div>
+          <div class="font-name-space">Space Grotesk</div>
+          <div class="font-desc">Architectural geometric headings echoing the chamfered aperture mark without sci-fi clichés (500–700).</div>
+        </div>
+        <div class="font-row">
+          <div class="font-meta">Exam Prose &amp; UI Controls</div>
+          <div class="font-name-inter">Inter</div>
+          <div class="font-desc">Neutral, tall x-height legibility for sustained Portuguese reading and dense technical options (400–600).</div>
+        </div>
+        <div class="font-row">
+          <div class="font-meta">SQL, Java &amp; Positional Telemetry</div>
+          <div class="font-name-jb">JetBrains Mono</div>
+          <div class="font-desc">Purpose-built developer monospace for SQL statements, schema tables, and question counters (400–500).</div>
+        </div>
+      </div>
+
+      <div class="specimen-box">
+        <div class="spec-meta">
+          <span>SPECIMEN · DATAPREV 2026 (FGV) · PT-BR</span>
+          <span>14.5px / 1.58 · 64ch measure</span>
+        </div>
+        <p class="spec-stem">Considere a tabela de benefícios previdenciários abaixo, armazenada em um banco relacional compatível com SQL ANSI. Um analista executa a consulta a seguir para auditar lotes ativos por competência:</p>
+        <div class="spec-split">
+          <pre class="code-block">SELECT competencia, COUNT(*) AS total
+FROM beneficios_lote
+WHERE status = 'ATIVO'
+GROUP BY competencia
+HAVING COUNT(*) &gt; 100;</pre>
+          <table class="mini-table">
+            <thead><tr><th>Coluna</th><th>Tipo</th></tr></thead>
+            <tbody>
+              <tr><td>competencia</td><td>CHAR(6)</td></tr>
+              <tr><td>status</td><td>VARCHAR(12)</td></tr>
+              <tr><td>valor_lote</td><td>NUMERIC(12,2)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="options-list">
+          <div class="opt"><span class="opt-key">A</span><span>Filtra linhas individuais da tabela antes da execução do agrupamento.</span></div>
+          <div class="opt"><span class="opt-key">B</span><span>Restringe os grupos após a agregação, mantendo apenas competências com mais de 100 registros ativos.</span></div>
+          <div class="opt"><span class="opt-key">C</span><span>Substitui a cláusula WHERE durante a ordenação final da consulta.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Conceptual 5-Layer Behavioural State Strip</h2>
+      <span>CONCEPTUAL (BLOCK B) · LIVE DEMOS IN BLOCK D</span>
+    </div>
+    <div class="state-strip">
+      <div class="state-cell">
+        <div class="state-top">
+          <span class="state-layer">L1 · IDENTITY</span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="#141418" stroke-width="1.9"/><circle cx="12" cy="12" r="2.6" fill="#141418"/></svg>
+        </div>
+        <h3>Idle</h3>
+        <p>Centered static monochrome dot. Zero ambient motion while studying.</p>
+      </div>
+
+      <div class="state-cell">
+        <div class="state-top">
+          <span class="state-layer">L2 · SEMANTIC</span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="#4338CA" stroke-width="2"/><circle cx="13.4" cy="10.6" r="2.7" fill="#4338CA"/></svg>
+        </div>
+        <h3>Selected</h3>
+        <p>Active exam lock: indigo frame stroke + settled off-center focus dot.</p>
+      </div>
+
+      <div class="state-cell">
+        <div class="state-top">
+          <span class="state-layer">L3 · DIRECTION</span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="#141418" stroke-width="1.9"/><circle cx="15.2" cy="12" r="2.6" fill="#4338CA"/></svg>
+        </div>
+        <h3>Navigating</h3>
+        <p>Dot shifts briefly left/right on Previous/Next question click, then settles.</p>
+      </div>
+
+      <div class="state-cell">
+        <div class="state-top">
+          <span class="state-layer">L4 · INTERACTION</span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="#4338CA" stroke-width="1.9"/><polygon points="12,7.5 16.5,12 12,16.5 7.5,12" stroke="#4338CA" stroke-width="1.2"/><circle cx="13.4" cy="10.6" r="2.4" fill="#4338CA"/></svg>
+        </div>
+        <h3>Hover</h3>
+        <p>Progressive disclosure reveals inner calibration lozenge on rail hover/focus.</p>
+      </div>
+
+      <div class="state-cell state-cell-dark">
+        <div class="state-top">
+          <span class="state-layer">L5 · FALLBACK</span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" stroke="#F4F4F8" stroke-width="1.9"/><circle cx="13.4" cy="10.6" r="2.7" fill="#818CF8"/></svg>
+        </div>
+        <h3>Static Reduced Motion</h3>
+        <p>Instant state snap with zero transition; full clarity under prefers-reduced-motion.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-rule">
+    <span><strong>Direction 04 · Aperture</strong> — Exploratory concept for Block B comparison. Not a design system or final selection.</span>
+    <span>Spec R1–R11 aligned · Light &amp; Dark AA</span>
+  </footer>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1120,"height":1320}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>
