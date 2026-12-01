@@ -1,5 +1,5 @@
 {
-  "rev": 2,
+  "rev": 3,
   "blocks": [
     {
       "id": "m0f8g0ettgs.1",
@@ -19,30 +19,16 @@
       "type": "paragraph",
       "inline": [
         {
-          "id": "m0f8g0ettgs.42",
-          "text": "From: the Intent doc, v0.1.0 (exported at "
+          "id": "m0f8g0ettgs.8024",
+          "text": "From: the Intent doc, v0.1.0 (at artifacts/intent)."
         },
         {
-          "id": "m0f8g0ettgs.84",
-          "text": "intent/intent.md",
-          "marks": {
-            "code": true
-          }
+          "id": "m0f8g0ettgs.102",
+          "text": " Author: Claude. Approver: Ian. Date: 2026-12-01. Status: approved by Ian on 2026-12-01. Stage 2 (Design) of Anthropic's AI-native SDLC playbook. "
         },
         {
-          "id": "m0f8g0ettgs.100",
-          "text": "). Author: Claude. Approver: Ian. Date: 2026-12-01. Status: approved by Ian on 2026-12-01. Stage 2 (Design) of Anthropic's AI-native SDLC playbook. Editable source: the separate \"Spec\" doc in Claude; this file is its export at "
-        },
-        {
-          "id": "m0f8g0ettgs.327",
-          "text": "intent/spec.md",
-          "marks": {
-            "code": true
-          }
-        },
-        {
-          "id": "m0f8g0ettgs.341",
-          "text": "."
+          "id": "m0f8g0ettgs.8075",
+          "text": "Editable source: artifacts/spec in the repository (aligned with the separate \"Spec\" doc in Claude)."
         }
       ]
     },
@@ -946,19 +932,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "m0f8g0ettgs.5056",
-                      "text": "This doc is the source. On approval it is exported to "
-                    },
-                    {
-                      "id": "m0f8g0ettgs.5110",
-                      "text": "intent/spec.md",
-                      "marks": {
-                        "code": true
-                      }
-                    },
-                    {
-                      "id": "m0f8g0ettgs.5124",
-                      "text": "."
+                      "id": "m0f8g0ettgs.8174",
+                      "text": "This native Open Artifact doc (artifacts/spec) is the single source versioned in git."
                     }
                   ]
                 }

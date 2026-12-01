@@ -1,5 +1,5 @@
 {
-  "rev": 2,
+  "rev": 3,
   "blocks": [
     {
       "id": "zvr2qsf92de.1",
@@ -30,18 +30,11 @@
       "inline": [
         {
           "id": "zvr2qsf92de.34",
-          "text": "Exams App, first-release prototype. Version: v0.1.0. Status: approved by Ian on 2026-12-01. Stage: Stage 1 (Plan) of Anthropic's AI-native SDLC playbook. Editable source: the \"Intent\" doc in Claude; this file is its export at "
+          "text": "Exams App, first-release prototype. Version: v0.1.0. Status: approved by Ian on 2026-12-01. Stage: Stage 1 (Plan) of Anthropic's AI-native SDLC playbook. "
         },
         {
-          "id": "zvr2qsf92de.260",
-          "text": "intent/intent.md",
-          "marks": {
-            "code": true
-          }
-        },
-        {
-          "id": "zvr2qsf92de.276",
-          "text": " in the repository."
+          "id": "zvr2qsf92de.12665",
+          "text": "Editable source: artifacts/intent in the repository (aligned with the \"Intent\" doc in Claude)."
         }
       ]
     },
@@ -950,7 +943,11 @@
                 },
                 {
                   "id": "zvr2qsf92de.3882",
-                  "text": " this document is the editable source. Once approved, it is exported once to intent/intent.md, versioned in git."
+                  "text": " "
+                },
+                {
+                  "id": "zvr2qsf92de.12759",
+                  "text": "this native Open Artifact document (artifacts/intent) is the single editable source versioned in git."
                 }
               ]
             }
