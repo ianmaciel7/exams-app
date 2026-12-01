@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Exams App</title>
+<script src="./support.js"></script>
+<script src="/_blob/8d5482dff2a753e07bb6533d4d846125"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+.ex{--ex-violet:#8b5cf6;--ex-blue:#3b8cf5;--ex-link:#1d6fe0;--ex-green:#22c55e;--ex-ink:#0b0b0c;--ex-on-ink:#fff;--ex-text:#111113;--ex-text-2:#6e6e73;--ex-line:#e6e6ea;--ex-surface:#fff;--ex-surface-2:#f7f7f8;--ex-surface-3:#e9e9ec;--ex-bubble:#efeff1;--ex-focus:#2563eb;--ex-warn-bg:#fff4ed;--ex-warn:#b45309;--bg1:#eaf2ff;--bg2:#a9cdfb;--bg3:#6aa6f5;--ink3:#9a9aa6;--soft:#e6f0ff;--ease:cubic-bezier(.22,1,.36,1);--spring:cubic-bezier(.34,1.56,.64,1);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Segoe UI",Roboto,system-ui,sans-serif;color:var(--ex-text);position:relative;overflow:hidden;box-sizing:border-box;background:radial-gradient(120% 90% at 85% 0,var(--bg3),transparent 60%),linear-gradient(160deg,var(--bg1),var(--bg2));transition:background .4s}
+.ex[data-theme=dark]{--ex-link:#6aa8ff;--ex-ink:#f2f2f3;--ex-on-ink:#111113;--ex-text:#ececec;--ex-text-2:#a0a0a6;--ex-line:#2c2c2e;--ex-surface:#1c1c1c;--ex-surface-2:#161616;--ex-surface-3:#2a2a2c;--ex-bubble:#2a2a2c;--ex-focus:#6aa8ff;--ex-warn-bg:#3a2414;--ex-warn:#fdba74;--bg1:#0f1b2e;--bg2:#17335c;--bg3:#1f4f94;--ink3:#74747f;--soft:#1c2c47}
+.ex *{box-sizing:border-box;margin:0}
+.ex button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.ex .app{position:absolute;inset:24px;background:var(--ex-surface);border-radius:22px;display:grid;grid-template-columns:320px 1fr;overflow:hidden;box-shadow:0 30px 80px -20px rgba(20,60,130,.35),0 0 0 1px rgba(0,0,0,.04);transition:background .4s}
+.ex.ph .app{inset:0;border-radius:0;display:block}
+.ex .side{background:var(--ex-surface-2);display:flex;flex-direction:column;border-right:1px solid var(--ex-line);min-height:0;transition:background .4s}
+.ex .brand{display:flex;align-items:center;gap:10px;padding:18px 18px 10px;font-weight:600;font-size:15px}
+.ex .brand .av{width:28px;height:28px}
+.ex h2.cap{font-size:12px;font-weight:600;color:var(--ink3);text-transform:uppercase;letter-spacing:.06em;padding:10px 20px 6px}
+.ex .list{padding:0 10px;display:flex;flex-direction:column;gap:2px;overflow:auto;flex:1}
+.ex .item{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:8px 12px;border-radius:12px;text-align:left;transition:background .2s,transform .25s var(--spring)}
+.ex .item:hover{background:var(--ex-surface-3)}.ex .item:active{transform:scale(.975)}.ex .item.sel{background:var(--ex-surface-3)}
+.ex .item b{display:block;font-size:15px;font-weight:500;line-height:20px}
+.ex .item small{display:block;color:var(--ex-text-2);font-size:13px;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ex .av{width:44px;height:44px;display:block;flex:none;overflow:visible;cursor:pointer}
+.ex .av .b{transform-box:fill-box;transform-origin:center}
+.ex .av .ex-eye{transform-box:fill-box;transform-origin:center}
+.ex .foot{padding:14px 20px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--ex-line)}
+.ex .main{display:flex;flex-direction:column;min-width:0;min-height:0;position:relative;height:100%;background:var(--ex-surface);transition:background .4s}
+.ex .top{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid var(--ex-line);min-height:64px}
+.ex .top .av{width:30px;height:30px}
+.ex .top h1{font-size:15px;font-weight:500;line-height:1.2;min-width:0}
+.ex .top h1 small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px;font-weight:450;color:var(--ex-text-2)}
+.ex .sp{flex:1}
+.ex .pill{height:36px;padding:0 14px;border-radius:999px;background:var(--ex-bubble);font-size:13px;font-weight:550;display:inline-flex;align-items:center;gap:6px;transition:background .2s,transform .25s var(--spring)}
+.ex .pill:hover{background:var(--ex-surface-3)}.ex .pill:active{transform:scale(.95)}
+.ex .tbtn{width:36px;height:36px;margin-left:auto;border-radius:50%;background:var(--ex-bubble);display:grid;place-items:center;transition:transform .2s var(--ease),background .2s}
+.ex .tbtn:hover{background:var(--ex-surface-3)}.ex .tbtn:active{transform:scale(.9)}
+.ex .back{display:none;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;margin-left:-8px}
+.ex.ph .back{display:flex}
+.ex .bar{height:3px;background:var(--ex-line)}.ex .bar i{display:block;height:100%;background:var(--ex-blue);border-radius:3px;transition:width .5s var(--ease)}
+.ex .stage{flex:1;overflow:auto;min-height:0}
+.ex .q{max-width:780px;margin:0 auto;padding:28px 24px 40px}
+.ex.ph .q{padding:20px 18px 32px}
+.ex .titlebox{border:1px solid var(--ex-line);border-radius:18px;padding:16px 20px;text-align:center;margin-bottom:20px;display:grid;gap:2px}
+.ex .titlebox b{font-size:17px;font-weight:650}.ex .titlebox span{color:var(--ex-text-2);font-size:13px}.ex .titlebox strong{font-size:14px;margin-top:4px}
+.ex .qcard{background:var(--ex-surface);border:1px solid var(--ex-line);border-radius:18px;margin-bottom:18px;overflow:hidden;animation:exrise .5s var(--ease) both;animation-delay:calc(var(--i,0)*45ms)}
+@keyframes exrise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.ex .qhead{display:flex;align-items:center;gap:10px;color:#fff;padding:10px 20px;font-size:14px}
+.ex .qhead b{font-weight:650}.ex .qhead i{margin-left:auto;font-style:normal;opacity:.95;text-align:right}.ex .qhead .an{background:rgba(255,255,255,.22);padding:2px 10px;border-radius:999px;font-size:12px}
+.ex .qbody{padding:18px 20px 20px}
+.ex .text{font-size:16px;line-height:1.6;white-space:pre-line}
+.ex .sup{background:var(--ex-bubble);border-radius:18px;padding:4px 16px;margin-bottom:20px}
+.ex .sup summary{cursor:pointer;font-weight:600;font-size:13px;color:var(--ex-text-2);padding:10px 0}
+.ex .sup .text{font-size:15.5px;margin-bottom:12px;max-height:240px;overflow:auto}
+.ex figure{margin:16px 0;background:var(--ex-bubble);border-radius:18px;padding:10px;overflow:hidden}
+.ex figure img{max-width:100%;display:block;margin:0 auto;border-radius:10px}
+.ex .tbl{margin:16px 0;border:1px solid var(--ex-line);border-radius:14px;overflow:auto}
+.ex .tbl table{border-collapse:collapse;width:100%;font-size:14.5px}
+.ex .tbl td{padding:9px 14px;text-align:left;border-bottom:1px solid var(--ex-line)}
+.ex .tbl .cap2{padding:8px 14px;font-size:13px;color:var(--ex-text-2)}
+.ex .opts{display:flex;flex-direction:column;gap:10px;margin-top:18px;padding:0;list-style:none}
+.ex .opt{display:grid;grid-template-columns:1.4em 1fr;gap:12px;align-items:start;padding:12px 16px;border-radius:18px;background:var(--ex-bubble);line-height:22px;font-size:15px;transition:background .2s,transform .3s var(--spring)}
+.ex .opt:hover{background:var(--ex-surface-3);transform:translateX(3px)}
+.ex .opt .k{font-weight:600;color:var(--ex-text-2)}
+.ex .opt img{max-width:100%;display:block;margin-top:8px;border-radius:8px}
+.ex .note{margin-top:18px;font-size:14px;background:var(--ex-warn-bg);color:var(--ex-warn);padding:12px 16px;border-radius:14px}
+.ex .foot2{display:grid;gap:12px;padding:6px 0 10px}
+.ex .vp{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--ex-text-2)}
+.ex .vbar{height:4px;background:var(--ex-line);border-radius:4px;overflow:hidden}.ex .vbar i{display:block;height:100%;background:var(--ex-green);border-radius:4px;transition:width .5s var(--ease)}
+.ex .pager{display:flex;align-items:center;gap:6px;justify-content:center;flex-wrap:wrap}
+.ex .pager button{min-width:38px;height:38px;border-radius:999px;font-size:13px;font-weight:550;background:var(--ex-bubble);padding:0 12px;transition:transform .25s var(--spring),background .2s}
+.ex .pager button:hover{background:var(--ex-surface-3);transform:translateY(-2px)}
+.ex .fb{display:flex;justify-content:space-between;gap:12px}
+.ex .fb .pill{height:44px;padding:0 20px}
+.ex .next2{height:44px;padding:0 22px;border-radius:999px;background:var(--ex-green);color:#fff;font-weight:600;font-size:14px;transition:transform .25s var(--spring),filter .2s}
+.ex .next2:hover{transform:translateY(-2px);filter:brightness(1.05)}.ex .next2:active{transform:scale(.96)}
+.ex .grid{position:absolute;right:16px;bottom:16px;width:min(480px,calc(100% - 32px));background:var(--ex-surface);border-radius:20px;padding:14px;box-shadow:0 20px 50px -10px rgba(0,0,0,.28),0 0 0 1px var(--ex-line);display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px;max-height:55%;overflow:auto;z-index:5}
+.ex .grid button{height:40px;border-radius:12px;background:var(--ex-bubble);font-size:13px;font-weight:550;transition:transform .2s var(--spring),background .2s}
+.ex .grid button:hover{background:var(--ex-surface-3);transform:scale(1.08)}
+.ex .hero{flex:1;display:grid;place-content:center;justify-items:center;text-align:center;padding:30px;gap:10px;animation:exrise .7s var(--ease) both}
+.ex .hero>.av{width:112px;height:112px;margin-bottom:10px}
+.ex .hero h1{font-size:26px;letter-spacing:-.02em}
+.ex .hero p{color:var(--ex-text-2);max-width:360px;line-height:1.5}
+.ex .cards{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap;justify-content:center}
+.ex .card{display:flex;gap:12px;align-items:center;background:var(--ex-bubble);padding:12px 18px 12px 12px;border-radius:18px;text-align:left;transition:transform .3s var(--spring),background .2s}
+.ex .card:hover{background:var(--ex-surface-3);transform:translateY(-3px)}
+.ex .card b{display:block;font-size:14.5px}.ex .card small{color:var(--ex-text-2);font-size:12.5px}
+.ex.ph .side,.ex.ph .main{position:absolute;inset:0;transition:transform .45s var(--ease)}
+.ex.ph .side{border:0;background:var(--ex-surface)}
+.ex.ph .main{transform:translateX(100%)}
+.ex.ph.reading .main{transform:none}
+.ex.ph.reading .side{transform:translateX(-24%)}
+.ex.ph:not(.reading) .main{pointer-events:none}
+.ex.ph .hero{display:none}
+.ex.ph .item{grid-template-columns:56px 1fr;padding:12px}.ex.ph .item .av{width:56px;height:56px}
+.ex.ph .grid{right:10px;bottom:10px}
+.ex .ui-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){.ex *{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</helmet>
+<div class="ex {{cls}}" data-theme="{{theme}}" style="width:{{w}}px;height:{{h}}px">
+  <div class="app">
+    <aside class="side">
+      <div class="brand">
+        <svg class="av" data-p="playful" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="#f97316"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
+        Exams
+        <button class="tbtn" type="button" aria-label="Alternar modo claro e escuro" onClick="{{toggleTheme}}">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <sc-if value="{{isDark}}" hint-placeholder-val="{{ false }}"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="currentColor"/></sc-if>
+            <sc-if value="{{isLight}}" hint-placeholder-val="{{ true }}"><g><circle cx="12" cy="12" r="4.5"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.9" y1="4.9" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.1" y2="19.1"/><line x1="4.9" y1="19.1" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.1" y2="4.9"/></g></sc-if>
+          </svg>
+        </button>
+      </div>
+      <h2 class="cap">Concursos</h2>
+      <div class="list">
+        <sc-for list="{{exams}}" as="e" hint-placeholder-count="2">
+          <button class="item {{e.selClass}}" type="button" onClick="{{e.open}}">
+            <svg class="av" data-p="{{e.persona}}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="{{e.color}}"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
+            <span><b>{{e.name}}</b><small>{{e.sub}}</small><small>{{e.count}} questões</small></span>
+          </button>
+        </sc-for>
+      </div>
+      <div class="foot">Protótipo · provas oficiais de referência</div>
+    </aside>
+    <section class="main">
+      <sc-if value="{{showHero}}" hint-placeholder-val="{{ true }}">
+        <div class="hero">
+          <svg class="av" data-p="curious" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="#8b5cf6"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
+          <h1>Escolha um concurso</h1>
+          <p>Selecione uma prova na barra lateral para ler as questões originais.</p>
+          <div class="cards">
+            <sc-for list="{{exams}}" as="e" hint-placeholder-count="2">
+              <button class="card" type="button" onClick="{{e.open}}">
+                <svg class="av" data-p="{{e.persona}}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="{{e.color}}"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
+                <span><b>{{e.name}}</b><small>{{e.cargo}}</small></span>
+              </button>
+            </sc-for>
+          </div>
+        </div>
+      </sc-if>
+      <sc-if value="{{reading}}" hint-placeholder-val="{{ false }}">
+        <div class="top">
+          <button class="back" type="button" aria-label="Concursos" onClick="{{goBack}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+          <svg class="av" data-p="{{cur.persona}}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="{{cur.color}}"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
+          <h1>{{cur.name}}<small>{{cur.meta}}</small></h1>
+          <span class="sp"></span>
+          <button class="pill" type="button" onClick="{{toggleGrid}}">Questões</button>
+        </div>
+        <div class="bar"><i style="width:{{topProg}}"></i></div>
+        <div class="stage" id="exstage">
+          <div class="q">
+            <div class="titlebox"><b>{{cur.name}} · Questões da prova</b><span>{{cur.cargo}} · {{cur.banca}}</span><strong>{{cur.count}} questões</strong></div>
+            <sc-for list="{{cards}}" as="c" hint-placeholder-count="2">
+              <article class="qcard" style="--i:{{c.i}}">
+                <header class="qhead" style="background:{{cur.color}}"><b>Questão #{{c.n}}</b><sc-if value="{{c.annulled}}" hint-placeholder-val="{{ false }}"><span class="an">Anulada</span></sc-if><i>{{c.subject}}</i></header>
+                <div class="qbody">
+                  <sc-if value="{{c.hasSup}}" hint-placeholder-val="{{ false }}">
+                    <details class="sup" open><summary>Texto de apoio</summary><div class="text">{{c.supText}}</div>
+                      <sc-for list="{{c.supImages}}" as="im" hint-placeholder-count="1"><figure><img src="{{im.src}}" alt="Figura de apoio"></figure></sc-for>
+                    </details>
+                  </sc-if>
+                  <div class="text">{{c.text}}</div>
+                  <sc-for list="{{c.images}}" as="im" hint-placeholder-count="1"><figure><img src="{{im.src}}" alt="Figura da questão"></figure></sc-for>
+                  <sc-for list="{{c.tables}}" as="t" hint-placeholder-count="1">
+                    <div class="tbl"><div class="cap2">{{t.caption}}</div><table><tbody>
+                      <sc-for list="{{t.rows}}" as="r" hint-placeholder-count="2"><tr><sc-for list="{{r.cells}}" as="cell" hint-placeholder-count="2"><td style="{{r.style}}">{{cell.t}}</td></sc-for></tr></sc-for>
+                    </tbody></table></div>
+                  </sc-for>
+                  <ol class="opts">
+                    <sc-for list="{{c.options}}" as="o" hint-placeholder-count="4">
+                      <li class="opt"><span class="k">{{o.key}}</span><div>{{o.text}}<sc-for list="{{o.images}}" as="im" hint-placeholder-count="1"><img src="{{im.src}}" alt=""></sc-for></div></li>
+                    </sc-for>
+                  </ol>
+                  <sc-if value="{{c.annulled}}" hint-placeholder-val="{{ false }}"><p class="note">Questão anulada pela banca organizadora.</p></sc-if>
+                </div>
+              </article>
+            </sc-for>
+            <footer class="foot2">
+              <div class="vp"><span>Página {{pageNum}} de {{pageCount}}</span><span>Questões {{rangeA}}-{{rangeB}} de {{cur.count}}</span></div>
+              <div class="vbar"><i style="width:{{footProg}}"></i></div>
+              <div class="pager"><sc-for list="{{pager}}" as="p" hint-placeholder-count="7"><button type="button" aria-label="Página {{p.n}}" style="{{p.style}}" onClick="{{p.go}}">{{p.n}}</button></sc-for></div>
+              <div class="fb"><button class="pill" type="button" style="opacity:{{prevOp}}" onClick="{{prev}}">← Anteriores</button><button class="next2" type="button" style="opacity:{{nextOp}}" onClick="{{next}}">Próximas questões →</button></div>
+            </footer>
+          </div>
+        </div>
+        <sc-if value="{{gridOpen}}" hint-placeholder-val="{{ false }}">
+          <div class="grid"><sc-for list="{{gridItems}}" as="g" hint-placeholder-count="10"><button type="button" style="{{g.style}}" onClick="{{g.go}}">{{g.n}}</button></sc-for></div>
+        </sc-if>
+      </sc-if>
+    </section>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"device":{"editor":"enum","options":["desktop","phone"],"default":"desktop"},"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"exam":{"editor":"enum","options":["","dataprev-2026","ppsa-2025"],"default":""},"page":{"editor":"int","default":0,"min":0,"max":6},"w":{"editor":"int","default":1180},"h":{"editor":"int","default":780},"$preview":{"width":1180,"height":780}}'>
+class Component extends DCLogic {
+  componentDidMount() {
+    fetch('/_blob/a97e42bd85f30e6a7f2d53ac802d004f').then(r => r.json()).then(d => this.setState({ data: d })).catch(() => {});
+    this.wireLife();
+  }
+  gv(k, dflt) { const s = this.state || {}; return s[k] !== undefined ? s[k] : dflt; }
+  wireLife() {
+    const seen = new WeakSet();
+    let n = 0;
+    const wake = () => document.querySelectorAll('.ex .av').forEach(v => {
+      if (!seen.has(v)) { seen.add(v); if (window.ExamsCharacter) window.ExamsCharacter.create(v, { seed: (v.dataset.p || 'x') + ':' + (n++) + ':' + Math.random() }); }
+    });
+    new MutationObserver(wake).observe(document.body, { childList: true, subtree: true });
+    wake();
+  }
+  renderVals() {
+    const PER = 10;
+    const COLOR = { 'dataprev-2026': '#8b5cf6', 'ppsa-2025': '#22c55e' };
+    const PERSONA = { 'dataprev-2026': 'curious', 'ppsa-2025': 'shy' };
+    const data = this.gv('data', []) || [];
+    const theme = this.gv('theme', this.props.theme || 'light');
+    const phone = (this.props.device || 'desktop') === 'phone';
+    const examId = this.gv('examId', this.props.exam || '');
+    const reading = !!examId && data.some(e => e.id === examId);
+    const cur0 = data.find(e => e.id === examId);
+    const page0 = this.gv('page', Number(this.props.page) || 0);
+    const gridOpen = this.gv('grid', false);
+    const open = (id) => () => this.setState({ examId: id, page: 0, grid: false, mobileReading: true });
+    const exams = data.map(e => ({
+      name: e.name, cargo: e.cargo, sub: e.cargo + ' · ' + e.banca, count: e.questions.length,
+      color: COLOR[e.id] || '#3b8cf5', persona: PERSONA[e.id] || 'curious',
+      selClass: e.id === examId ? 'sel' : '', open: open(e.id)
+    }));
+    const out = {
+      theme, isDark: theme === 'dark', isLight: theme !== 'dark', exams, reading, showHero: !reading,
+      cls: (phone ? 'ph' : '') + ((reading && this.gv('mobileReading', true)) ? ' reading' : ''),
+      w: Number(this.props.w) || (phone ? 390 : 1180), h: Number(this.props.h) || (phone ? 844 : 780),
+      toggleTheme: () => this.setState({ theme: theme === 'dark' ? 'light' : 'dark' }),
+      goBack: () => this.setState({ mobileReading: false }),
+      toggleGrid: () => this.setState({ grid: !gridOpen }),
+      cur: { name: '', cargo: '', banca: '', meta: '', count: 0, color: '#8b5cf6', persona: 'curious' },
+      cards: [], pager: [], gridItems: [], topProg: '0%', footProg: '0%', pageNum: 1, pageCount: 1, rangeA: 0, rangeB: 0,
+      prevOp: 1, nextOp: 1, prev: () => {}, next: () => {}, gridOpen
+    };
+    if (!cur0) return out;
+    const N = cur0.questions.length, pages = Math.ceil(N / PER), pg = Math.min(Math.max(page0, 0), pages - 1);
+    const a = pg * PER, b = Math.min(a + PER, N);
+    const goTo = (p, dir) => () => { this.setState({ page: p, grid: false }); const st = document.getElementById('exstage'); if (st) st.scrollTop = 0; };
+    const d = cur0.date ? ' · ' + cur0.date.split('-').reverse().join('/') : '';
+    out.cur = { name: cur0.name, cargo: cur0.cargo, banca: cur0.banca, meta: cur0.cargo + ' · ' + cur0.banca + d, count: N, color: COLOR[cur0.id] || '#3b8cf5', persona: PERSONA[cur0.id] || 'curious' };
+    out.cards = cur0.questions.slice(a, b).map((q, k) => {
+      const sp = q.supportId && cur0.supports && cur0.supports[q.supportId];
+      return {
+        i: k, n: q.n, subject: q.subject || '', annulled: !!q.annulled, text: q.text,
+        hasSup: !!sp, supText: sp ? sp.text : '', supImages: sp ? (sp.images || []).map(s => ({ src: s })) : [],
+        images: (q.images || []).map(s => ({ src: s })),
+        tables: (q.tables || []).map(t => ({ caption: t.caption || '', rows: t.rows.map((r, ri) => ({ style: ri === 0 ? 'font-weight:600;background:var(--ex-bubble)' : '', cells: r.map(c => ({ t: c })) })) })),
+        options: (q.options || []).map(o => ({ key: o.key, text: o.text, images: (o.images || []).map(s => ({ src: s })) }))
+      };
+    });
+    out.pager = Array.from({ length: pages }, (_, p) => ({ n: p + 1, style: p === pg ? 'background:var(--ex-ink);color:var(--ex-on-ink)' : '', go: goTo(p) }));
+    out.gridItems = cur0.questions.map((q, i) => ({ n: q.n, style: (i >= a && i < b ? 'background:var(--ex-ink);color:var(--ex-on-ink);' : '') + (q.annulled ? 'text-decoration:line-through;color:var(--ex-warn);' : ''), go: goTo(Math.floor(i / PER)) }));
+    out.topProg = ((pg + 1) / pages * 100) + '%';
+    out.footProg = (b / N * 100).toFixed(1) + '%';
+    out.pageNum = pg + 1; out.pageCount = pages; out.rangeA = a + 1; out.rangeB = b;
+    out.prevOp = pg === 0 ? 0.35 : 1; out.nextOp = pg === pages - 1 ? 0.35 : 1;
+    out.prev = pg === 0 ? () => {} : goTo(pg - 1);
+    out.next = pg === pages - 1 ? () => {} : goTo(pg + 1);
+    return out;
+  }
+}
+</script>
+</body>
+</html>
