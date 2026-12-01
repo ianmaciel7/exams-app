@@ -1,23 +1,23 @@
 # Exams App
-- Sistema pessoal de concursos públicos do Ian: histórico de editais, provas, questões, gabaritos, resultados, anotações; relações entre bancas, cargos, disciplinas, assuntos; detectar erros recorrentes; revisão com recuperação ativa e repetição espaçada.
-- Uso pessoal do Ian; abrir para outros concurseiros é possível no futuro, não prioridade.
-- Repo: https://github.com/ianmaciel7/exams-app (branches main, dev, stag). Tarefas com GitHub partem da dev atual e usam dev como base do PR.
-- Idioma: conversa em português; documentos do projeto em inglês.
-- GitHub como fonte única, usado por várias IAs: AGENTS.md na raiz (CLAUDE.md importa @AGENTS.md), GitHub Flow com PRs.
-- Sincronização da memória (decidido 01/12): esta memória deve ficar espelhada em .serena/memories/ no repo (dev), para o Serena e outras IAs. Toda atualização relevante da memória vira um PR para a dev atualizando esses arquivos.
-- Processo: AI-native SDLC playbook da Anthropic (Plan, Design, Build, Test, Deploy, Maintain). Stage 1 Intent aprovado; Stage 2 Design: Spec aprovado, depois Brand Exploration > Brand Guidelines > Design System > Motion > Screens > Interactive Prototype > Design Review (pontos internos = adaptação do projeto). Stage 3+ bloqueadas. Nunca avançar sem aprovação explícita. Diferenciar oficial de adaptação. Não inventar padrões oficiais; sem etapas, documentos ou funcionalidades extras.
-- Claude Design standalone será desativado em 14/12/2026: Design System e protótipos feitos com Artifacts integrados ao Claude.
-- Reset 01/12 (histórico): o Ian apagou no Claude os Artifacts de marca antigos e o PR #37 removeu artifacts/exams-app, brand-exploration e brand-exploration-2026 antigos (recuperáveis pelo Git). Depois, a dev recebeu novos trabalhos de marca: artifacts/brand-exploration/research-strategy e artifacts/brand-exploration/visual-benchmark (PRs #39 a #41). O AGENTS.md situa o projeto no ponto de aprovação de Brand Exploration; confira a dev antes de assumir o estado. Nada de marca está aprovado.
-- Fontes: aprovadas = Docs nativos do Open Artifact em artifacts/intent e artifacts/spec na dev (fonte única versionada; sem Markdown duplicado no Git, só exports temporários com open-artifact export). Alterações aprovadas vão num PR para a dev e depois os Docs do Claude são alinhados ao commit mesclado. Em divergência, vale a dev.
-- Docs no Claude = revisão, comentário e histórico: Intent (https://claude.ai/artifact/DtArvvmabd2fkLPXrRnDiw) e Spec (https://claude.ai/artifact/84pyAZyZ9rd2AGe5Ct8eJm). A aba Spec dentro do Intent é só referência histórica.
-- Design Direction & Research Brief 2026: o Ian tem um Markdown próprio (referência complementar, não etapa oficial); ainda não foi recebido.
-- References/exams guarda os PDFs de referência: não mover nem copiar para o GitHub.
-- Escopo = só prototipação para validar identidade visual, Design System, Motion, layout, responsividade e navegação. Sem auth, usuários, banco, backend, pagamentos ou infra.
-- Fluxo do protótipo: abrir app sem concurso selecionado > sidebar com concursos > escolher DATAPREV 2026 ou PPSA 2025 > ver questões reais (enunciado, alternativas, imagens, tabelas) > navegar. Fora: resolver/corrigir, filtros, busca, simulados, cronômetro, relatórios, anotações, memória da última questão. Questões anuladas aparecem como no original, sem gabarito.
-- Provas de referência (só documentos oficiais):
-  - DATAPREV 2026: Analista de TI, Desenvolvimento de Software, FGV, caderno Tipo 1, 70 questões (A–E), aplicada 11/10/2026. Q58 anulada.
-  - PPSA 2025: Analista de TI, Desenvolvimento de Sistemas, cargo 303, IDCAP, 60 questões (A–D), aplicada 29/06/2025. Arquivo disponível é "prova matriz" com "(Correta: X)", não exibir.
-- Critérios de aprovação do protótipo: selecionar os dois concursos na sidebar; ler e navegar questões de ambos; conteúdo fiel à prova original; desktop e celular; identidade, DS, layout e animações consistentes e aprovados pelo Ian; fluxo completo percorrível.
-- Fora também: grafo de conhecimento, flashcards, repetição espaçada, leitura avançada de PDF, IA.
-- Tentativas anteriores falharam por escopo crescendo cedo, retrabalho, identidade visual/UX fraca.
-- PDFs: /mnt/project-files/References/exams/<orgao>/<ano>/, padrão <orgao>-<ano>-<descricao>.pdf. Pendentes: dataprev/2023 e 2024 (remover?), ppsa-2025-nao-identificado-01/-02.
+- Ian's personal public-exam (concursos) system: history of notices, exams, questions, answer keys, results, notes; relations between boards, positions, subjects, topics; detect recurring mistakes; review with active recall and spaced repetition.
+- Personal use by Ian; opening to other candidates is possible in the future, not a priority.
+- Repo: https://github.com/ianmaciel7/exams-app (branches main, dev, stag). GitHub tasks start from the current dev and use dev as the PR base.
+- Language: conversation in Portuguese; project documents in English.
+- GitHub as the single source, used by several AIs: AGENTS.md at the root (CLAUDE.md imports @AGENTS.md), GitHub Flow with PRs.
+- Memory sync (decided 12/01): this memory must stay mirrored in .serena/memories/ in the repo (dev), for Serena and other AIs. Every relevant memory update becomes a PR to dev updating these files.
+- Process: Anthropic's AI-native SDLC playbook (Plan, Design, Build, Test, Deploy, Maintain). Stage 1 Intent approved; Stage 2 Design: Spec approved, then Brand Exploration > Brand Guidelines > Design System > Motion > Screens > Interactive Prototype > Design Review (internal points = project adaptation). Stage 3+ blocked. Never advance without explicit approval. Distinguish official from adaptation. Do not invent official standards; no extra stages, documents or features.
+- Standalone Claude Design will be shut down on 12/14/2026: Design System and prototypes built with Artifacts integrated into Claude.
+- Reset 12/01 (history): Ian deleted the old brand Artifacts in Claude and PR #37 removed the old artifacts/exams-app, brand-exploration and brand-exploration-2026 (recoverable via Git). Afterwards dev received new brand work: artifacts/brand-exploration/research-strategy and artifacts/brand-exploration/visual-benchmark (PRs #39 to #41). AGENTS.md places the project at the Brand Exploration approval point; check dev before assuming the state. Nothing brand-related is approved.
+- Sources: approved = native Open Artifact Docs in artifacts/intent and artifacts/spec on dev (single versioned source; no duplicate Markdown in Git, only temporary exports via open-artifact export). Approved changes go in a PR to dev, then the Claude Docs are aligned to the merged commit. On divergence, dev wins.
+- Docs in Claude = review, comments and history: Intent (https://claude.ai/artifact/DtArvvmabd2fkLPXrRnDiw) and Spec (https://claude.ai/artifact/84pyAZyZ9rd2AGe5Ct8eJm). The Spec tab inside Intent is historical reference only.
+- Design Direction & Research Brief 2026: Ian has his own Markdown (complementary reference, not an official stage); not yet received.
+- References/exams holds the reference PDFs: do not move or copy them to GitHub.
+- Scope = prototyping only, to validate visual identity, Design System, Motion, layout, responsiveness and navigation. No auth, users, database, backend, payments or infra.
+- Prototype flow: open app with no exam selected > sidebar with exams > choose DATAPREV 2026 or PPSA 2025 > see real questions (statement, alternatives, images, tables) > navigate. Out: solving/grading, filters, search, mock exams, timer, reports, notes, last-question memory. Annulled questions appear as in the original, without an answer key.
+- Reference exams (official documents only):
+  - DATAPREV 2026: IT Analyst, Software Development, FGV, Type 1 booklet, 70 questions (A–E), held 2026-10-11. Q58 annulled.
+  - PPSA 2025: IT Analyst, Systems Development, position 303, IDCAP, 60 questions (A–D), held 2025-06-29. The available file is a "prova matriz" with "(Correta: X)", do not display.
+- Prototype approval criteria: select both exams in the sidebar; read and navigate the questions of both; content faithful to the original exam; desktop and mobile; identity, DS, layout and animations consistent and approved by Ian; full flow walkable.
+- Also out: knowledge graph, flashcards, spaced repetition, advanced PDF reading, AI.
+- Earlier attempts failed due to early scope growth, rework, weak visual identity/UX.
+- PDFs: /mnt/project-files/References/exams/<organization>/<year>/, pattern <organization>-<year>-<description>.pdf. Pending: dataprev/2023 and 2024 (remove?), ppsa-2025-nao-identificado-01/-02.

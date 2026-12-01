@@ -1,20 +1,20 @@
 ---
 name: ai-native-sdlc
-description: Ian segue o "AI-native SDLC playbook" oficial da Anthropic; etapa atual = Product Intent (intent.md), com aprovação explícita por etapa
+description: Ian follows Anthropic's official "AI-native SDLC playbook"; current stage = Product Intent (intent.md), with explicit approval per stage
 metadata:
   type: project
   modified: 2026-12-01T00:08:29.451Z
 ---
 
-Fonte oficial: https://claude.com/resources/articles/the-ai-native-sdlc-playbook (Anthropic). Stage 1 "Plan" produz `intent.md` (problema, resultado proposto, usuários/sistemas afetados, restrições, perguntas em aberto); o playbook sugere pasta `intent/` no repo. Ele não usa o termo "Product Intent" nem fala de Open Artifact; esses são adaptações do Ian.
+Official source: https://claude.com/resources/articles/the-ai-native-sdlc-playbook (Anthropic). Stage 1 "Plan" produces `intent.md` (problem, proposed outcome, affected users/systems, constraints, open questions); the playbook suggests an `intent/` folder in the repo. It does not use the term "Product Intent" nor mention Open Artifact; those are Ian's adaptations.
 
-Etapa Intent concluída em 2026-12-01: intent/intent.md na dev (PR 27). Próxima etapa: Design, só quando o Ian mandar.
+Intent stage completed on 2026-12-01: intent/intent.md on dev (PR 27). Next stage: Design, only when Ian says so.
 
-**Why:** o Ian quer processo rastreável e não quer decisões de produto sem aprovação.
-**How to apply:** não avance de etapa (brand, design, implementação) sem aprovação explícita; separe sempre o que é oficial do que é adaptação.
+**Why:** Ian wants a traceable process and no product decisions without approval.
+**How to apply:** do not advance a stage (brand, design, implementation) without explicit approval; always separate what is official from what is an adaptation.
 
-Em 2026-12-01 o Ian pediu para seguir EXCLUSIVAMENTE o playbook e as orientações oficiais do Claude Design, sem etapas, documentos ou metodologias extras. Isso entra em conflito com as adaptações anteriores (Open Artifact, etapas separadas de Brand/DS/Motion): confirme com ele antes de usá-las.
+On 2026-12-01 Ian asked to follow EXCLUSIVELY the playbook and the official Claude Design guidance, with no extra stages, documents or methodologies. This conflicts with earlier adaptations (Open Artifact, separate Brand/DS/Motion stages): confirm with Ian before using them.
 
-Atualização 2026-12-01: o Claude Design standalone será desativado em 14/12/2026 (artigo oficial de migração: https://support.claude.com/en/articles/17440474). Design System e protótipos devem ser feitos com os Artifacts integrados ao Claude (tipos Design, Design System etc.). O resto do playbook continua valendo; só a ferramenta de design muda. Nada de implementação com Claude Code antes de o Ian aprovar o protótipo.
+Update 2026-12-01: standalone Claude Design will be shut down on 2026-12-14 (official migration article: https://support.claude.com/en/articles/17440474). Design System and prototypes must be built with the Artifacts integrated into Claude (Design, Design System types, etc.). The rest of the playbook still applies; only the design tool changes. No implementation with Claude Code before Ian approves the prototype.
 
-Idioma dos artefatos do SDLC (intent, spec etc.): INGLÊS (pedido do Ian em 2026-12-01). Conversa no chat continua em português.
+Language of SDLC artifacts (intent, spec, etc.): ENGLISH (Ian's request, 2026-12-01). Chat conversation stays in Portuguese.
