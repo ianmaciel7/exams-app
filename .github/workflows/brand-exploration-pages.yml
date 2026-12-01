@@ -90,7 +90,7 @@ jobs:
           path: /tmp/capture-parts
       - name: Merge and verify capture provenance
         run: |
-          node scripts/merge-board-captures.cjs /tmp/capture-parts _site
+          env -u GITHUB_SHA node scripts/merge-board-captures.cjs /tmp/capture-parts _site
           touch _site/.nojekyll
       - name: Upload downloadable board evidence
         uses: actions/upload-artifact@v4
