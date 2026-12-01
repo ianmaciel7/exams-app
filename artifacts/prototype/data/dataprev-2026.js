@@ -6,6 +6,32 @@ window.EXAMS = (window.EXAMS||[]).concat([
  "cargo": "Analista de Tecnologia da Informação — Desenvolvimento de Software",
  "date": "2026-10-11",
  "optionsCount": 5,
+ "supports": {
+  "s9": {
+   "text": "ATENÇÃO: O texto a seguir refere-se às duas próximas questões.\nLeia o texto abaixo, sobre gestão e governança.\nA governança não se confunde com gestão: enquanto a gestão executa atividades e processos, a governança direciona, define políticas, estabelece prioridades e supervisiona resultados, garantindo que os objetivos organizacionais da empresa sejam alcançados de forma ética e eficiente . Ela envolve a definição de responsabilidades, a alocação de recursos e a criação de mecanismos de controle de atividades e monitoramento.",
+   "images": []
+  },
+  "s11": {
+   "text": "ATENÇÃO: O texto a seguir refere-se às duas próximas questões.\nUm Analista de Negócios de TI desempenha um papel crucial em unir a tecnologia e os objetivos empresariais. Este profissional é responsável por garantir que as soluções de TI estejam alinhadas com as necessidades e objetivos empresariais, promovendo assim eficiência e inovação. Dentro da categoria de alinhamento entre TI e negócios, o Analista de Negócios de TI (IT BA) identifica áreas de melhoria, documenta requisitos e garante que as soluções tecnológicas sejam implementadas de forma eficaz para aprimorar os processos estruturais das empresas modernas.",
+   "images": []
+  },
+  "s13": {
+   "text": "READ TEXT I AND ANSWER NEXT SEVEN QUESTIONS.\nTEXT I\nAI is getting better at writing. Humans must get better at editing.\nWriting is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.\nFor human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]\nIf LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.\nFirst, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”\nSecond, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi- directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.\nFinally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.\n“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.\nAdapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting- better-at-writing-humans-must-get-better-at-editing",
+   "images": []
+  },
+  "s20": {
+   "text": "READ TEXT II AND ANSWER NEXT TWO QUESTIONS.\nTEXT II\nFrom: https://www.rishabhsoft.com/wp-content/uploads/2024/01/Blog\\Pros-and- Cons-of-Cloud-Computing_Image.jpg",
+   "images": [
+    "img/dataprev-2026/q20-1.png"
+   ]
+  },
+  "s22": {
+   "text": "READ TEXT III AND ANSWER NEXT THREE QUESTIONS.\nTEXT III\nFrom: https://images.cartoonstock.com/lowres/computers-file_cabinet-file- paperwork-unhackable-security-CS630961_low.jpg",
+   "images": [
+    "img/dataprev-2026/q22-1.png"
+   ]
+  }
+ },
  "questions": [
   {
    "n": 1,
@@ -250,9 +276,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 9,
    "subject": "Língua Portuguesa",
-   "text": "ATENÇÃO: O texto a seguir refere-se às duas próximas questões.\nLeia o texto abaixo, sobre gestão e governança.\nA governança não se confunde com gestão: enquanto a gestão executa atividades e processos, a governança direciona, define políticas, estabelece prioridades e supervisiona resultados, garantindo que os objetivos organizacionais da empresa sejam alcançados de forma ética e eficiente . Ela envolve a definição de responsabilidades, a alocação de recursos e a criação de mecanismos de controle de atividades e monitoramento.\nSobre a estruturação desse texto, assinale a afirmativa correta.",
+   "text": "Sobre a estruturação desse texto, assinale a afirmativa correta.",
    "images": [],
    "tables": [],
+   "supportId": "s9",
    "options": [
     {
      "key": "A",
@@ -280,9 +307,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 10,
    "subject": "Língua Portuguesa",
-   "text": "ATENÇÃO: O texto a seguir refere-se às duas próximas questões.\nLeia o texto abaixo, sobre gestão e governança.\nA governança não se confunde com gestão: enquanto a gestão executa atividades e processos, a governança direciona, define políticas, estabelece prioridades e supervisiona resultados, garantindo que os objetivos organizacionais da empresa sejam alcançados de forma ética e eficiente . Ela envolve a definição de responsabilidades, a alocação de recursos e a criação de mecanismos de controle de atividades e monitoramento.\nNas opções a seguir, assinale aquela que traz uma função diferente do conectivo de.",
+   "text": "Nas opções a seguir, assinale aquela que traz uma função diferente do conectivo de.",
    "images": [],
    "tables": [],
+   "supportId": "s9",
    "options": [
     {
      "key": "A",
@@ -310,9 +338,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 11,
    "subject": "Língua Portuguesa",
-   "text": "ATENÇÃO: O texto a seguir refere-se às duas próximas questões.\nUm Analista de Negócios de TI desempenha um papel crucial em unir a tecnologia e os objetivos empresariais. Este profissional é responsável por garantir que as soluções de TI estejam alinhadas com as necessidades e objetivos empresariais, promovendo assim eficiência e inovação. Dentro da categoria de alinhamento entre TI e negócios, o Analista de Negócios de TI (IT BA) identifica áreas de melhoria, documenta requisitos e garante que as soluções tecnológicas sejam implementadas de forma eficaz para aprimorar os processos estruturais das empresas modernas.\nPela sua estrutura, esse pequeno texto deve ser classificado, quanto ao seu tipo, como",
+   "text": "Pela sua estrutura, esse pequeno texto deve ser classificado, quanto ao seu tipo, como",
    "images": [],
    "tables": [],
+   "supportId": "s11",
    "options": [
     {
      "key": "A",
@@ -340,9 +369,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 12,
    "subject": "Língua Portuguesa",
-   "text": "ATENÇÃO: O texto a seguir refere-se às duas próximas questões.\nUm Analista de Negócios de TI desempenha um papel crucial em unir a tecnologia e os objetivos empresariais. Este profissional é responsável por garantir que as soluções de TI estejam alinhadas com as necessidades e objetivos empresariais, promovendo assim eficiência e inovação. Dentro da categoria de alinhamento entre TI e negócios, o Analista de Negócios de TI (IT BA) identifica áreas de melhoria, documenta requisitos e garante que as soluções tecnológicas sejam implementadas de forma eficaz para aprimorar os processos estruturais das empresas modernas.\nEntre os adjetivos que aparecem nas opções abaixo, assinale aquele que mostra uma opinião do enunciador, indicando uma qualidade.",
+   "text": "Entre os adjetivos que aparecem nas opções abaixo, assinale aquele que mostra uma opinião do enunciador, indicando uma qualidade.",
    "images": [],
    "tables": [],
+   "supportId": "s11",
    "options": [
     {
      "key": "A",
@@ -370,9 +400,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 13,
    "subject": "Língua Inglesa",
-   "text": "• READ TEXT I AND ANSWER NEXT SEVEN QUESTIONS.\nTEXT I\nAI is getting better at writing. Humans must get better at editing.\nWriting is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.\nFor human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]\nIf LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.\nFirst, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”\nSecond, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi- directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.\nFinally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.\n“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.\nAdapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting- better-at-writing-humans-must-get-better-at-editing\nBased on Text I, mark the statements below as true (T) or false (F).\n( ) The first paragraph refers to authors who assert that writing is an easy task. ( ) At times, the tone of LLM-generated prose can be rather inappropriate.\n( ) It is argued that nowadays editing has lost its relevance.\nThe statements are, respectively,",
+   "text": "Based on Text I, mark the statements below as true (T) or false (F).\n( ) The first paragraph refers to authors who assert that writing is an easy task. ( ) At times, the tone of LLM-generated prose can be rather inappropriate.\n( ) It is argued that nowadays editing has lost its relevance.\nThe statements are, respectively,",
    "images": [],
    "tables": [],
+   "supportId": "s13",
    "options": [
     {
      "key": "A",
@@ -400,9 +431,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 14,
    "subject": "Língua Inglesa",
-   "text": "• READ TEXT I AND ANSWER NEXT SEVEN QUESTIONS.\nTEXT I\nAI is getting better at writing. Humans must get better at editing.\nWriting is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.\nFor human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]\nIf LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.\nFirst, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”\nSecond, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi- directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.\nFinally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.\n“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.\nAdapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting- better-at-writing-humans-must-get-better-at-editing\nIn the expression “bout of some painful illness” (1st paragraph), “bout” can be replaced, without significant change in meaning, by",
+   "text": "In the expression “bout of some painful illness” (1st paragraph), “bout” can be replaced, without significant change in meaning, by",
    "images": [],
    "tables": [],
+   "supportId": "s13",
    "options": [
     {
      "key": "A",
@@ -430,9 +462,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 15,
    "subject": "Língua Inglesa",
-   "text": "• READ TEXT I AND ANSWER NEXT SEVEN QUESTIONS.\nTEXT I\nAI is getting better at writing. Humans must get better at editing.\nWriting is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.\nFor human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]\nIf LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.\nFirst, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”\nSecond, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi- directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.\nFinally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.\n“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.\nAdapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting- better-at-writing-humans-must-get-better-at-editing\nIn the first paragraph, the sentence “Now AI has come to the rescue” means that LLMs can",
+   "text": "In the first paragraph, the sentence “Now AI has come to the rescue” means that LLMs can",
    "images": [],
    "tables": [],
+   "supportId": "s13",
    "options": [
     {
      "key": "A",
@@ -460,9 +493,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 16,
    "subject": "Língua Inglesa",
-   "text": "• READ TEXT I AND ANSWER NEXT SEVEN QUESTIONS.\nTEXT I\nAI is getting better at writing. Humans must get better at editing.\nWriting is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.\nFor human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]\nIf LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.\nFirst, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”\nSecond, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi- directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.\nFinally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.\n“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.\nAdapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting- better-at-writing-humans-must-get-better-at-editing\n“For human writers this is a blessing and a curse” (2nd paragraph) contains a(n)",
+   "text": "“For human writers this is a blessing and a curse” (2nd paragraph) contains a(n)",
    "images": [],
    "tables": [],
+   "supportId": "s13",
    "options": [
     {
      "key": "A",
@@ -490,9 +524,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 17,
    "subject": "Língua Inglesa",
-   "text": "• READ TEXT I AND ANSWER NEXT SEVEN QUESTIONS.\nTEXT I\nAI is getting better at writing. Humans must get better at editing.\nWriting is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.\nFor human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]\nIf LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.\nFirst, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”\nSecond, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi- directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.\nFinally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.\n“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.\nAdapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting- better-at-writing-humans-must-get-better-at-editing\nThe word “like” in “bot-busting tools like Pangram are good at spotting” (2nd paragraph) is used in the same way as in",
+   "text": "The word “like” in “bot-busting tools like Pangram are good at spotting” (2nd paragraph) is used in the same way as in",
    "images": [],
    "tables": [],
+   "supportId": "s13",
    "options": [
     {
      "key": "A",
@@ -520,9 +555,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 18,
    "subject": "Língua Inglesa",
-   "text": "• READ TEXT I AND ANSWER NEXT SEVEN QUESTIONS.\nTEXT I\nAI is getting better at writing. Humans must get better at editing.\nWriting is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.\nFor human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]\nIf LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.\nFirst, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”\nSecond, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi- directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.\nFinally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.\n“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.\nAdapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting- better-at-writing-humans-must-get-better-at-editing\nIn the sentence “Anglo-Saxon words are often punchier” (5th paragraph), “punchier” indicates that these words tend to be more",
+   "text": "In the sentence “Anglo-Saxon words are often punchier” (5th paragraph), “punchier” indicates that these words tend to be more",
    "images": [],
    "tables": [],
+   "supportId": "s13",
    "options": [
     {
      "key": "A",
@@ -580,11 +616,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 20,
    "subject": "Língua Inglesa",
-   "text": "READ TEXT II AND ANSWER NEXT TWO QUESTIONS.\nTEXT II\nFrom: https://www.rishabhsoft.com/wp-content/uploads/2024/01/Blog\\Pros-and- Cons-of-Cloud-Computing_Image.jpg\nAs regards the pros and cons of cloud computing, analyse the assertions below:\nI. It may adjust resources depending on the needs.\nII. It can reduce spending according to usage.\nIII. It is immune to all types of cyberattacks.\nChoose the correct answer.",
-   "images": [
-    "img/dataprev-2026/q20-1.png"
-   ],
+   "text": "As regards the pros and cons of cloud computing, analyse the assertions below:\nI. It may adjust resources depending on the needs.\nII. It can reduce spending according to usage.\nIII. It is immune to all types of cyberattacks.\nChoose the correct answer.",
+   "images": [],
    "tables": [],
+   "supportId": "s20",
    "options": [
     {
      "key": "A",
@@ -612,11 +647,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 21,
    "subject": "Língua Inglesa",
-   "text": "READ TEXT II AND ANSWER NEXT TWO QUESTIONS.\nTEXT II\nFrom: https://www.rishabhsoft.com/wp-content/uploads/2024/01/Blog\\Pros-and- Cons-of-Cloud-Computing_Image.jpg\nThe term “vendor lock-in” indicates the customer is in a situation that is",
-   "images": [
-    "img/dataprev-2026/q20-1.png"
-   ],
+   "text": "The term “vendor lock-in” indicates the customer is in a situation that is",
+   "images": [],
    "tables": [],
+   "supportId": "s20",
    "options": [
     {
      "key": "A",
@@ -644,11 +678,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 22,
    "subject": "Língua Inglesa",
-   "text": "READ TEXT III AND ANSWER NEXT THREE QUESTIONS.\nTEXT III\nFrom: https://images.cartoonstock.com/lowres/computers-file_cabinet-file- paperwork-unhackable-security-CS630961_low.jpg\nThe saying that best expresses the point of this cartoon is",
-   "images": [
-    "img/dataprev-2026/q22-1.png"
-   ],
+   "text": "The saying that best expresses the point of this cartoon is",
+   "images": [],
    "tables": [],
+   "supportId": "s22",
    "options": [
     {
      "key": "A",
@@ -676,11 +709,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 23,
    "subject": "Língua Inglesa",
-   "text": "READ TEXT III AND ANSWER NEXT THREE QUESTIONS.\nTEXT III\nFrom: https://images.cartoonstock.com/lowres/computers-file_cabinet-file- paperwork-unhackable-security-CS630961_low.jpg\nThe phrasal verb “looking for” can be replaced, without significant change of meaning, by",
-   "images": [
-    "img/dataprev-2026/q22-1.png"
-   ],
+   "text": "The phrasal verb “looking for” can be replaced, without significant change of meaning, by",
+   "images": [],
    "tables": [],
+   "supportId": "s22",
    "options": [
     {
      "key": "A",
@@ -708,11 +740,10 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 24,
    "subject": "Língua Inglesa",
-   "text": "READ TEXT III AND ANSWER NEXT THREE QUESTIONS.\nTEXT III\nFrom: https://images.cartoonstock.com/lowres/computers-file_cabinet-file- paperwork-unhackable-security-CS630961_low.jpg\nIn the cartoon, the adjective “non-hackable” refers to a system that cannot be",
-   "images": [
-    "img/dataprev-2026/q22-1.png"
-   ],
+   "text": "In the cartoon, the adjective “non-hackable” refers to a system that cannot be",
+   "images": [],
    "tables": [],
+   "supportId": "s22",
    "options": [
     {
      "key": "A",
@@ -1400,7 +1431,7 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 47,
    "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
-   "text": "Considere as tabelas Cliente e Pedido, em que Cliente.CodigoCliente é a chave primária e Pedido.CodigoCliente é uma chave estrangeira que referencia essa coluna.\nAnalise as duas definições a seguir:\nI - FOREIGN KEY (CodigoCliente)\nREFERENCES Cliente(CodigoCliente)\nON DELETE CASCADE\nII - FOREIGN KEY (CodigoCliente)\nREFERENCES Cliente(CodigoCliente)\nON DELETE NO ACTION\nAssinale a opção que apresenta corretamente a diferença entre os comportamentos das duas definições.",
+   "text": "Considere as tabelas Cliente e Pedido, em que Cliente.CodigoCliente é a chave primária e Pedido.CodigoCliente é uma chave estrangeira que referencia essa coluna.\nAnalise as duas definições a seguir:\nI - FOREIGN KEY (CodigoCliente)\n    REFERENCES Cliente(CodigoCliente)\n    ON DELETE CASCADE\nII - FOREIGN KEY (CodigoCliente)\n    REFERENCES Cliente(CodigoCliente)\n    ON DELETE NO ACTION\nAssinale a opção que apresenta corretamente a diferença entre os comportamentos das duas definições.",
    "images": [],
    "tables": [],
    "options": [
@@ -1760,7 +1791,7 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 59,
    "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
-   "text": "Considere a seguinte classe Java:\npublic class CartaoService {\npublic double realizarCompra(double limite, double valor) {\nif (valor > limite) {\nthrow new IllegalArgumentException(\"Limite insuficiente\");\n}\nreturn limite - valor;\n}\n}\nUm desenvolvedor deseja criar um teste utilizando JUnit para verificar que uma compra de valor superior ao limite disponível produz uma IllegalArgumentException, e que a mensagem da exceção é \"Limite insuficiente\".\nO teste foi iniciado da seguinte forma:\nimport static org.junit.jupiter.api.Assertions.*;\nimport org.junit.jupiter.api.*;\nclass CartaoServiceTest {\nprivate final CartaoService service = new CartaoService();\n@__________\nvoid deveRejeitarCompraAcimaDoLimite() {\nvar excecao = __________(\nIllegalArgumentException.class,\n() -> service.realizarCompra(1000, 1500));\n__________(\"Limite insuficiente\", excecao.getMessage());\n}\n}\nAssinale a opção que apresenta, respectivamente, os termos que preenchem as lacunas para que o teste esteja correto.",
+   "text": "Considere a seguinte classe Java:\npublic class CartaoService {\n    public double realizarCompra(double limite, double valor) {\n        if (valor > limite) {\n            throw new IllegalArgumentException(\"Limite insuficiente\");\n        }\n        return limite - valor;\n    }\n}\nUm desenvolvedor deseja criar um teste utilizando JUnit para verificar que uma compra de valor superior ao limite disponível produz uma IllegalArgumentException, e que a mensagem da exceção é \"Limite insuficiente\".\nO teste foi iniciado da seguinte forma:\nimport static org.junit.jupiter.api.Assertions.*;\nimport org.junit.jupiter.api.*;\nclass CartaoServiceTest {\n    private final CartaoService service = new CartaoService();\n    @__________\n    void deveRejeitarCompraAcimaDoLimite() {\n        var excecao = __________(\n                IllegalArgumentException.class,\n                () -> service.realizarCompra(1000, 1500));\n        __________(\"Limite insuficiente\", excecao.getMessage());\n    }\n}\nAssinale a opção que apresenta, respectivamente, os termos que preenchem as lacunas para que o teste esteja correto.",
    "images": [],
    "tables": [],
    "options": [
@@ -1820,7 +1851,7 @@ window.EXAMS = (window.EXAMS||[]).concat([
   {
    "n": 61,
    "subject": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
-   "text": "Analise o código Java a seguir:\npublic class ExemploDataprev {\npublic static void main(String[] args) {\nint limite = 10;\nRunnable r = () -> System.out.println(limite);\nlimite = 20;\nr.run();\n}\n}\nConsiderando as regras da linguagem Java para expressões lambda, assinale a afirmativa correta.",
+   "text": "Analise o código Java a seguir:\npublic class ExemploDataprev {\n    public static void main(String[] args) {\n        int limite = 10;\n        Runnable r = () -> System.out.println(limite);\n        limite = 20;\n        r.run();\n    }\n}\nConsiderando as regras da linguagem Java para expressões lambda, assinale a afirmativa correta.",
    "images": [],
    "tables": [],
    "options": [
