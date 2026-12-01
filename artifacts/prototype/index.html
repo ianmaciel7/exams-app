@@ -144,14 +144,7 @@ tr:last-child td{border-bottom:0}tr:first-child td{font-weight:600;background:va
 /* avatar personalities (mirrors design-system Animated brand identity) */
 .av .b{transform-box:fill-box;transform-origin:center}
 .av .eyes{transform:translate(var(--ex,0px),var(--ey,0px)) scale(1,var(--es,1));transform-box:fill-box;transform-origin:center;transition:transform .2s var(--ease)}
-.av[data-p=curious] .b{animation:av-bob 3.4s ease-in-out infinite}
-.av[data-p=curious] .ex-eye{animation:ex-blink 5s infinite}
-.av[data-p=curious]:hover{--es:1.18}
-.av[data-p=shy] .b{animation:av-sway 5.2s ease-in-out infinite}
-.av[data-p=shy] .ex-eye{animation:av-dblink 3.6s infinite}
-.av[data-p=shy]:hover{--es:.5;transform:scale(.94)}
-.av[data-p=playful] .b{animation:av-hop 1.9s ease-in-out infinite}
-.av[data-p=playful] .ex-eye{animation:ex-blink 2.8s infinite}
+.av[data-p=shy]:hover .eyes{--es:.5}.av[data-p=curious]:hover .eyes{--es:1.18}
 .av[data-p=playful]:hover{animation:av-wiggle .6s var(--spring)}
 .av[data-p=playful] .eyes{transition-duration:.5s;transition-timing-function:var(--spring)}
 .item:hover .av[data-p=curious]{transform:scale(1.1) rotate(-5deg)}
@@ -199,6 +192,33 @@ const PERSONA={'dataprev-2026':'curious','ppsa-2025':'shy','logo':'playful'};
 const $=s=>document.querySelector(s), app=$('#app'), main=$('#main'), list=$('#list');
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const av=(id)=>`<svg class="av" data-p="${PERSONA[id]||'curious'}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="${COLOR[id]||'#3b8cf5'}"/><g class="eyes"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>`;
+/* Random life engine: every avatar draws its own next action at random (never a fixed loop). */
+function startAlive(svg){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const b=svg.querySelector('.b'),eyes=[...svg.querySelectorAll('.ex-eye')],r=(a,z)=>a+Math.random()*(z-a),pick=a=>a[Math.random()*a.length|0];
+  const W={curious:{glance:5,blink:4,dbl:1,tilt:2,hop:1,widen:3,squint:0,wig:0,spin:0,bob:2,fast:1},
+           shy:{glance:4,blink:5,dbl:3,tilt:3,hop:0,widen:0,squint:3,wig:0,spin:0,bob:1,fast:1.1},
+           playful:{glance:3,blink:3,dbl:1,tilt:2,hop:5,widen:1,squint:0,wig:3,spin:1,bob:1,fast:.65},
+           sleepy:{glance:2,blink:6,dbl:0,tilt:2,hop:0,widen:0,squint:4,wig:0,spin:0,bob:3,fast:1.5}}[svg.dataset.p]||{glance:3,blink:4,dbl:1,tilt:2,hop:1,widen:1,squint:1,wig:0,spin:0,bob:1,fast:1};
+  const bag=[];for(const k in W)if(k!=='fast')for(let i=0;i<W[k];i++)bag.push(k);
+  const blink=()=>eyes.forEach(e=>e.animate([{transform:'scaleY(1)'},{transform:'scaleY(.1)'},{transform:'scaleY(1)'}],{duration:r(110,190)}));
+  const hold=(s,ms)=>{eyes.forEach(e=>e.animate([{transform:'scaleY(1)'},{transform:s,offset:.15},{transform:s,offset:.8},{transform:'scaleY(1)'}],{duration:ms,easing:'ease-in-out'}))};
+  const body=(kf,ms,ease='cubic-bezier(.34,1.56,.64,1)')=>b.animate(kf,{duration:ms,easing:ease});
+  const A={
+    blink,dbl(){blink();setTimeout(blink,r(160,260))},
+    glance(){if(typeof lastMove!=='undefined'&&Date.now()-lastMove<1500)return;const x=r(-2.6,2.6),y=r(-2,2);svg.style.setProperty('--ex',x+'px');svg.style.setProperty('--ey',y+'px');setTimeout(()=>{svg.style.setProperty('--ex','0px');svg.style.setProperty('--ey','0px')},r(500,1500))},
+    tilt(){const d=r(4,12)*pick([-1,1]);body([{transform:'rotate(0)'},{transform:`rotate(${d}deg)`,offset:.35},{transform:`rotate(${d}deg)`,offset:.7},{transform:'rotate(0)'}],r(900,1800),'ease-in-out')},
+    hop(){const h=r(3,9);body([{transform:'translateY(0) scale(1)'},{transform:`translateY(${-h}px) scale(.96,1.06)`,offset:.35},{transform:'translateY(0) scale(1.08,.9)',offset:.65},{transform:'none'}],r(500,800),'ease-out')},
+    wig(){const a=r(8,16);body([{transform:'rotate(0)'},{transform:`rotate(${-a}deg)`},{transform:`rotate(${a*.8}deg)`},{transform:`rotate(${-a*.4}deg)`},{transform:'rotate(0)'}],r(500,800))},
+    spin(){body([{transform:'rotate(0) scale(1)'},{transform:'rotate(360deg) scale(1.1)',offset:.7},{transform:'rotate(360deg) scale(1)'}],r(650,950))},
+    bob(){const h=r(2,4);body([{transform:'translateY(0)'},{transform:`translateY(${-h}px)`},{transform:'translateY(0)'}],r(1400,2600),'ease-in-out')},
+    widen(){hold('scaleY(1.2)',r(500,1000))},squint(){hold('scaleY(.5)',r(600,1300))}};
+  (function next(){setTimeout(()=>{if(document.hidden||!svg.isConnected){if(svg.isConnected)next();return}
+    A[pick(bag)]();next()},r(900,4800)*W.fast)})();
+}
+
+const seen=new WeakSet();const wake=root=>root.querySelectorAll('.av').forEach(v=>{if(!seen.has(v)){seen.add(v);startAlive(v)}});
+new MutationObserver(()=>wake(document)).observe(document.body,{childList:true,subtree:true});
 // theme toggle: light / dark, remembered when storage is available
 const root=document.documentElement;
 try{const t=localStorage.getItem('ex-theme');if(t)root.dataset.theme=t}catch(e){}
@@ -247,10 +267,10 @@ document.addEventListener('click',e=>{
 document.addEventListener('keydown',e=>{if(!cur)return;if(e.key==='ArrowRight')go(page+1);if(e.key==='ArrowLeft')go(page-1);if(e.key==='Escape')grid(false)});
 // each personality looks differently: curious follows, shy looks away, playful follows with a spring lag
 const GAZE={curious:p=>[p[0],p[1],2.6],shy:p=>[-p[0],-p[1]*.4+.3,1.7],playful:p=>[p[0],p[1],2.9],sleepy:p=>[p[0]*.4,.8,1.8]};
-document.addEventListener('pointermove',e=>{document.querySelectorAll('.av').forEach(v=>{const r=v.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),d=Math.hypot(dx,dy)||1,m=Math.min(1,d/160),[x,y,k]=(GAZE[v.dataset.p]||GAZE.curious)([dx/d,dy/d]);v.style.setProperty('--ex',(x*m*k).toFixed(2)+'px');v.style.setProperty('--ey',(y*m*k).toFixed(2)+'px')})},{passive:true});
+let lastMove=0;document.addEventListener('pointermove',e=>{lastMove=Date.now();document.querySelectorAll('.av').forEach(v=>{const r=v.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),d=Math.hypot(dx,dy)||1,m=Math.min(1,d/160),[x,y,k]=(GAZE[v.dataset.p]||GAZE.curious)([dx/d,dy/d]);v.style.setProperty('--ex',(x*m*k).toFixed(2)+'px');v.style.setProperty('--ey',(y*m*k).toFixed(2)+'px')})},{passive:true});
 let sx=null;main.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
 main.addEventListener('touchend',e=>{if(sx===null||!cur)return;const d=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(d)>90)go(page+(d<0?1:-1))});
-let h={};try{h=JSON.parse(location.hash.slice(1))}catch(e){}
+wake(document);let h={};try{h=JSON.parse(location.hash.slice(1))}catch(e){}
 if(h.e&&EX.find(x=>x.id===h.e)){open(h.e,h.p||0)}else welcome();
 })();
 </script>
