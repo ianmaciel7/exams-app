@@ -1,6 +1,6 @@
 ---
 name: repo-state
-description: Single source of truth for the current exams-app repository inventory on dev (7 native Open Artifact folders, prototype data/assets, static pages, and memories)
+description: Single source of truth for the current exams-app repository inventory on dev (8 native Open Artifact folders, prototype data/assets, static pages, and memories)
 metadata:
   type: project
   modified: 2026-12-01T20:25:00Z
@@ -8,15 +8,16 @@ metadata:
 
 Current state on `dev`: `ianmaciel7/exams-app` is in **Stage 2 (Design) prototyping** — no production application backend or tech stack yet (Stage 3 Build remains blocked).
 
-## Native Open Artifact folders (7)
+## Native Open Artifact folders (8)
 
-1. `artifacts/intent/` — Docs (Stage 1 Intent, approved; tabs: `Intent`, `Spec (historical)`).
-2. `artifacts/spec/` — Docs (Stage 2 Spec, approved; tab: `Spec`).
-3. `artifacts/brand-exploration/research-strategy/` — Docs (Brand Exploration Block A, approved at `7c8cffdd`; tabs: `Research & Benchmark`, `Brand Strategy & Decision Criteria`, including Issue #66 animated criteria and Issue #68 18-swatch Grok-inspired color foundation).
-4. `artifacts/brand-exploration/visual-benchmark/` — Design (Brand Exploration Block A, approved at `7c8cffdd`: 4 pages, 14 artboards, 11 MIT-licensed specimens via `/_blob/<id>`, Issue #64 Grok Bot motion evidence).
-5. `artifacts/brand-exploration/creative-directions/` — Design (Brand Exploration Block B: 4 pages, 12 artboards including `Color-Foundation.dc.html` across *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*).
-6. `artifacts/design-system/` — Design System (`design-system.json`, tokens, motion, `character.js`, `components/bundle.js`, `components/index.d.ts`, and 15 component previews).
-7. `artifacts/prototype/canvas/` — Design / Interactive Prototype (`Main.dc.html`, `DesktopStart.dc.html`, `Phone.dc.html`, `character.js`, `exams.blob.json`). Note: `character.js` is intentionally kept self-contained inside portable artifact folders.
+1. `artifacts/intent/` — **Intent** (`docs`, Stage 1 Intent, approved; tabs: `Intent`, `Spec (historical)`).
+2. `artifacts/spec/` — **Spec** (`docs`, Stage 2 Spec, approved; tab: `Spec`).
+3. `artifacts/brand-exploration/research-strategy/` — **Research & Strategy** (`docs`, Brand Exploration Block A, approved at `7c8cffdd`; tabs: `Research & Benchmark`, `Brand Strategy & Decision Criteria`, including Issue #66 animated criteria and Issue #68 18-swatch Grok-inspired color foundation).
+4. `artifacts/brand-exploration/visual-benchmark/` — **Visual Benchmark** (`design`, Brand Exploration Block A, approved at `7c8cffdd`: 4 pages, 14 artboards, 11 MIT-licensed specimens via `/_blob/<id>`, Issue #64 Grok Bot motion evidence).
+5. `artifacts/brand-exploration/creative-directions/` — **Creative Directions** (`design`, Brand Exploration Block B: 4 pages, 12 artboards including `Color-Foundation.dc.html` across *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*).
+6. `artifacts/design-system/` — **Design System** (`design-system`, `design-system.json`, tokens, motion, `character.js`, `components/bundle.js`, `components/index.d.ts`, and 15 component previews).
+7. `artifacts/prototype/canvas/` — **Interactive Prototype** (`design`, `Main.dc.html`, `DesktopStart.dc.html`, `Phone.dc.html`, `character.js`, `exams.blob.json`). Note: `character.js` is intentionally kept self-contained inside portable artifact folders.
+8. `artifacts/motion/` — **Motion System** (`motion`, 20s 60fps showcase film built from Design System motion tokens, spring physics, shape morphing, microinteractions, and 100% flat character cast, with synchronized score).
 
 ## Other tracked folders and files
 

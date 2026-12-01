@@ -1,0 +1,124 @@
+{
+  "manifestVersion": 3,
+  "name": "Design System",
+  "namespace": "ExamsUI",
+  "files": [
+    "components/AnimatedBrand/README.md",
+    "components/AnnulledNotice/README.md",
+    "components/ComponentTransitions/README.md",
+    "components/EasingSpring/README.md",
+    "components/ExamRow/README.md",
+    "components/Microinteractions/README.md",
+    "components/MotionPrinciples/README.md",
+    "components/MotionTokens/README.md",
+    "components/NavButtons/README.md",
+    "components/Option/README.md",
+    "components/QuestionHeader/README.md",
+    "components/ReducedMotion/README.md",
+    "components/ShapeMorph/README.md",
+    "components/ThemeToggle/README.md",
+    "components/bundle.css",
+    "components/bundle.js",
+    "components/index.d.ts",
+    "fonts/Inter-Variable.woff2",
+    "motion.md",
+    "tokens.css"
+  ],
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
+  "components": [
+    {
+      "name": "ExamRow",
+      "group": "Navigation",
+      "summary": "Sidebar row for one exam: character avatar, title and a one-line meta."
+    },
+    {
+      "name": "Option",
+      "group": "Question",
+      "summary": "Answer alternative with a letter, in six states: idle (not selected), selected, correct, incorrect, eliminated and disabled."
+    },
+    {
+      "name": "QuestionHeader",
+      "group": "Question",
+      "summary": "Ink pill with the original question number and an optional \"n / total\" position on the right."
+    },
+    {
+      "name": "AnnulledNotice",
+      "group": "Question",
+      "summary": "Notice for annulled questions (DATAPREV Q58)."
+    },
+    {
+      "name": "NavButtons",
+      "group": "Navigation",
+      "summary": "Previous/next pair."
+    },
+    {
+      "name": "ThemeToggle",
+      "group": "Navigation",
+      "summary": "Icon button that switches light and dark."
+    },
+    {
+      "name": "AnimatedBrand",
+      "group": "Motion",
+      "summary": "Procedural exam characters: round dots with slanted eyes driven by ExamsCharacter (seeded PRNG, weighted action queue, 260ms blink with double blinks, through-the-blink changes, 120Hz springs, squash and stretch, limited pointer gaze, compact mode under 48px, off-screen and hidde",
+      "page": true
+    },
+    {
+      "name": "ComponentTransitions",
+      "group": "Motion",
+      "summary": "Question slide, staggered list load and mobile sheet transitions.",
+      "page": true
+    },
+    {
+      "name": "EasingSpring",
+      "group": "Motion",
+      "summary": "Compare token easings and tune a real spring simulation (stiffness, damping, mass) with a live curve and damping ratio.",
+      "page": true
+    },
+    {
+      "name": "Microinteractions",
+      "group": "Motion",
+      "summary": "Hover, press and select feedback for exam rows, options and buttons.",
+      "page": true
+    },
+    {
+      "name": "MotionPrinciples",
+      "group": "Motion",
+      "summary": "Four motion principles (calm, confirm without blocking, character over decoration, always optional), each with a working example.",
+      "page": true
+    },
+    {
+      "name": "MotionTokens",
+      "group": "Motion",
+      "summary": "Playable list of every duration and easing token.",
+      "page": true
+    },
+    {
+      "name": "ReducedMotion",
+      "group": "Motion",
+      "summary": "Shows reduced-motion behavior: a switch simulates it with .ex-reduce, and the real system setting is reported.",
+      "page": true
+    },
+    {
+      "name": "ShapeMorph",
+      "group": "Motion",
+      "summary": "Avatar shapes (blob, drop, cloud, square) morph into each other because they share one four-segment path.",
+      "page": true
+    }
+  ],
+  "assetGroups": [],
+  "lastChange": {
+    "by": "Antigravity",
+    "at": "2026-12-01T23:53:00Z",
+    "via": "Antigravity",
+    "note": "Move Design System content into project/ for Open Artifact 0.17.0"
+  }
+}
