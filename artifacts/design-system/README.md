@@ -16,7 +16,7 @@ Decision from Ian, 2026-12-01: a light, friendly direction inspired by light cha
 
 **Content fundamentals.** UI copy is short, direct Portuguese ("Escolha um concurso", "Próxima"). Project documents are in English. Use the exam's own numbering and wording.
 
-**Visual foundations.** Light surfaces (`ex-surface`, `ex-surface-2` sidebar) on a soft blue canvas. Vivid violet, blue, green, orange and pink are for avatars and accents, never large text blocks. Ink (`ex-ink`) carries the question-number pill and primary buttons. Radii are generous (14 rows, 22 cards, pill buttons). Shadows are soft and used only on the app window. Type is Inter; scale 12/14/16/18/24/32. Spacing follows a 4px grid.
+**Visual foundations.** Light surfaces (`ex-surface`, `ex-surface-2` sidebar) on a soft blue canvas. Vivid violet, blue, green, orange and pink are for avatars and accents, never large text blocks. Ink (`ex-ink`) carries the question-number pill and primary buttons. Radii are generous (12 rows, 18 bubbles and cards, pill buttons). Shadows are soft and used only on the app window. Type follows the platform UI font (SF Pro on Apple devices, Inter elsewhere): body 15px, exam names 15px/500, meta 13px, question statement 16px. Bubbles and options use 18px radius; the selected option turns into a black bubble. Spacing follows a 4px grid.
 
 **Characters.** Each exam gets a simple colored shape (blob, drop, cloud, …) with two eyes that blink. Eyes are the only face detail. Do not add mouths, limbs or third-party mascots.
 
