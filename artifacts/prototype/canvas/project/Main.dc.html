@@ -33,9 +33,9 @@ body{margin:0}
 .ex .main{display:flex;flex-direction:column;min-width:0;min-height:0;position:relative;height:100%;background:var(--ex-surface);transition:background .4s}
 .ex .top{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--ex-line);min-height:72px;background:color-mix(in srgb,var(--c) 12%,var(--ex-surface))}
 .ex .top .av{width:44px;height:44px}
-.ex .top h1{font-size:17px;font-weight:650;line-height:1.2;min-width:0}
+.ex .top h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;font-size:17px;font-weight:650;line-height:1.2;min-width:0}
 .ex .top h1 small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px;font-weight:450;color:var(--ex-text-2)}
-.ex .sp{flex:1}
+.ex .sp{flex:1;min-width:0}.ex .pill{flex:none;white-space:nowrap}.ex .stat:empty{display:none}
 .ex .pill{height:36px;padding:0 14px;border-radius:999px;background:var(--ex-bubble);font-size:13px;font-weight:550;display:inline-flex;align-items:center;gap:6px;transition:background .2s,transform .25s var(--spring)}
 .ex .pill:hover{background:var(--ex-surface-3)}.ex .pill:active{transform:scale(.95)}
 .ex .tbtn{width:36px;height:36px;margin-left:auto;border-radius:50%;background:var(--ex-bubble);display:grid;place-items:center;transition:transform .2s var(--ease),background .2s}
@@ -112,6 +112,58 @@ body{margin:0}
 .ex .grid{right:10px;bottom:10px}
 }
 .ex .ui-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ex{--ok:#15803d;--ok-bg:#e6f7ec;--bad:#c62828;--bad-bg:#fdeaea;--info-bg:#eaf1ff}
+.ex[data-theme=dark]{--ok:#4ade80;--ok-bg:#12301d;--bad:#f87171;--bad-bg:#3a1717;--info-bg:#17283f}
+.ex .auto{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 12px;border-radius:999px;background:var(--ex-bubble);font-size:13px;font-weight:550}
+.ex .auto:hover{background:var(--ex-surface-3)}
+.ex .sw{width:32px;height:18px;border-radius:999px;display:block;position:relative;transition:background .25s}
+.ex .sw i{position:absolute;top:2px;width:14px;height:14px;border-radius:50%;background:#fff;transition:left .3s var(--spring)}
+.ex .meta{padding:6px 20px 0;font-size:12.5px;color:var(--ex-text-2)}
+.ex .uid{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:11.5px}
+.ex .stat{margin-left:auto;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--ex-bubble);color:var(--ex-text-2)}
+.ex .stat.ok{background:var(--ok-bg);color:var(--ok)}.ex .stat.bad{background:var(--bad-bg);color:var(--bad)}.ex .stat.ans{background:var(--info-bg);color:var(--ex-link)}
+.ex .orow{display:flex;align-items:stretch;gap:8px;list-style:none}
+.ex .orow .opt{flex:1;grid-template-columns:1.4em 1fr auto;align-items:center}
+.ex .opt .ot{min-width:0}
+.ex .opt.sel{background:var(--ex-ink);color:var(--ex-on-ink)}.ex .opt.sel .k{color:var(--ex-on-ink)}
+.ex .opt.ok{background:var(--ok-bg);color:var(--ex-text);box-shadow:inset 0 0 0 2px var(--ok)}.ex .opt.ok .oi,.ex .opt.ok .k{color:var(--ok)}
+.ex .opt.bad{background:var(--bad-bg);color:var(--ex-text);box-shadow:inset 0 0 0 2px var(--bad)}.ex .opt.bad .oi,.ex .opt.bad .k{color:var(--bad)}
+.ex .opt.el{opacity:.5}.ex .opt.el .ot{text-decoration:line-through}
+.ex .opt.dis{opacity:.55;cursor:default}.ex .opt.dis:not(.ok):not(.bad):not(.sel):hover{transform:none;background:var(--ex-bubble)}.ex .opt.dis:hover{transform:none}
+.ex .opt.ok.dis,.ex .opt.bad.dis{opacity:1}
+.ex .opt:disabled{cursor:default}
+.ex .elim{width:44px;flex:none;border-radius:16px;background:var(--ex-bubble);color:var(--ex-text-2);display:grid;place-items:center;transition:background .2s,transform .25s var(--spring)}
+.ex .elim:hover:not(:disabled){background:var(--ex-surface-3);transform:scale(1.06)}.ex .elim:disabled{opacity:.3;cursor:default}
+.ex .acts{display:flex;gap:10px;margin-top:14px;align-items:center}
+.ex .respond{height:44px;padding:0 24px;border-radius:999px;background:var(--ex-ink);color:var(--ex-on-ink);font-weight:600;font-size:14px;transition:transform .25s var(--spring),opacity .2s}
+.ex .respond:hover:not(:disabled){transform:translateY(-2px)}.ex .respond:active:not(:disabled){transform:scale(.96)}.ex .respond:disabled{opacity:.3;cursor:default}
+.ex .redo{height:44px;padding:0 18px;border-radius:999px;background:var(--ex-bubble);font-weight:550;font-size:14px}.ex .redo:hover{background:var(--ex-surface-3)}
+.ex .fb2{display:flex;gap:12px;align-items:flex-start;margin-top:14px;padding:14px 16px;border-radius:18px;animation:exrise .4s var(--ease) both}
+.ex .fb2 b{display:block;font-size:15px}.ex .fb2 span{font-size:14px}.ex .fb2 svg{flex:none;margin-top:1px}
+.ex .fb2.ok{background:var(--ok-bg);color:var(--ok)}.ex .fb2.ok span{color:var(--ex-text)}
+.ex .fb2.bad{background:var(--bad-bg);color:var(--bad)}.ex .fb2.bad span{color:var(--ex-text)}
+.ex .fb2.info{background:var(--info-bg);color:var(--ex-link)}.ex .fb2.info span{color:var(--ex-text)}
+.ex .fb2.an{background:var(--ex-warn-bg);color:var(--ex-warn)}.ex .fb2.an span{color:var(--ex-text)}
+.ex .stats{margin-top:14px;border-top:1px solid var(--ex-line);padding-top:4px}
+.ex .stats summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ex-text-2);padding:8px 0}
+.ex .stats ul{list-style:none;padding:0;display:grid;gap:6px;font-size:13.5px}.ex .stats li{display:flex;justify-content:space-between;gap:12px}.ex .stats li span{color:var(--ex-text-2)}
+.ex .prog{border:1px solid var(--ex-line);border-radius:18px;padding:16px 20px;margin-bottom:20px;display:grid;gap:12px}
+.ex .pg-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--ex-text-2)}.ex .pg-top .big{font-size:26px;font-weight:700;color:var(--ex-text);letter-spacing:-.02em}
+.ex .stack{display:flex;height:8px;border-radius:8px;overflow:hidden;background:var(--ex-line)}.ex .stack i{display:block;transition:width .5s var(--ease)}
+.ex .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.ex .tile{background:var(--ex-bubble);border-radius:14px;padding:10px 12px;display:grid;gap:2px}.ex .tile b{font-size:18px;font-weight:650}.ex .tile span{font-size:12px;color:var(--ex-text-2)}
+.ex .pgnote{font-size:12px;color:var(--ex-text-2)}
+.ex .grid{display:flex;flex-direction:column;gap:12px}
+.ex .jump{display:flex;gap:8px;align-items:center}.ex .jump label{font-size:13px;font-weight:600;flex:1}
+.ex .jump input{width:84px;height:36px;border-radius:999px;border:1px solid var(--ex-line);background:var(--ex-surface);color:inherit;font:inherit;padding:0 12px}
+.ex .gnums{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px;overflow:auto;max-height:260px}
+.ex .grid button.g,.ex .g{height:40px;border-radius:12px;background:var(--ex-bubble);font-size:13px;font-weight:550;display:block}
+.ex .g.ok{background:var(--ok-bg);color:var(--ok)}.ex .g.bad{background:var(--bad-bg);color:var(--bad)}.ex .g.ans{background:var(--info-bg);color:var(--ex-link)}
+.ex .g.an{text-decoration:line-through;color:var(--ex-warn);background:var(--ex-warn-bg)}
+.ex .g.cur{box-shadow:inset 0 0 0 2px var(--ex-ink)}
+.ex .legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11.5px;color:var(--ex-text-2)}.ex .legend span{display:flex;align-items:center;gap:5px}.ex .legend .g{width:12px;height:12px;border-radius:4px;display:inline-block}
+.ex.ph .top .av{display:none}.ex.ph .top h1 small{display:none}.ex.ph .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.ex.ph .auto .lbl{display:none}
+@media (max-width:760px){.ex .top .av{display:none}.ex .top h1 small{display:none}.ex .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.ex .auto .lbl{display:none}}
 @media (prefers-reduced-motion:reduce){.ex *{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </helmet>
@@ -133,7 +185,7 @@ body{margin:0}
         <sc-for list="{{exams}}" as="e" hint-placeholder-count="2">
           <button class="item {{e.selClass}}" style="--c:{{e.color}}" type="button" onClick="{{e.open}}">
             <svg class="av" data-p="{{e.persona}}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="{{e.color}}"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
-            <span><b>{{e.name}}</b><small>{{e.sub}}</small><small>{{e.count}} questões</small></span>
+            <span><b>{{e.name}}</b><small>{{e.sub}}</small><small>{{e.prog}}</small></span>
           </button>
         </sc-for>
       </div>
@@ -161,15 +213,28 @@ body{margin:0}
           <svg class="av" data-p="{{cur.persona}}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="{{cur.color}}"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
           <h1>{{cur.name}}<small>{{cur.meta}}</small></h1>
           <span class="sp"></span>
+          <button class="auto" type="button" aria-label="Auto-check" role="switch" aria-checked="{{autoAria}}" onClick="{{toggleAuto}}"><span class="sw" style="{{swStyle}}"><i style="{{knobStyle}}"></i></span><span class="lbl">Auto-check</span></button>
           <button class="pill" type="button" onClick="{{toggleGrid}}">Questões</button>
         </div>
-        <div class="bar"><i style="width:{{topProg}}"></i></div>
-        <div class="stage" id="exstage">
+        <div class="stage" id="exstage" onScroll="{{onScroll}}">
           <div class="q">
-            <div class="titlebox"><b>{{cur.name}} · Questões da prova</b><span>{{cur.cargo}} · {{cur.banca}}</span><strong>{{cur.count}} questões</strong></div>
+            <div class="titlebox"><b>{{cur.name}} · Questões da prova</b><span>{{cur.cargo}} · {{cur.banca}}</span></div>
+            <section class="prog" aria-label="Progresso">
+              <div class="pg-top"><span class="big">{{st.pct}}%</span><span>concluído · {{st.answered}} de {{st.eligible}} respondíveis</span></div>
+              <div class="stack"><sc-for list="{{st.segs}}" as="s" hint-placeholder-count="4"><i style="{{s.style}}"></i></sc-for></div>
+              <div class="tiles"><sc-for list="{{st.tiles}}" as="t" hint-placeholder-count="8"><div class="tile"><b style="{{t.style}}">{{t.value}}</b><span>{{t.label}}</span></div></sc-for></div>
+              <p class="pgnote">{{st.note}}</p>
+            </section>
             <sc-for list="{{cards}}" as="c" hint-placeholder-count="2">
-              <article class="qcard" style="--i:{{c.i}}">
-                <header class="qhead" style="--c:{{cur.color}}"><b>Questão #{{c.n}}</b><sc-if value="{{c.annulled}}" hint-placeholder-val="{{ false }}"><span class="an">Anulada</span></sc-if><i>{{c.subject}}</i></header>
+              <article class="qcard" id="{{c.dom}}" data-qn="{{c.n}}" style="--i:{{c.i}}">
+                <header class="qhead" style="--c:{{cur.color}}">
+                  <b>Questão #{{c.n}}</b>
+                  <i>{{c.subject}}</i>
+                  <sc-if value="{{c.hasTopic}}" hint-placeholder-val="{{ false }}"><i>{{c.topic}}</i></sc-if>
+                  <sc-if value="{{c.annulled}}" hint-placeholder-val="{{ false }}"><span class="an">Anulada</span></sc-if>
+                  <span class="stat {{c.statCls}}">{{c.statText}}</span>
+                </header>
+                <div class="meta">{{c.meta}} · <span class="uid">{{c.uid}}</span></div>
                 <div class="qbody">
                   <sc-if value="{{c.hasSup}}" hint-placeholder-val="{{ false }}">
                     <details class="sup" open><summary>Texto de apoio</summary><div class="text">{{c.supText}}</div>
@@ -185,23 +250,51 @@ body{margin:0}
                   </sc-for>
                   <ol class="opts">
                     <sc-for list="{{c.options}}" as="o" hint-placeholder-count="4">
-                      <li style="list-style:none"><button type="button" class="opt" style="{{o.style}}" aria-pressed="{{o.on}}" onClick="{{o.pick}}"><span class="k" style="{{o.kstyle}}">{{o.key}}</span><div>{{o.text}}<sc-for list="{{o.images}}" as="im" hint-placeholder-count="1"><img src="{{im.src}}" alt=""></sc-for></div></button></li>
+                      <li class="orow">
+                        <button type="button" class="opt {{o.cls}}" disabled="{{o.disabled}}" aria-pressed="{{o.aria}}" onClick="{{o.pick}}">
+                          <span class="k">{{o.key}}</span>
+                          <div class="ot">{{o.text}}<sc-for list="{{o.images}}" as="im" hint-placeholder-count="1"><img src="{{im.src}}" alt=""></sc-for></div>
+                          <sc-if value="{{o.isOk}}" hint-placeholder-val="{{ false }}"><svg class="oi" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Correta"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg></sc-if>
+                          <sc-if value="{{o.isBad}}" hint-placeholder-val="{{ false }}"><svg class="oi" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Incorreta"><circle cx="12" cy="12" r="10"/><path d="m9 9 6 6M15 9l-6 6"/></svg></sc-if>
+                        </button>
+                        <button type="button" class="elim" aria-label="{{o.elimLabel}}" disabled="{{o.elimDisabled}}" onClick="{{o.toggleElim}}">
+                          <sc-if value="{{o.isEl}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></sc-if>
+                          <sc-if value="{{o.notEl}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></sc-if>
+                        </button>
+                      </li>
                     </sc-for>
                   </ol>
-                  <sc-if value="{{c.annulled}}" hint-placeholder-val="{{ false }}"><p class="note">Questão anulada pela banca organizadora.</p></sc-if>
+                  <div class="acts">
+                    <sc-if value="{{c.canRespond}}" hint-placeholder-val="{{ true }}"><button type="button" class="respond" style="{{c.respStyle}}" disabled="{{c.respDisabled}}" onClick="{{c.respond}}">Responder</button></sc-if>
+                    <sc-if value="{{c.isDone}}" hint-placeholder-val="{{ false }}"><button type="button" class="redo" onClick="{{c.redo}}">Refazer questão</button></sc-if>
+                  </div>
+                  <sc-if value="{{c.hasFb}}" hint-placeholder-val="{{ false }}">
+                    <div class="fb2 {{c.fbCls}}" role="status">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><sc-if value="{{c.fbIsOk}}" hint-placeholder-val="{{ false }}"><path d="m8 12.5 3 3 5-6"/></sc-if><sc-if value="{{c.fbIsBad}}" hint-placeholder-val="{{ false }}"><path d="m9 9 6 6M15 9l-6 6"/></sc-if><sc-if value="{{c.fbIsInfo}}" hint-placeholder-val="{{ false }}"><path d="M12 8v5M12 16.5v.01"/></sc-if></svg>
+                      <div><b>{{c.fbTitle}}</b><span>{{c.fbText}}</span></div>
+                    </div>
+                  </sc-if>
+                  <details class="stats">
+                    <summary>Estatísticas</summary>
+                    <ul><sc-for list="{{c.stats}}" as="s" hint-placeholder-count="3"><li><span>{{s.k}}</span><b>{{s.v}}</b></li></sc-for></ul>
+                  </details>
                 </div>
               </article>
             </sc-for>
             <footer class="foot2">
               <div class="vp"><span>Página {{pageNum}} de {{pageCount}}</span><span>Questões {{rangeA}}-{{rangeB}} de {{cur.count}}</span></div>
-              <div class="vbar"><i style="width:{{footProg}}"></i></div>
+              <div class="vbar"><i style="width:{{st.pctW}}"></i></div>
               <div class="pager"><sc-for list="{{pager}}" as="p" hint-placeholder-count="7"><button type="button" aria-label="Página {{p.n}}" style="{{p.style}}" onClick="{{p.go}}">{{p.n}}</button></sc-for></div>
               <div class="fb"><button class="pill" type="button" style="opacity:{{prevOp}}" onClick="{{prev}}">← Anteriores</button><button class="next2" type="button" style="opacity:{{nextOp}}" onClick="{{next}}">Próximas questões →</button></div>
             </footer>
           </div>
         </div>
         <sc-if value="{{gridOpen}}" hint-placeholder-val="{{ false }}">
-          <div class="grid"><sc-for list="{{gridItems}}" as="g" hint-placeholder-count="10"><button type="button" style="{{g.style}}" onClick="{{g.go}}">{{g.n}}</button></sc-for></div>
+          <div class="grid">
+            <form class="jump" onSubmit="{{jumpSubmit}}"><label for="exjump">Ir para a questão</label><input id="exjump" type="number" min="1" max="{{cur.count}}" value="{{jumpVal}}" onChange="{{jumpChange}}"><button class="pill" type="submit">Ir</button></form>
+            <div class="gnums"><sc-for list="{{gridItems}}" as="g" hint-placeholder-count="10"><button type="button" class="g {{g.cls}}" aria-label="{{g.label}}" onClick="{{g.go}}">{{g.n}}</button></sc-for></div>
+            <div class="legend"><span><i class="g cur"></i>Atual</span><span><i class="g ok"></i>Correta</span><span><i class="g bad"></i>Incorreta</span><span><i class="g ans"></i>Respondida</span><span><i class="g an"></i>Anulada</span><span><i class="g none"></i>Não respondida</span></div>
+          </div>
         </sc-if>
       </sc-if>
     </section>
@@ -211,10 +304,19 @@ body{margin:0}
 <script type="text/x-dc" data-dc-script data-props='{"device":{"editor":"enum","options":["desktop","phone"],"default":"desktop"},"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"exam":{"editor":"enum","options":["","dataprev-2026","ppsa-2025"],"default":""},"page":{"editor":"int","default":0,"min":0,"max":6},"$preview":{"width":1180,"height":780}}'>
 class Component extends DCLogic {
   componentDidMount() {
-    fetch('/_blob/a97e42bd85f30e6a7f2d53ac802d004f').then(r => r.json()).then(d => this.setState({ data: d })).catch(() => {});
+    fetch('/_blob/b22d79d5ca474077ea122d5777cbd73c').then(r => r.json()).then(d => this.setState({ data: d })).catch(() => {});
+    try { const raw = window.localStorage.getItem('exams-app-v1'); if (raw) this.setState(JSON.parse(raw)); } catch (e) {}
     this.wireLife();
   }
   gv(k, dflt) { const s = this.state || {}; return s[k] !== undefined ? s[k] : dflt; }
+  upd(patch) {
+    this.setState(patch);
+    try {
+      const keep = {};
+      ['picks', 'elim', 'done', 'hist', 'auto', 'last'].forEach(k => { keep[k] = patch[k] !== undefined ? patch[k] : this.gv(k, undefined); });
+      window.localStorage.setItem('exams-app-v1', JSON.stringify(keep));
+    } catch (e) {}
+  }
   wireLife() {
     const seen = new WeakSet();
     let n = 0;
@@ -223,6 +325,9 @@ class Component extends DCLogic {
     });
     new MutationObserver(wake).observe(document.body, { childList: true, subtree: true });
     wake();
+  }
+  scrollToQ(n) {
+    setTimeout(() => { const el = document.getElementById('qc-' + n); if (el) el.scrollIntoView({ block: 'start' }); }, 90);
   }
   renderVals() {
     const PER = 10;
@@ -236,12 +341,22 @@ class Component extends DCLogic {
     const cur0 = data.find(e => e.id === examId);
     const page0 = this.gv('page', Number(this.props.page) || 0);
     const gridOpen = this.gv('grid', false);
-    const open = (id) => (ev) => { try { const v = ev.currentTarget.querySelector('.av'); if (v && v.__ex) v.__ex.squash(); } catch (e) {} this.setState({ examId: id, page: 0, grid: false, mobileReading: true }); };
-    const exams = data.map(e => ({
-      name: e.name, cargo: e.cargo, sub: e.cargo + ' · ' + e.banca, count: e.questions.length,
-      color: COLOR[e.id] || '#3b8cf5', persona: PERSONA[e.id] || 'curious',
-      selClass: e.id === examId ? 'sel' : '', open: open(e.id)
-    }));
+    const auto = this.gv('auto', false);
+    const picks = this.gv('picks', {}), elim = this.gv('elim', {}), done = this.gv('done', {}), hist = this.gv('hist', {}), last = this.gv('last', {});
+    const curN = this.gv('curN', 1);
+    const goQ = (id, n) => {
+      const ex = data.find(e => e.id === id); if (!ex) return;
+      const pg = Math.floor((n - 1) / PER);
+      this.upd({ examId: id, page: pg, grid: false, mobileReading: true, curN: n, last: Object.assign({}, last, { [id]: n }) });
+      this.scrollToQ(n);
+    };
+    const open = (id) => (ev) => { try { const v = ev.currentTarget.querySelector('.av'); if (v && v.__ex) v.__ex.squash(); } catch (e) {} goQ(id, last[id] || 1); };
+    const exams = data.map(e => {
+      const ans = e.questions.filter(q => done[e.id + ':' + q.n]).length;
+      return { name: e.name, cargo: e.cargo, sub: e.cargo + ' · ' + e.banca, count: e.questions.length,
+        prog: ans ? ans + ' de ' + e.questions.length + ' respondidas' + (last[e.id] ? ' · continuar na #' + last[e.id] : '') : e.questions.length + ' questões',
+        color: COLOR[e.id] || '#3b8cf5', persona: PERSONA[e.id] || 'curious', selClass: e.id === examId ? 'sel' : '', open: open(e.id) };
+    });
     const out = {
       theme, isDark: theme === 'dark', isLight: theme !== 'dark', exams, reading, showHero: !reading,
       cls: (phone ? 'ph' : '') + ((reading && this.gv('mobileReading', true)) ? ' reading' : ''),
@@ -249,34 +364,122 @@ class Component extends DCLogic {
       toggleTheme: () => this.setState({ theme: theme === 'dark' ? 'light' : 'dark' }),
       goBack: () => this.setState({ mobileReading: false }),
       toggleGrid: () => this.setState({ grid: !gridOpen }),
+      toggleAuto: () => this.upd({ auto: !auto }),
+      autoAria: auto ? 'true' : 'false',
+      swStyle: 'background:' + (auto ? 'var(--ok)' : 'var(--ex-surface-3)'),
+      knobStyle: 'left:' + (auto ? '16px' : '2px'),
       cur: { name: '', cargo: '', banca: '', meta: '', count: 0, color: '#8b5cf6', persona: 'curious' },
-      cards: [], pager: [], gridItems: [], topProg: '0%', footProg: '0%', pageNum: 1, pageCount: 1, rangeA: 0, rangeB: 0,
-      prevOp: 1, nextOp: 1, prev: () => {}, next: () => {}, gridOpen
+      cards: [], pager: [], gridItems: [], pageNum: 1, pageCount: 1, rangeA: 0, rangeB: 0, prevOp: 1, nextOp: 1, prev: () => {}, next: () => {}, gridOpen,
+      st: { pct: 0, pctW: '0%', answered: 0, eligible: 0, segs: [], tiles: [], note: '' },
+      jumpVal: this.gv('jumpVal', ''), jumpChange: (ev) => this.setState({ jumpVal: ev.target.value }), jumpSubmit: (ev) => { ev.preventDefault(); },
+      onScroll: () => {}
     };
     if (!cur0) return out;
     const N = cur0.questions.length, pages = Math.ceil(N / PER), pg = Math.min(Math.max(page0, 0), pages - 1);
     const a = pg * PER, b = Math.min(a + PER, N);
-    const goTo = (p, dir) => () => { this.setState({ page: p, grid: false }); const st = document.getElementById('exstage'); if (st) st.scrollTop = 0; };
-    const d = cur0.date ? ' · ' + cur0.date.split('-').reverse().join('/') : '';
-    out.cur = { name: cur0.name, cargo: cur0.cargo, banca: cur0.banca, meta: cur0.cargo + ' · ' + cur0.banca + d, count: N, color: COLOR[cur0.id] || '#3b8cf5', persona: PERSONA[cur0.id] || 'curious' };
+    const key = (q) => cur0.id + ':' + q.n;
+    // real progress, from recorded answers only
+    let answered = 0, hits = 0, miss = 0, noKey = 0, annulled = 0;
+    cur0.questions.forEach(q => { if (q.annulled) { annulled++; return; } const d = done[key(q)]; if (d) { answered++; if (d.ok === true) hits++; else if (d.ok === false) miss++; else noKey++; } });
+    const eligible = N - annulled, unanswered = eligible - answered, corrected = hits + miss;
+    const pct = eligible ? Math.round(answered / eligible * 100) : 0;
+    const w = (x) => (eligible ? (x / eligible * 100) : 0).toFixed(2) + '%';
+    out.st = {
+      pct, pctW: pct + '%', answered, eligible,
+      segs: [{ style: 'width:' + w(hits) + ';background:var(--ok)' }, { style: 'width:' + w(miss) + ';background:var(--bad)' }, { style: 'width:' + w(noKey) + ';background:var(--ex-blue)' }],
+      tiles: [
+        { label: 'Total de questões', value: N, style: '' }, { label: 'Respondidas', value: answered, style: '' },
+        { label: 'Não respondidas', value: unanswered, style: '' }, { label: 'Anuladas', value: annulled, style: 'color:var(--ex-warn)' },
+        { label: 'Acertos', value: hits, style: 'color:var(--ok)' }, { label: 'Erros', value: miss, style: 'color:var(--bad)' },
+        { label: 'Conclusão', value: pct + '%', style: '' }, { label: 'Aproveitamento', value: corrected ? Math.round(hits / corrected * 100) + '%' : '—', style: '' }
+      ],
+      note: 'Conclusão = respondidas ÷ respondíveis (sem anuladas). Aproveitamento só conta questões corrigidas com o gabarito oficial' + (noKey ? '; ' + noKey + ' resposta(s) aguardam gabarito.' : '.')
+    };
+    const goPage = (p) => () => { this.upd({ page: p, grid: false, curN: p * PER + 1, last: Object.assign({}, last, { [cur0.id]: p * PER + 1 }) }); const st = document.getElementById('exstage'); if (st) st.scrollTop = 0; };
+    const dt = cur0.date ? cur0.date.split('-') : [];
+    const year = dt[0] || '';
+    out.cur = { name: cur0.name, cargo: cur0.cargo, banca: cur0.banca, meta: cur0.cargo + ' · ' + cur0.banca + (dt.length ? ' · ' + dt.reverse().join('/') : ''), count: N, color: COLOR[cur0.id] || '#3b8cf5', persona: PERSONA[cur0.id] || 'curious' };
+    const bySubject = {};
+    cur0.questions.forEach(q => { const d = done[key(q)]; if (d && d.ok !== null && !q.annulled) { const s = bySubject[q.disciplina || q.subject] = bySubject[q.disciplina || q.subject] || { t: 0, h: 0 }; s.t++; if (d.ok) s.h++; } });
     out.cards = cur0.questions.slice(a, b).map((q, k) => {
-      const sp = q.supportId && cur0.supports && cur0.supports[q.supportId];
+      const kq = key(q), dn = done[kq], sel = picks[kq], el = elim[kq] || {}, sp = q.supportId && cur0.supports && cur0.supports[q.supportId];
+      const hasKey = !!q.answer, isDone = !!dn && !q.annulled;
+      const choose = (letter) => {
+        if (q.annulled || isDone || el[letter]) return;
+        const np = Object.assign({}, picks, { [kq]: sel === letter ? undefined : letter });
+        if (auto && np[kq]) return confirm(letter);
+        this.upd({ picks: np, curN: q.n });
+      };
+      const confirm = (letter) => {
+        const ok = q.answer ? letter === q.answer : null;
+        const h = (hist[kq] || []).concat([{ c: letter, ok }]);
+        this.upd({ done: Object.assign({}, done, { [kq]: { choice: letter, ok } }), picks: Object.assign({}, picks, { [kq]: letter }), hist: Object.assign({}, hist, { [kq]: h }), curN: q.n, last: Object.assign({}, last, { [cur0.id]: q.n }) });
+      };
+      const redo = () => this.upd({ done: Object.assign({}, done, { [kq]: undefined }), picks: Object.assign({}, picks, { [kq]: undefined }) });
+      const toggleElim = (letter) => () => {
+        if (q.annulled || isDone) return;
+        const ne = Object.assign({}, el, { [letter]: !el[letter] });
+        const np = (ne[letter] && sel === letter) ? Object.assign({}, picks, { [kq]: undefined }) : picks;
+        this.upd({ elim: Object.assign({}, elim, { [kq]: ne }), picks: np });
+      };
+      const options = (q.options || []).map(o => {
+        const isSel = !isDone && sel === o.key, isEl = !!el[o.key];
+        const isOk = isDone && hasKey && o.key === q.answer, isBad = isDone && dn.ok === false && o.key === dn.choice;
+        const chosenNoKey = isDone && !hasKey && o.key === dn.choice;
+        const disabled = q.annulled || isDone || isEl;
+        let cls = '';
+        if (isOk) cls = 'ok dis'; else if (isBad) cls = 'bad dis'; else if (chosenNoKey) cls = 'sel dis'; else if (isSel) cls = 'sel'; else if (isEl) cls = 'el'; else if (isDone || q.annulled) cls = 'dis';
+        return { key: o.key, text: o.text, images: (o.images || []).map(s => ({ src: s })), cls, disabled, aria: (isSel || chosenNoKey) ? 'true' : 'false',
+          isOk, isBad, isEl, notEl: !isEl, elimLabel: (isEl ? 'Restaurar alternativa ' : 'Eliminar alternativa ') + o.key, elimDisabled: q.annulled || isDone,
+          pick: () => choose(o.key), toggleElim: toggleElim(o.key) };
+      });
+      let fbCls = '', fbTitle = '', fbText = '', fbIcon = '';
+      if (q.annulled) { fbCls = 'an'; fbTitle = 'Questão anulada'; fbText = 'A banca anulou esta questão. Não há gabarito e ela não conta no seu desempenho.'; fbIcon = 'M12 8v5M12 16.5v.01'; }
+      else if (isDone && dn.ok === true) { fbCls = 'ok'; fbTitle = 'Resposta correta!'; fbText = 'Você marcou ' + dn.choice + ', conforme o gabarito oficial.'; fbIcon = 'm8 12.5 3 3 5-6'; }
+      else if (isDone && dn.ok === false) { fbCls = 'bad'; fbTitle = 'Resposta incorreta'; fbText = 'Você marcou ' + dn.choice + '. A alternativa correta é ' + q.answer + ' (gabarito oficial).'; fbIcon = 'm9 9 6 6M15 9l-6 6'; }
+      else if (isDone) { fbCls = 'info'; fbTitle = 'Resposta registrada'; fbText = 'Você marcou ' + dn.choice + '. O gabarito oficial desta questão ainda não está disponível, então não há correção.'; fbIcon = 'M12 8v5M12 16.5v.01'; }
+      const tries = hist[kq] || [], th = tries.filter(t => t.ok === true).length, tm = tries.filter(t => t.ok === false).length;
+      const sb = bySubject[q.disciplina || q.subject];
+      const stats = [
+        { k: 'Suas tentativas nesta questão', v: tries.length ? tries.length + ' (' + th + ' certa(s), ' + tm + ' errada(s))' : 'nenhuma' },
+        { k: 'Seu aproveitamento em ' + (q.disciplina || q.subject || 'disciplina'), v: sb ? sb.h + ' de ' + sb.t + ' (' + Math.round(sb.h / sb.t * 100) + '%)' : 'sem questões corrigidas' },
+        { k: 'Desempenho da comunidade', v: 'sem dados oficiais' }
+      ];
+      if (q.annulled) stats.push({ k: 'Gabarito', v: 'anulada (' + (q.answerSource || 'oficial') + ')' });
+      else if (isDone && q.answerSource) stats.push({ k: 'Fonte do gabarito', v: q.answerSource });
+      if (isDone && q.answerHistory) stats.push({ k: 'Histórico do gabarito', v: q.answerHistory.map(h => h.stage.replace('gabarito ', '') + ': ' + (h.answer || 'anulada')).join(' → ') });
+      const statText = q.annulled ? '' : isDone ? (dn.ok === true ? 'Correta' : dn.ok === false ? 'Incorreta' : 'Respondida') : 'Não respondida';
+      const statCls = q.annulled ? '' : isDone ? (dn.ok === true ? 'ok' : dn.ok === false ? 'bad' : 'ans') : '';
       return {
-        i: k, n: q.n, subject: q.subject || '', annulled: !!q.annulled, text: q.text,
+        i: k, n: q.n, dom: 'qc-' + q.n, uid: q.id || (cur0.id + '-q' + q.n),
+        subject: q.disciplina || q.subject || '', hasTopic: !!q.assunto, topic: q.assunto ? (q.subassunto ? q.assunto + ' › ' + q.subassunto : q.assunto) : '', annulled: !!q.annulled, statText, statCls,
+        meta: [q.year || year, q.banca || cur0.banca, q.orgao || cur0.orgao, q.cargo || cur0.cargo, q.prova || cur0.prova].filter(Boolean).join(' · '),
         hasSup: !!sp, supText: sp ? sp.text : '', supImages: sp ? (sp.images || []).map(s => ({ src: s })) : [],
-        images: (q.images || []).map(s => ({ src: s })),
+        text: q.text, images: (q.images || []).map(s => ({ src: s })),
         tables: (q.tables || []).map(t => ({ caption: t.caption || '', rows: t.rows.map((r, ri) => ({ style: ri === 0 ? 'font-weight:600;background:var(--ex-bubble)' : '', cells: r.map(c => ({ t: c })) })) })),
-        options: (q.options || []).map(o => { const on = (this.gv('picks', {}))[cur0.id + ':' + q.n] === o.key; return { key: o.key, text: o.text, on, images: (o.images || []).map(s => ({ src: s })), style: on ? 'background:var(--ex-ink);color:var(--ex-on-ink)' : '', kstyle: on ? 'color:var(--ex-on-ink)' : '', pick: () => { const pk = Object.assign({}, this.gv('picks', {})); pk[cur0.id + ':' + q.n] = on ? undefined : o.key; this.setState({ picks: pk }); } }; })
+        options,
+        canRespond: !auto && !isDone && !q.annulled, respDisabled: !sel || !!el[sel], respStyle: '', respond: () => { if (sel && !el[sel]) confirm(sel); },
+        isDone, redo, hasFb: !!fbCls, fbCls, fbTitle, fbText, fbIsOk: fbCls === 'ok', fbIsBad: fbCls === 'bad', fbIsInfo: fbCls === 'info' || fbCls === 'an', stats
       };
     });
-    out.pager = Array.from({ length: pages }, (_, p) => ({ n: p + 1, style: p === pg ? 'background:var(--ex-ink);color:var(--ex-on-ink)' : '', go: goTo(p) }));
-    out.gridItems = cur0.questions.map((q, i) => ({ n: q.n, style: (i >= a && i < b ? 'background:var(--ex-ink);color:var(--ex-on-ink);' : '') + (q.annulled ? 'text-decoration:line-through;color:var(--ex-warn);' : ''), go: goTo(Math.floor(i / PER)) }));
-    out.topProg = ((pg + 1) / pages * 100) + '%';
-    out.footProg = (b / N * 100).toFixed(1) + '%';
+    out.pager = Array.from({ length: pages }, (_, p) => ({ n: p + 1, style: p === pg ? 'background:var(--ex-ink);color:var(--ex-on-ink)' : '', go: goPage(p) }));
+    out.gridItems = cur0.questions.map((q) => {
+      const d = done[key(q)];
+      const cls = (q.annulled ? 'an' : d ? (d.ok === true ? 'ok' : d.ok === false ? 'bad' : 'ans') : 'none') + (q.n === curN ? ' cur' : '');
+      const label = 'Questão ' + q.n + ': ' + (q.annulled ? 'anulada' : d ? (d.ok === true ? 'correta' : d.ok === false ? 'incorreta' : 'respondida') : 'não respondida') + (q.n === curN ? ', atual' : '');
+      return { n: q.n, cls, label, go: () => goQ(cur0.id, q.n) };
+    });
+    out.jumpSubmit = (ev) => { ev.preventDefault(); const n = parseInt(this.gv('jumpVal', ''), 10); if (n >= 1 && n <= N) goQ(cur0.id, n); };
+    out.onScroll = (ev) => {
+      const stg = ev.currentTarget, top = stg.getBoundingClientRect().top;
+      const cards = stg.querySelectorAll('[data-qn]'); let found = null;
+      for (let i = 0; i < cards.length; i++) { if (cards[i].getBoundingClientRect().bottom > top + 80) { found = +cards[i].getAttribute('data-qn'); break; } }
+      if (found && found !== this.gv('curN', 1)) this.upd({ curN: found, last: Object.assign({}, last, { [cur0.id]: found }) });
+    };
     out.pageNum = pg + 1; out.pageCount = pages; out.rangeA = a + 1; out.rangeB = b;
     out.prevOp = pg === 0 ? 0.35 : 1; out.nextOp = pg === pages - 1 ? 0.35 : 1;
-    out.prev = pg === 0 ? () => {} : goTo(pg - 1);
-    out.next = pg === pages - 1 ? () => {} : goTo(pg + 1);
+    out.prev = pg === 0 ? () => {} : goPage(pg - 1);
+    out.next = pg === pages - 1 ? () => {} : goPage(pg + 1);
     return out;
   }
 }
