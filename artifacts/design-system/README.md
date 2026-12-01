@@ -22,6 +22,8 @@ Decision from Ian, 2026-12-01: a light, friendly direction inspired by light cha
 
 **Iconography.** Simple 1.5px line icons (search, chevron, close) in `ex-text-2`; avatars are the only filled color shapes.
 
+**Dark theme.** A dark theme (near-black `ex-surface` #1c1c1c, sidebar #161616, hairlines #2c2c2e, text #ececec) follows the dark Grok Bot reference. Brand colors stay the same; `ex-ink` flips to near-white with `ex-on-ink` text, so the selected option is a light bubble on dark. Switch with the ThemeToggle (`ExamsUI.setTheme`); with no choice the system setting applies.
+
 **Contrast.** Text meets 4.5:1: use `ex-violet-ink` and `ex-link` for colored text on white, never `ex-violet` or `ex-blue`.
 
 **Layout.** Sidebar 320px with exams; content column up to 760px. Under 760px the sidebar becomes a top sheet. Questions, options, tables and images stack in one column.
