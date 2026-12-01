@@ -4,7 +4,7 @@ Author: Claude, from `intent/intent.md` (v0.1.0). Owner and approver: Ian. Date:
 
 ## Source and method
 
-- **Input:** `intent/intent.md` v0.1.0 (pull request #27 against `dev`, not yet merged when this spec was written). The intent file states it was approved by Ian on 2026-12-01.
+- **Input:** `intent/intent.md` v0.1.0 (pull request #27, merged into `dev`, which records its acceptance). The intent file states it was approved by Ian on 2026-12-01.
 - **Content sources:** only the official exam documents in the project's `References/exams/` folder, the two files named in the intent (see Content).
 - **Playbook format note.** The playbook gives an example only for `intent.md`. For `spec.md` it prescribes the content, not a template: a requirements and design spec that an engineering team can plan against, constrained by the organization's skills, with areas of concern clearly flagged, and with the intent's open questions answered or carried forward. This file therefore mirrors the intent's style (header, then `##` sections) and adds the sections that prescription calls for. The exact section list is an adaptation, not an official template.
 - **Skills applied:** this project has no brand, security, compliance or UX skills yet (Brand Guidelines is a later approval point). No policy skill constrained this spec. See Areas of concern, item 7.
@@ -194,7 +194,6 @@ New:
 1. **"No extra stages" vs. approval at each part.** The intent's process constraint forbids extra stages, while Ian wants to approve Brand, Design System, Motion, screens and prototype separately. This spec reconciles them by keeping one Stage 2 (Design) and treating the parts as approval points inside it, and labels that as an adaptation. If Ian wants the strictly official shape, the approval points collapse into one review of the finished prototype.
 2. **Prototype before Build vs. "design" scope.** The playbook puts the mock-up in Stage 2 (Design), so building the clickable prototype with Artifacts belongs here and is not Build. Ian's rule "no Claude Code implementation before the prototype is approved" is consistent with that, but only if the prototype is built with Artifacts, not as a code project. Nothing in this spec requires code in the repository yet. Decision for Ian: confirm that the prototype is delivered as Artifacts and that the repository only holds the documents until Stage 3.
 3. **Faithful to the original vs. no PDF reading.** Fidelity requires reading the PDFs, and "advanced PDF reading" is out of scope. Resolved by treating it as one-off content preparation, not an app feature. If that preparation is judged to be "reading PDFs", the intent's scope line needs clarifying.
-4. **Intent says "approved", PR #27 is open.** The intent file declares itself approved, but its pull request has not been merged, and the playbook records acceptance as the merge. Written on the reading that Ian's approval stands. Needs confirmation.
 
 ## Areas of concern
 
