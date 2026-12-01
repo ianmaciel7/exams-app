@@ -7,7 +7,7 @@
     "title":  "Exams App — Exploração de identidade",
     "launch":  {
                    "view":  "focused",
-                   "file":  "Identity-in-use.dc.html"
+                   "file":  "Intervalo-e-Dobra.dc.html"
                },
     "pages":  [
 
@@ -25,11 +25,27 @@
                                                    "h":  750,
                                                    "title":  "Identidade em uso",
                                                    "x":  1320
-                                               }
+                                               },
+                   "Mono.dc.html":  {
+                                        "y":  870,
+                                        "w":  1200,
+                                        "h":  660,
+                                        "title":  "Mono",
+                                        "x":  0
+                                    },
+                   "Intervalo-e-Dobra.dc.html":  {
+                                                     "y":  870,
+                                                     "w":  1200,
+                                                     "h":  545,
+                                                     "title":  "Intervalo e Dobra",
+                                                     "x":  1320
+                                                 }
                },
     "order":  [
                   "Main.dc.html",
-                  "Identity-in-use.dc.html"
+                  "Identity-in-use.dc.html",
+                  "Mono.dc.html",
+                  "Intervalo-e-Dobra.dc.html"
               ],
     "notes":  {
 
