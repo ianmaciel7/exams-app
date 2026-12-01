@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Personal exam-prep system (Exams App). Conversation with the owner is in Portuguese; project documents are in English. Work follows GitHub Flow: branch, pull request into `dev`.
+Personal exam-prep system (Exams App). Conversation with the owner is in Portuguese; project documents are in English. Work follows GitHub Flow: branch, pull request into `dev`, and always delete merged feature branches (local and remote) via GitHub CLI (`gh pr merge --delete-branch`), never deleting `main`, `stag`, or `dev`.
 
 ## Intent and design spec
 
@@ -13,5 +13,6 @@ Personal exam-prep system (Exams App). Conversation with the owner is in Portugu
 - Open the native folders with Open Artifact 0.17.0 or a compatible release: `artifacts/intent` and `artifacts/spec` are Docs.
 - Use the native folders as the single versioned source of truth. Do not commit duplicate Markdown exports to Git; generate temporary Markdown on demand with `open-artifact export` when needed.
 - Run the Open Artifact `check` command for each changed native folder before committing. For Docs, export `--tab Intent` or `--tab Spec` to a temporary Markdown file when needed for reading, review, or Claude Projects synchronization. The `Spec (historical)` tab in Intent is retained for reference and excluded from Intent exports.
-- Keep native Doc tab files and `doc/.sessions.json` together. The latter holds writer ID counters used by the editor. Review both for public-repository suitability. Keep new local history, runtime state, share links, logs and scratch files out of Git. The existing tracked history indexes are baseline metadata; do not stage their subsequent local changes. Keep private comments, reference PDFs and credentials out of the public repository.
+- When `open-artifact` is not on `PATH`, agents should use the connected Open Artifact MCP tools (`Artifact`, `ArtifactData`, `ArtifactComments`) or invoke the installed runtime CLI directly via `node`: `~/.agents/open-artifact/runtime/<version>/scripts/open-artifact.mjs` (and `~/.agents/open-artifact/runtime/<version>/vendor/artifact-types/docs/scripts/cli.mjs` for Docs commands such as `read`, `update`, `batch`, `export`, and `check`).
+- Keep native Doc tab files, `doc/.sessions.json`, and `doc/.people.json` together. Review them for public-repository suitability. Keep local runtime state, `.artifact.json`, `_agent/`, `doc/history/`, share links, logs, and scratch files out of Git (per each artifact's `.gitignore`). Keep private comments, reference PDFs and credentials out of the public repository.
 - Apply agreed changes from Claude Projects to the native source in one PR. After merge, align the Claude Docs to that commit and record the commit reference. The originals in Claude retain their own comments and history.

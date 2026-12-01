@@ -1,5 +1,5 @@
 {
-  "rev": 4,
+  "rev": 5,
   "blocks": [
     {
       "id": "m0f8g0ettgs.1",
@@ -932,8 +932,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "m0f8g0ettgs.4968",
-                      "text": "Traceability: the editable source is the document, exported once to git after approval"
+                      "id": "m0f8g0ettgs.8887",
+                      "text": "Traceability: the native Open Artifact document is the single editable source versioned in git."
                     }
                   ]
                 }
