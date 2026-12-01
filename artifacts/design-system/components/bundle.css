@@ -33,3 +33,4 @@
 .ex-theme-btn:hover{background:var(--ex-surface-3)}.ex-theme-btn:active{transform:scale(.92)}.ex-theme-btn:focus-visible{outline:2px solid var(--ex-focus);outline-offset:2px}
 .ex-theme-btn .moon{transition:transform var(--ex-dur-slow) var(--ex-ease-spring)}.ex-theme-btn .rays{transform-origin:12px 12px;transition:transform var(--ex-dur-slow) var(--ex-ease-spring),opacity var(--ex-dur-base)}
 [data-theme="dark"] .ex-theme-btn .rays{transform:rotate(90deg) scale(.4);opacity:0}[data-theme="dark"] .ex-theme-btn .moon{transform:translate(-5px,-4px)}
+.ex-live .b,.ex-live .ex-eye{animation:none!important}.ex-live .ex-look{transition:none}
