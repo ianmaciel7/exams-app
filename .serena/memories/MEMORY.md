@@ -18,6 +18,9 @@
 
 ## Related memories
 
+- [Avatar visual fidelity rules (100% flat)](avatar-visual-rules.md)
+- [Open Artifact Windows drive-letter casing rule](open-artifact-windows-drive-case.md)
+- [Open Artifact naming standard (Title Case, no prefix)](open-artifact-naming-standard.md)
 - [Current repository inventory](repo-state.md)
 - [AI-native SDLC process and stage gates](ai-native-sdlc.md)
 - [Historical superseded brand exploration restructure](brand-exploration-restructure.md)
