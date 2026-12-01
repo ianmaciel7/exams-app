@@ -23,3 +23,12 @@
 - PDFs: /mnt/project-files/References/exams/<organization>/<year>/, pattern <organization>-<year>-<description>.pdf. Pending: dataprev/2023 and 2024 (remove?), ppsa-2025-nao-identificado-01/-02.
 - Mandatory tooling (decided 12/01): on every task use context7 (library docs), CodeGraph (.codegraph) and Serena (.serena) before grep/find or full-file reads; documented in AGENTS.md. This repo is documents-only, so CodeGraph/Serena may return little; fall back to Open Artifact tools.
 - Standing rule (Ian, 2026-12-01): Claude artifacts must always be synchronized with artifacts/ on dev. After every merge that changes artifacts/, update the matching Claude artifact (Docs and Design) to the merged commit, never create duplicates; create any missing counterpart; never delete without Ian's OK; dev wins on divergence. Mirrored in AGENTS.md.
+
+## Related memories
+
+- [Shared project instructions across Claude, Codex and Antigravity](agents-md-cross-tool.md)
+- [Historical recovery hints for local agent sessions](cross-tool-session-recovery.md)
+- [Synchronize native artifacts on dev with matching Claude artifacts](prototypes-github-claude-sync.md)
+- [Mirror project memory across Serena and Claude](serena-claude-memory-sync.md)
+- [Historical global agent configuration reference](serena-global-agents-cli-global-scope.md)
+- [Historical Antigravity conversation export reference](serena-global-agy-conversation-export.md)
