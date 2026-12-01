@@ -1,26 +1,30 @@
 ---
 name: repo-state
-description: Current state of the exams-app repo on dev (documents-only with 5 native Open Artifact folders, no app code/stack yet) plus historical initial-commit note
+description: Single source of truth for the current exams-app repository inventory on dev (7 native Open Artifact folders, prototype data/assets, static pages, and memories)
 metadata:
   type: project
-  modified: 2026-12-01T19:36:56Z
+  modified: 2026-12-01T20:25:00Z
 ---
 
-Current state on `dev`: `ianmaciel7/exams-app` is a **documents-only** repository with no application source code or decided tech stack yet. It contains:
+Current state on `dev`: `ianmaciel7/exams-app` is in **Stage 2 (Design) prototyping** — no production application backend or tech stack yet (Stage 3 Build remains blocked).
 
-- 5 native Open Artifact folders (single versioned source of truth):
-  - `artifacts/intent/` (Docs — approved Stage 1 Intent)
-  - `artifacts/spec/` (Docs — approved Stage 2 Spec)
-  - `artifacts/brand-exploration/research-strategy/` (Docs — Stage 2 Brand Exploration, Block A, approved 2026-12-01 at `7c8cffdd`; enriched with Issues #66 transferable animated identity criteria and #68 owner-provided 18-swatch Grok-inspired color foundation)
-  - `artifacts/brand-exploration/visual-benchmark/` (Design — Stage 2 Brand Exploration, Block A, approved 2026-12-01 at `7c8cffdd`: 14 artboards across 4 pages, 11 MIT-licensed specimens via native `/_blob/<id>`, updated with Issue #64 prioritized professional Grok Bot motion sources)
-  - `artifacts/brand-exploration/creative-directions/` (Design — Stage 2 Brand Exploration, Block B, awaiting owner approval: 4 pages, 12 artboards including `Color-Foundation.dc.html` with the Issue #68 owner-provided 18-swatch Grok-inspired color foundation across *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*)
-- Root agent instructions: `AGENTS.md` and `CLAUDE.md` (which imports `@AGENTS.md`).
-- Project memory mirror: `.serena/memories/`.
-- Reference index: `docs/references/exams/mapa-renomeacao.csv` (local reference PDFs under `docs/references/exams/` are gitignored via `docs/references/.gitignore`).
+## Native Open Artifact folders (7)
 
-Open Artifact is installed locally on the owner's Windows workstation (local runtime/daemon).
+1. `artifacts/intent/` — Docs (Stage 1 Intent, approved; tabs: `Intent`, `Spec (historical)`).
+2. `artifacts/spec/` — Docs (Stage 2 Spec, approved; tab: `Spec`).
+3. `artifacts/brand-exploration/research-strategy/` — Docs (Brand Exploration Block A, approved at `7c8cffdd`; tabs: `Research & Benchmark`, `Brand Strategy & Decision Criteria`, including Issue #66 animated criteria and Issue #68 18-swatch Grok-inspired color foundation).
+4. `artifacts/brand-exploration/visual-benchmark/` — Design (Brand Exploration Block A, approved at `7c8cffdd`: 4 pages, 14 artboards, 11 MIT-licensed specimens via `/_blob/<id>`, Issue #64 Grok Bot motion evidence).
+5. `artifacts/brand-exploration/creative-directions/` — Design (Brand Exploration Block B: 4 pages, 12 artboards including `Color-Foundation.dc.html` across *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*).
+6. `artifacts/design-system/` — Design System (`design-system.json`, tokens, motion, `character.js`, `components/bundle.js`, `components/index.d.ts`, and 15 component previews).
+7. `artifacts/prototype/canvas/` — Design / Interactive Prototype (`Main.dc.html`, `DesktopStart.dc.html`, `Phone.dc.html`, `character.js`, `exams.blob.json`). Note: `character.js` is intentionally kept self-contained inside portable artifact folders.
 
-**Historical (2026-12-01, initial state):** When first created, `ianmaciel7/exams-app` had only an empty "Initial commit" (no files) on `main`, `dev`, and `stag`, with no Open Artifact config in the repo. That state has been superseded by the documents-only repository structure above.
+## Other tracked folders and files
 
-**Why:** stack, data model, and Stage 3 (Build) remain undecided until Stage 2 (Design) prototyping is approved.
-**How to apply:** do not propose or scaffold application code during Stage 2; check `dev` and `AGENTS.md` before assuming the repo state. See [[ai-native-sdlc]].
+- `artifacts/prototype/data/` & `artifacts/prototype/img/` — official exam data (`dataprev-2026.js`, `ppsa-2025.js`) and question images.
+- `pages/brand-exploration/` — static comparison HTML and PNG captures for Brand Exploration review.
+- `AGENTS.md` and `CLAUDE.md` (`@AGENTS.md`) — shared agent instructions.
+- `.serena/memories/` — project memory mirror.
+- `docs/references/exams/mapa-renomeacao.csv` — reference PDF index (actual PDFs under `docs/references/exams/` are gitignored).
+
+**Why:** keep a single inventory so other memories do not drift out of sync.
+**How to apply:** update this file whenever artifacts or top-level folders change; see [[ai-native-sdlc]] for stage gates.
