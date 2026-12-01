@@ -1,0 +1,23 @@
+# Exams App
+- Sistema pessoal de concursos públicos do Ian: histórico de editais, provas, questões, gabaritos, resultados, anotações; relações entre bancas, cargos, disciplinas, assuntos; detectar erros recorrentes; revisão com recuperação ativa e repetição espaçada.
+- Uso pessoal do Ian; abrir para outros concurseiros é possível no futuro, não prioridade.
+- Repo: https://github.com/ianmaciel7/exams-app (branches main, dev, stag). Tarefas com GitHub partem da dev atual e usam dev como base do PR.
+- Idioma: conversa em português; documentos do projeto em inglês.
+- GitHub como fonte única, usado por várias IAs: AGENTS.md na raiz (CLAUDE.md importa @AGENTS.md), GitHub Flow com PRs.
+- Sincronização da memória (decidido 01/12): esta memória deve ficar espelhada em .serena/memories/ no repo (dev), para o Serena e outras IAs. Toda atualização relevante da memória vira um PR para a dev atualizando esses arquivos.
+- Processo: AI-native SDLC playbook da Anthropic (Plan, Design, Build, Test, Deploy, Maintain). Stage 1 Intent aprovado; Stage 2 Design: Spec aprovado, depois Brand Exploration > Brand Guidelines > Design System > Motion > Screens > Interactive Prototype > Design Review (pontos internos = adaptação do projeto). Stage 3+ bloqueadas. Nunca avançar sem aprovação explícita. Diferenciar oficial de adaptação. Não inventar padrões oficiais; sem etapas, documentos ou funcionalidades extras.
+- Claude Design standalone será desativado em 14/12/2026: Design System e protótipos feitos com Artifacts integrados ao Claude.
+- Reset 01/12: o Ian apagou no Claude todos os Artifacts de marca; ficam só Intent e Spec. PR #37 mesclado na dev removeu artifacts/exams-app, artifacts/brand-exploration e artifacts/brand-exploration-2026 (recuperáveis pelo Git) e ajustou AGENTS.md; PR #35 fechado com branch preservada. Instruções do projeto já atualizadas. A exploração de marca recomeça do zero quando o Ian pedir.
+- Fontes: aprovadas = intent/intent.md e intent/spec.md na dev; Open Artifact (opcional) = artifacts/intent e artifacts/spec. Nova revisão aprovada atualiza fonte nativa + Markdown no mesmo PR; depois os Docs do Claude são alinhados ao commit. Em divergência, vale a dev.
+- Docs no Claude = revisão, comentário e histórico: Intent (https://claude.ai/artifact/DtArvvmabd2fkLPXrRnDiw) e Spec (https://claude.ai/artifact/84pyAZyZ9rd2AGe5Ct8eJm). A aba Spec dentro do Intent é só referência histórica.
+- Design Direction & Research Brief 2026: o Ian tem um Markdown próprio (referência complementar, não etapa oficial); ainda não foi recebido.
+- References/exams guarda os PDFs de referência: não mover nem copiar para o GitHub.
+- Escopo = só prototipação para validar identidade visual, Design System, Motion, layout, responsividade e navegação. Sem auth, usuários, banco, backend, pagamentos ou infra.
+- Fluxo do protótipo: abrir app sem concurso selecionado > sidebar com concursos > escolher DATAPREV 2026 ou PPSA 2025 > ver questões reais (enunciado, alternativas, imagens, tabelas) > navegar. Fora: resolver/corrigir, filtros, busca, simulados, cronômetro, relatórios, anotações, memória da última questão. Questões anuladas aparecem como no original, sem gabarito.
+- Provas de referência (só documentos oficiais):
+  - DATAPREV 2026: Analista de TI, Desenvolvimento de Software, FGV, caderno Tipo 1, 70 questões (A–E), aplicada 11/10/2026. Q58 anulada.
+  - PPSA 2025: Analista de TI, Desenvolvimento de Sistemas, cargo 303, IDCAP, 60 questões (A–D), aplicada 29/06/2025. Arquivo disponível é "prova matriz" com "(Correta: X)", não exibir.
+- Critérios de aprovação do protótipo: selecionar os dois concursos na sidebar; ler e navegar questões de ambos; conteúdo fiel à prova original; desktop e celular; identidade, DS, layout e animações consistentes e aprovados pelo Ian; fluxo completo percorrível.
+- Fora também: grafo de conhecimento, flashcards, repetição espaçada, leitura avançada de PDF, IA.
+- Tentativas anteriores falharam por escopo crescendo cedo, retrabalho, identidade visual/UX fraca.
+- PDFs: /mnt/project-files/References/exams/<orgao>/<ano>/, padrão <orgao>-<ano>-<descricao>.pdf. Pendentes: dataprev/2023 e 2024 (remover?), ppsa-2025-nao-identificado-01/-02.
