@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Static vs Animated Identity</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f7f7f5; color: #161615; }
+    .wrap { padding: 36px 44px; display: flex; flex-direction: column; gap: 22px; }
+    .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #64645f; }
+    h1 { margin: 4px 0 0; font-size: 26px; letter-spacing: -0.02em; }
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .panel { background: #ffffff; border: 1px solid #e4e4e0; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+    .panel h2 { margin: 0; font-size: 17px; }
+    .row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 12px; background: #f7f7f5; border-radius: 8px; font-size: 12.5px; line-height: 1.4; }
+    .badge { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #161615; color: #ffffff; align-self: flex-start; }
+    .rule { background: #161615; color: #f7f7f5; border-radius: 10px; padding: 14px 18px; font-size: 12.5px; line-height: 1.45; }
+  </style>
+</helmet>
+<div class="wrap">
+  <div>
+    <div class="eyebrow">Static &amp; Animated Identity Analysis</div>
+    <h1>Separating Static Recognition from Brand Behaviour</h1>
+  </div>
+
+  <div class="cols">
+    <div class="panel">
+      <span class="badge">Static Identity</span>
+      <h2>Mark, Wordmark &amp; Surface</h2>
+      <div class="row"><strong>Small-Size Legibility:</strong><span>Must read clearly at 16px favicon &amp; 24px sidebar header (Apple HIG, Grok Bot).</span></div>
+      <div class="row"><strong>Light &amp; Dark Contrast:</strong><span>Works in pure monochrome before any accent color is applied.</span></div>
+      <div class="row"><strong>Reading Restraint:</strong><span>Content plane stays strictly 2D and uncluttered (Readwise, Apple HIG).</span></div>
+    </div>
+
+    <div class="panel">
+      <span class="badge">Animated Identity (Optional)</span>
+      <h2>Brand Behaviour vs. Product Motion</h2>
+      <div class="row"><strong>Brand Motion Probe:</strong><span>Tests whether a mark/character has idle, focus, or transition expression (Gemini, Grok Bot).</span></div>
+      <div class="row"><strong>Non-Mandatory Rule:</strong><span>Neither animation nor a character is forced if static clarity is stronger.</span></div>
+      <div class="row"><strong>Motion System Boundary:</strong><span>UI transitions &amp; reduced-motion rules belong to the later Motion approval point.</span></div>
+    </div>
+  </div>
+
+  <div class="rule">
+    <strong>Next Gate Boundary:</strong> This Visual Benchmark documents existing references and evaluation criteria only. Original concepts will be explored in <em>Creative Directions</em> only after owner approval of Block A.
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1120,"height":680}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

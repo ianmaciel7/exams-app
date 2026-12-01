@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Readwise, Linear &amp; Notion</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #faf8f4; color: #1f1e1b; }
+    .wrap { padding: 36px 40px; display: flex; flex-direction: column; gap: 20px; }
+    .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 1px solid #e5e0d5; padding-bottom: 16px; }
+    .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #6c685f; }
+    h1 { margin: 4px 0 0; font-size: 24px; letter-spacing: -0.02em; }
+    .meta { font-size: 12px; color: #6c685f; text-align: right; line-height: 1.5; }
+    .meta a { color: #7c4a12; text-decoration: none; font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .card { background: #ffffff; border: 1px solid #e5e0d5; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+    .card h3 { margin: 0; font-size: 15px; }
+    .card p { margin: 0; font-size: 12.5px; line-height: 1.45; color: #4e4b45; }
+    .chip { display: inline-block; align-self: flex-start; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 6px; background: #f3efe6; color: #5b492c; }
+    .footer { background: #f3efe6; border-radius: 10px; padding: 14px 16px; font-size: 12.5px; line-height: 1.45; color: #2d2922; }
+  </style>
+</helmet>
+<div class="wrap">
+  <div class="head">
+    <div>
+      <div class="eyebrow">Visual Reference 04 · Content-First Study &amp; Productivity</div>
+      <h1>Readwise Reader · Linear · Notion</h1>
+    </div>
+    <div class="meta">
+      <div><strong>Authors:</strong> Readwise, Linear, Notion</div>
+      <div><strong>Sources:</strong> <a href="https://readwise.io/read" target="_blank" rel="noopener">readwise.io</a> · <a href="https://linear.app/" target="_blank" rel="noopener">linear.app</a> · <a href="https://www.notion.so/" target="_blank" rel="noopener">notion.so</a></div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <span class="chip">Readwise Reader</span>
+      <h3>Paper-Inspired Reading</h3>
+      <p>Normalizes dense PDFs/articles into one calm typographic plane with warm, non-neon tonal cues.</p>
+    </div>
+    <div class="card">
+      <span class="chip">Linear</span>
+      <h3>1px Structural Restraint</h3>
+      <p>Monochrome surfaces, hairline 1px dividers, and instant keyboard-driven response without clutter.</p>
+    </div>
+    <div class="card">
+      <span class="chip">Notion</span>
+      <h3>Typography as Structure</h3>
+      <p>Uses whitespace, scale, and weight instead of heavy boxes so dense technical text stays inviting.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <strong>Justification for Exams App:</strong> Proves that serious study/technical tools achieve timelessness by making typography and hairline structure do the work—while excluding Notion's block-editing chrome and Linear's sci-fi marketing aesthetic.
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":920,"height":640}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

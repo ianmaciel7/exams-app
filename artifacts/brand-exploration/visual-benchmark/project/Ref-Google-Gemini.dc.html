@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Google Gemini</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f8f9fb; color: #1f1f1f; }
+    .wrap { padding: 36px 40px; display: flex; flex-direction: column; gap: 20px; }
+    .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 1px solid #e1e3e8; padding-bottom: 16px; }
+    .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #5f6368; }
+    h1 { margin: 4px 0 0; font-size: 24px; letter-spacing: -0.02em; }
+    .meta { font-size: 12px; color: #5f6368; text-align: right; line-height: 1.5; }
+    .meta a { color: #1a73e8; text-decoration: none; font-weight: 600; }
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .specimen { background: #ffffff; border: 1px solid #e1e3e8; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+    .spark-row { display: flex; align-items: center; gap: 16px; }
+    .spark-box { width: 56px; height: 56px; border-radius: 14px; background: #131314; display: flex; align-items: center; justify-content: center; color: #8ab4f8; font-size: 26px; font-weight: 700; }
+    .notes { display: flex; flex-direction: column; gap: 10px; }
+    .note { background: #ffffff; border: 1px solid #e1e3e8; border-radius: 12px; padding: 14px 16px; }
+    .note h3 { margin: 0 0 4px; font-size: 13px; }
+    .note p { margin: 0; font-size: 12px; line-height: 1.45; color: #444746; }
+    .footer { background: #eef3fd; border-radius: 10px; padding: 14px 16px; font-size: 12.5px; line-height: 1.45; color: #1f1f1f; }
+  </style>
+</helmet>
+<div class="wrap">
+  <div class="head">
+    <div>
+      <div class="eyebrow">Visual Reference 02 · Expressive AI &amp; Living Mark</div>
+      <h1>Google Gemini · Neural Expressive</h1>
+    </div>
+    <div class="meta">
+      <div><strong>Author:</strong> Google &amp; Porto Rocha</div>
+      <div><strong>Source:</strong> <a href="https://design.google/" target="_blank" rel="noopener">design.google</a> · <a href="https://portorocha.com/" target="_blank" rel="noopener">portorocha.com</a></div>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div class="specimen">
+      <div style="font-size:11px;font-weight:700;color:#5f6368;text-transform:uppercase;">Visual Evidence · Focal Catalyst</div>
+      <div class="spark-row">
+        <div class="spark-box">&#10022;</div>
+        <div>
+          <div style="font-size:14px;font-weight:700;">Single Living Symbol</div>
+          <div style="font-size:12.5px;color:#444746;line-height:1.4;">Uncluttered UI containers let one focal mark carry state transitions (idle → active → settled).</div>
+        </div>
+      </div>
+      <div style="font-size:12px;color:#444746;line-height:1.5;border-top:1px solid #eceff4;padding-top:12px;">
+        <strong>Motion Role:</strong> Morphing and tracing connect user intent with system feedback instead of static chrome.
+      </div>
+    </div>
+
+    <div class="notes">
+      <div class="note">
+        <h3>Static Identity</h3>
+        <p>Recognizable four-point silhouette that works cleanly in monochrome or full color at small icon sizes.</p>
+      </div>
+      <div class="note">
+        <h3>Animated Identity</h3>
+        <p>Expressive breathing/morphing behaviour signals aliveness without cluttering the surrounding reading surface.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <strong>Justification for Exams App:</strong> Demonstrates how <em>minimalism in appearance + expressiveness in behaviour</em> can coexist—while reminding us to reject heavy multi-color gradients that distract from exam reading.
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":920,"height":640}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>
