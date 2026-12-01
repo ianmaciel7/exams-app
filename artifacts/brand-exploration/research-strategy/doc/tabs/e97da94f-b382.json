@@ -1385,6 +1385,98 @@
               ]
             }
           ]
+        },
+        {
+          "id": "v2s.1",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2s.2",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2s.3",
+                  "text": "[ ] One evidence packet.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "v2s.4",
+                  "text": " Per the Archive shared contract (Protocol v1.0, 2026-11-25), findings are joined into one packet: stable ID or existing alias, definition, source with date, observed implementation with path or SHA when known, behaviour and trigger, evidence type and confidence, accessibility, tradeoffs, acceptance tests and open gaps. No parallel catalogs."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2s.5",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2s.6",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2s.7",
+                  "text": "[ ] Deduplicated.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "v2s.8",
+                  "text": " Concepts and sources are matched to existing Archive IDs, aliases and normalized sources before a row is added. Link the existing record; if none exists, mark \"No Archive record\". Do not add to the Archive catalog from this review."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2s.9",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2s.10",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2s.11",
+                  "text": "[ ] No motion inferred from stills.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "v2s.12",
+                  "text": " Static images, captions and agency copy never establish behaviour. Motion is recorded only from played clips or demos with source, timestamp, trigger and licence; otherwise it is labelled not observed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2s.13",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2s.14",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2s.15",
+                  "text": "[ ] Structural CI is not visual approval.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "v2s.16",
+                  "text": " Keep five judgements separate: structural check, rendered inspection, source validation, runtime or user testing where applicable, and owner approval. Passing one never implies another."
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1401,7 +1493,7 @@
         },
         {
           "id": "e48.40",
-          "text": "one pass over the eight items. Mark each as pass, fail with a fix, or unverified with a note; do not open new research rounds or add artifacts to close a gap. Stop and ask the owner once every item has a mark."
+          "text": "one pass over the twelve items. Mark each as pass, fail with a fix, or unverified with a note; do not open new research rounds or add artifacts to close a gap. Stop and ask the owner once every item has a mark."
         }
       ]
     },
@@ -1429,46 +1521,68 @@
       },
       "children": [
         {
-          "id": "e48.45",
+          "id": "v2s.21",
           "type": "listItem",
           "children": [
             {
-              "id": "e48.48",
+              "id": "v2s.22",
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "e48.46",
+                  "id": "v2s.20",
                   "text": "Shared UX knowledge contract:",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "e48.47",
-                  "text": " not read in this review (access was unavailable), so no claim here relies on its content. Consult it before approval."
+                  "id": "v2s.17",
+                  "text": " read in the second verification pass (Protocol v1.0, 2026-11-25), at Archive commit d16d1b6, from a local read-only checkout: "
+                },
+                {
+                  "id": "v2s.18",
+                  "text": "shared-ux-knowledge/README.md",
+                  "marks": {
+                    "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/shared-ux-knowledge/README.md"
+                  }
+                },
+                {
+                  "id": "v2s.19",
+                  "text": ". The four contract items above come from it. The contract describes an operational convention, not a universal UX process."
                 }
               ]
             }
           ]
         },
         {
-          "id": "e48.49",
+          "id": "v2s.27",
           "type": "listItem",
           "children": [
             {
-              "id": "e48.52",
+              "id": "v2s.28",
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "e48.50",
+                  "id": "v2s.26",
                   "text": "Anti-slop and fidelity-non-regression guidance:",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "e48.51",
-                  "text": " referenced via Archive #102, #104 and #77, which were not read. Treat the alignment as unverified."
+                  "id": "v2s.23",
+                  "text": " the anti-slop pre-delivery gate was read in "
+                },
+                {
+                  "id": "v2s.24",
+                  "text": "design-system-practice (follow-up, 2026-11-27)",
+                  "marks": {
+                    "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/design-system-practice-2026-11-27.md#follow-up-anti-slop-pre-delivery-gate-and-independent-visual-studies-2026-11-27"
+                  }
+                },
+                {
+                  "id": "v2s.25",
+                  "text": ". The fidelity-progression gate is only named by the contract and its record was not opened. Archive issues #102, #104 and #77 were not opened; alignment with them stays unverified."
                 }
               ]
             }

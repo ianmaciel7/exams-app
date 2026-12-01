@@ -64,7 +64,7 @@
       "x": 1000,
       "y": 0,
       "w": 920,
-      "h": 1240,
+      "h": 1450,
       "title": "Google Gemini",
       "page": "references"
     },
@@ -72,31 +72,31 @@
       "x": 0,
       "y": 760,
       "w": 920,
-      "h": 1020,
+      "h": 1280,
       "title": "xAI Grok Bot",
       "page": "references"
     },
     "Ref-Reading-Workspaces.dc.html": {
       "x": 1000,
-      "y": 1360,
+      "y": 1570,
       "w": 920,
-      "h": 640,
+      "h": 740,
       "title": "Readwise, Linear & Notion",
       "page": "references"
     },
     "Ref-Capacities.dc.html": {
       "x": 0,
-      "y": 1900,
+      "y": 2160,
       "w": 920,
-      "h": 640,
+      "h": 1120,
       "title": "Capacities",
       "page": "references"
     },
     "Ref-Exam-Platforms.dc.html": {
       "x": 1000,
-      "y": 2120,
+      "y": 2430,
       "w": 920,
-      "h": 640,
+      "h": 730,
       "title": "Crucial Exams, QConcursos & ExamTopics",
       "page": "references"
     },
@@ -104,7 +104,7 @@
       "x": 0,
       "y": 0,
       "w": 1120,
-      "h": 1900,
+      "h": 3120,
       "title": "Static vs Animated Identity",
       "page": "static-animated"
     },
@@ -112,7 +112,7 @@
       "x": 0,
       "y": 0,
       "w": 1040,
-      "h": 720,
+      "h": 760,
       "title": "Dropbox Brand Guidelines",
       "page": "brand-editorial"
     },
@@ -120,7 +120,7 @@
       "x": 1120,
       "y": 0,
       "w": 1040,
-      "h": 720,
+      "h": 760,
       "title": "Aithyra Identity",
       "page": "brand-editorial"
     },
@@ -128,7 +128,7 @@
       "x": 0,
       "y": 800,
       "w": 1040,
-      "h": 720,
+      "h": 760,
       "title": "Rijksmuseum Collection Online",
       "page": "brand-editorial"
     },
@@ -136,7 +136,7 @@
       "x": 1120,
       "y": 800,
       "w": 1040,
-      "h": 720,
+      "h": 760,
       "title": "iA Writer Typography",
       "page": "brand-editorial"
     }

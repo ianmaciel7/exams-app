@@ -31,6 +31,10 @@
     .lb.unv { background: #fdecea; color: #8c1d18; }
     .tc { background: #ffffff; border: 1px dashed #b9b5aa; border-radius: 10px; padding: 9px 14px; font-size: 11px; line-height: 1.4; color: #2d2d29; }
     .tc ul { margin: 3px 0 0; padding-left: 16px; }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 6px 0; }
+    .pair figure { margin: 0; }
+    .pair img { display: block; width: 100%; height: auto; border: 1px solid #dedad0; border-radius: 6px; }
+    .pair figcaption { font-size: 10.5px; line-height: 1.35; margin-top: 3px; }
   </style>
 </helmet>
 <div class="wrap">
@@ -88,9 +92,20 @@
       <li>No more than one divider style on the question screen; check each line still earns its place.</li>
     </ul>
   </div>
+
+  <div class="ev">
+    <strong>Licensed neutral baseline (not Capacities).</strong>
+    <span class="lb doc">Documented</span> The Archive manifest lists these two files as shadcn/ui upstream documentation media, licence MIT, classification &ldquo;upstream documentation media; not measured commercial product UI&rdquo;, source commit <code>055aa6b</code>. <span class="lb obs">Verified</span> Git blob SHAs recomputed from the Archive checkout at <code>d16d1b6</code> and from the pinned raw URLs match the manifest. They are <strong>not screenshots of Capacities, Readwise, Linear or any exam platform</strong>; use only as a neutral comparison of sidebar and content composition, light/dark contrast and hierarchy. Do not copy the unrelated dashboard functionality.
+    <div class="pair">
+      <figure><img src="https://raw.githubusercontent.com/ianmaciel7/exams-app-archive/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/visual-evidence-library/media/shadcn/sidebar-demo-light.png" width="2880" height="1800" alt="shadcn/ui sidebar demo, light theme" loading="lazy"><figcaption><strong>Light workspace</strong> &middot; blob <code>e66a7e58</code> &middot; 105028 bytes. <span class="lb obs">Observed</span> still: grouped sidebar navigation, breadcrumb header, empty rounded panels one step off the page tone.</figcaption></figure>
+      <figure><img src="https://raw.githubusercontent.com/ianmaciel7/exams-app-archive/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/visual-evidence-library/media/shadcn/sidebar-demo-dark.png" width="2880" height="1800" alt="shadcn/ui sidebar demo, dark theme" loading="lazy"><figcaption><strong>Dark workspace</strong> &middot; blob <code>43a9fb16</code> &middot; 105899 bytes. <span class="lb obs">Observed</span> still: same layout; panels are a tonal step lighter than the page rather than relying on a shadow.</figcaption></figure>
+    </div>
+    <a href="https://github.com/shadcn-ui/ui/blob/055aa6b7837b1808456a24beb4c97a677864aa82/apps/v4/public/r/styles/new-york/sidebar-demo-light.png" target="_blank" rel="noopener">Upstream pinned light specimen</a> &middot; <a href="https://github.com/shadcn-ui/ui/blob/055aa6b7837b1808456a24beb4c97a677864aa82/apps/v4/public/r/styles/new-york/sidebar-demo-dark.png" target="_blank" rel="noopener">Upstream pinned dark specimen</a> &middot; <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/visual-evidence-library/media/shadcn/LICENSE" target="_blank" rel="noopener">MIT notice</a> &middot; <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/visual-evidence-library/README.md" target="_blank" rel="noopener">Archive evidence catalog</a> &middot; <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/visual-evidence-library/manifest.json" target="_blank" rel="noopener">Manifest</a>.
+    <span class="lb unv">Unverified</span> No contrast ratio, token or product behaviour was measured from these stills. Rights to rehost the real Capacities captures are not established, so the 2022 light and dark pages stay link-only above; the Archive evidence manifest likewise lists Capacities release 60 as a link-only video (record official-capacities-1, &ldquo;redistribution not established&rdquo;).
+  </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":920,"height":640}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":920,"height":1120}}'>
 class Component extends DCLogic {}
 </script>
 </body>
