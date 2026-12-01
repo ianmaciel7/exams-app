@@ -22,3 +22,4 @@
 - Earlier attempts failed due to early scope growth, rework, weak visual identity/UX.
 - PDFs: /mnt/project-files/References/exams/<organization>/<year>/, pattern <organization>-<year>-<description>.pdf. Pending: dataprev/2023 and 2024 (remove?), ppsa-2025-nao-identificado-01/-02.
 - Mandatory tooling (decided 12/01): on every task use context7 (library docs), CodeGraph (.codegraph) and Serena (.serena) before grep/find or full-file reads; documented in AGENTS.md. This repo is documents-only, so CodeGraph/Serena may return little; fall back to Open Artifact tools.
+- Standing rule (Ian, 2026-12-01): Claude artifacts must always be synchronized with artifacts/ on dev. After every merge that changes artifacts/, update the matching Claude artifact (Docs and Design) to the merged commit, never create duplicates; create any missing counterpart; never delete without Ian's OK; dev wins on divergence. Mirrored in AGENTS.md.
