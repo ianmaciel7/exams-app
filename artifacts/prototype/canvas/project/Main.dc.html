@@ -23,17 +23,17 @@ body{margin:0}
 .ex h2.cap{font-size:12px;font-weight:600;color:var(--ink3);text-transform:uppercase;letter-spacing:.06em;padding:10px 20px 6px}
 .ex .list{padding:0 10px;display:flex;flex-direction:column;gap:2px;overflow:auto;flex:1}
 .ex .item{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:8px 12px;border-radius:12px;text-align:left;transition:background .2s,transform .25s var(--spring)}
-.ex .item:hover{background:var(--ex-surface-3)}.ex .item:active{transform:scale(.975)}.ex .item.sel{background:var(--ex-surface-3)}
-.ex .item b{display:block;font-size:15px;font-weight:500;line-height:20px}
+.ex .item:hover{background:var(--ex-surface-3)}.ex .item:active{transform:scale(.975)}.ex .item.sel{background:color-mix(in srgb,var(--c) 16%,var(--ex-surface));box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 45%,transparent)}.ex .item.sel b{font-weight:650}
+.ex .item>span{min-width:0}.ex .item b{display:block;font-size:15px;font-weight:500;line-height:20px}
 .ex .item small{display:block;color:var(--ex-text-2);font-size:13px;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ex .av{width:44px;height:44px;display:block;flex:none;overflow:visible;cursor:pointer}
 .ex .av .b{transform-box:fill-box;transform-origin:center}
 .ex .av .ex-eye{transform-box:fill-box;transform-origin:center}
 .ex .foot{padding:14px 20px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--ex-line)}
 .ex .main{display:flex;flex-direction:column;min-width:0;min-height:0;position:relative;height:100%;background:var(--ex-surface);transition:background .4s}
-.ex .top{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid var(--ex-line);min-height:64px}
-.ex .top .av{width:30px;height:30px}
-.ex .top h1{font-size:15px;font-weight:500;line-height:1.2;min-width:0}
+.ex .top{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--ex-line);min-height:72px;background:color-mix(in srgb,var(--c) 12%,var(--ex-surface))}
+.ex .top .av{width:44px;height:44px}
+.ex .top h1{font-size:17px;font-weight:650;line-height:1.2;min-width:0}
 .ex .top h1 small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px;font-weight:450;color:var(--ex-text-2)}
 .ex .sp{flex:1}
 .ex .pill{height:36px;padding:0 14px;border-radius:999px;background:var(--ex-bubble);font-size:13px;font-weight:550;display:inline-flex;align-items:center;gap:6px;transition:background .2s,transform .25s var(--spring)}
@@ -50,9 +50,9 @@ body{margin:0}
 .ex .titlebox b{font-size:17px;font-weight:650}.ex .titlebox span{color:var(--ex-text-2);font-size:13px}.ex .titlebox strong{font-size:14px;margin-top:4px}
 .ex .qcard{background:var(--ex-surface);border:1px solid var(--ex-line);border-radius:18px;margin-bottom:18px;overflow:hidden;animation:exrise .5s var(--ease) both;animation-delay:calc(var(--i,0)*45ms)}
 @keyframes exrise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.ex .qhead{display:flex;align-items:center;gap:10px;color:#fff;padding:10px 20px;font-size:14px}
-.ex .qhead b{font-weight:650}.ex .qhead i{margin-left:auto;font-style:normal;opacity:.95;text-align:right}.ex .qhead .an{background:rgba(255,255,255,.22);padding:2px 10px;border-radius:999px;font-size:12px}
-.ex .qbody{padding:18px 20px 20px}
+.ex .qhead{display:flex;align-items:center;gap:8px;padding:16px 20px 0;font-size:13px;flex-wrap:wrap}
+.ex .qhead b{background:var(--ex-ink);color:var(--ex-on-ink);font-weight:600;padding:3px 12px;border-radius:999px}.ex .qhead i{font-style:normal;font-weight:550;padding:5px 12px;border-radius:999px;background:color-mix(in srgb,var(--c) 16%,var(--ex-surface));color:var(--ex-text)}.ex .qhead .an{background:var(--ex-warn-bg);color:var(--ex-warn);padding:5px 12px;border-radius:999px;font-weight:550}
+.ex .qbody{padding:14px 20px 20px}.ex .qcard:hover{box-shadow:0 10px 30px -14px rgba(20,60,130,.35)}
 .ex .text{font-size:16px;line-height:1.6;white-space:pre-line}
 .ex .sup{background:var(--ex-bubble);border-radius:18px;padding:4px 16px;margin-bottom:20px}
 .ex .sup summary{cursor:pointer;font-weight:600;font-size:13px;color:var(--ex-text-2);padding:10px 0}
@@ -65,7 +65,7 @@ body{margin:0}
 .ex .tbl .cap2{padding:8px 14px;font-size:13px;color:var(--ex-text-2)}
 .ex .opts{display:flex;flex-direction:column;gap:10px;margin-top:18px;padding:0;list-style:none}
 .ex .opt{display:grid;grid-template-columns:1.4em 1fr;gap:12px;align-items:start;padding:12px 16px;border-radius:18px;background:var(--ex-bubble);line-height:22px;font-size:15px;transition:background .2s,transform .3s var(--spring)}
-.ex .opt:hover{background:var(--ex-surface-3);transform:translateX(3px)}
+.ex .opt{cursor:pointer;text-align:left;width:100%;border:0;font:inherit;color:inherit}.ex .opt:hover{background:var(--ex-surface-3);transform:translateX(3px)}.ex .opt:active{transform:scale(.985)}
 .ex .opt .k{font-weight:600;color:var(--ex-text-2)}
 .ex .opt img{max-width:100%;display:block;margin-top:8px;border-radius:8px}
 .ex .note{margin-top:18px;font-size:14px;background:var(--ex-warn-bg);color:var(--ex-warn);padding:12px 16px;border-radius:14px}
@@ -99,11 +99,23 @@ body{margin:0}
 .ex.ph .hero{display:none}
 .ex.ph .item{grid-template-columns:56px 1fr;padding:12px}.ex.ph .item .av{width:56px;height:56px}
 .ex.ph .grid{right:10px;bottom:10px}
+@media (max-width:760px){
+.ex .app{inset:0;border-radius:0;display:block}.ex .back{display:flex}
+.ex .side,.ex .main{position:absolute;inset:0;transition:transform .45s var(--ease)}
+.ex .side{border:0;background:var(--ex-surface)}
+.ex .main{transform:translateX(100%)}
+.ex.reading .main{transform:none}
+.ex.reading .side{transform:translateX(-24%)}
+.ex:not(.reading) .main{pointer-events:none}
+.ex .hero{display:none}
+.ex .item{grid-template-columns:56px 1fr;padding:12px}.ex .item .av{width:56px;height:56px}
+.ex .grid{right:10px;bottom:10px}
+}
 .ex .ui-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media (prefers-reduced-motion:reduce){.ex *{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </helmet>
-<div class="ex {{cls}}" data-theme="{{theme}}" style="width:{{w}}px;height:{{h}}px">
+<div class="ex {{cls}}" data-theme="{{theme}}" style="width:{{w}};height:{{h}}">
   <div class="app">
     <aside class="side">
       <div class="brand">
@@ -119,7 +131,7 @@ body{margin:0}
       <h2 class="cap">Concursos</h2>
       <div class="list">
         <sc-for list="{{exams}}" as="e" hint-placeholder-count="2">
-          <button class="item {{e.selClass}}" type="button" onClick="{{e.open}}">
+          <button class="item {{e.selClass}}" style="--c:{{e.color}}" type="button" onClick="{{e.open}}">
             <svg class="av" data-p="{{e.persona}}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="{{e.color}}"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
             <span><b>{{e.name}}</b><small>{{e.sub}}</small><small>{{e.count}} questões</small></span>
           </button>
@@ -144,7 +156,7 @@ body{margin:0}
         </div>
       </sc-if>
       <sc-if value="{{reading}}" hint-placeholder-val="{{ false }}">
-        <div class="top">
+        <div class="top" style="--c:{{cur.color}}">
           <button class="back" type="button" aria-label="Concursos" onClick="{{goBack}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
           <svg class="av" data-p="{{cur.persona}}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="{{cur.color}}"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
           <h1>{{cur.name}}<small>{{cur.meta}}</small></h1>
@@ -157,7 +169,7 @@ body{margin:0}
             <div class="titlebox"><b>{{cur.name}} · Questões da prova</b><span>{{cur.cargo}} · {{cur.banca}}</span><strong>{{cur.count}} questões</strong></div>
             <sc-for list="{{cards}}" as="c" hint-placeholder-count="2">
               <article class="qcard" style="--i:{{c.i}}">
-                <header class="qhead" style="background:{{cur.color}}"><b>Questão #{{c.n}}</b><sc-if value="{{c.annulled}}" hint-placeholder-val="{{ false }}"><span class="an">Anulada</span></sc-if><i>{{c.subject}}</i></header>
+                <header class="qhead" style="--c:{{cur.color}}"><b>Questão #{{c.n}}</b><sc-if value="{{c.annulled}}" hint-placeholder-val="{{ false }}"><span class="an">Anulada</span></sc-if><i>{{c.subject}}</i></header>
                 <div class="qbody">
                   <sc-if value="{{c.hasSup}}" hint-placeholder-val="{{ false }}">
                     <details class="sup" open><summary>Texto de apoio</summary><div class="text">{{c.supText}}</div>
@@ -173,7 +185,7 @@ body{margin:0}
                   </sc-for>
                   <ol class="opts">
                     <sc-for list="{{c.options}}" as="o" hint-placeholder-count="4">
-                      <li class="opt"><span class="k">{{o.key}}</span><div>{{o.text}}<sc-for list="{{o.images}}" as="im" hint-placeholder-count="1"><img src="{{im.src}}" alt=""></sc-for></div></li>
+                      <li style="list-style:none"><button type="button" class="opt" style="{{o.style}}" aria-pressed="{{o.on}}" onClick="{{o.pick}}"><span class="k" style="{{o.kstyle}}">{{o.key}}</span><div>{{o.text}}<sc-for list="{{o.images}}" as="im" hint-placeholder-count="1"><img src="{{im.src}}" alt=""></sc-for></div></button></li>
                     </sc-for>
                   </ol>
                   <sc-if value="{{c.annulled}}" hint-placeholder-val="{{ false }}"><p class="note">Questão anulada pela banca organizadora.</p></sc-if>
@@ -196,7 +208,7 @@ body{margin:0}
   </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"device":{"editor":"enum","options":["desktop","phone"],"default":"desktop"},"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"exam":{"editor":"enum","options":["","dataprev-2026","ppsa-2025"],"default":""},"page":{"editor":"int","default":0,"min":0,"max":6},"w":{"editor":"int","default":1180},"h":{"editor":"int","default":780},"$preview":{"width":1180,"height":780}}'>
+<script type="text/x-dc" data-dc-script data-props='{"device":{"editor":"enum","options":["desktop","phone"],"default":"desktop"},"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"exam":{"editor":"enum","options":["","dataprev-2026","ppsa-2025"],"default":""},"page":{"editor":"int","default":0,"min":0,"max":6},"$preview":{"width":1180,"height":780}}'>
 class Component extends DCLogic {
   componentDidMount() {
     fetch('/_blob/a97e42bd85f30e6a7f2d53ac802d004f').then(r => r.json()).then(d => this.setState({ data: d })).catch(() => {});
@@ -207,7 +219,7 @@ class Component extends DCLogic {
     const seen = new WeakSet();
     let n = 0;
     const wake = () => document.querySelectorAll('.ex .av').forEach(v => {
-      if (!seen.has(v)) { seen.add(v); if (window.ExamsCharacter) window.ExamsCharacter.create(v, { seed: (v.dataset.p || 'x') + ':' + (n++) + ':' + Math.random() }); }
+      if (!seen.has(v)) { seen.add(v); if (window.ExamsCharacter) window.ExamsCharacter.create(v, { seed: (v.dataset.p || 'x') + ':' + (n++) + ':' + Math.random(), compact: false }); }
     });
     new MutationObserver(wake).observe(document.body, { childList: true, subtree: true });
     wake();
@@ -224,7 +236,7 @@ class Component extends DCLogic {
     const cur0 = data.find(e => e.id === examId);
     const page0 = this.gv('page', Number(this.props.page) || 0);
     const gridOpen = this.gv('grid', false);
-    const open = (id) => () => this.setState({ examId: id, page: 0, grid: false, mobileReading: true });
+    const open = (id) => (ev) => { try { const v = ev.currentTarget.querySelector('.av'); if (v && v.__ex) v.__ex.squash(); } catch (e) {} this.setState({ examId: id, page: 0, grid: false, mobileReading: true }); };
     const exams = data.map(e => ({
       name: e.name, cargo: e.cargo, sub: e.cargo + ' · ' + e.banca, count: e.questions.length,
       color: COLOR[e.id] || '#3b8cf5', persona: PERSONA[e.id] || 'curious',
@@ -233,7 +245,7 @@ class Component extends DCLogic {
     const out = {
       theme, isDark: theme === 'dark', isLight: theme !== 'dark', exams, reading, showHero: !reading,
       cls: (phone ? 'ph' : '') + ((reading && this.gv('mobileReading', true)) ? ' reading' : ''),
-      w: Number(this.props.w) || (phone ? 390 : 1180), h: Number(this.props.h) || (phone ? 844 : 780),
+      w: Number(this.props.w) ? Number(this.props.w) + 'px' : '100%', h: Number(this.props.h) ? Number(this.props.h) + 'px' : '100vh',
       toggleTheme: () => this.setState({ theme: theme === 'dark' ? 'light' : 'dark' }),
       goBack: () => this.setState({ mobileReading: false }),
       toggleGrid: () => this.setState({ grid: !gridOpen }),
@@ -254,7 +266,7 @@ class Component extends DCLogic {
         hasSup: !!sp, supText: sp ? sp.text : '', supImages: sp ? (sp.images || []).map(s => ({ src: s })) : [],
         images: (q.images || []).map(s => ({ src: s })),
         tables: (q.tables || []).map(t => ({ caption: t.caption || '', rows: t.rows.map((r, ri) => ({ style: ri === 0 ? 'font-weight:600;background:var(--ex-bubble)' : '', cells: r.map(c => ({ t: c })) })) })),
-        options: (q.options || []).map(o => ({ key: o.key, text: o.text, images: (o.images || []).map(s => ({ src: s })) }))
+        options: (q.options || []).map(o => { const on = (this.gv('picks', {}))[cur0.id + ':' + q.n] === o.key; return { key: o.key, text: o.text, on, images: (o.images || []).map(s => ({ src: s })), style: on ? 'background:var(--ex-ink);color:var(--ex-on-ink)' : '', kstyle: on ? 'color:var(--ex-on-ink)' : '', pick: () => { const pk = Object.assign({}, this.gv('picks', {})); pk[cur0.id + ':' + q.n] = on ? undefined : o.key; this.setState({ picks: pk }); } }; })
       };
     });
     out.pager = Array.from({ length: pages }, (_, p) => ({ n: p + 1, style: p === pg ? 'background:var(--ex-ink);color:var(--ex-on-ink)' : '', go: goTo(p) }));
