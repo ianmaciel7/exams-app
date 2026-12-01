@@ -21,3 +21,4 @@
 - Also out: knowledge graph, flashcards, spaced repetition, advanced PDF reading, AI.
 - Earlier attempts failed due to early scope growth, rework, weak visual identity/UX.
 - PDFs: /mnt/project-files/References/exams/<organization>/<year>/, pattern <organization>-<year>-<description>.pdf. Pending: dataprev/2023 and 2024 (remove?), ppsa-2025-nao-identificado-01/-02.
+- Mandatory tooling (decided 12/01): on every task use context7 (library docs), CodeGraph (.codegraph) and Serena (.serena) before grep/find or full-file reads; documented in AGENTS.md. This repo is documents-only, so CodeGraph/Serena may return little; fall back to Open Artifact tools.

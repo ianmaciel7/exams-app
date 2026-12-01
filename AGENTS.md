@@ -20,3 +20,12 @@ Personal exam-prep system (Exams App). Conversation with the owner is in Portugu
 ## Project memory
 
 - The Claude project memory is mirrored in [.serena/memories](.serena/memories) for Serena and other agents; updates to it go through a PR into `dev`.
+
+## Mandatory tooling
+
+Agents must use these token-saving tools on every task, before falling back to plain grep, find or full-file reads:
+
+- **context7**: look up current library, framework and API documentation through context7 instead of answering from memory.
+- **CodeGraph** ([.codegraph](.codegraph)): query the index (`codegraph_explore` or `codegraph explore "<query>"`) to locate and understand code. The index is local and never committed, except its own `.gitignore`.
+- **Serena** ([.serena](.serena)): read the Serena instructions manual first, use its memories and symbol tools, and keep [.serena/memories](.serena/memories) in English and mirrored with the Claude project memory.
+- This repository currently holds documents only, so CodeGraph and Serena may return little; still query them first and fall back to Open Artifact tools (`open-artifact` CLI or MCP) for the native Docs.
