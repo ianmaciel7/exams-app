@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "open-artifact": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${userHome}/.agents/open-artifact/runtime/0.17.0/scripts/open-artifact.mjs",
+        "mcp",
+        "--harness",
+        "antigravity"
+      ]
+    }
+  }
+}

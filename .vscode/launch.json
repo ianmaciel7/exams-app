@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Open Artifact",
+      "type": "node",
+      "request": "launch",
+      "program": "${userHome}/.agents/open-artifact/runtime/0.17.0/scripts/open-artifact.mjs",
+      "args": ["daemon", "ensure"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
