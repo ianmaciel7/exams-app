@@ -1,4 +1,4 @@
-/* Exams App design tokens v0.1 — consumed by the prototype. Light-first. */
+/* Exams App design tokens v0.1. Hand-kept mirror of tokens.json for the prototype (same names). */
 :root {
   /* Brand palette (own identity; inspired by a light, playful chat-app look) */
   --ex-violet: #8b5cf6;
@@ -21,7 +21,8 @@
 
   /* Semantic */
   --ex-accent: var(--ex-violet);
-  --ex-link: var(--ex-blue);
+  --ex-link: #1d6fe0;      /* text links on white (4.9:1) */
+  --ex-violet-ink: #6d3fd6;  /* violet for text on white (6:1) */
   --ex-annulled-bg: #fff4ed;
   --ex-annulled-fg: #b45309;
 

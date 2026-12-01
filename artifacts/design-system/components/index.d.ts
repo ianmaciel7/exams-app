@@ -1,0 +1,5 @@
+export interface ExamRowProps { title: string; meta?: string; shape?: 'blob' | 'drop'; color?: string; selected?: boolean; onClick?: () => void }
+export interface OptionProps { letter: string; selected?: boolean; onClick?: () => void; children: React.ReactNode }
+export interface QuestionHeaderProps { number: number | string; position?: string }
+export interface AnnulledNoticeProps { children?: React.ReactNode }
+export interface NavButtonsProps { hasPrev?: boolean; hasNext?: boolean; onPrev?: () => void; onNext?: () => void }
