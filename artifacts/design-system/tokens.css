@@ -1,0 +1,52 @@
+/* Exams App design tokens v0.1 — consumed by the prototype. Light-first. */
+:root {
+  /* Brand palette (own identity; inspired by a light, playful chat-app look) */
+  --ex-violet: #8b5cf6;
+  --ex-blue: #3b8cf5;
+  --ex-green: #22c55e;
+  --ex-orange: #f97316;
+  --ex-pink: #ec4899;
+  --ex-red: #ef4444;
+
+  /* Neutrals */
+  --ex-ink: #0b0b0c;          /* user bubbles, primary text */
+  --ex-text: #1d1d1f;
+  --ex-text-2: #6b6b72;       /* secondary text (AA on surface) */
+  --ex-line: #e6e6ea;
+  --ex-surface: #ffffff;
+  --ex-surface-2: #f6f6f8;    /* sidebar */
+  --ex-surface-3: #ececf0;    /* hover / selected */
+  --ex-canvas: #eaf2ff;       /* soft blue backdrop behind app */
+  --ex-focus: #2563eb;
+
+  /* Semantic */
+  --ex-accent: var(--ex-violet);
+  --ex-link: var(--ex-blue);
+  --ex-annulled-bg: #fff4ed;
+  --ex-annulled-fg: #b45309;
+
+  /* Typography */
+  --ex-font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --ex-font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --ex-text-xs: 0.75rem;  --ex-text-sm: 0.875rem; --ex-text-md: 1rem;
+  --ex-text-lg: 1.125rem; --ex-text-xl: 1.5rem;   --ex-text-2xl: 2rem;
+  --ex-lh: 1.55;
+
+  /* Spacing (4px grid) */
+  --ex-1: 4px; --ex-2: 8px; --ex-3: 12px; --ex-4: 16px; --ex-5: 24px; --ex-6: 32px; --ex-7: 48px;
+
+  /* Radius & elevation */
+  --ex-r-sm: 8px; --ex-r-md: 14px; --ex-r-lg: 22px; --ex-r-full: 999px;
+  --ex-shadow-1: 0 1px 2px rgb(0 0 0 / .06);
+  --ex-shadow-2: 0 8px 30px rgb(20 40 90 / .12);
+
+  /* Layout */
+  --ex-sidebar-w: 320px;
+  --ex-content-max: 760px;
+  --ex-bp-mobile: 760px;
+
+  /* Motion */
+  --ex-ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ex-ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+  --ex-dur-fast: 120ms; --ex-dur-base: 220ms; --ex-dur-slow: 380ms;
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exams App Design System</title>
+<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="../motion/motion.css">
+<style>
+*{box-sizing:border-box}body{margin:0;font:var(--ex-text-md)/var(--ex-lh) var(--ex-font);color:var(--ex-text);background:linear-gradient(180deg,var(--ex-canvas),#fff 420px) fixed var(--ex-surface)}
+main{max-width:980px;margin:0 auto;padding:var(--ex-6) var(--ex-4) var(--ex-7)}
+h1{font-size:var(--ex-text-2xl);margin:0 0 var(--ex-2);letter-spacing:-.02em}h2{font-size:var(--ex-text-xl);margin:var(--ex-7) 0 var(--ex-3);letter-spacing:-.01em}h3{font-size:var(--ex-text-lg);margin:var(--ex-5) 0 var(--ex-2)}
+p,li{color:var(--ex-text-2)}code{font:var(--ex-text-sm) var(--ex-font-mono);background:var(--ex-surface-3);padding:1px 6px;border-radius:6px}
+.tag{display:inline-block;font-size:var(--ex-text-xs);padding:2px 10px;border-radius:var(--ex-r-full);background:var(--ex-ink);color:#fff}
+.card{background:var(--ex-surface);border:1px solid var(--ex-line);border-radius:var(--ex-r-lg);padding:var(--ex-5);box-shadow:var(--ex-shadow-1)}
+.grid{display:grid;gap:var(--ex-3);grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.sw{border-radius:var(--ex-r-md);padding:var(--ex-4) var(--ex-3) var(--ex-3);color:#fff;font-size:var(--ex-text-sm);min-height:92px;display:flex;flex-direction:column;justify-content:flex-end}
+.sw.l{color:var(--ex-text);border:1px solid var(--ex-line)}.sw b{display:block}
+.two{display:grid;gap:var(--ex-4);grid-template-columns:1fr 1fr}@media(max-width:760px){.two{grid-template-columns:1fr}}
+/* components */
+.app{display:grid;grid-template-columns:300px 1fr;border:1px solid var(--ex-line);border-radius:var(--ex-r-lg);overflow:hidden;background:#fff;box-shadow:var(--ex-shadow-2);min-height:520px}
+@media(max-width:760px){.app{grid-template-columns:1fr}}
+.side{background:var(--ex-surface-2);padding:var(--ex-3);border-right:1px solid var(--ex-line)}
+.side h4{margin:var(--ex-2) var(--ex-2) var(--ex-3);font-size:var(--ex-text-xs);text-transform:uppercase;letter-spacing:.08em;color:var(--ex-text-2)}
+.row{display:flex;gap:var(--ex-3);align-items:center;width:100%;padding:var(--ex-3);border:0;border-radius:var(--ex-r-md);background:none;text-align:left;font:inherit;cursor:pointer;color:inherit}
+.row.ex-selected{background:var(--ex-surface-3)}.row b{display:block;font-size:var(--ex-text-md)}.row small{color:var(--ex-text-2);font-size:var(--ex-text-sm)}
+.ex-avatar{width:44px;height:44px;flex:none}
+.stage{padding:var(--ex-5);display:flex;flex-direction:column;gap:var(--ex-4)}
+.qhead{display:flex;justify-content:space-between;align-items:center;color:var(--ex-text-2);font-size:var(--ex-text-sm)}
+.qnum{background:var(--ex-ink);color:#fff;border-radius:var(--ex-r-full);padding:2px 12px;font-weight:600}
+.stem{font-size:var(--ex-text-lg);color:var(--ex-text)}
+.ex-option{display:flex;gap:var(--ex-3);padding:var(--ex-3) var(--ex-4);border:1px solid var(--ex-line);border-radius:var(--ex-r-md);background:#fff;cursor:pointer;font:inherit;text-align:left;color:var(--ex-text)}
+.ex-option:hover{border-color:var(--ex-accent)}.ex-option i{font-style:normal;font-weight:700;color:var(--ex-accent);width:1.2em}
+.ex-option.on{border-color:var(--ex-accent);background:#f5f0ff}
+.annulled{background:var(--ex-annulled-bg);color:var(--ex-annulled-fg);border-radius:var(--ex-r-md);padding:var(--ex-3) var(--ex-4);font-size:var(--ex-text-sm)}
+table{border-collapse:collapse;width:100%;font-size:var(--ex-text-sm)}th,td{border:1px solid var(--ex-line);padding:6px 10px;text-align:left}th{background:var(--ex-surface-2)}
+.fig{border:1px dashed var(--ex-line);border-radius:var(--ex-r-md);padding:var(--ex-5);text-align:center;color:var(--ex-text-2);font-size:var(--ex-text-sm);background:var(--ex-surface-2)}
+.nav{display:flex;gap:var(--ex-2);align-items:center;justify-content:space-between;margin-top:auto}
+.btn{border:1px solid var(--ex-line);background:#fff;border-radius:var(--ex-r-full);padding:8px 18px;font:inherit;cursor:pointer}.btn.p{background:var(--ex-ink);color:#fff;border-color:var(--ex-ink)}
+.bub{background:var(--ex-ink);color:#fff;border-radius:var(--ex-r-lg);padding:10px 16px;display:inline-block}.bub2{background:var(--ex-surface-3);border-radius:var(--ex-r-lg);padding:10px 16px;display:inline-block;color:var(--ex-text)}
+.chips{display:flex;gap:var(--ex-2);flex-wrap:wrap}
+</style></head><body><main><span class="tag">Stage 2 · Design · v0.1</span><h1>Exams App — Design System</h1><p>Tokens: <code>tokens.css</code> (color, type, spacing, radius, layout). Components below.</p>
+<p>Live reference of the prototype screens. Click the sidebar and options; use the arrows to navigate.</p>
+<div class="app" id="app">
+<aside class="side"><h4>Concursos</h4>
+<button class="row ex-press ex-selected" data-i="0"><svg class="ex-avatar" viewBox="0 0 48 48"><path d="M24 4c11 0 20 8 20 19s-8 21-20 21S4 34 4 23 13 4 24 4z" fill="#8b5cf6"/><g fill="#fff"><ellipse class="ex-eye" cx="17" cy="21" rx="2.6" ry="3.4"/><ellipse class="ex-eye" cx="29" cy="20" rx="2.6" ry="3.4"/></g></svg><span><b>DATAPREV 2026</b><small>Analista de TI · FGV · 70 questões</small></span></button>
+<button class="row ex-press" data-i="1"><svg class="ex-avatar" viewBox="0 0 48 48"><path d="M24 3c6 10 18 17 18 28a18 18 0 0 1-36 0C6 20 18 13 24 3z" fill="#3b8cf5"/><g fill="#fff"><ellipse class="ex-eye" cx="18" cy="29" rx="2.4" ry="3.2"/><ellipse class="ex-eye" cx="29" cy="28" rx="2.4" ry="3.2"/></g></svg><span><b>PPSA 2025</b><small>Analista de TI · IDCAP · 60 questões</small></span></button>
+</aside>
+<section class="stage" id="stage"></section></div>
+<h3>Component inventory</h3>
+<ul><li><b>Concurso row</b> — avatar + title + meta; states: default, hover, pressed, selected.</li>
+<li><b>Question card</b> — number pill, stem, optional figure/table, options, nav.</li>
+<li><b>Option</b> — letter + text; states: default, hover, selected. Prototype has no grading.</li>
+<li><b>Figure/Table</b> — original image or table, never restyled content.</li>
+<li><b>Annulled notice</b> — shown as in the original, no answer key (DATAPREV Q58).</li>
+<li><b>Nav</b> — previous/next, position “n / total”; sidebar becomes a top sheet &lt; 760px.</li></ul>
+
+</main>
+<script>
+const Q=[[{n:1,t:"Texto da questão de exemplo, mostrado exatamente como na prova original.",o:["Alternativa A","Alternativa B","Alternativa C","Alternativa D","Alternativa E"]},{n:2,t:"Questão com tabela:",tb:1,o:["Alternativa A","Alternativa B","Alternativa C","Alternativa D","Alternativa E"]},{n:58,t:"",an:1,o:[]}],[{n:1,t:"Questão com figura:",fig:1,o:["Alternativa A","Alternativa B","Alternativa C","Alternativa D"]},{n:2,t:"Outra questão de exemplo.",o:["Alternativa A","Alternativa B","Alternativa C","Alternativa D"]}]];
+const tot=[70,60];let c=0,q=0,dir=1;const st=document.getElementById('stage');
+function draw(){const x=Q[c][q];st.innerHTML=`<div class="qhead"><span class="qnum">Questão ${x.n}</span><span>${q+1} / ${Q[c].length} (demo de ${tot[c]})</span></div><div class="ex-slide" style="--d:${dir};display:flex;flex-direction:column;gap:12px">`+
+(x.an?`<div class="annulled">Questão anulada — exibida como na prova original, sem gabarito.</div>`:`<div class="stem">${x.t}</div>`)+
+(x.tb?`<table><tr><th>Coluna A</th><th>Coluna B</th></tr><tr><td>1</td><td>2</td></tr></table>`:'')+(x.fig?`<div class="fig">[ imagem original da prova ]</div>`:'')+
+x.o.map((o,i)=>`<button class="ex-option"><i>${'ABCDE'[i]}</i>${o}</button>`).join('')+`</div><div class="nav"><button class="btn ex-press" id="pv">← Anterior</button><button class="btn p ex-press" id="nx">Próxima →</button></div>`;
+st.querySelector('.ex-slide').style.animationName=dir>0?'ex-slide-in':'ex-slide-in';
+st.querySelectorAll('.ex-option').forEach(b=>b.onclick=()=>{st.querySelectorAll('.ex-option').forEach(z=>z.classList.remove('on'));b.classList.add('on')});
+pv.onclick=()=>{q=(q-1+Q[c].length)%Q[c].length;dir=-1;draw()};nx.onclick=()=>{q=(q+1)%Q[c].length;dir=1;draw()}}
+document.querySelectorAll('.row').forEach(r=>r.onclick=()=>{document.querySelectorAll('.row').forEach(z=>z.classList.remove('ex-selected'));void r.offsetWidth;r.classList.add('ex-selected');c=+r.dataset.i;q=0;draw()});
+draw();
+</script></body></html>
