@@ -1,30 +1,28 @@
 ---
 name: ai-native-sdlc
-description: Ian follows Anthropic's AI-native SDLC playbook; current stage = Stage 2 (Design) -> Brand Exploration -> Block B: Creative Directions (awaiting owner approval before Brand Guidelines / Design System / Stage 3 Build)
+description: Ian follows Anthropic's AI-native SDLC playbook; currently in Stage 2 (Design) prototyping (Design System & Interactive Prototype active on dev; Stage 3 Build blocked pending explicit approval)
 metadata:
   type: project
-  modified: 2026-12-01T19:36:56Z
+  modified: 2026-12-01T20:25:00Z
 ---
 
-Official source: https://claude.com/resources/articles/the-ai-native-sdlc-playbook (Anthropic). Stage 1 "Plan" produces an intent document (problem, proposed outcome, affected users/systems, constraints, open questions). The official playbook does not use the term "Product Intent" nor mention Open Artifact; those are project adaptations.
+Official source: https://claude.com/resources/articles/the-ai-native-sdlc-playbook (Anthropic). Stage 1 "Plan" produces an intent document (problem, proposed outcome, affected users/systems, constraints, open questions). Terms like "Product Intent" and Open Artifact sub-stages are project adaptations, not official playbook terminology.
 
-Current stage on `dev`:
-- **Stage 1 (Plan) — Intent**: approved (`artifacts/intent/`, native Open Artifact Docs).
-- **Stage 2 (Design) — Spec**: approved (`artifacts/spec/`, native Open Artifact Docs).
-- **Stage 2 (Design) — Brand Exploration -> Block A (Research, Benchmark & Brand Strategy)**: explicitly approved by Ian on 2026-12-01 (commit `7c8cffdd`):
-  - `artifacts/brand-exploration/research-strategy/` (Docs)
-  - `artifacts/brand-exploration/visual-benchmark/` (Design: 14 artboards across 4 pages, 11 MIT-licensed specimens via native `/_blob/<id>`)
-- **Stage 2 (Design) — Brand Exploration -> Block B (Creative Directions)**: active review gate, **awaiting Ian's explicit approval before Brand Guidelines / Design System / Stage 3 Build**:
-  - `artifacts/brand-exploration/creative-directions/` (native Open Artifact Design: 4 pages, 11 artboards exploring 4 original territories: *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*)
-- **Blocked**: Brand Guidelines, Design System, Motion, Screens, Interactive Prototype, and Stage 3 (Build) must not start without Ian's explicit approval.
+## Current stage on `dev`
 
-**Why:** Ian wants a traceable process and no product or design decisions without explicit approval.
-**How to apply:** do not advance a stage or sub-block without explicit approval; always separate official playbook steps from project adaptations.
+- **Stage 1 (Plan) — Intent** (`artifacts/intent/`): approved.
+- **Stage 2 (Design) — Spec** (`artifacts/spec/`): approved.
+- **Stage 2 (Design) — Brand Exploration**:
+  - Block A (`research-strategy/`, `visual-benchmark/`): approved by Ian on 2026-12-01 (commit `7c8cffdd`).
+  - Block B (`creative-directions/`): 4 pages, **12 artboards** (including `Color-Foundation.dc.html` across *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*).
+- **Stage 2 (Design) — Design System & Interactive Prototype** (active iteration on `dev`, PRs `#93`–`#101`):
+  - `artifacts/design-system/` (tokens, motion, 15 components)
+  - `artifacts/prototype/canvas/` (desktop/mobile interactive prototype with real answering flow)
+- **Blocked:** **Stage 3 (Build)** — production app code, backend, database, auth, and infra — must not start without Ian's explicit approval after Design Review.
 
-Update 2026-12-01: standalone Claude Design will be shut down on 2026-12-14 (official migration article: https://support.claude.com/en/articles/17440474). Design System and prototypes must be built with Artifacts integrated into Claude (Design, Design System types, etc.). The rest of the playbook still applies; only the design tool changes. No implementation before Ian approves the prototype.
+**Why:** Ian wants a traceable process and explicit gates before moving from Design prototyping into Stage 3 Build.
+**How to apply:** do not advance to Stage 3 Build without explicit approval; distinguish official playbook steps from project adaptations. See [[repo-state]] for the full artifact inventory.
 
-Language of SDLC artifacts (intent, spec, brand exploration, memories, etc.): ENGLISH (Ian's request, 2026-12-01). Chat conversation stays in Portuguese.
+Update 2026-12-01: standalone Claude Design shuts down on 2026-12-14 (https://support.claude.com/en/articles/17440474). Design System and prototypes use Open Artifact / Claude-integrated Artifacts.
 
-**Historical / Superseded notes (2026-12-01):**
-- Stage 1 Intent was initially exported as Markdown to `intent/intent.md` on `dev` (PR #27). That file was superseded by the native Open Artifact Docs in `artifacts/intent/` (and `artifacts/spec/` for Stage 2 Spec).
-- An early 2026-12-01 note recorded a conflict between following exclusively the official playbook/Claude Design guidance versus earlier project adaptations (Open Artifact, separate Brand/DS/Motion sub-stages). That conflict was resolved and formalized in root `AGENTS.md`: native Open Artifact folders on `dev` are the versioned source of truth, and Stage 2 proceeds through the approved project gates (currently at Brand Exploration -> Block B: Creative Directions).
+Language of SDLC artifacts and memories: ENGLISH (chat stays in Portuguese).

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Exams App</title>
 <script src="./support.js"></script>
-<script src="/_blob/8d5482dff2a753e07bb6533d4d846125"></script>
+<script src="/_blob/4af5f7f67d16498cb3dddf772a9d0caa"></script>
 </head>
 <body>
 <x-dc>
@@ -297,7 +297,7 @@ body{margin:0}
 <script type="text/x-dc" data-dc-script data-props='{"device":{"editor":"enum","options":["desktop","phone"],"default":"desktop"},"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"exam":{"editor":"enum","options":["","dataprev-2026","ppsa-2025"],"default":""},"page":{"editor":"int","default":0,"min":0,"max":6},"$preview":{"width":1180,"height":780}}'>
 class Component extends DCLogic {
   componentDidMount() {
-    fetch('/_blob/b22d79d5ca474077ea122d5777cbd73c').then(r => r.json()).then(d => this.setState({ data: d })).catch(() => {});
+    fetch('/_blob/605981b0e142e7233746fe708e6a5041').then(r => r.ok ? r.json() : []).then(d => { if (Array.isArray(d)) this.setState({ data: d }); }).catch(() => {});
     try { const raw = window.localStorage.getItem('exams-app-v1'); if (raw) this.setState(JSON.parse(raw)); } catch (e) {}
     this.wireLife();
   }
@@ -326,7 +326,8 @@ class Component extends DCLogic {
     const PER = 10;
     const COLOR = { 'dataprev-2026': '#8b5cf6', 'ppsa-2025': '#22c55e' };
     const PERSONA = { 'dataprev-2026': 'curious', 'ppsa-2025': 'shy' };
-    const data = this.gv('data', []) || [];
+    const rawData = this.gv('data', []);
+    const data = Array.isArray(rawData) ? rawData : [];
     const theme = this.gv('theme', this.props.theme || 'light');
     const phone = (this.props.device || 'desktop') === 'phone';
     const examId = this.gv('examId', this.props.exam || '');
