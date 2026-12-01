@@ -98,22 +98,24 @@ The standard exam avatar is a simple round character (a "dot") in one vivid colo
 
 | Behavior | Effect | Timing |
 | --- | --- | --- |
-| Idle | Gentle 3px bob, each avatar offset so they never move in sync | 3.4s, ease-in-out, loop |
-| Blink | Eyes squash to 10% height | 5s loop, blink at 96% |
+| Idle | Random actions drawn per avatar (see Random behavior); no fixed loop | 0.9 to 4.8s between actions |
+| Blink | Eyes squash to 10% height, at random moments | 110 to 190ms |
 | Look | Eyes move up to 2.5px toward the pointer (`ExamsUI.lookAt()`) | 120ms |
 | Hover | Scale 1.1 and tilt −5° | 380ms, spring |
 | Click or select | Squash and stretch, or pop on selection | 380ms |
 | Thinking | Eyes narrow, bob speeds up | state class |
 | Happy | Eyes become happy arcs, repeated squash | state class |
 
-**Personalities.** Each exam avatar has its own temperament, so no two characters behave alike. The same character keeps its temperament everywhere it appears (sidebar, header, cards).
+**Random behavior.** Nothing loops on a fixed rhythm. Each avatar runs its own scheduler: after a random wait (0.9 to 4.8s, scaled by personality) it draws one action at random from a weighted pool, so avatars never move in sync and the pattern is never readable. Actions: blink (110 to 190ms), double blink, glance in a random direction (0.5 to 1.5s), tilt (4 to 12°), hop with squash (3 to 9px), wiggle, a rare quick spin, slow bob, widen eyes, squint. While the pointer is moving, the avatar follows its personality's gaze rule instead of glancing at random. With reduced motion nothing runs.
 
-| Personality | Gaze | Idle | Blink | Hover |
+**Personalities.** A personality is only a bias on the random draw and on the gaze rule. Each exam avatar has its own temperament, so no two characters behave alike. The same character keeps its temperament everywhere it appears (sidebar, header, cards).
+
+| Personality | Gaze | Favors in the random pool | Wait scale | Hover |
 | --- | --- | --- | --- | --- |
-| Curious (e.g. DATAPREV, violet) | Follows the pointer, up to 2.6px | 3px bob, 3.4s | 5s | Eyes widen (scaleY 1.18), tilt −5° |
-| Shy (e.g. PPSA, green) | Looks away from the pointer, up to 1.7px | ±3° sway, 5.2s | Double blink, 3.6s | Eyes squint to 50%, shrinks to 0.94 |
-| Playful (orange) | Follows with a springy lag, up to 2.9px | Hop with squash, 1.9s | 2.8s | Wiggle (−14°, +10°, −4°), 600ms |
-| Sleepy | Looks down, slightly toward the pointer, 1.8px | Slow 3px bob, 5.5s | Slow, 7s | Wakes up: eyes open, pop |
+| Curious (e.g. DATAPREV, violet) | Follows the pointer, up to 2.6px | Glances, widening eyes, blinks | ×1 | Eyes widen (scaleY 1.18), tilt −5° |
+| Shy (e.g. PPSA, green) | Looks away from the pointer, up to 1.7px | Blinks and double blinks, squints, tilts | ×1.1 | Eyes squint to 50%, shrinks to 0.94 |
+| Playful (orange) | Follows with a springy lag, up to 2.9px | Hops, wiggles, the rare spin | ×0.65 (busier) | Wiggle (−14°, +10°, −4°), 600ms |
+| Sleepy | Looks down, slightly toward the pointer, 1.8px | Slow blinks, squints, slow bobs | ×1.5 (calmer) | Wakes up: eyes open, pop |
 
 Characters never gain mouths or limbs, and no third-party mascot is copied. Alternate silhouettes (`blob`, `drop`, `cloud`, `square`) remain available. This is an exploration of the direction, not an approved identity.
 
