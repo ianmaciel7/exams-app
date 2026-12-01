@@ -1,5 +1,5 @@
 {
-  "rev": 2,
+  "rev": 3,
   "blocks": [
     {
       "id": "nhv93etb74e.7023",
@@ -637,6 +637,2088 @@
       ]
     },
     {
+      "id": "i66.2",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
+      "inline": [
+        {
+          "id": "i66.1",
+          "text": "3.1 Transferable Animated Identity Principles (Grok Bot Research — Issue #66)"
+        }
+      ]
+    },
+    {
+      "id": "i66.20",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "i66.3",
+          "text": "Central principle (Proposed): ",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "i66.4",
+          "text": "minimal appearance, expressive behavior",
+          "marks": {
+            "italic": true
+          }
+        },
+        {
+          "id": "i66.5",
+          "text": ". Synthesized from primary and independent Grok Bot motion references — "
+        },
+        {
+          "id": "i66.6",
+          "text": "xAI — Designing Grok Bot",
+          "marks": {
+            "link": "https://x.ai/news/designing-grok-bot"
+          }
+        },
+        {
+          "id": "i66.7",
+          "text": ", "
+        },
+        {
+          "id": "i66.8",
+          "text": "John Bai — Official Design Guide / Playground",
+          "marks": {
+            "link": "https://x.ai/bot/guides/designing-grok-bot-with-grok-bot"
+          }
+        },
+        {
+          "id": "i66.9",
+          "text": ", "
+        },
+        {
+          "id": "i66.10",
+          "text": "Alex Abraham — Bouncing Grok Bots",
+          "marks": {
+            "link": "https://memorabl.es/work/bouncing-grok-bots"
+          }
+        },
+        {
+          "id": "i66.11",
+          "text": ", "
+        },
+        {
+          "id": "i66.12",
+          "text": "Bitmap Studio — Allo × Grok Bot",
+          "marks": {
+            "link": "https://www.bitmapstudio.com/work/allo-grok-bot"
+          }
+        },
+        {
+          "id": "i66.13",
+          "text": ", "
+        },
+        {
+          "id": "i66.14",
+          "text": "Novra — Taking Grok Bot outside the app",
+          "marks": {
+            "link": "https://www.novra.design/case-studies/grokbot"
+          }
+        },
+        {
+          "id": "i66.15",
+          "text": ", the independent non-official "
+        },
+        {
+          "id": "i66.16",
+          "text": "Grok Bot Animation Study",
+          "marks": {
+            "link": "https://github.com/iiiiiiiian/grok-bot-animation-study"
+          }
+        },
+        {
+          "id": "i66.17",
+          "text": ", and the "
+        },
+        {
+          "id": "i66.18",
+          "text": "pinned Archive motion benchmark",
+          "marks": {
+            "link": "https://github.com/ianmaciel7/exams-app-archive/blob/08bc81356e654850af4f063e0071d057d1276383/docs/references/grok-bot/professional-motion-benchmark.md"
+          }
+        },
+        {
+          "id": "i66.19",
+          "text": " — without selecting a brand design or adopting Grok trade dress."
+        }
+      ]
+    },
+    {
+      "id": "i66.57",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "i66.58",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.59",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.21",
+                  "text": "Animated Character Identity / Living Identity (Documented / Proposed): ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.22",
+                  "text": "Keep four layers strictly distinct: "
+                },
+                {
+                  "id": "i66.23",
+                  "text": "static brandmark",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.24",
+                  "text": ", "
+                },
+                {
+                  "id": "i66.25",
+                  "text": "optional mascot",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.26",
+                  "text": ", "
+                },
+                {
+                  "id": "i66.27",
+                  "text": "animated signature",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.28",
+                  "text": ", and "
+                },
+                {
+                  "id": "i66.29",
+                  "text": "functional status",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.30",
+                  "text": ". Any mark must retain an unmistakable, recognizable silhouette at rest before any animation runs."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i66.60",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.61",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.31",
+                  "text": "Minimalist Character Design (Documented / Proposed): ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.32",
+                  "text": "Rely on elemental geometric primitives, deliberate negative space, and controlled variation. Where a figure or living mark is explored, keep expressive focal/eye grammar independent of body geometry; optional gaze, blink, or squint cues are strictly optional — never mandatory for Exams App."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i66.62",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.63",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.33",
+                  "text": "Motion Grammar / Motion Personality (Documented / Proposed): ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.34",
+                  "text": "Specify behavior across pose, event, trigger, rhythm, intensity, timing, easing, interruption, and continuity. Separate brand film / promotional loops from functional UI transitions, and never invent AI, timer, or answer-feedback states inside the current Spec R1–R11 reading-only prototype."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i66.64",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.65",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.35",
+                  "text": "Candidate Motion Techniques (Proposed — Research Hypotheses / Independent Technical Examples, NOT xAI Runtime Claims): ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.36",
+                  "text": "Organic motion, shape morphing, squash & stretch, spring response, procedural animation, anticipation, secondary motion, follow-through, and restrained motion are catalogued strictly as "
+                },
+                {
+                  "id": "i66.37",
+                  "text": "research hypotheses and independent technical examples — not claims about xAI's production runtime",
+                  "marks": {
+                    "italic": true
+                  }
+                },
+                {
+                  "id": "i66.38",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i66.66",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.67",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.39",
+                  "text": "Epistemic Discipline (Observed / Documented / Inferred / Proposed): ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.40",
+                  "text": "Every claim in Brand Exploration must be labelled "
+                },
+                {
+                  "id": "i66.41",
+                  "text": "Observed",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.42",
+                  "text": " (verified in a rendered specimen, played clip, or inspectable demo with source, timestamp, trigger, and rights), "
+                },
+                {
+                  "id": "i66.43",
+                  "text": "Documented",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.44",
+                  "text": " (stated in a primary source opened and read), "
+                },
+                {
+                  "id": "i66.45",
+                  "text": "Inferred",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.46",
+                  "text": " (analytical synthesis, never presented as confirmed implementation fact), or "
+                },
+                {
+                  "id": "i66.47",
+                  "text": "Proposed",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.48",
+                  "text": " (candidate Exams App hypothesis pending evaluation and owner approval)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i66.68",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.69",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.49",
+                  "text": "Explicit Rejections: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.50",
+                  "text": "Reject "
+                },
+                {
+                  "id": "i66.51",
+                  "text": "invented timing",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.52",
+                  "text": " (e.g., never cite independent study timings such as 1200ms as official xAI specs), "
+                },
+                {
+                  "id": "i66.53",
+                  "text": "copied trade dress",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.54",
+                  "text": " (zero copying of Grok Bot silhouettes, eye grammar, mascot styling, or chat-app chrome), and "
+                },
+                {
+                  "id": "i66.55",
+                  "text": "implied unavailable capabilities",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.56",
+                  "text": " (no timers, timed reading modes, answer checking/feedback, scoring, search, or AI assistant states in Spec R1–R11)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i68.74",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
+      "inline": [
+        {
+          "id": "i68.73",
+          "text": "3.2 Owner-Provided Grok-Inspired Color Palette & Visual Language Preference (Issue #68)"
+        }
+      ]
+    },
+    {
+      "id": "i68.81",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "i68.75",
+          "text": "Status (Owner Preference — Exploratory Input): ",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "i68.76",
+          "text": "Recorded cleanly without replacing approved research, without prematurely selecting a final brand direction, and "
+        },
+        {
+          "id": "i68.77",
+          "text": "without publishing or copying private reference screenshots",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "i68.78",
+          "text": ". The 18 hex values below are "
+        },
+        {
+          "id": "i68.79",
+          "text": "sampled pixel targets from owner-provided references — not official Grok design tokens",
+          "marks": {
+            "italic": true
+          }
+        },
+        {
+          "id": "i68.80",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "i68.257",
+      "type": "table",
+      "children": [
+        {
+          "id": "i68.82",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.83",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "i68.85",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.84",
+                      "text": "Group"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.86",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "i68.88",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.87",
+                      "text": "Role"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.89",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "i68.91",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.90",
+                      "text": "Sampled Hex"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.92",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "i68.94",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.93",
+                      "text": "Usage & Contrast Note"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.95",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.96",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.97",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.1",
+                      "text": "Light Neutral"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.98",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.99",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.2",
+                      "text": "Light main surface"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.100",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.101",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.3",
+                      "text": "#FDFDFD",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.102",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.103",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.4",
+                      "text": "Primary quiet reading canvas (sampled target)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.104",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.105",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.106",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.5",
+                      "text": "Light Neutral"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.107",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.108",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.6",
+                      "text": "Light sidebar surface"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.109",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.110",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.7",
+                      "text": "#F7F7F7",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.111",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.112",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.8",
+                      "text": "Subtle exam-navigation rail separation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.113",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.114",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.115",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.9",
+                      "text": "Light Neutral"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.116",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.117",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.10",
+                      "text": "Light selected surface"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.118",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.119",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.11",
+                      "text": "#E1E1E1",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.120",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.121",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.12",
+                      "text": "Quiet active/selected neutral fill."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.122",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.123",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.124",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.13",
+                      "text": "Dark Neutral"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.125",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.126",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.14",
+                      "text": "Dark main & sidebar surface"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.127",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.128",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.15",
+                      "text": "#1E1D1D",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.129",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.130",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.16",
+                      "text": "Warm near-black canvas — intentionally not pure #000000."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.131",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.132",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.133",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.17",
+                      "text": "Dark Neutral"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.134",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.135",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.18",
+                      "text": "Dark control surface"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.136",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.137",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.19",
+                      "text": "#191919",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.138",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.139",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.20",
+                      "text": "Recessed/elevated dark control surface."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.140",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.141",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.142",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.21",
+                      "text": "Dark Neutral"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.143",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.144",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.22",
+                      "text": "Dark border / hairline"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.145",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.146",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.23",
+                      "text": "#2B2B2B",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.147",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.148",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.24",
+                      "text": "Subtle structural divider in Dark Mode."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.149",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.150",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.151",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.25",
+                      "text": "Dark Neutral"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.152",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.153",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.26",
+                      "text": "Dark primary text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.154",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.155",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.27",
+                      "text": "#E6E5E3",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.156",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.157",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.28",
+                      "text": "Warm high-legibility off-white text on #1E1D1D."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.158",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.159",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.160",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.29",
+                      "text": "Primary Accent"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.161",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.162",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.30",
+                      "text": "Blue (light theme)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.163",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.164",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.31",
+                      "text": "#0F81FF",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.165",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.166",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.32",
+                      "text": "Localized vivid accent; derive darker text variant for >=4.5:1 on #FDFDFD."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.167",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.168",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.169",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.33",
+                      "text": "Primary Accent"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.170",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.171",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.34",
+                      "text": "Blue (dark theme)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.172",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.173",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.35",
+                      "text": "#1084FE",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.174",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.175",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.36",
+                      "text": "Localized vivid accent in Dark Mode; check contrast per role."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.176",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.177",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.178",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.37",
+                      "text": "Categorical / Accent"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.179",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.180",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.38",
+                      "text": "Brown"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.181",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.182",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.39",
+                      "text": "#936338",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.183",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.184",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.40",
+                      "text": "Warm categorical accent; verify 4.5:1 text contrast per theme."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.185",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.186",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.187",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.41",
+                      "text": "Categorical / Semantic"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.188",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.189",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.42",
+                      "text": "Red"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.190",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.191",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.43",
+                      "text": "#FF253A",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.192",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.193",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.44",
+                      "text": "Vivid accent / future semantic error hue; pair with icon/text and AA text variant."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.194",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.195",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.196",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.45",
+                      "text": "Categorical / Accent"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.197",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.198",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.46",
+                      "text": "Orange"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.199",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.200",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.47",
+                      "text": "#FE6603",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.201",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.202",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.48",
+                      "text": "Vivid accent; fails 4.5:1 text on light — use role-specific AA text variant."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.203",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.204",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.205",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.49",
+                      "text": "Categorical / Semantic"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.206",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.207",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.50",
+                      "text": "Amber"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.208",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.209",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.51",
+                      "text": "#FF9A06",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.210",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.211",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.52",
+                      "text": "Vivid warning/highlight hue; fails 4.5:1 text on light — use AA text variant."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.212",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.213",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.214",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.53",
+                      "text": "Categorical / Semantic"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.215",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.216",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.54",
+                      "text": "Green"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.217",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.218",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.55",
+                      "text": "#0EC973",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.219",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.220",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.56",
+                      "text": "Vivid accent / future semantic success hue; fails 4.5:1 text on light — use AA variant."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.221",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.222",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.223",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.57",
+                      "text": "Categorical / Accent"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.224",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.225",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.58",
+                      "text": "Teal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.226",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.227",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.59",
+                      "text": "#09BCA4",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.228",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.229",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.60",
+                      "text": "Vivid categorical accent; fails 4.5:1 text on light — use AA text variant."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.230",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.231",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.232",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.61",
+                      "text": "Categorical / Accent"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.233",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.234",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.62",
+                      "text": "Purple"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.235",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.236",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.63",
+                      "text": "#935AFD",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.237",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.238",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.64",
+                      "text": "Vivid categorical accent; derive darker light-theme text variant for >=4.5:1."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.239",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.240",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.241",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.65",
+                      "text": "Categorical / Accent"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.242",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.243",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.66",
+                      "text": "Pink"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.244",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.245",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.67",
+                      "text": "#F93299",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.246",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.247",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.68",
+                      "text": "Vivid categorical accent; derive AA text variant where used for text."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.248",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "i68.249",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.250",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.69",
+                      "text": "Neutral Accent"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.251",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.252",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.70",
+                      "text": "Gray"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.253",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.254",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.71",
+                      "text": "#767676",
+                      "marks": {
+                        "code": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "i68.255",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "i68.256",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "i68.72",
+                      "text": "Secondary neutral; verify >=4.5:1 on #F7F7F7/#1E1D1D (adjust darker/lighter as needed)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i68.286",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "i68.287",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i68.288",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i68.258",
+                  "text": "Quiet neutral surfaces & warm near-black: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i68.259",
+                  "text": "Keep reading surfaces calm ("
+                },
+                {
+                  "id": "i68.260",
+                  "text": "#FDFDFD",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "i68.261",
+                  "text": " / "
+                },
+                {
+                  "id": "i68.262",
+                  "text": "#F7F7F7",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "i68.263",
+                  "text": " in Light Mode) and use warm near-black "
+                },
+                {
+                  "id": "i68.264",
+                  "text": "#1E1D1D",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "i68.265",
+                  "text": " (not pure "
+                },
+                {
+                  "id": "i68.266",
+                  "text": "#000000",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "i68.267",
+                  "text": ") in Dark Mode to avoid harsh glare during long Portuguese exam reading."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.289",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i68.290",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i68.268",
+                  "text": "Localized vivid accents & intentional dual themes: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i68.269",
+                  "text": "Apply vivid accents sparingly for focal hierarchy, never flooding reading panes. Design both Light Mode and Dark Mode intentionally as first-class peers."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.291",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i68.292",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i68.270",
+                  "text": "Typography & adapted exam-reading controls: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i68.271",
+                  "text": "Prioritize clean sans-serif legibility (with crisp monospace for SQL/Java/algorithm code) and soft rounded controls adapted specifically for exam reading — never cloning a chat-app layout or chrome."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.293",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i68.294",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i68.272",
+                  "text": "Optional presentation-only outer light gradient: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i68.273",
+                  "text": "Any subtle outer light-theme ambient gradient is strictly optional and presentation-only (e.g., showcase framing), never required inside the core reading workspace."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.295",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i68.296",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i68.274",
+                  "text": "Categorical vs. semantic separation & non-color-only cues: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i68.275",
+                  "text": "Keep categorical accents (e.g., exam or subject tags) distinct from semantic status colors, and always pair color with text, shape, border, or inline semantic icon — never color alone."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i68.297",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i68.298",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i68.276",
+                  "text": "WCAG 2.2 AA role-specific accessible variants: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i68.277",
+                  "text": "Whenever a sampled pixel target fails 4.5:1 normal text contrast (or 3:1 large text / non-text UI contrast) on "
+                },
+                {
+                  "id": "i68.278",
+                  "text": "#FDFDFD",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "i68.279",
+                  "text": "/"
+                },
+                {
+                  "id": "i68.280",
+                  "text": "#F7F7F7",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "i68.281",
+                  "text": " or "
+                },
+                {
+                  "id": "i68.282",
+                  "text": "#1E1D1D",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "i68.283",
+                  "text": "/"
+                },
+                {
+                  "id": "i68.284",
+                  "text": "#191919",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "i68.285",
+                  "text": ", directions and future tokens must define accessible role-specific text, fill, and border variants rather than applying raw sampled hexes directly to body or label text."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "nhv93etb74e.9377",
       "type": "paragraph",
       "attrs": {
@@ -1166,6 +3248,233 @@
       ]
     },
     {
+      "id": "i66.71",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
+      "inline": [
+        {
+          "id": "i66.70",
+          "text": "5.1 Future Animated Identity & Behavior Comparison Criteria (Issue #66)"
+        }
+      ]
+    },
+    {
+      "id": "i66.73",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "i66.72",
+          "text": "Without selecting a design in Block A, every candidate direction in Blocks B–E must also be compared against these eight behavioral and technical criteria:"
+        }
+      ]
+    },
+    {
+      "id": "i66.92",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "i66.93",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.94",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.74",
+                  "text": "16px / 24px / 32px recognition: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.75",
+                  "text": "Silhouette and legibility remain unmistakable at favicon (16px), compact rail (24px), and header (32px) sizes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i66.95",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.96",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.76",
+                  "text": "Monochrome and both themes: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.77",
+                  "text": "Works in single-color monochrome (print/export) as well as both Light Mode and Dark Mode."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i66.97",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.98",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.78",
+                  "text": "Static fallback: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.79",
+                  "text": "Full brand recognition and hierarchy hold when static or when motion is off."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i66.99",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.100",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.80",
+                  "text": "Meaningful state separation: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.81",
+                  "text": "States are distinct and tied strictly to real in-scope states (never inventing timers, answer feedback, scoring, or AI states in Spec R1–R11)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i66.101",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.102",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.82",
+                  "text": "Optional low-distraction motion: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.83",
+                  "text": "Motion remains optional, restrained, and never competes with long-form Portuguese exam reading."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i66.103",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.104",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.84",
+                  "text": "Reduced motion: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.85",
+                  "text": "Honors "
+                },
+                {
+                  "id": "i66.86",
+                  "text": "prefers-reduced-motion",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "i66.87",
+                  "text": " with clean static or instant state transitions."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i66.105",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.106",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.88",
+                  "text": "Keyboard and touch accessibility: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.89",
+                  "text": "Visible focus rings, adequate touch targets, and complete non-pointer operability."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i66.107",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "i66.108",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "i66.90",
+                  "text": "Safe interruption: ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "i66.91",
+                  "text": "Mid-motion state changes or user navigation interrupt cleanly without jank, stuck poses, or input delay."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "e48.2",
       "type": "paragraph",
       "attrs": {
@@ -1303,15 +3612,15 @@
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "e48.24",
-                  "text": "[ ] Source validation.",
+                  "id": "i66.109",
+                  "text": "[ ] Playback & source validation.",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "e48.25",
-                  "text": " Each external claim has a direct link, access date, historical ref where relevant, and rights note. Anything not opened and read stays labelled unverified. Public and private evidence are kept apart; no private comments, session data or third-party media are copied without permission."
+                  "id": "i66.110",
+                  "text": " Each external claim has a direct playable or readable link, access date, historical ref where relevant, rights note, and explicit Observed / Documented-only / Inaccessible status. Static stills never establish motion. Public and private evidence stay apart; no private screenshots, comments, session data, or third-party media are copied without permission."
                 }
               ]
             }
@@ -1464,15 +3773,15 @@
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "v2s.15",
-                  "text": "[ ] Structural CI is not visual approval.",
+                  "id": "i66.111",
+                  "text": "[ ] Separate approval gates.",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "v2s.16",
-                  "text": " Keep five judgements separate: structural check, rendered inspection, source validation, runtime or user testing where applicable, and owner approval. Passing one never implies another."
+                  "id": "i66.112",
+                  "text": " Keep four core Block A gates — structural validation, rendered inspection, playback/source validation, and owner approval — strictly separate (plus runtime or user testing where applicable in later stages). Passing one never implies another."
                 }
               ]
             }

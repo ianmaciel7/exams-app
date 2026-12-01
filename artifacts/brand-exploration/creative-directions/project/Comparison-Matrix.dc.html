@@ -14,8 +14,8 @@
     body {
       margin: 0;
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      background: #F6F5F2;
-      color: #161614;
+      background: #F7F7F7;
+      color: #191919;
       font-weight: 400;
       -webkit-font-smoothing: antialiased;
     }
@@ -25,6 +25,7 @@
       flex-direction: column;
       gap: 16px;
       height: 920px;
+      background: #F7F7F7;
     }
     .header {
       display: flex;
@@ -38,7 +39,7 @@
       font-weight: 500;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: #5C5B55;
+      color: #0060CC;
     }
     h1 {
       margin: 5px 0 0;
@@ -46,25 +47,26 @@
       font-weight: 700;
       letter-spacing: -0.025em;
       line-height: 1.15;
+      color: #191919;
     }
     .sub {
       margin: 5px 0 0;
       font-size: 13px;
-      color: #4A4943;
+      color: #595959;
       line-height: 1.45;
     }
     .legend-pill {
       font-family: 'JetBrains Mono', monospace;
       font-size: 11px;
-      background: #EAE8E0;
-      color: #2E2D29;
+      background: #E1E1E1;
+      color: #191919;
       padding: 6px 12px;
       border-radius: 999px;
       white-space: nowrap;
     }
     .matrix-shell {
-      background: #FFFFFF;
-      border: 1px solid #DFDDD5;
+      background: #FDFDFD;
+      border: 1px solid #E1E1E1;
       border-radius: 12px;
       overflow: hidden;
       flex: 1;
@@ -78,26 +80,26 @@
       flex: 1;
     }
     thead th {
-      background: #FAF9F6;
-      border-bottom: 1px solid #DFDDD5;
+      background: #F7F7F7;
+      border-bottom: 1px solid #E1E1E1;
       padding: 13px 14px;
       text-align: left;
       vertical-align: bottom;
     }
     th + th, td + td {
-      border-left: 1px solid #ECEAE3;
+      border-left: 1px solid #E8E8E8;
     }
     tbody tr + tr td, tbody tr + tr th {
-      border-top: 1px solid #ECEAE3;
+      border-top: 1px solid #E8E8E8;
     }
-    .col-dim { width: 168px; }
+    .col-dim { width: 172px; }
     .th-dim {
       font-family: 'JetBrains Mono', monospace;
       font-size: 10.5px;
       font-weight: 500;
       text-transform: uppercase;
       letter-spacing: 0.07em;
-      color: #64635C;
+      color: #666666;
     }
     .th-dir {
       display: flex;
@@ -108,23 +110,23 @@
     .th-code {
       font-family: 'JetBrains Mono', monospace;
       font-size: 10px;
-      color: #6B6A63;
+      color: #0060CC;
       display: block;
     }
     .th-name {
       font-size: 15.5px;
       font-weight: 600;
-      color: #161614;
+      color: #191919;
       letter-spacing: -0.015em;
     }
     tbody th {
-      background: #FCFBF9;
+      background: #FAFAFA;
       padding: 11px 14px;
       text-align: left;
       vertical-align: top;
       font-size: 11.5px;
       font-weight: 600;
-      color: #2C2B27;
+      color: #191919;
       line-height: 1.35;
     }
     .dim-sub {
@@ -132,14 +134,14 @@
       margin-top: 2px;
       font-size: 10.5px;
       font-weight: 400;
-      color: #6B6A63;
+      color: #666666;
     }
     tbody td {
       padding: 11px 14px;
       vertical-align: top;
       font-size: 12px;
       line-height: 1.42;
-      color: #2E2D29;
+      color: #191919;
     }
     .mono-scale {
       display: flex;
@@ -153,11 +155,11 @@
       gap: 5px;
       padding: 3px 6px;
       border-radius: 5px;
-      background: #F4F3EF;
-      border: 1px solid #E5E3DC;
+      background: #F7F7F7;
+      border: 1px solid #E1E1E1;
       font-family: 'JetBrains Mono', monospace;
       font-size: 10px;
-      color: #4E4D47;
+      color: #595959;
     }
     .palette-pair {
       display: flex;
@@ -167,14 +169,14 @@
     .pal-row {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 10.5px;
-      color: #3D3C37;
+      font-size: 10px;
+      color: #3D3D3D;
     }
     .chip {
-      width: 16px;
-      height: 16px;
+      width: 14px;
+      height: 14px;
       border-radius: 3px;
       border: 1px solid rgba(0, 0, 0, 0.18);
       flex-shrink: 0;
@@ -182,13 +184,13 @@
     .type-sample {
       font-size: 13.5px;
       font-weight: 600;
-      color: #161614;
+      color: #191919;
       margin-bottom: 3px;
     }
     .type-stack {
       font-family: 'JetBrains Mono', monospace;
       font-size: 10.5px;
-      color: #5C5B55;
+      color: #595959;
     }
     .tag-row {
       display: flex;
@@ -201,13 +203,14 @@
       font-weight: 500;
       padding: 2px 6px;
       border-radius: 4px;
-      background: #F1F0EB;
-      color: #383732;
-      border: 1px solid #E2E0D8;
+      background: #F7F7F7;
+      color: #191919;
+      border: 1px solid #E1E1E1;
     }
     .footer-bar {
-      background: #1B1B19;
-      color: #E7E6E0;
+      background: #1E1D1D;
+      border: 1px solid #2B2B2B;
+      color: #E6E5E3;
       border-radius: 10px;
       padding: 11px 16px;
       font-size: 11.5px;
@@ -216,17 +219,17 @@
       align-items: center;
       gap: 16px;
     }
-    .footer-bar strong { color: #FFFFFF; }
+    .footer-bar strong { color: #FDFDFD; }
   </style>
 </helmet>
 <div class="wrap">
   <div class="header">
     <div>
-      <div class="eyebrow">Overview · Fair Side-by-Side Comparison</div>
+      <div class="eyebrow">Overview · Fair Side-by-Side Comparison · Issue #68</div>
       <h1>4-Direction Comparison Matrix</h1>
-      <p class="sub">Apples-to-apples evaluation across visual identity, typography, WCAG 2.2 AA Light/Dark palettes, static-first recognition, and optional motion behaviour.</p>
+      <p class="sub">All four directions share the owner-provided neutral Light/Dark surface foundation (<code>#FDFDFD</code>/<code>#F7F7F7</code>/<code>#E1E1E1</code> and <code>#1E1D1D</code>/<code>#191919</code>/<code>#2B2B2B</code>) and localized <code>#0F81FF</code>/<code>#1084FE</code> accents, differentiating via mark geometry, typography, control craft, and behaviour.</p>
     </div>
-    <span class="legend-pill">All 4 directions pass static-first 16px monochrome test</span>
+    <span class="legend-pill">Shared 18-Swatch Foundation · 16px Mono Verified</span>
   </div>
 
   <div class="matrix-shell">
@@ -248,9 +251,9 @@
                 <span class="th-name" style="font-family:'Newsreader', Georgia, serif;">Folio &amp; Ink</span>
               </div>
               <svg viewBox="0 0 24 24" width="22" height="22" aria-label="Folio and Ink mark">
-                <path d="M5 3H15L20 8V21H5V3Z" fill="none" stroke="#1B4D3E" stroke-width="2" stroke-linejoin="round"/>
-                <path d="M15 3V8H20" fill="none" stroke="#1B4D3E" stroke-width="1.8" stroke-linejoin="round"/>
-                <line x1="8.5" y1="16" x2="16.5" y2="16" stroke="#1B4D3E" stroke-width="2"/>
+                <path d="M5 3H15L20 8V21H5V3Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M15 3V8H20" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round"/>
+                <line x1="8.5" y1="16" x2="16.5" y2="16" stroke="#0F81FF" stroke-width="2.1"/>
               </svg>
             </div>
           </th>
@@ -261,23 +264,23 @@
                 <span class="th-name" style="font-family:'IBM Plex Sans', sans-serif;">Lattice</span>
               </div>
               <svg viewBox="0 0 24 24" width="22" height="22" aria-label="Lattice mark">
-                <rect x="3" y="3" width="7.5" height="7.5" rx="1.2" fill="#1D4ED8"/>
-                <rect x="13.5" y="3" width="7.5" height="7.5" rx="1.2" fill="none" stroke="#1D4ED8" stroke-width="2"/>
-                <rect x="3" y="13.5" width="7.5" height="7.5" rx="1.2" fill="none" stroke="#1D4ED8" stroke-width="2"/>
-                <rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.2" fill="none" stroke="#1D4ED8" stroke-width="2"/>
+                <rect x="3" y="3" width="7.5" height="7.5" rx="1" fill="#0F81FF"/>
+                <rect x="13.5" y="3" width="7.5" height="7.5" rx="1" fill="none" stroke="#191919" stroke-width="2"/>
+                <rect x="3" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#191919" stroke-width="2"/>
+                <rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#191919" stroke-width="2"/>
               </svg>
             </div>
           </th>
           <th>
             <div class="th-dir">
               <div>
-                <span class="th-code">03 · WARM MODERNIST</span>
+                <span class="th-code">03 · HUMANIST MODERNIST</span>
                 <span class="th-name" style="font-family:'Plus Jakarta Sans', sans-serif;">Meridian</span>
               </div>
               <svg viewBox="0 0 24 24" width="22" height="22" aria-label="Meridian mark">
-                <line x1="3" y1="18" x2="21" y2="18" stroke="#9A3F20" stroke-width="2" stroke-linecap="round"/>
-                <path d="M5 18A7 7 0 0 1 19 18" fill="none" stroke="#9A3F20" stroke-width="2"/>
-                <circle cx="12" cy="6.5" r="2.2" fill="#9A3F20"/>
+                <line x1="3" y1="18" x2="21" y2="18" stroke="#191919" stroke-width="2" stroke-linecap="round"/>
+                <path d="M5 18A7 7 0 0 1 19 18" fill="none" stroke="#191919" stroke-width="2"/>
+                <circle cx="12" cy="6.5" r="2.2" fill="#0F81FF"/>
               </svg>
             </div>
           </th>
@@ -288,8 +291,8 @@
                 <span class="th-name" style="font-family:'Space Grotesk', sans-serif;">Aperture</span>
               </div>
               <svg viewBox="0 0 24 24" width="22" height="22" aria-label="Aperture mark">
-                <polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" fill="none" stroke="#4338CA" stroke-width="2" stroke-linejoin="round"/>
-                <polygon points="12,7.5 16.5,12 12,16.5 7.5,12" fill="#4338CA"/>
+                <polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round"/>
+                <circle cx="13.4" cy="10.6" r="2.7" fill="#0F81FF"/>
               </svg>
             </div>
           </th>
@@ -297,67 +300,67 @@
       </thead>
       <tbody>
         <tr>
-          <th>Concept Thesis<span class="dim-sub">Core visual metaphor</span></th>
-          <td>Scholarly archive &amp; reference monograph; transforms past exams into durable, calm study editions.</td>
-          <td>Calibrated Swiss measurement instrument; brings structural rigor to dense technical code and tables.</td>
-          <td>Unhurried daylight reading sanctuary; warm stone cadence engineered for multi-hour concentration.</td>
-          <td>Achromatic precision studio with an optional geometric living presence confined to chrome.</td>
+          <th>Concept Thesis<span class="dim-sub">Differentiating craft</span></th>
+          <td>Scholarly reference monograph; serif prose rhythm, hairline dividers, and generous editorial whitespace.</td>
+          <td>Calibrated Swiss measurement instrument; compact tabular density, 4px corners, and strict grid alignment.</td>
+          <td>Unhurried daylight reading sanctuary; airy padding, soft 10–12px radii, and warm humanist sans counters.</td>
+          <td>Achromatic studio precision with an optional geometric living presence confined strictly to sidebar chrome.</td>
         </tr>
         <tr>
-          <th>Static Brandmark<span class="dim-sub">16px · 24px · 32px mono</span></th>
+          <th>Static Brandmark<span class="dim-sub">16px · 24px mono</span></th>
           <td>
             <div class="mono-scale">
-              <span class="scale-chip"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M5 3H15L20 8V21H5V3Z" fill="none" stroke="#161614" stroke-width="2.2" stroke-linejoin="round"/><path d="M15 3V8H20" fill="none" stroke="#161614" stroke-width="2"/><line x1="8.5" y1="16" x2="16.5" y2="16" stroke="#161614" stroke-width="2.2"/></svg>16</span>
-              <span class="scale-chip"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 3H15L20 8V21H5V3Z" fill="none" stroke="#161614" stroke-width="2" stroke-linejoin="round"/><path d="M15 3V8H20" fill="none" stroke="#161614" stroke-width="1.8"/><line x1="8.5" y1="16" x2="16.5" y2="16" stroke="#161614" stroke-width="2"/></svg>24</span>
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M5 3H15L20 8V21H5V3Z" fill="none" stroke="#191919" stroke-width="2.2" stroke-linejoin="round"/><path d="M15 3V8H20" fill="none" stroke="#191919" stroke-width="2"/><line x1="8.5" y1="16" x2="16.5" y2="16" stroke="#191919" stroke-width="2.2"/></svg>16</span>
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 3H15L20 8V21H5V3Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round"/><path d="M15 3V8H20" fill="none" stroke="#191919" stroke-width="1.8"/><line x1="8.5" y1="16" x2="16.5" y2="16" stroke="#191919" stroke-width="2"/></svg>24</span>
             </div>
             <strong>Folded Folio Notch</strong> — crisp page corner + baseline; high legibility at favicon scale.
           </td>
           <td>
             <div class="mono-scale">
-              <span class="scale-chip"><svg viewBox="0 0 24 24" width="14" height="14"><rect x="3" y="3" width="7.5" height="7.5" rx="1" fill="#161614"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1" fill="none" stroke="#161614" stroke-width="2.2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#161614" stroke-width="2.2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#161614" stroke-width="2.2"/></svg>16</span>
-              <span class="scale-chip"><svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="3" width="7.5" height="7.5" rx="1" fill="#161614"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1" fill="none" stroke="#161614" stroke-width="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#161614" stroke-width="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#161614" stroke-width="2"/></svg>24</span>
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="14" height="14"><rect x="3" y="3" width="7.5" height="7.5" rx="1" fill="#191919"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1" fill="none" stroke="#191919" stroke-width="2.2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#191919" stroke-width="2.2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#191919" stroke-width="2.2"/></svg>16</span>
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="3" width="7.5" height="7.5" rx="1" fill="#191919"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1" fill="none" stroke="#191919" stroke-width="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#191919" stroke-width="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#191919" stroke-width="2"/></svg>24</span>
             </div>
             <strong>2x2 Calibration Grid</strong> — pixel-snapped quadrant matrix with one active datum cell.
           </td>
           <td>
             <div class="mono-scale">
-              <span class="scale-chip"><svg viewBox="0 0 24 24" width="14" height="14"><line x1="3" y1="18" x2="21" y2="18" stroke="#161614" stroke-width="2.2" stroke-linecap="round"/><path d="M5 18A7 7 0 0 1 19 18" fill="none" stroke="#161614" stroke-width="2.2"/><circle cx="12" cy="6.5" r="2.3" fill="#161614"/></svg>16</span>
-              <span class="scale-chip"><svg viewBox="0 0 24 24" width="18" height="18"><line x1="3" y1="18" x2="21" y2="18" stroke="#161614" stroke-width="2" stroke-linecap="round"/><path d="M5 18A7 7 0 0 1 19 18" fill="none" stroke="#161614" stroke-width="2"/><circle cx="12" cy="6.5" r="2.2" fill="#161614"/></svg>24</span>
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="14" height="14"><line x1="3" y1="18" x2="21" y2="18" stroke="#191919" stroke-width="2.2" stroke-linecap="round"/><path d="M5 18A7 7 0 0 1 19 18" fill="none" stroke="#191919" stroke-width="2.2"/><circle cx="12" cy="6.5" r="2.3" fill="#191919"/></svg>16</span>
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="18" height="18"><line x1="3" y1="18" x2="21" y2="18" stroke="#191919" stroke-width="2" stroke-linecap="round"/><path d="M5 18A7 7 0 0 1 19 18" fill="none" stroke="#191919" stroke-width="2"/><circle cx="12" cy="6.5" r="2.2" fill="#191919"/></svg>24</span>
             </div>
             <strong>Meridian Arc</strong> — horizon line, rising arc, and zenith point; calm optical balance.
           </td>
           <td>
             <div class="mono-scale">
-              <span class="scale-chip"><svg viewBox="0 0 24 24" width="14" height="14"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" fill="none" stroke="#161614" stroke-width="2.2" stroke-linejoin="round"/><polygon points="12,7.5 16.5,12 12,16.5 7.5,12" fill="#161614"/></svg>16</span>
-              <span class="scale-chip"><svg viewBox="0 0 24 24" width="18" height="18"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" fill="none" stroke="#161614" stroke-width="2" stroke-linejoin="round"/><polygon points="12,7.5 16.5,12 12,16.5 7.5,12" fill="#161614"/></svg>24</span>
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="14" height="14"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" fill="none" stroke="#191919" stroke-width="2.2" stroke-linejoin="round"/><circle cx="13.4" cy="10.6" r="2.9" fill="#191919"/></svg>16</span>
+              <span class="scale-chip"><svg viewBox="0 0 24 24" width="18" height="18"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round"/><circle cx="13.4" cy="10.6" r="2.7" fill="#191919"/></svg>24</span>
             </div>
-            <strong>Chamfered Focus Aperture</strong> — octagonal optical frame + lozenge; zero eyes or mascot cues.
+            <strong>Chamfered Focus Aperture</strong> — octagonal optical frame + single focal dot; zero eyes or mascot cues.
           </td>
         </tr>
         <tr>
-          <th>Light &amp; Dark Palette<span class="dim-sub">WCAG 2.2 AA verified</span></th>
+          <th>Shared Neutral Base<span class="dim-sub">+ Localized Accent</span></th>
           <td>
             <div class="palette-pair">
-              <div class="pal-row"><span class="chip" style="background:#FAF8F4;"></span><span class="chip" style="background:#1B4D3E;"></span>Light #FAF8F4 / #1B4D3E</div>
-              <div class="pal-row"><span class="chip" style="background:#141413;"></span><span class="chip" style="background:#6EC4A7;"></span>Dark #141413 / #6EC4A7</div>
+              <div class="pal-row"><span class="chip" style="background:#FDFDFD;"></span><span class="chip" style="background:#F7F7F7;"></span><span class="chip" style="background:#0F81FF;"></span><span class="chip" style="background:#09BCA4;"></span>Light + Blue/Teal</div>
+              <div class="pal-row"><span class="chip" style="background:#1E1D1D;"></span><span class="chip" style="background:#191919;"></span><span class="chip" style="background:#1084FE;"></span><span class="chip" style="background:#09BCA4;"></span>Dark #1E1D1D + AA</div>
             </div>
           </td>
           <td>
             <div class="palette-pair">
-              <div class="pal-row"><span class="chip" style="background:#F7F9FB;"></span><span class="chip" style="background:#1D4ED8;"></span>Light #F7F9FB / #1D4ED8</div>
-              <div class="pal-row"><span class="chip" style="background:#0B111B;"></span><span class="chip" style="background:#60A5FA;"></span>Dark #0B111B / #60A5FA</div>
+              <div class="pal-row"><span class="chip" style="background:#FDFDFD;"></span><span class="chip" style="background:#E1E1E1;"></span><span class="chip" style="background:#0F81FF;"></span><span class="chip" style="background:#0060CC;"></span>Light + Pure Blue</div>
+              <div class="pal-row"><span class="chip" style="background:#1E1D1D;"></span><span class="chip" style="background:#2B2B2B;"></span><span class="chip" style="background:#1084FE;"></span><span class="chip" style="background:#E6E5E3;"></span>Dark #1E1D1D + AA</div>
             </div>
           </td>
           <td>
             <div class="palette-pair">
-              <div class="pal-row"><span class="chip" style="background:#F9F7F5;"></span><span class="chip" style="background:#9A3F20;"></span>Light #F9F7F5 / #9A3F20</div>
-              <div class="pal-row"><span class="chip" style="background:#171513;"></span><span class="chip" style="background:#E8926C;"></span>Dark #171513 / #E8926C</div>
+              <div class="pal-row"><span class="chip" style="background:#FDFDFD;"></span><span class="chip" style="background:#F7F7F7;"></span><span class="chip" style="background:#0F81FF;"></span><span class="chip" style="background:#936338;"></span>Light + Blue/Brown</div>
+              <div class="pal-row"><span class="chip" style="background:#1E1D1D;"></span><span class="chip" style="background:#191919;"></span><span class="chip" style="background:#1084FE;"></span><span class="chip" style="background:#C89668;"></span>Dark #1E1D1D + AA</div>
             </div>
           </td>
           <td>
             <div class="palette-pair">
-              <div class="pal-row"><span class="chip" style="background:#F8F8FA;"></span><span class="chip" style="background:#4338CA;"></span>Light #F8F8FA / #4338CA</div>
-              <div class="pal-row"><span class="chip" style="background:#111116;"></span><span class="chip" style="background:#818CF8;"></span>Dark #111116 / #818CF8</div>
+              <div class="pal-row"><span class="chip" style="background:#FDFDFD;"></span><span class="chip" style="background:#F7F7F7;"></span><span class="chip" style="background:#0F81FF;"></span><span class="chip" style="background:#935AFD;"></span>Light + Blue/Purple</div>
+              <div class="pal-row"><span class="chip" style="background:#1E1D1D;"></span><span class="chip" style="background:#191919;"></span><span class="chip" style="background:#1084FE;"></span><span class="chip" style="background:#B189FF;"></span>Dark #1E1D1D + AA</div>
             </div>
           </td>
         </tr>
@@ -381,18 +384,18 @@
           </td>
         </tr>
         <tr>
-          <th>Reading Ergonomics<span class="dim-sub">Prose, options, code</span></th>
-          <td>Warm paper luminance reduces glare; serif rhythm excels on long FGV/IDCAP Portuguese stems.</td>
-          <td>Uniform stroke contrast &amp; tabular numerals align SQL/Java blocks, truth tables, and option markers.</td>
-          <td>Generous humanist counters and warm neutral contrast prevent eye strain during long sessions.</td>
-          <td>Zero chromatic distraction in reading pane; crisp 1px hairlines separate prose from code listings.</td>
+          <th>Density &amp; Geometry<span class="dim-sub">Radii, borders, spacing</span></th>
+          <td>Relaxed editorial rhythm; 6px subtle corners, bottom rule dividers, and 66ch prose measure.</td>
+          <td>Tight instrument grid; crisp 4px corners, 1px hairline borders, and tabular numeric columns.</td>
+          <td>Generous breathing room; 10–12px rounded controls, pill tags, and wide option row padding.</td>
+          <td>Balanced studio geometry; 8px chamfer-echoed controls and hairline-bordered monochrome panes.</td>
         </tr>
         <tr>
           <th>Animated Identity<span class="dim-sub">Conceptual (Block B)</span></th>
           <td><strong>Page-Turn / Index-Settle</strong> — subtle corner crease settle on exam switch; silent idle.</td>
           <td><strong>Coordinate Detent Snap</strong> — crisp 1-cell shift on question index change; mechanical precision.</td>
           <td><strong>Orientation Sweep</strong> — gentle arc alignment on exam/section transition; calm cadence.</td>
-          <td><strong>5-Layer State Presence</strong> — chamfered aperture breathes/focuses in chrome on real events.</td>
+          <td><strong>5-Layer State Presence</strong> — chamfered aperture focal dot shifts in chrome on real events.</td>
         </tr>
         <tr>
           <th>Personality Emphasis<span class="dim-sub">From 10 Block A traits</span></th>
@@ -430,7 +433,7 @@
           <th>Key Trade-Off<span class="dim-sub">Block E watchpoint</span></th>
           <td>Serif stems feel deeply editorial; verify technical code-to-serif visual weight balance.</td>
           <td>Maximum technical rigor; watch against feeling overly clinical during non-code prose exams.</td>
-          <td>Highest warmth and comfort; ensure terracotta accent stays restrained in dark mode.</td>
+          <td>Highest comfort on long sessions; ensure rounder radii stay restrained against dense SQL blocks.</td>
           <td>Strongest expressive ceiling; must prove restraint so living presence never feels gimmicky.</td>
         </tr>
       </tbody>
@@ -438,8 +441,8 @@
   </div>
 
   <div class="footer-bar">
-    <span><strong>Fair Comparison Protocol:</strong> All 4 Context Preview boards render identical DATAPREV 2026 (FGV, A–E) &amp; PPSA 2025 (IDCAP, A–D) content at 1280px desktop and 390px phone.</span>
-    <span><strong>Motion Gate:</strong> All animated concepts require played Block D verification.</span>
+    <span><strong>Fair Comparison Protocol:</strong> All 4 Context Preview boards render identical DATAPREV 2026 &amp; PPSA 2025 reading surfaces on the shared <code>#FDFDFD</code>/<code>#1E1D1D</code> foundation plus a clearly separated future-scope state specimen.</span>
+    <span><strong>WCAG Audit:</strong> See Color-Foundation.dc.html</span>
   </div>
 </div>
 </x-dc>

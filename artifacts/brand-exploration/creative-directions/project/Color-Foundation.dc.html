@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Color Foundation &amp; WCAG 2.2 AA Audit</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #F7F7F7;
+      color: #191919;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      width: 1280px;
+      height: 1180px;
+      padding: 28px 36px 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      background: #F7F7F7;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #E1E1E1;
+    }
+    .eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #0060CC;
+    }
+    h1 {
+      margin: 5px 0 0;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      color: #191919;
+    }
+    .sub {
+      margin: 6px 0 0;
+      font-size: 13px;
+      line-height: 1.45;
+      color: #595959;
+      max-width: 780px;
+    }
+    .provenance-badge {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: #191919;
+      color: #FDFDFD;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+    }
+    .meta-note {
+      font-size: 11px;
+      color: #595959;
+      text-align: right;
+    }
+
+    /* Row 1: Light & Dark Surface Relationships */
+    .surface-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .surface-card {
+      border-radius: 12px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .surf-light {
+      background: #FDFDFD;
+      border: 1px solid #E1E1E1;
+      color: #191919;
+    }
+    .surf-dark {
+      background: #1E1D1D;
+      border: 1px solid #2B2B2B;
+      color: #E6E5E3;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .card-head h2 {
+      margin: 0;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .tag-mono {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }
+    .surf-light .tag-mono {
+      background: #F7F7F7;
+      border: 1px solid #E1E1E1;
+      color: #0060CC;
+    }
+    .surf-dark .tag-mono {
+      background: #191919;
+      border: 1px solid #2B2B2B;
+      color: #1084FE;
+    }
+    .swatch-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .sw-item {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .sw-box {
+      height: 40px;
+      border-radius: 7px;
+      border: 1px solid rgba(128, 128, 128, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 600;
+    }
+    .sw-label {
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+    .sw-hex {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      opacity: 0.78;
+    }
+    .surf-note {
+      margin: 0;
+      font-size: 11.5px;
+      line-height: 1.42;
+      padding-top: 8px;
+      border-top: 1px solid rgba(128, 128, 128, 0.22);
+    }
+    .surf-light .surf-note { color: #595959; }
+    .surf-dark .surf-note { color: #A3A3A3; }
+
+    /* Row 2: Categorical & Identity Swatches (9 sampled + 2 primary blue = 11 accent swatches) */
+    .cat-panel {
+      background: #FDFDFD;
+      border: 1px solid #E1E1E1;
+      border-radius: 12px;
+      padding: 15px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(9, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .cat-card {
+      background: #F7F7F7;
+      border: 1px solid #E1E1E1;
+      border-radius: 8px;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .cat-dual {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-radius: 5px;
+      overflow: hidden;
+      height: 28px;
+      border: 1px solid rgba(0, 0, 0, 0.12);
+    }
+    .cat-half {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cat-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 999px;
+    }
+    .cat-name {
+      font-size: 11px;
+      font-weight: 600;
+      color: #191919;
+    }
+    .cat-hex {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      color: #595959;
+    }
+
+    /* Row 3: WCAG 2.2 AA Contrast Audit Table */
+    .audit-panel {
+      background: #FDFDFD;
+      border: 1px solid #E1E1E1;
+      border-radius: 12px;
+      overflow: hidden;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .audit-head {
+      padding: 11px 16px;
+      background: #F7F7F7;
+      border-bottom: 1px solid #E1E1E1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .audit-head h2 {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 600;
+      color: #191919;
+    }
+    .audit-head span {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: #595959;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11.5px;
+      table-layout: fixed;
+    }
+    thead th {
+      background: #FDFDFD;
+      border-bottom: 1px solid #E1E1E1;
+      padding: 8px 10px;
+      text-align: left;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #595959;
+    }
+    tbody td {
+      padding: 6.5px 10px;
+      border-bottom: 1px solid #EFEFEF;
+      vertical-align: middle;
+      color: #191919;
+      line-height: 1.32;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    .sw-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+    }
+    .dot-sm {
+      width: 11px;
+      height: 11px;
+      border-radius: 3px;
+      border: 1px solid rgba(0, 0, 0, 0.22);
+      flex-shrink: 0;
+      display: inline-block;
+    }
+    .badge {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      font-weight: 600;
+      padding: 2px 5px;
+      border-radius: 4px;
+    }
+    .b-pass { background: #E7F7EE; color: #067A45; border: 1px solid #B7E7CD; }
+    .b-ui { background: #EBF4FF; color: #0060CC; border: 1px solid #BBD8FF; }
+    .b-fail { background: #FEECEE; color: #C81024; border: 1px solid #F7BFC5; }
+
+    /* Row 4: Governance Guardrails */
+    .guard-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .guard-card {
+      background: #1E1D1D;
+      border: 1px solid #2B2B2B;
+      color: #E6E5E3;
+      border-radius: 10px;
+      padding: 12px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .guard-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #58A6FF;
+    }
+    .guard-text {
+      margin: 0;
+      font-size: 11.5px;
+      line-height: 1.42;
+      color: #E6E5E3;
+    }
+  </style>
+</helmet>
+<div class="wrap">
+  <header class="header">
+    <div>
+      <div class="eyebrow">Overview · Shared Owner Palette &amp; WCAG 2.2 AA Audit · Issue #68</div>
+      <h1>Color Foundation — 18 Owner-Sampled Color Targets</h1>
+      <p class="sub">Representative pixel samples from owner-provided light and dark references (<strong>not official Grok design tokens</strong>; owner screenshots are never published). Shared across all four creative directions while pairing every sampled swatch with verified WCAG 2.2 AA role-specific variants.</p>
+    </div>
+    <div class="provenance-badge">
+      <span class="pill">18 Sampled Targets · Light + Dark AA</span>
+      <span class="meta-note">Outer light presentation gradient is showcase-only, not an in-app requirement</span>
+    </div>
+  </header>
+
+  <!-- Row 1: Light & Dark Surface + Primary Blue Relationships (9 swatches) -->
+  <section class="surface-grid">
+    <div class="surface-card surf-light">
+      <div class="card-head">
+        <h2>Light Mode Neutral Surfaces &amp; Primary Blue</h2>
+        <span class="tag-mono">4 SAMPLED + INK BASE</span>
+      </div>
+      <div class="swatch-strip">
+        <div class="sw-item">
+          <div class="sw-box" style="background:#FDFDFD;color:#191919;">Aa</div>
+          <div class="sw-label">Light Main</div>
+          <div class="sw-hex">#FDFDFD</div>
+        </div>
+        <div class="sw-item">
+          <div class="sw-box" style="background:#F7F7F7;color:#191919;">Rail</div>
+          <div class="sw-label">Light Sidebar</div>
+          <div class="sw-hex">#F7F7F7</div>
+        </div>
+        <div class="sw-item">
+          <div class="sw-box" style="background:#E1E1E1;color:#191919;">Sel</div>
+          <div class="sw-label">Light Selected</div>
+          <div class="sw-hex">#E1E1E1</div>
+        </div>
+        <div class="sw-item">
+          <div class="sw-box" style="background:#0F81FF;color:#FDFDFD;">UI</div>
+          <div class="sw-label">Blue Selector</div>
+          <div class="sw-hex">#0F81FF</div>
+        </div>
+        <div class="sw-item">
+          <div class="sw-box" style="background:#0060CC;color:#FFFFFF;">AA</div>
+          <div class="sw-label">Blue Text AA</div>
+          <div class="sw-hex">#0060CC</div>
+        </div>
+      </div>
+      <p class="surf-note"><strong>Surface hierarchy:</strong> Near-white reading canvas (<code>#FDFDFD</code>) recessed by quiet neutral sidebar (<code>#F7F7F7</code>) and crisp selected state (<code>#E1E1E1</code>). Primary ink <code>#191919</code> reaches 17.28:1 on <code>#FDFDFD</code>.</p>
+    </div>
+
+    <div class="surface-card surf-dark">
+      <div class="card-head">
+        <h2>Dark Mode Neutral Surfaces &amp; Primary Blue</h2>
+        <span class="tag-mono">5 SAMPLED TARGETS</span>
+      </div>
+      <div class="swatch-strip">
+        <div class="sw-item">
+          <div class="sw-box" style="background:#1E1D1D;color:#E6E5E3;">Aa</div>
+          <div class="sw-label">Dark Main/Rail</div>
+          <div class="sw-hex">#1E1D1D</div>
+        </div>
+        <div class="sw-item">
+          <div class="sw-box" style="background:#191919;color:#E6E5E3;">Ctrl</div>
+          <div class="sw-label">Dark Control</div>
+          <div class="sw-hex">#191919</div>
+        </div>
+        <div class="sw-item">
+          <div class="sw-box" style="background:#2B2B2B;color:#E6E5E3;">1px</div>
+          <div class="sw-label">Subtle Border</div>
+          <div class="sw-hex">#2B2B2B</div>
+        </div>
+        <div class="sw-item">
+          <div class="sw-box" style="background:#E6E5E3;color:#191919;">Ink</div>
+          <div class="sw-label">Primary Text</div>
+          <div class="sw-hex">#E6E5E3</div>
+        </div>
+        <div class="sw-item">
+          <div class="sw-box" style="background:#1084FE;color:#191919;">UI</div>
+          <div class="sw-label">Dark Blue</div>
+          <div class="sw-hex">#1084FE</div>
+        </div>
+      </div>
+      <p class="surf-note"><strong>Tone-separated dark UI:</strong> Warm charcoal canvas (<code>#1E1D1D</code>), recessed controls (<code>#191919</code>), and 1px hairline borders (<code>#2B2B2B</code>) with zero drop shadows. Primary text <code>#E6E5E3</code> achieves 13.36:1.</p>
+    </div>
+  </section>
+
+  <!-- Row 2: 9 Categorical / Identity Accent Swatches -->
+  <section class="cat-panel">
+    <div class="card-head">
+      <h2>9 Sampled Categorical &amp; Identity Accents (Previewed on #FDFDFD Light &amp; #1E1D1D Dark)</h2>
+      <span class="tag-mono" style="background:#F7F7F7;border:1px solid #E1E1E1;color:#595959;">LOCALIZED USE ONLY · NEVER LARGE READING SURFACES</span>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card">
+        <div class="cat-dual"><div class="cat-half" style="background:#FDFDFD;"><span class="cat-dot" style="background:#936338;"></span></div><div class="cat-half" style="background:#1E1D1D;"><span class="cat-dot" style="background:#936338;"></span></div></div>
+        <div class="cat-name">Brown</div><div class="cat-hex">#936338</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-dual"><div class="cat-half" style="background:#FDFDFD;"><span class="cat-dot" style="background:#FF253A;"></span></div><div class="cat-half" style="background:#1E1D1D;"><span class="cat-dot" style="background:#FF253A;"></span></div></div>
+        <div class="cat-name">Red</div><div class="cat-hex">#FF253A</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-dual"><div class="cat-half" style="background:#FDFDFD;"><span class="cat-dot" style="background:#FE6603;"></span></div><div class="cat-half" style="background:#1E1D1D;"><span class="cat-dot" style="background:#FE6603;"></span></div></div>
+        <div class="cat-name">Orange</div><div class="cat-hex">#FE6603</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-dual"><div class="cat-half" style="background:#FDFDFD;"><span class="cat-dot" style="background:#FF9A06;"></span></div><div class="cat-half" style="background:#1E1D1D;"><span class="cat-dot" style="background:#FF9A06;"></span></div></div>
+        <div class="cat-name">Amber</div><div class="cat-hex">#FF9A06</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-dual"><div class="cat-half" style="background:#FDFDFD;"><span class="cat-dot" style="background:#0EC973;"></span></div><div class="cat-half" style="background:#1E1D1D;"><span class="cat-dot" style="background:#0EC973;"></span></div></div>
+        <div class="cat-name">Green</div><div class="cat-hex">#0EC973</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-dual"><div class="cat-half" style="background:#FDFDFD;"><span class="cat-dot" style="background:#09BCA4;"></span></div><div class="cat-half" style="background:#1E1D1D;"><span class="cat-dot" style="background:#09BCA4;"></span></div></div>
+        <div class="cat-name">Teal</div><div class="cat-hex">#09BCA4</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-dual"><div class="cat-half" style="background:#FDFDFD;"><span class="cat-dot" style="background:#935AFD;"></span></div><div class="cat-half" style="background:#1E1D1D;"><span class="cat-dot" style="background:#935AFD;"></span></div></div>
+        <div class="cat-name">Purple</div><div class="cat-hex">#935AFD</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-dual"><div class="cat-half" style="background:#FDFDFD;"><span class="cat-dot" style="background:#F93299;"></span></div><div class="cat-half" style="background:#1E1D1D;"><span class="cat-dot" style="background:#F93299;"></span></div></div>
+        <div class="cat-name">Pink</div><div class="cat-hex">#F93299</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-dual"><div class="cat-half" style="background:#FDFDFD;"><span class="cat-dot" style="background:#767676;"></span></div><div class="cat-half" style="background:#1E1D1D;"><span class="cat-dot" style="background:#767676;"></span></div></div>
+        <div class="cat-name">Gray</div><div class="cat-hex">#767676</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Row 3: WCAG 2.2 AA Contrast Audit Table -->
+  <section class="audit-panel">
+    <div class="audit-head">
+      <h2>WCAG 2.2 AA Contrast Audit &amp; Justified Accessible Role-Specific Variants</h2>
+      <span>Thresholds: &gt;= 4.5:1 normal text (AA) · &gt;= 3.0:1 non-text UI, icons &amp; large text</span>
+    </div>
+    <table>
+      <colgroup>
+        <col style="width: 175px;">
+        <col style="width: 120px;">
+        <col style="width: 120px;">
+        <col style="width: 245px;">
+        <col style="width: 245px;">
+        <col>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Sampled Swatch</th>
+          <th>vs #FDFDFD</th>
+          <th>vs #1E1D1D</th>
+          <th>Light Text AA Variant (&gt;=4.5:1)</th>
+          <th>Dark Text AA Variant (&gt;=4.5:1)</th>
+          <th>Approved Role &amp; Usage Rule</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#0F81FF;"></span>#0F81FF Blue (L)</span></td>
+          <td><span class="badge b-ui">3.68:1 UI</span></td>
+          <td><span class="badge b-ui">4.49:1 UI</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#0060CC;"></span>#0060CC (5.82:1)</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#58A6FF;"></span>#58A6FF (6.66:1)</span></td>
+          <td>Active selector fill/ring/icon (&gt;=3:1); use <code>#0060CC</code> for light text labels &amp; links.</td>
+        </tr>
+        <tr>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#1084FE;"></span>#1084FE Blue (D)</span></td>
+          <td><span class="badge b-ui">3.59:1 UI</span></td>
+          <td><span class="badge b-pass">4.61:1 AA</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#0060CC;"></span>#0060CC (5.82:1)</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#1084FE;"></span>#1084FE (4.61:1)</span></td>
+          <td>Passes AA directly on <code>#1E1D1D</code>; pair with <code>#191919</code> dark ink on filled pills (4.82:1).</td>
+        </tr>
+        <tr>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#767676;"></span>#767676 Gray</span></td>
+          <td><span class="badge b-fail">4.47:1 &lt;AA</span></td>
+          <td><span class="badge b-ui">3.70:1 UI</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#666666;"></span>#666666 (5.65:1)</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#A3A3A3;"></span>#A3A3A3 (6.67:1)</span></td>
+          <td>Sampled gray misses 4.5:1 on <code>#FDFDFD</code> by 0.03; use <code>#666666</code> (L) / <code>#A3A3A3</code> (D) for muted text.</td>
+        </tr>
+        <tr>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#936338;"></span>#936338 Brown</span></td>
+          <td><span class="badge b-pass">5.06:1 AA</span></td>
+          <td><span class="badge b-ui">3.27:1 UI</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#936338;"></span>#936338 (5.06:1)</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#C89668;"></span>#C89668 (6.42:1)</span></td>
+          <td>Categorical/editorial secondary cue; passes light AA directly, lightened for dark labels.</td>
+        </tr>
+        <tr>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#FF253A;"></span>#FF253A Red</span></td>
+          <td><span class="badge b-ui">3.70:1 UI</span></td>
+          <td><span class="badge b-ui">4.47:1 UI</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#C81024;"></span>#C81024 (5.81:1)</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#FF6B78;"></span>#FF6B78 (6.11:1)</span></td>
+          <td>Future-scope Incorrect state icon/border; always paired with X icon + text label.</td>
+        </tr>
+        <tr>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#FE6603;"></span>#FE6603 Orange</span></td>
+          <td><span class="badge b-fail">2.90:1 &lt;UI</span></td>
+          <td><span class="badge b-pass">5.70:1 AA</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#B84600;"></span>#B84600 (5.27:1)</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#FE6603;"></span>#FE6603 (5.70:1)</span></td>
+          <td>Categorical dot/tag only on light (darkened to <code>#B84600</code> for light text/borders).</td>
+        </tr>
+        <tr>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#FF9A06;"></span>#FF9A06 Amber</span></td>
+          <td><span class="badge b-fail">2.09:1 &lt;UI</span></td>
+          <td><span class="badge b-pass">7.91:1 AA</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#9A5800;"></span>#9A5800 (5.48:1)</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#FF9A06;"></span>#FF9A06 (7.91:1)</span></td>
+          <td>Decorative/review category fill with dark ink on light; never raw amber text on light.</td>
+        </tr>
+        <tr>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#0EC973;"></span>#0EC973 Green</span></td>
+          <td><span class="badge b-fail">2.15:1 &lt;UI</span></td>
+          <td><span class="badge b-pass">7.70:1 AA</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#067A45;"></span>#067A45 (5.32:1)</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#0EC973;"></span>#0EC973 (7.70:1)</span></td>
+          <td>Future-scope Correct state; use <code>#067A45</code> text/icon on light + checkmark + text.</td>
+        </tr>
+        <tr>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#09BCA4;"></span>#09BCA4 Teal</span></td>
+          <td><span class="badge b-fail">2.36:1 &lt;UI</span></td>
+          <td><span class="badge b-pass">7.00:1 AA</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#057566;"></span>#057566 (5.52:1)</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#09BCA4;"></span>#09BCA4 (7.00:1)</span></td>
+          <td>Categorical subject/exam accent; filled badge or <code>#057566</code> light text variant.</td>
+        </tr>
+        <tr>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#935AFD;"></span>#935AFD Purple</span></td>
+          <td><span class="badge b-ui">4.03:1 UI</span></td>
+          <td><span class="badge b-ui">4.10:1 UI</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#6D35D6;"></span>#6D35D6 (6.59:1)</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#B189FF;"></span>#B189FF (6.32:1)</span></td>
+          <td>Categorical/identity accent; valid for UI icons (&gt;=3:1), shifted for body/label text.</td>
+        </tr>
+        <tr>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#F93299;"></span>#F93299 Pink</span></td>
+          <td><span class="badge b-ui">3.47:1 UI</span></td>
+          <td><span class="badge b-pass">4.76:1 AA</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#B8146A;"></span>#B8146A (6.17:1)</span></td>
+          <td><span class="sw-inline"><span class="dot-sm" style="background:#F93299;"></span>#F93299 (4.76:1)</span></td>
+          <td>Decorative categorical badge only; never assigned to exam validation or error states.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Row 4: Semantic Separation & Presentation Guardrails -->
+  <section class="guard-grid">
+    <div class="guard-card">
+      <div class="guard-label">Rule 01 · Categorical vs. Semantic Separation</div>
+      <p class="guard-text"><strong>Decorative categorical accents</strong> (Brown, Orange, Amber, Teal, Purple, Pink) are strictly separated from <strong>semantic state colors</strong> (Blue = Selected/Active, Green = Correct, Red = Incorrect) so exam meaning is never ambiguous.</p>
+    </div>
+    <div class="guard-card">
+      <div class="guard-label">Rule 02 · Never Color Alone (WCAG 1.4.1)</div>
+      <p class="guard-text">Every semantic or active state pairs accessible color with an <strong>explicit text label + inline SVG icon</strong> (checkmark, cross, active badge, left rule). Reading-only R1–R11 screens reserve color strictly for navigation orientation.</p>
+    </div>
+    <div class="guard-card">
+      <div class="guard-label">Rule 03 · Showcase Gradient &amp; Provenance</div>
+      <p class="guard-text">The soft blue-to-rose backdrop seen in the light owner reference is <strong>presentation-only framing</strong>, not an in-app surface requirement. All four directions differentiate via mark geometry, typography, density, and hairlines on this shared neutral foundation.</p>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1180}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

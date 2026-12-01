@@ -1,5 +1,5 @@
 {
-  "rev": 5,
+  "rev": 6,
   "blocks": [
     {
       "id": "nhv93etb74e.1",
@@ -3199,7 +3199,7 @@
                     },
                     {
                       "id": "nhv93etb74e.22066",
-                      "text": " Vital for crisp button, option, and navigation feedback."
+                      "text": " Vital for crisp navigation, theme-toggle, and sidebar-control feedback in v0.1.0 (reading-only prototype; interactive option selection and answer feedback are post-prototype, outside Spec R1–R11)."
                     }
                   ]
                 }
@@ -9304,7 +9304,7 @@
                   "inline": [
                     {
                       "id": "c45.742",
-                      "text": "State coverage review of buttons and options."
+                      "text": "State coverage review of in-scope navigation, theme, and sidebar controls (options A–E are reading-only in Spec R1–R11; interactive option/answer states are future-scope only)."
                     }
                   ]
                 }
