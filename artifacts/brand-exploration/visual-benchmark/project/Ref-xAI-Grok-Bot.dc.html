@@ -21,7 +21,13 @@
     .box p, .box li { margin: 0; font-size: 12px; line-height: 1.45; color: #d4d4d8; }
     .box ul { margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 4px; }
     .ev { background: #1c1c21; border: 1px solid #3f3f46; border-radius: 10px; padding: 13px 16px; font-size: 12px; line-height: 1.45; color: #e4e4e7; }
-    .ev a { color: #93c5fd; font-weight: 600; }
+    .ev a, .box a { color: #93c5fd; font-weight: 600; }
+    .tag { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 1px 6px; border-radius: 999px; border: 1px solid #52525b; color: #e4e4e7; margin-right: 4px; white-space: nowrap; }
+    .tag.doc { border-color: #3b82f6; color: #93c5fd; }
+    .tag.unv { border-color: #f59e0b; color: #fcd34d; }
+    .tag.hyp { border-color: #a78bfa; color: #c4b5fd; }
+    .tag.pend { border-color: #71717a; color: #a1a1aa; }
+    .box.wide { grid-column: 1 / -1; }
   </style>
 </helmet>
 <div class="wrap">
@@ -31,36 +37,65 @@
       <h1>Designing Grok Bot</h1>
     </div>
     <div class="meta">
-      <div><strong>Author:</strong> xAI Design Team · Published 2026-09-03</div>
-      <div><strong>Status:</strong> Documented Article + Observed Media</div>
+      <div><strong>Publisher:</strong> xAI / Grok (page footer lists grok.com)</div>
+      <div><strong>Author &amp; publication date:</strong> not shown on the retrieved page <span class="tag unv">unverified</span></div>
+      <div><strong>Last re-read:</strong> 2026-12-01 · <strong>Status:</strong> Documented text; motion not observed</div>
     </div>
   </div>
 
   <div class="ev">
-    <strong>Direct Visual Evidence &amp; Limitation:</strong>
-    <a href="https://x.ai/news/designing-grok-bot" target="_blank" rel="noopener">x.ai/news/designing-grok-bot (original article, screenshots &amp; motion clips)</a>.
-    <em>Limitation:</em> xAI product screenshots and motion clips are proprietary; linked directly rather than redistributed.
+    <strong>Source &amp; access:</strong>
+    <a href="https://x.ai/news/designing-grok-bot" target="_blank" rel="noopener">x.ai/news/designing-grok-bot</a> resolves to the canonical page
+    <a href="https://grok.com/news/designing-grok-bot" target="_blank" rel="noopener">grok.com/news/designing-grok-bot</a>.
+    On 2026-12-01 a page-scrape service returned the full article text (sections: Rethinking the primitives, From chat history to a Bot roster, Presence as interface, Their computer, not yours, The shape of information, Organizing intelligence, Work that keeps moving, The disappearing interface). A direct fetch from a plain HTTP client was not completed. The earlier note that the page was inaccessible is superseded for the <em>text</em> only.
+    <br><em>Limitation:</em> the page embeds an interactive avatar-motion widget labelled <strong>Idle · Working · Waiting · Blocked · Thinking · Done</strong>. Only those labels were readable in the retrieved text; the animation itself was <strong>not viewed</strong>, so no timing, easing, trigger or duration is recorded. xAI media are proprietary and are linked, not copied.
   </div>
 
   <div class="grid">
     <div class="box">
-      <h2>Observed Characteristics</h2>
+      <h2><span class="tag doc">Documented</span> What the article states</h2>
       <ul>
-        <li><strong>Monochrome Workspace:</strong> Strict black/white/gray backdrop isolates the compact 2D mark.</li>
-        <li><strong>Small-Scale Legibility:</strong> Minimal geometric silhouettes remain clear at 16–32px sidebar scales.</li>
-        <li><strong>Lifecycle State in Mark:</strong> Idle, attentive, and active states live inside the mark rather than extra spinners.</li>
+        <li><strong>Avatar as identity:</strong> a Bot has a name, an avatar and a title; users should "recognize a Bot from its avatar almost peripherally" in a roster.</li>
+        <li><strong>Construction:</strong> the chosen system "keeps the basic construction consistent, using simple shapes and expressive eyes", with distinction from "controlled variations and accessories". Watercolor and clay were explored but "carried too much detail at sidebar scale"; simpler systems "often left the Bots looking interchangeable".</li>
+        <li><strong>State in the avatar:</strong> the avatar's motion carries lifecycle state (idle, thinking, working, waiting, blocked, done) instead of separate indicators. Prose description: calm and slightly curious at rest; acknowledges new work; "kicks into gear" when working; motion changes when waiting or needing help; settles when done.</li>
+        <li><strong>Disclosure:</strong> avatar motion gives "the first bit of reassurance"; the current action appears on hover. Three animated dots were judged "too little information".</li>
+        <li><strong>Status icon:</strong> the title-bar computer icon turns purple while the Bot's computer is active; wallpapers shift lighter/darker through the day.</li>
       </ul>
     </div>
     <div class="box">
-      <h2>Learnings &amp; Applicability</h2>
-      <p>Proves small-scale static recognition and subtle ambient presence can work cleanly—informing our optional character/living-mark investigation.</p>
-      <h2 style="margin-top:8px;">Limitations &amp; What to Avoid</h2>
-      <p>Do not force chat-bot tropes, mascot eyes, or persistent-agent UI into Exams App v0.1.0 (`R11`); static identity must stand on its own.</p>
+      <h2><span class="tag unv">Unverified / corrected</span> Claims removed from the previous board</h2>
+      <ul>
+        <li>"Published 2026-09-03" and "Author: xAI Design Team": neither appears in the retrieved text. Removed.</li>
+        <li>"Strict black/white/gray backdrop": not supported. The article shows light and dark wallpapers and a purple status icon; the avatar styles include coloured variants. Removed.</li>
+        <li>"Remain clear at 16-32px": the article gives no pixel sizes, only "sidebar scale". The 16-32px test remains an open Exams App criterion, not a finding.</li>
+        <li>"Idle, attentive, and active states": the source lists Idle, Working, Waiting, Blocked, Thinking, Done. Corrected.</li>
+      </ul>
+    </div>
+
+    <div class="box wide">
+      <h2>Evidence record for avatar motion (to complete only from actual playback)</h2>
+      <ul>
+        <li><span class="tag pend">Pending</span> Per state (Idle, Thinking, Working, Waiting, Blocked, Done): direct source URL, timestamp, trigger, visible state, observed duration (if measurable), before/during/after frames, reduced-motion fallback, licence. None recorded yet. Frames may be captured only when the owner authorises it; proprietary frames stay linked, not republished.</li>
+        <li><span class="tag pend">Pending</span> Interruption and reversal (what happens when a Bot goes Working to Blocked mid-motion): not described in the text and not observed.</li>
+        <li><span class="tag pend">Pending</span> Static fallback and reduced-motion behaviour: not mentioned in the article text.</li>
+        <li><span class="tag unv">Not tested</span> Monochrome and both-theme rendering of the avatar: the article shows light and dark wallpapers, but no monochrome avatar test.</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h2><span class="tag hyp">Inferred</span> Learnings &amp; applicability</h2>
+      <p>Folding state into one small mark is a documented way to avoid extra indicators in a roster UI. Exams App has no persistent agents or roster, so the pattern transfers only as a question: could any future state signal be carried by a mark rather than a spinner? This is an inference from text, not an observed result.</p>
+      <h2 style="margin-top:8px;">Relationship to historical evidence</h2>
+      <p>Archived, independently licensed motion references and prior investigation records are linked from the <a href="./Static-vs-Animated.dc.html">Static vs Animated Identity</a> board (ledger section). They are not official Grok captures.</p>
+    </div>
+    <div class="box">
+      <h2><span class="tag hyp">Hypothesis</span> Limitations &amp; what to avoid</h2>
+      <p>Do not import chat-bot tropes, mascot eyes or persistent-agent UI into Exams App v0.1.0 (<code>R11</code>). The article's own context is delegation to agents, not reading and answering exam questions; distraction risk during timed reading is untested. Static identity must stand on its own and animation stays optional.</p>
     </div>
   </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":920,"height":640}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":920,"height":1020}}'>
 class Component extends DCLogic {}
 </script>
 </body>
