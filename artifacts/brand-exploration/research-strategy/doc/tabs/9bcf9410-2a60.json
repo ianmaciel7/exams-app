@@ -1,5 +1,5 @@
 {
-  "rev": 2,
+  "rev": 3,
   "blocks": [
     {
       "id": "nhv93etb74e.1",
@@ -77,33 +77,33 @@
       ]
     },
     {
-      "id": "nhv93etb74e.385",
+      "id": "nhv93etb74e.11620",
       "type": "paragraph",
       "inline": [
         {
-          "id": "nhv93etb74e.386",
+          "id": "nhv93etb74e.11621",
           "text": "From "
         },
         {
-          "id": "nhv93etb74e.391",
-          "text": "intent/intent.md",
+          "id": "nhv93etb74e.11626",
+          "text": "artifacts/intent",
           "marks": {
             "code": true
           }
         },
         {
-          "id": "nhv93etb74e.407",
+          "id": "nhv93etb74e.11642",
           "text": " (v0.1.0) and "
         },
         {
-          "id": "nhv93etb74e.421",
-          "text": "intent/spec.md",
+          "id": "nhv93etb74e.11656",
+          "text": "artifacts/spec",
           "marks": {
             "code": true
           }
         },
         {
-          "id": "nhv93etb74e.435",
+          "id": "nhv93etb74e.11670",
           "text": ":"
         }
       ]
