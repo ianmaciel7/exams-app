@@ -23,14 +23,16 @@
     .sources a, .panel a { color: #1d4ed8; font-weight: 600; }
     .rule { background: #161615; color: #f7f7f5; border-radius: 10px; padding: 14px 18px; font-size: 12.2px; line-height: 1.45; }
     .rule a { color: #93c5fd; }
-    table { border-collapse: collapse; width: 100%; font-size: 11.6px; line-height: 1.4; }
+    table { border-collapse: collapse; width: 100%; font-size: 11.4px; line-height: 1.4; }
     th, td { text-align: left; vertical-align: top; padding: 7px 9px; border-top: 1px solid #e4e4e0; }
-    th { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.05em; color: #64645f; border-top: 0; }
-    .tag { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 1px 6px; border-radius: 999px; border: 1px solid #7a7a74; color: #363632; margin-right: 4px; white-space: nowrap; }
+    th { font-size: 10.3px; text-transform: uppercase; letter-spacing: 0.05em; color: #64645f; border-top: 0; }
+    .tag { display: inline-block; font-size: 9.8px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 1px 6px; border-radius: 999px; border: 1px solid #7a7a74; color: #363632; margin-right: 4px; white-space: nowrap; }
     .tag.doc { border-color: #1d4ed8; color: #1e40af; }
     .tag.unv { border-color: #b45309; color: #8a4b00; }
     .tag.hyp { border-color: #7c3aed; color: #5b21b6; }
     .tag.inac { border-color: #b91c1c; color: #991b1b; }
+    .tag.cat { border-color: #047857; color: #065f46; }
+    .tag.pend { border-color: #52525b; color: #3f3f46; }
     .figs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 8px 0; }
     .figs.two { grid-template-columns: 1fr 1fr; }
     .figs.grok-layout { grid-template-columns: 1.55fr 1fr; align-items: start; }
@@ -41,12 +43,16 @@
     .layers { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 10px 0 4px; }
     .layer-box { background: #f7f7f5; border: 1px solid #e4e4e0; border-radius: 8px; padding: 9px 10px; font-size: 11px; line-height: 1.4; }
     .layer-box strong { display: block; color: #161615; margin-bottom: 3px; font-size: 11.2px; }
+    .tax-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 8px 0 12px; }
+    .tax-box { background: #f7f7f5; border: 1px solid #e4e4e0; border-radius: 8px; padding: 9px 11px; font-size: 11.1px; line-height: 1.4; }
+    .tax-box strong { display: block; color: #161615; margin-bottom: 3px; font-size: 11.4px; }
     .ui-motion-bar { margin-top: 10px; padding: 10px 12px; background: #f7f7f5; border: 1px solid #e4e4e0; border-radius: 8px; font-size: 11.3px; line-height: 1.45; }
+    .appendix-banner { background: #fffbeb; border: 1px solid #f59e0b; border-radius: 8px; padding: 9px 12px; font-size: 11.4px; line-height: 1.45; color: #78350f; margin-bottom: 10px; }
   </style>
 </helmet>
 <div class="wrap">
   <div>
-    <div class="eyebrow">Static &amp; Animated Identity Analysis · evidence revision 2026-12-01</div>
+    <div class="eyebrow">Static &amp; Animated Identity Analysis · evidence revision 2026-12-01 (Issue #64 / #66 aligned)</div>
     <h1>Separating Static Recognition, Brand Signature Motion and State Feedback</h1>
   </div>
 
@@ -70,10 +76,83 @@
     <div class="panel">
       <span class="badge">3 · Functional state feedback</span>
       <h2>Motion that reports state</h2>
-      <div class="row"><strong>Grok Bot avatar <span class="tag doc">Documented</span></strong><span>Article says avatar motion carries Idle, Working, Waiting, Blocked, Thinking, Done, with the action text on hover. Text only; official production timings not measured.</span></div>
+      <div class="row"><strong>Grok Bot avatar <span class="tag doc">Documented</span></strong><span>Article says avatar motion carries Idle, Working, Waiting, Blocked, Thinking, Done, with action text on hover. Text only; official production timings not measured.</span></div>
       <div class="row"><strong>Gemini product cues <span class="tag doc">Documented</span></strong><span>Gradient ripple for voice, pulse for new features; "defined start and end point" per animation (caption text, GIFs not played).</span></div>
       <div class="row"><strong>M3 Expressive caution <span class="tag doc">Documented</span></strong><span>"No amount of expressive design will beat basic functionality"; hero moments limited to one or two.</span></div>
     </div>
+  </div>
+
+  <div class="sources">
+    <h2>Prioritized Professional Grok Bot Motion Case Studies (First — Archive <code>08bc813</code>, Link-Only)</h2>
+    <p style="margin:0 0 8px;">Professional Grok Bot design, authored motion studies, and studio case studies are prioritized first. Distinguish the four motion categories below before comparing any clip to Exams App's Spec <code>R1–R11</code> reading-only workspace:</p>
+    <div class="tax-grid">
+      <div class="tax-box"><strong>1. Continuous Promotional Loops &amp; Brand Films</strong>Bouncing Grok Bots, Mascots launch, Allo × Grok Bot, Sphere OOH. Built for announcement impact; do not extrapolate directly into reading UI.</div>
+      <div class="tax-box"><strong>2. Product State Motion</strong>xAI Designing Grok Bot (Idle, Thinking, Working, Waiting, Blocked, Done). Bound to real operational events with hover disclosure.</div>
+      <div class="tax-box"><strong>3. Studio Concepts &amp; Exploratory Playgrounds</strong>John Bai guide (notch/peek/cursor) &amp; Novra independent Rive concept. Exploratory or self-initiated; neither is a shipped production spec.</div>
+      <div class="tax-box"><strong>4. Independent Technical Experiments</strong>Non-official repos &amp; MIT specimens kept strictly separate in the Appendix below. Useful for mechanics only; never official xAI timings or assets.</div>
+    </div>
+    <table>
+      <tr>
+        <th style="width:21%;">Prioritized Reference &amp; Direct Link</th>
+        <th style="width:15%;">Category &amp; Format</th>
+        <th style="width:14%;">Author &amp; Source Date</th>
+        <th style="width:32%;">Documented Behavior &amp; Boundary</th>
+        <th style="width:18%;">Access Status (#65 ready) &amp; Rights</th>
+      </tr>
+      <tr>
+        <td><strong>1. xAI — Designing Grok Bot</strong><br><a href="https://x.ai/news/designing-grok-bot" target="_blank" rel="noopener">x.ai/news/designing-grok-bot</a><br>(canonical <a href="https://grok.com/news/designing-grok-bot" target="_blank" rel="noopener">grok.com</a>)</td>
+        <td><span class="tag cat">Product State</span><br>Official article + interactive avatar widget</td>
+        <td>xAI / Grok<br>(Archive: 2026-09-03; date not on scraped page)</td>
+        <td><strong>Product-state reference:</strong> six lifecycle states (<em>Idle, Thinking, Working, Waiting, Blocked, Done</em>), hover action disclosure, elementary shapes + expressive eyes.</td>
+        <td><span class="tag doc">Documented-only</span><br><span class="tag pend">Live check pending</span><br>Proprietary · link-only</td>
+      </tr>
+      <tr>
+        <td><strong>2. John Bai — Official Design Guide / Playground</strong><br><a href="https://x.ai/bot/guides/designing-grok-bot-with-grok-bot" target="_blank" rel="noopener">x.ai/bot/guides/designing-grok-bot-with-grok-bot</a></td>
+        <td><span class="tag cat">Exploratory</span><br>Official guide + interactive playground</td>
+        <td>John Bai (xAI)<br>2026-08-24</td>
+        <td><strong>Exploratory playground, NOT production spec:</strong> notch, corner peek, cursor companion, spring/timing/easing tuning prototypes; none shipped exactly as explored.</td>
+        <td><span class="tag doc">Documented-only</span><br><span class="tag pend">Live check pending</span><br>Proprietary · link-only</td>
+      </tr>
+      <tr>
+        <td><strong>3. Alex Abraham — Bouncing Grok Bots</strong><br><a href="https://memorabl.es/work/bouncing-grok-bots" target="_blank" rel="noopener">memorabl.es/work/bouncing-grok-bots</a></td>
+        <td><span class="tag cat">Promo Loop</span><br>Curated motion video / catalog</td>
+        <td>Alex Abraham<br>Reviewed 2026-12-01</td>
+        <td><strong>Continuous promotional / motion loop:</strong> DVD-screensaver-like continuous travel, changing character on edge contact (catalog description; not product state motion).</td>
+        <td><span class="tag doc">Documented-only</span><br><span class="tag unv">Orig. post unavail.</span><br>Proprietary · link-only</td>
+      </tr>
+      <tr>
+        <td><strong>4. Bitmap Studio — Allo × Grok Bot</strong><br><a href="https://www.bitmapstudio.com/work/allo-grok-bot" target="_blank" rel="noopener">bitmapstudio.com/work/allo-grok-bot</a></td>
+        <td><span class="tag cat">Brand Film</span><br>Studio case study / announcement</td>
+        <td>Bitmap Studio<br>Q3 2026</td>
+        <td><strong>Brand storytelling studio case study:</strong> expressive character reactions connecting product features in a short announcement; NOT a UI state machine.</td>
+        <td><span class="tag doc">Documented-only</span><br><span class="tag pend">Live check pending</span><br>Proprietary · link-only</td>
+      </tr>
+      <tr>
+        <td><strong>5. Novra — Taking Grok Bot outside the app</strong><br><a href="https://www.novra.design/case-studies/grokbot" target="_blank" rel="noopener">novra.design/case-studies/grokbot</a></td>
+        <td><span class="tag cat">Studio Concept</span><br>Interactive Rive case study</td>
+        <td>Novra<br>Reviewed 2026-12-01</td>
+        <td><strong>Independent Rive concept, NOT shipped xAI feature:</strong> greeting, working, error, finished, upload, restart; cursor-following; interruption preserving underlying state; notch/widget/lock-screen/Live Activity.</td>
+        <td><span class="tag doc">Documented-only</span><br><span class="tag pend">Live check pending</span><br>Proprietary · link-only</td>
+      </tr>
+      <tr>
+        <td><strong>6. Benji Taylor — Grok Bot Character Animation</strong><br><a href="https://pano.vasa.works/item/motion/jf3p9z7-grok-bot-character-animation" target="_blank" rel="noopener">pano.vasa.works/item/motion/jf3p9z7-…</a></td>
+        <td><span class="tag cat">Candidate Study</span><br>Motion gallery candidate</td>
+        <td>Candidate ref (Benji Taylor unverified)<br>Checked 2026-12-01</td>
+        <td><strong>Candidate motion study:</strong> page inaccessible on 2026-12-01 review; authorship and animation behavior are not verified and must not be fabricated from the URL.</td>
+        <td><span class="tag inac">Inaccessible</span><br>No behavior inferred<br>Proprietary · link-only</td>
+      </tr>
+      <tr>
+        <td><strong>7. Additional Professional Cases (Memorables Catalog)</strong><br>
+          · <a href="https://memorabl.es/work/grok-bot-mascots" target="_blank" rel="noopener">Grok Bot Mascots</a> (Benji Taylor)<br>
+          · <a href="https://memorabl.es/work/new-grok-bot-characters" target="_blank" rel="noopener">New Grok Bot Characters</a> (Jenny Wen; Luke Barker &amp; Kenneth Kuh)<br>
+          · <a href="https://memorabl.es/work/grok-bot-on-the-sphere" target="_blank" rel="noopener">Grok Bot on the Sphere</a> (Benji Taylor)
+        </td>
+        <td><span class="tag cat">Promo / OOH</span><br>Launch film, character family &amp; OOH</td>
+        <td>Benji Taylor / Jenny Wen (Luke Barker, Kenneth Kuh)<br>Reviewed 2026-12-01</td>
+        <td><strong>Catalog descriptions only (not measured playback):</strong> Mascots launch animation (blink, bounce, stack, resolve into logo); 8 new characters (idle poses, blinking, squinting, wobble); Sphere OOH blinking face &amp; racing helmet (do not extrapolate UI motion from advertising). Also: <a href="https://www.youtube.com/watch?v=F1_0Lkp16Rc" target="_blank" rel="noopener">Launch Film</a>, <a href="https://www.youtube.com/watch?v=E-VxnQO73s4" target="_blank" rel="noopener">Dive Club Interview</a>, <a href="https://60fps.design/apps/grok-bot" target="_blank" rel="noopener">60fps iOS Gallery</a>.</td>
+        <td><span class="tag doc">Documented-only</span><br><span class="tag pend">Live check pending</span><br>Proprietary · link-only</td>
+      </tr>
+    </table>
   </div>
 
   <div class="sources">
@@ -98,16 +177,41 @@
       <tr><th>Dimension</th><th>Grok Bot</th><th>Gemini (illustration + brand)</th><th>M3 Expressive / Linear</th></tr>
       <tr><td>Geometry</td><td><span class="tag doc">Documented</span> simple shapes with expressive eyes; variation by accessories (origin: hexagonal seed in Dive Club interview)</td><td><span class="tag doc">Documented</span> circle foundation; gradients sculpted by circular containers</td><td>M3: 35-shape library with shape-morph (documented). Linear: n/a</td></tr>
       <tr><td>Expression grammar</td><td><span class="tag doc">Documented</span> state is read from the avatar's motion; text labels + hover disclosure</td><td><span class="tag doc">Documented</span> energy and direction via gradient leading edge and tail</td><td>M3: springs, spatial vs effects. Linear: none (static UI)</td></tr>
-      <tr><td>Idle / active transitions</td><td>Described in prose; <span class="tag unv">not measured</span> (tuning playground documented in John Bai guide)</td><td>Captions only; <span class="tag unv">not observed</span></td><td>Not applicable to a brand mark</td></tr>
-      <tr><td>Interruption / reversal</td><td><span class="tag unv">Not documented</span></td><td><span class="tag unv">Not documented</span></td><td><span class="tag unv">Not documented</span></td></tr>
-      <tr><td>Distraction risk</td><td>Article argues avatar motion is a first, low-detail reassurance; no study data. <span class="tag hyp">Untested for exams</span></td><td>Motion is framed as onboarding guidance; no distraction data</td><td>M3 research: familiar patterns matter; too many hero moments distract (documented)</td></tr>
+      <tr><td>Idle / active transitions</td><td>Described in prose; <span class="tag unv">not measured</span> (exploratory playground in John Bai guide)</td><td>Captions only; <span class="tag unv">not observed</span></td><td>Not applicable to a brand mark</td></tr>
+      <tr><td>Interruption / reversal</td><td><span class="tag unv">Not documented</span> in xAI official text (explored in Novra independent Rive concept)</td><td><span class="tag unv">Not documented</span></td><td><span class="tag unv">Not documented</span></td></tr>
+      <tr><td>Distraction risk</td><td>Article argues avatar motion is a first, low-detail reassurance; no study data. <span class="tag hyp">Untested for exam reading</span></td><td>Motion is framed as onboarding guidance; no distraction data</td><td>M3 research: familiar patterns matter; too many hero moments distract (documented)</td></tr>
       <tr><td>Monochrome, both themes, static fallback, reduced motion</td><td><span class="tag unv">Not evidenced</span> (light/dark wallpapers only)</td><td><span class="tag unv">Not evidenced</span></td><td><span class="tag unv">Not evidenced</span></td></tr>
     </table>
   </div>
 
   <div class="sources">
-    <h2>Archived independent evidence (MIT), stored via Open Artifact native blobs</h2>
-    <p style="margin:0 0 8px;"><span class="tag doc">Documented</span> All media below come from Archive commit <code>d16d1b6</code> with licence <strong>MIT</strong> and verified git blob SHAs, stored via Open Artifact's native blob upload mechanism for portable rendering across GitHub, local Open Artifact, and remote Claude. <strong>Independent evidence: these are not official xAI/Grok or Google/Gemini captures</strong>. MIT does not grant trademark or third-party design rights; study silhouette grammar, state separation, and motion techniques only — do not adopt existing characters or assets.</p>
+    <h2>Independent Technical Studies &amp; MIT Specimens (Non-Official Appendix — Strictly Separate)</h2>
+    <div class="appendix-banner">
+      <strong>Non-Official Technical Appendix:</strong> Everything in this section is an <strong>independent community reconstruction, educational study, or generic motion tool</strong> — NOT official xAI/Grok or Google/Gemini source, production timing, or capture. MIT code licences do not grant trademark or third-party design rights; study silhouette grammar, state separation, and motion mechanics only.
+    </div>
+
+    <table style="margin-bottom:14px;">
+      <tr>
+        <th style="width:24%;">Independent Study (Non-Official)</th>
+        <th style="width:16%;">Format &amp; Date</th>
+        <th style="width:42%;">Documented Technical Scope &amp; Caveats</th>
+        <th style="width:18%;">Rights &amp; Storage</th>
+      </tr>
+      <tr>
+        <td><strong>Grok Bot Animation Study</strong><br><a href="https://github.com/iiiiiiiian/grok-bot-animation-study" target="_blank" rel="noopener">github.com/iiiiiiiian/grok-bot-animation-study</a><br><a href="https://github.com/user-attachments/assets/89aab788-5b74-495e-b90f-e39274e54337" target="_blank" rel="noopener">README demo video attachment</a></td>
+        <td><span class="tag unv">Non-official</span><br>Educational repo + README demo<br>Inspected 2026-12-01</td>
+        <td>README documents spring-like interpolation, procedural geometry, polygon eyes, state transitions, and pointer interaction (README inspected, not executed). <strong>Explicit caveats:</strong> its <code>1200 ms</code> sequence is <strong>study timing only</strong> (not verified xAI production timing), and the repo describes extracted analysis materials that <strong>prohibit proprietary asset redistribution</strong>.</td>
+        <td><span class="tag inac">Extracted assets restricted</span><br>Link-only</td>
+      </tr>
+      <tr>
+        <td><strong>Other Community Code &amp; Playgrounds</strong><br><a href="https://bloub.vercel.app" target="_blank" rel="noopener">Bloub Playground</a> (<a href="https://github.com/AntlerPotato/GrokBotIcon" target="_blank" rel="noopener">GrokBotIcon</a>) &middot; <a href="https://github.com/scrya-com/grokbot-animation" target="_blank" rel="noopener">Morph Bot (39 states)</a> &middot; <a href="https://github.com/iduu/grokbot-animation/blob/main/ANALYSIS.md" target="_blank" rel="noopener">iduu DOM/SVG Analysis</a> &middot; <a href="https://contra.com/p/6YgmEmqU-grok-bot-rebuilt-in-rive" target="_blank" rel="noopener">Contra Rive Rebuild</a></td>
+        <td><span class="tag unv">Non-official</span><br>Community playgrounds, repos &amp; analysis</td>
+        <td>Live spring/morph playgrounds, 14–39 state timelines, one-shot morphs, SVG fallback and lazy-loading architecture. Community reconstructions only — not official xAI architecture or timing verification.</td>
+        <td>MIT code / unassessed demos<br>Link-only</td>
+      </tr>
+    </table>
+
+    <p style="margin:0 0 8px;"><span class="tag doc">Documented MIT Specimens</span> All 9 native-blob specimens below come from Archive commit <code>d16d1b6</code> with licence <strong>MIT</strong> and verified git blob SHAs, stored via Open Artifact's native blob upload mechanism for portable rendering. <strong>Independent evidence only</strong> — do not adopt existing characters or trade dress.</p>
 
     <h3 style="margin:8px 0 4px;font-size:12.5px;">Silhouette, colour &amp; state grammar: grok-bot-characters (MIT community reconstruction)</h3>
     <div class="figs grok-layout">
@@ -143,17 +247,7 @@
       <figure><img src="/_blob/de2ecaa6d2c51e37e8e76d40a5d5514d" width="640" height="533" alt="Spring wobble (Reanimated)" loading="lazy"><figcaption><strong>Spring wobble (Reanimated)</strong> &middot; MIT &middot; blob <code>199f3a3e</code> &middot; commit <code>2dbb6b4a</code> (software-mansion/react-native-reanimated). 3 keyframes / 2.28 s sampled.</figcaption></figure>
     </div>
     <div style="font-size:11px;"><a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/grok-bot/media/blooby/LICENSE" target="_blank" rel="noopener">blooby MIT notice</a> &middot; <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/visual-evidence-library/media/reanimated/LICENSE" target="_blank" rel="noopener">Reanimated MIT notice</a> &middot; <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/grok-bot/media/README.md" target="_blank" rel="noopener">Grok Bot media gallery</a> &middot; <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/grok-bot/media/manifest.json" target="_blank" rel="noopener">Grok Bot media manifest</a> &middot; <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/visual-evidence-library/manifest.json" target="_blank" rel="noopener">Evidence manifest</a>.</div>
-    <div style="font-size:11px;margin-top:6px;"><span class="tag hyp">Limit</span> Official proprietary media (xAI, Google, Porto Rocha) stay link-only: the Archive manifest marks them <code>external-link-only</code> with reason "Redistribution license not verified".</div>
-  </div>
-
-  <div class="sources">
-    <h2>Curated Grok Bot motion showcases &amp; interactive playgrounds (Archive <code>grok-bot/sources.json</code>, link-only)</h2>
-    <table>
-      <tr><th>Category</th><th>Reference</th><th>What it demonstrates</th></tr>
-      <tr><td><strong>Primary (xAI)</strong></td><td><a href="https://x.ai/news/designing-grok-bot" target="_blank" rel="noopener">Designing Grok Bot</a> &middot; <a href="https://x.ai/bot/guides/designing-grok-bot-with-grok-bot" target="_blank" rel="noopener">John Bai Guide (playground)</a> &middot; <a href="https://www.youtube.com/watch?v=E-VxnQO73s4" target="_blank" rel="noopener">Dive Club Interview</a> &middot; <a href="https://www.youtube.com/watch?v=F1_0Lkp16Rc" target="_blank" rel="noopener">Launch Film</a></td><td>Six lifecycle states, hover disclosure, notch/corner peek, adjustable spring/timing/easing playground, hexagonal origin and sidebar-scale legibility.</td></tr>
-      <tr><td><strong>Studio &amp; Rive</strong></td><td><a href="https://www.novra.design/case-studies/grokbot" target="_blank" rel="noopener">Novra Rive Case Study</a> &middot; <a href="https://60fps.design/apps/grok-bot" target="_blank" rel="noopener">60fps iOS Motion Gallery</a> &middot; <a href="https://www.bitmapstudio.com/work/allo-grok-bot" target="_blank" rel="noopener">Bitmap Studio (Allo × Grok Bot)</a> &middot; <a href="https://contra.com/p/6YgmEmqU-grok-bot-rebuilt-in-rive" target="_blank" rel="noopener">Rive Rebuild</a></td><td>Interactive Rive state machines (greeting, working, error, finished, upload, restart), splash expression motion, character choreography.</td></tr>
-      <tr><td><strong>Open-Source Motion</strong></td><td><a href="https://bloub.vercel.app" target="_blank" rel="noopener">Bloub Live Playground</a> (<a href="https://github.com/AntlerPotato/GrokBotIcon" target="_blank" rel="noopener">GrokBotIcon</a>) &middot; <a href="https://github.com/scrya-com/grokbot-animation" target="_blank" rel="noopener">Morph Bot (39 states)</a> &middot; <a href="https://github.com/iduu/grokbot-animation/blob/main/ANALYSIS.md" target="_blank" rel="noopener">DOM/SVG Analysis</a></td><td>Live spring/morph playgrounds, 14–39 state timelines, one-shot morphs, SVG fallback and lazy-loading architecture (community reconstructions, not official xAI code).</td></tr>
-    </table>
+    <div style="font-size:11px;margin-top:6px;"><span class="tag hyp">Limit</span> Official proprietary media (xAI, Google, Porto Rocha, Bitmap Studio, Novra, Memorables) stay link-only: the Archive manifest marks them <code>external-link-only</code> with reason "Redistribution license not verified".</div>
   </div>
 
   <div class="sources">
@@ -168,16 +262,16 @@
       <tr><td><a href="https://design.google/library/expressive-material-design-google-research" target="_blank" rel="noopener">Google Design: M3 Expressive research</a> and <a href="https://m3.material.io/blog/building-with-m3-expressive" target="_blank" rel="noopener">M3 blog, May 13, 2025</a></td><td>Full text of both. UI-system research, separate from Gemini brand identity.</td><td><span class="tag doc">Verified text</span></td></tr>
       <tr><td><a href="https://linear.app/now/behind-the-latest-design-refresh" target="_blank" rel="noopener">Linear: A calmer interface for a product in motion</a> (Mar. 12, 2026)</td><td>Full text. Covers sidebar, tabs, icon and border restraint; no animation timing.</td><td><span class="tag doc">Verified text</span></td></tr>
       <tr><td>Archived MIT-licensed media (embedded above)</td><td>Manifests read at Archive commit <code>d16d1b6</code>: licence MIT, blob SHA and byte size match the files and native blobs. Classification independent / upstream documentation, not official captures.</td><td><span class="tag doc">Verified provenance</span></td></tr>
-      <tr><td>Archive canonical &amp; motion records</td><td><a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/brand-identity-color-systems-2026-11-27.md#animated-character-identity-and-presence--grok-bot-case-study-2026-11-29" target="_blank" rel="noopener">Grok Bot case study</a>, <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/grok-bot/sources.json" target="_blank" rel="noopener">grok-bot/sources.json</a>, <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/grok-bot/motion.md" target="_blank" rel="noopener">motion.md</a>, <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/UI-MOTION-EVIDENCE.json" target="_blank" rel="noopener">UI-MOTION-EVIDENCE.json</a>, <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/ai-product-views-and-artifacts-2026-11-26.md" target="_blank" rel="noopener">ai-product-views</a>.</td><td><span class="tag doc">Records read</span></td></tr>
+      <tr><td>Archive canonical &amp; motion records (pinned <code>08bc813</code>)</td><td><a href="https://github.com/ianmaciel7/exams-app-archive/blob/08bc81356e654850af4f063e0071d057d1276383/docs/references/grok-bot/professional-motion-benchmark.md" target="_blank" rel="noopener">professional-motion-benchmark.md</a>, <a href="https://github.com/ianmaciel7/exams-app-archive/blob/08bc81356e654850af4f063e0071d057d1276383/docs/references/grok-bot/sources.json" target="_blank" rel="noopener">grok-bot/sources.json</a>, <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/brand-identity-color-systems-2026-11-27.md#animated-character-identity-and-presence--grok-bot-case-study-2026-11-29" target="_blank" rel="noopener">Grok Bot case study</a>, <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/grok-bot/motion.md" target="_blank" rel="noopener">motion.md</a>, <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/UI-MOTION-EVIDENCE.json" target="_blank" rel="noopener">UI-MOTION-EVIDENCE.json</a>.</td><td><span class="tag doc">Records read</span></td></tr>
     </table>
   </div>
 
   <div class="sources">
-    <h2>Untested hypotheses and open evidence tasks</h2>
+    <h2>Untested hypotheses and open evidence tasks (Spec R1–R11 reading-only scope)</h2>
     <ul style="margin:0;padding-left:18px;">
       <li><span class="tag hyp">Hypothesis</span> A static mark that passes 16/24/32px monochrome in both themes is the baseline; any signature motion is an optional layer with a static and reduced-motion fallback.</li>
-      <li><span class="tag hyp">Hypothesis</span> State feedback during timed exam reading should be quiet; whether avatar-style motion distracts is untested and needs a prototype review after Creative Directions are approved.</li>
-      <li>Open: play and record clips for Grok avatar states and Gemini thinking, voice and Spark motions with source, timestamp, trigger, visible state, observed duration, reduced-motion fallback and licence, only with the owner's authorisation.</li>
+      <li><span class="tag hyp">Hypothesis</span> Any optional motion or state cue during focused exam reading (Spec <code>R1–R11</code> reading-only scope — no timers, no answer submission or answer feedback, and no agent workflows in v0.1.0) must remain quiet and strictly secondary to reading; whether avatar-style motion distracts is untested and needs a prototype review after Creative Directions are approved.</li>
+      <li><span class="tag pend">Pending #65</span> Live browser observation pass: record exact Observed / Documented-only / Inaccessible status for prioritized Grok Bot professional cases and Gemini references with source URL, trigger, visible state, measured duration only when verified, reduced-motion fallback, and rights.</li>
     </ul>
   </div>
 
@@ -186,7 +280,7 @@
   </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1120,"height":4200}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1120,"height":5400}}'>
 class Component extends DCLogic {}
 </script>
 </body>

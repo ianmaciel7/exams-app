@@ -72,7 +72,7 @@
       "x": 0,
       "y": 760,
       "w": 920,
-      "h": 1280,
+      "h": 2300,
       "title": "xAI Grok Bot",
       "page": "references"
     },
@@ -86,7 +86,7 @@
     },
     "Ref-Capacities.dc.html": {
       "x": 0,
-      "y": 2160,
+      "y": 3180,
       "w": 920,
       "h": 1120,
       "title": "Capacities",
@@ -104,7 +104,7 @@
       "x": 0,
       "y": 0,
       "w": 1120,
-      "h": 4200,
+      "h": 5400,
       "title": "Static vs Animated Identity",
       "page": "static-animated"
     },

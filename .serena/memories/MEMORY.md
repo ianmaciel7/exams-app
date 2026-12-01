@@ -13,11 +13,11 @@
   - Remaining Stage 2 sequence (project adaptation): Brand Exploration -> Brand Guidelines -> Design System -> Motion -> Screens -> Interactive Prototype -> Design Review. Stage 3+ (Build) blocked. Never advance without explicit approval. Distinguish official playbook steps from project adaptations. Do not invent official standards; no extra stages, documents or features.
 - Standalone Claude Design will be shut down on 2026-12-14: Design System and prototypes are built with Artifacts integrated into Claude.
 - Brand Exploration artifacts on `dev`:
-  - Block A (approved by Ian on 2026-12-01, commit `7c8cffdd`):
-    - `artifacts/brand-exploration/research-strategy/` (native Open Artifact Docs)
-    - `artifacts/brand-exploration/visual-benchmark/` (native Open Artifact Design: 14 artboards across 4 pages, 11 MIT-licensed specimens via native `/_blob/<id>`)
+  - Block A (approved by Ian on 2026-12-01, commit `7c8cffdd`; enriched via Issues #64 and #66):
+    - `artifacts/brand-exploration/research-strategy/` (native Open Artifact Docs — includes prioritized professional Grok Bot sources, transferable animated identity criteria, and the owner-provided 18-swatch Grok-inspired color foundation & visual language constraints from Issue #68)
+    - `artifacts/brand-exploration/visual-benchmark/` (native Open Artifact Design: 14 artboards across 4 pages, 11 MIT-licensed specimens via native `/_blob/<id>`, plus prioritized professional Grok Bot motion evidence from Issue #64; Issue #65 live browser playback follow-up tracked separately)
   - Block B (awaiting Ian's explicit approval; no creative direction is approved yet):
-    - `artifacts/brand-exploration/creative-directions/` (native Open Artifact Design: 4 pages, 11 artboards exploring 4 original territories: *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*)
+    - `artifacts/brand-exploration/creative-directions/` (native Open Artifact Design: 4 pages, 12 artboards — including `Color-Foundation.dc.html` with the owner-provided 18-swatch Grok-inspired color foundation + WCAG 2.2 AA audit across all 4 original territories: *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*)
 - Historical reset (2026-12-01): Ian deleted the old brand artifacts in Claude and PR #37 removed the old `artifacts/exams-app`, `artifacts/brand-exploration`, and `artifacts/brand-exploration-2026` folders (recoverable via Git). Subsequent PRs on `dev` established the current Block A artifacts above.
 - Sources: approved = native Open Artifact Docs in `artifacts/intent/` and `artifacts/spec/` on `dev` (single versioned source; no duplicate Markdown in Git, only temporary exports via `open-artifact export`). Approved changes go in a PR to `dev`, then the matching Claude Docs are aligned to the merged commit. On divergence, `dev` wins.
 - Docs in Claude (review, comments, and history): Claude Doc "Intent" and Claude Doc "Spec" (private links kept out of Git). The `Spec (historical)` tab inside Intent is historical reference only and excluded from Intent exports.

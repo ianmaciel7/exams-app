@@ -13,28 +13,28 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      background: #F1ECE6;
-      color: #1E1B18;
+      background: #EFEFEF;
+      color: #191919;
       font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif;
       font-weight: 400;
       -webkit-font-smoothing: antialiased;
     }
     .board {
       width: 1280px;
-      min-height: 940px;
-      padding: 26px 32px 30px;
+      height: 1080px;
+      padding: 24px 32px 26px;
       display: flex;
       flex-direction: column;
-      gap: 18px;
-      background: #F1ECE6;
+      gap: 16px;
+      background: #EFEFEF;
     }
     .top-bar {
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
       gap: 20px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid #D9CFC3;
+      padding-bottom: 11px;
+      border-bottom: 1px solid #DCDCDC;
     }
     .eyebrow {
       font-family: 'Fira Code', monospace;
@@ -42,62 +42,63 @@
       font-weight: 500;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: #9A3F20;
+      color: #0060CC;
     }
     h1 {
       margin: 4px 0 0;
       font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 24px;
+      font-size: 23px;
       font-weight: 700;
       letter-spacing: -0.02em;
-      color: #1E1B18;
+      color: #191919;
     }
     .r11-pill {
       font-family: 'Fira Code', monospace;
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 500;
       padding: 6px 12px;
       border-radius: 999px;
-      background: #FFFFFF;
-      color: #1E1B18;
-      border: 1px solid #D9CFC3;
+      background: #FDFDFD;
+      color: #191919;
+      border: 1px solid #E1E1E1;
     }
 
     .stage {
       display: grid;
       grid-template-columns: 1fr 390px;
       gap: 24px;
-      align-items: start;
       flex: 1;
+      min-height: 0;
     }
     .viewport-col {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 7px;
+      min-height: 0;
     }
     .vp-label {
       display: flex;
       justify-content: space-between;
       align-items: center;
       font-family: 'Fira Code', monospace;
-      font-size: 11px;
-      color: #5C554E;
+      font-size: 10.5px;
+      color: #595959;
     }
-    .vp-label strong { color: #1E1B18; font-weight: 500; }
+    .vp-label strong { color: #191919; font-weight: 600; }
 
-    /* Desktop Light Shell */
+    /* Desktop Light Shell (soft 10-14px radii on #FDFDFD / #F7F7F7 / #E1E1E1) */
     .desktop-frame {
-      background: #F9F7F5;
-      border: 1px solid #D9CFC3;
+      flex: 1;
+      background: #FDFDFD;
+      border: 1px solid #E1E1E1;
       border-radius: 14px;
       overflow: hidden;
       display: grid;
       grid-template-columns: 230px 1fr;
-      min-height: 760px;
     }
     .d-sidebar {
-      background: #F1ECE6;
-      border-right: 1px solid #E2DAD0;
+      background: #F7F7F7;
+      border-right: 1px solid #E1E1E1;
       padding: 18px 14px;
       display: flex;
       flex-direction: column;
@@ -108,14 +109,14 @@
       align-items: center;
       gap: 10px;
       padding: 2px 6px 12px;
-      border-bottom: 1px solid #E2DAD0;
+      border-bottom: 1px solid #E1E1E1;
     }
     .d-brand-name {
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 15px;
       font-weight: 700;
       letter-spacing: -0.015em;
-      color: #1E1B18;
+      color: #191919;
     }
     .d-nav-label {
       font-family: 'Fira Code', monospace;
@@ -123,7 +124,7 @@
       font-weight: 500;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: #5C554E;
+      color: #666666;
       padding: 0 6px;
       margin-bottom: 6px;
     }
@@ -133,7 +134,7 @@
       gap: 8px;
     }
     .exam-item {
-      padding: 11px 12px;
+      padding: 10px 12px;
       border-radius: 10px;
       border: 1px solid transparent;
       display: flex;
@@ -141,9 +142,9 @@
       gap: 3px;
     }
     .exam-item-active {
-      background: #FFFFFF;
-      border-color: #E2DAD0;
-      border-left: 3px solid #9A3F20;
+      background: #E1E1E1;
+      border-color: #D4D4D4;
+      border-left: 3px solid #0F81FF;
     }
     .exam-top {
       display: flex;
@@ -155,104 +156,104 @@
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 13px;
       font-weight: 700;
-      color: #1E1B18;
+      color: #191919;
     }
     .active-tag {
       font-family: 'Fira Code', monospace;
       font-size: 9.5px;
       font-weight: 500;
-      color: #9A3F20;
-      background: #F9EFEA;
-      padding: 2px 6px;
+      color: #0060CC;
+      background: #FDFDFD;
+      padding: 2px 7px;
       border-radius: 999px;
+      border: 1px solid #D4D4D4;
     }
     .exam-role {
       font-size: 12px;
       line-height: 1.35;
-      color: #5C554E;
+      color: #595959;
     }
     .exam-meta {
       font-family: 'Fira Code', monospace;
       font-size: 10.5px;
-      color: #5C554E;
+      color: #666666;
       margin-top: 2px;
     }
 
     .d-main {
-      background: #FFFFFF;
-      padding: 24px 32px 22px;
+      background: #FDFDFD;
+      padding: 22px 30px 18px;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 13px;
     }
     .q-header {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      padding-bottom: 12px;
-      border-bottom: 1px solid #EFEAE3;
+      padding-bottom: 11px;
+      border-bottom: 1px solid #E1E1E1;
     }
     .q-exam {
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 13px;
       font-weight: 700;
-      color: #9A3F20;
+      color: #936338;
     }
     .q-pos {
       font-family: 'Fira Code', monospace;
       font-size: 11.5px;
       font-weight: 500;
-      color: #5C554E;
+      color: #666666;
     }
     .q-stem {
       margin: 0;
       font-size: 14.5px;
-      line-height: 1.58;
-      color: #1E1B18;
+      line-height: 1.56;
+      color: #191919;
     }
     .q-code {
       margin: 0;
-      padding: 12px 15px;
-      background: #F9F7F5;
-      border: 1px solid #E2DAD0;
-      border-left: 3px solid #9A3F20;
-      border-radius: 8px;
+      padding: 11px 14px;
+      background: #F7F7F7;
+      border: 1px solid #E1E1E1;
+      border-left: 3px solid #0F81FF;
+      border-radius: 10px;
       font-family: 'Fira Code', monospace;
       font-size: 12px;
-      line-height: 1.52;
-      color: #1E1B18;
+      line-height: 1.5;
+      color: #191919;
       white-space: pre;
     }
     .q-options {
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      margin-top: 2px;
+      gap: 7px;
     }
     .q-opt {
       display: flex;
       align-items: baseline;
       gap: 11px;
       padding: 8px 12px;
-      border-radius: 8px;
-      background: #F9F7F5;
-      border: 1px solid #EFEAE3;
+      border-radius: 10px;
+      background: #F7F7F7;
+      border: 1px solid #E8E8E8;
       font-size: 13.5px;
-      line-height: 1.42;
-      color: #1E1B18;
+      line-height: 1.4;
+      color: #191919;
     }
     .q-letter {
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 12.5px;
       font-weight: 700;
-      color: #9A3F20;
+      color: #0060CC;
       width: 18px;
       flex-shrink: 0;
     }
     .q-nav {
       margin-top: auto;
-      padding-top: 14px;
-      border-top: 1px solid #EFEAE3;
+      padding-top: 12px;
+      border-top: 1px solid #E1E1E1;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -261,39 +262,39 @@
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 12.5px;
       font-weight: 600;
-      padding: 8px 14px;
-      border-radius: 8px;
-      border: 1px solid #E2DAD0;
-      background: #F9F7F5;
-      color: #1E1B18;
+      padding: 7px 14px;
+      border-radius: 10px;
+      border: 1px solid #E1E1E1;
+      background: #F7F7F7;
+      color: #191919;
     }
     .nav-btn-next {
-      background: #9A3F20;
-      border-color: #9A3F20;
-      color: #FFFFFF;
+      background: #0060CC;
+      border-color: #0060CC;
+      color: #FDFDFD;
     }
     .nav-count {
       font-family: 'Fira Code', monospace;
       font-size: 11.5px;
-      color: #5C554E;
+      color: #666666;
     }
 
     /* Phone Dark Shell (390px) */
     .phone-frame {
+      flex: 1;
       width: 390px;
-      min-height: 760px;
-      background: #171513;
-      color: #F5F1EC;
-      border: 1px solid #342F2A;
+      background: #1E1D1D;
+      color: #E6E5E3;
+      border: 1px solid #2B2B2B;
       border-radius: 22px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
     }
     .p-topbar {
-      background: #12100E;
-      border-bottom: 1px solid #342F2A;
-      padding: 13px 16px;
+      background: #1E1D1D;
+      border-bottom: 1px solid #2B2B2B;
+      padding: 12px 16px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -304,13 +305,13 @@
       align-items: center;
       gap: 7px;
       padding: 5px 10px;
-      border-radius: 7px;
-      background: #211E1B;
-      border: 1px solid #342F2A;
+      border-radius: 9px;
+      background: #191919;
+      border: 1px solid #2B2B2B;
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 12px;
       font-weight: 600;
-      color: #F5F1EC;
+      color: #E6E5E3;
     }
     .p-brand {
       display: flex;
@@ -319,76 +320,76 @@
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 13px;
       font-weight: 700;
-      color: #F5F1EC;
+      color: #E6E5E3;
     }
     .p-counter {
       font-family: 'Fira Code', monospace;
       font-size: 11px;
-      color: #AEA69C;
+      color: #A3A3A3;
     }
     .p-body {
-      padding: 16px 18px 14px;
+      padding: 14px 18px 12px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
       flex: 1;
     }
     .p-exam-tag {
       font-family: 'Fira Code', monospace;
       font-size: 10.5px;
-      color: #E8926C;
+      color: #C89668;
       letter-spacing: 0.04em;
     }
     .p-stem {
       margin: 0;
       font-size: 13.5px;
-      line-height: 1.52;
-      color: #F5F1EC;
+      line-height: 1.5;
+      color: #E6E5E3;
     }
     .p-code {
       margin: 0;
-      padding: 10px 12px;
-      background: #211E1B;
-      border: 1px solid #342F2A;
-      border-left: 3px solid #E8926C;
-      border-radius: 7px;
+      padding: 9px 11px;
+      background: #191919;
+      border: 1px solid #2B2B2B;
+      border-left: 3px solid #1084FE;
+      border-radius: 9px;
       font-family: 'Fira Code', monospace;
-      font-size: 10.8px;
-      line-height: 1.48;
-      color: #F5F1EC;
+      font-size: 10.5px;
+      line-height: 1.46;
+      color: #E6E5E3;
       white-space: pre;
       overflow: hidden;
     }
     .p-options {
       display: flex;
       flex-direction: column;
-      gap: 7px;
+      gap: 6px;
     }
     .p-opt {
       display: flex;
       gap: 9px;
       align-items: baseline;
-      padding: 7px 10px;
-      border-radius: 7px;
-      background: #211E1B;
-      border: 1px solid #342F2A;
-      font-size: 12.5px;
-      line-height: 1.38;
-      color: #F5F1EC;
+      padding: 6px 10px;
+      border-radius: 9px;
+      background: #191919;
+      border: 1px solid #2B2B2B;
+      font-size: 12px;
+      line-height: 1.36;
+      color: #E6E5E3;
     }
     .p-letter {
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 11.5px;
       font-weight: 700;
-      color: #E8926C;
+      color: #1084FE;
       width: 14px;
       flex-shrink: 0;
     }
     .p-nav {
       margin-top: auto;
-      background: #12100E;
-      border-top: 1px solid #342F2A;
-      padding: 12px 16px;
+      background: #1E1D1D;
+      border-top: 1px solid #2B2B2B;
+      padding: 11px 16px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -397,25 +398,84 @@
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 12px;
       font-weight: 600;
-      padding: 7px 13px;
-      border-radius: 7px;
-      border: 1px solid #342F2A;
-      background: #211E1B;
-      color: #F5F1EC;
+      padding: 6px 13px;
+      border-radius: 9px;
+      border: 1px solid #2B2B2B;
+      background: #191919;
+      color: #E6E5E3;
     }
     .p-btn-next {
-      background: #E8926C;
-      border-color: #E8926C;
-      color: #171513;
+      background: #1084FE;
+      border-color: #1084FE;
+      color: #191919;
     }
+
+    /* Separated Future-Scope Exploratory State Specimen */
+    .future-strip {
+      background: #FDFDFD;
+      border: 1px dashed #B8B8B8;
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .future-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .future-title {
+      font-family: 'Fira Code', monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #191919;
+    }
+    .future-note {
+      font-size: 11.5px;
+      color: #595959;
+    }
+    .future-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .state-group {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: 10px;
+    }
+    .sg-light { background: #FDFDFD; border: 1px solid #E1E1E1; }
+    .sg-dark { background: #1E1D1D; border: 1px solid #2B2B2B; }
+    .st-pill {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 9px;
+      border-radius: 999px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .st-sel-l { background: #EBF4FF; border: 1.5px solid #0F81FF; color: #0060CC; }
+    .st-cor-l { background: #E7F7EE; border: 1.5px solid #067A45; color: #067A45; }
+    .st-inc-l { background: #FEECEE; border: 1.5px solid #C81024; color: #C81024; }
+    .st-sel-d { background: #191919; border: 1.5px solid #1084FE; color: #58A6FF; }
+    .st-cor-d { background: #191919; border: 1.5px solid #0EC973; color: #0EC973; }
+    .st-inc-d { background: #191919; border: 1.5px solid #FF253A; color: #FF6B78; }
   </style>
 </helmet>
 
 <div class="board">
   <header class="top-bar">
     <div>
-      <div class="eyebrow">Reading Surface Context Preview · Direction 03 of 04</div>
-      <h1>Context · 03 Meridian</h1>
+      <div class="eyebrow">Reading Surface Context Preview · Direction 03 of 04 · Meridian</div>
+      <h1>Desktop Light (#FDFDFD/#F7F7F7) &amp; 390px Phone Dark (#1E1D1D/#191919)</h1>
     </div>
     <span class="r11-pill">Spec R1–R11 Strict · Read-Only · 2 Exams · Prev/Next Only</span>
   </header>
@@ -424,16 +484,16 @@
     <div class="viewport-col">
       <div class="vp-label">
         <strong>Desktop · Light Mode (1280px proportional)</strong>
-        <span>Raised white reading surface · Warm stone sidebar</span>
+        <span>Main #FDFDFD · Sidebar #F7F7F7 · Selected #E1E1E1 · 10–14px Radii</span>
       </div>
 
       <div class="desktop-frame">
         <aside class="d-sidebar">
           <div class="d-brand">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-label="Meridian Arc mark">
-              <line x1="3" y1="18" x2="21" y2="18" stroke="#1E1B18" stroke-width="2" stroke-linecap="round"/>
-              <path d="M5 18A7 7 0 0 1 19 18" stroke="#1E1B18" stroke-width="2" stroke-linecap="round"/>
-              <circle cx="12" cy="6.5" r="2.2" fill="#9A3F20"/>
+              <line x1="3" y1="18" x2="21" y2="18" stroke="#191919" stroke-width="2" stroke-linecap="round"/>
+              <path d="M5 18A7 7 0 0 1 19 18" stroke="#191919" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="12" cy="6.5" r="2.2" fill="#0F81FF"/>
             </svg>
             <span class="d-brand-name">Exams App</span>
           </div>
@@ -498,7 +558,7 @@ ORDER BY competencia DESC;</pre>
     <div class="viewport-col">
       <div class="vp-label">
         <strong>Phone · Dark Mode (390px)</strong>
-        <span>Collapsible sidebar (R9)</span>
+        <span>#1E1D1D / #191919 / #2B2B2B</span>
       </div>
 
       <div class="phone-frame">
@@ -508,7 +568,7 @@ ORDER BY competencia DESC;</pre>
             Exams
           </span>
           <div class="p-brand">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><line x1="3" y1="18" x2="21" y2="18" stroke="#F5F1EC" stroke-width="2" stroke-linecap="round"/><path d="M5 18A7 7 0 0 1 19 18" stroke="#F5F1EC" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="6.5" r="2.2" fill="#E8926C"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><line x1="3" y1="18" x2="21" y2="18" stroke="#E6E5E3" stroke-width="2" stroke-linecap="round"/><path d="M5 18A7 7 0 0 1 19 18" stroke="#E6E5E3" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="6.5" r="2.2" fill="#1084FE"/></svg>
             <span>Exams App</span>
           </div>
           <span class="p-counter">14 / 70</span>
@@ -541,10 +601,48 @@ ORDER BY competencia DESC;</pre>
       </div>
     </div>
   </div>
+
+  <!-- Separated Future-Scope Exploratory State Specimen -->
+  <section class="future-strip">
+    <div class="future-head">
+      <span class="future-title">Future-Scope Exploratory State Specimen (post-prototype — not in Spec R1–R11)</span>
+      <span class="future-note">Semantic states pair WCAG 2.2 AA color + explicit text + inline SVG icon (never color alone)</span>
+    </div>
+    <div class="future-grid">
+      <div class="state-group sg-light">
+        <div class="st-pill st-sel-l">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="8" r="2.8" fill="currentColor"/></svg>
+          <span>Selected · #0060CC</span>
+        </div>
+        <div class="st-pill st-cor-l">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.8"/><path d="M5.2 8.2L7.1 10.1L10.9 6.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Correct · #067A45</span>
+        </div>
+        <div class="st-pill st-inc-l">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.8"/><path d="M5.7 5.7L10.3 10.3M10.3 5.7L5.7 10.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Incorrect · #C81024</span>
+        </div>
+      </div>
+      <div class="state-group sg-dark">
+        <div class="st-pill st-sel-d">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="8" r="2.8" fill="currentColor"/></svg>
+          <span>Selected · #1084FE</span>
+        </div>
+        <div class="st-pill st-cor-d">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.8"/><path d="M5.2 8.2L7.1 10.1L10.9 6.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Correct · #0EC973</span>
+        </div>
+        <div class="st-pill st-inc-d">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.8"/><path d="M5.7 5.7L10.3 10.3M10.3 5.7L5.7 10.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Incorrect · #FF6B78</span>
+        </div>
+      </div>
+    </div>
+  </section>
 </div>
 
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":940}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1080}}'>
 class Component extends DCLogic {}
 </script>
 </body>

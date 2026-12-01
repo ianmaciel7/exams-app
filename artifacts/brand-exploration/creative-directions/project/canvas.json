@@ -44,6 +44,14 @@
       "title": "4-Direction Comparison Matrix",
       "page": "overview"
     },
+    "Color-Foundation.dc.html": {
+      "x": 0,
+      "y": 980,
+      "w": 1280,
+      "h": 1180,
+      "title": "Color Foundation & WCAG 2.2 AA Audit",
+      "page": "overview"
+    },
     "Dir-01-Folio-Ink.dc.html": {
       "x": 0,
       "y": 0,
@@ -88,7 +96,7 @@
       "x": 0,
       "y": 0,
       "w": 1280,
-      "h": 940,
+      "h": 1080,
       "title": "Context · 01 Folio & Ink",
       "page": "context"
     },
@@ -96,23 +104,23 @@
       "x": 1360,
       "y": 0,
       "w": 1280,
-      "h": 940,
+      "h": 1080,
       "title": "Context · 02 Lattice",
       "page": "context"
     },
     "Context-03-Meridian.dc.html": {
       "x": 0,
-      "y": 1060,
+      "y": 1180,
       "w": 1280,
-      "h": 940,
+      "h": 1080,
       "title": "Context · 03 Meridian",
       "page": "context"
     },
     "Context-04-Aperture.dc.html": {
       "x": 1360,
-      "y": 1060,
+      "y": 1180,
       "w": 1280,
-      "h": 940,
+      "h": 1080,
       "title": "Context · 04 Aperture",
       "page": "context"
     }
@@ -120,6 +128,7 @@
   "order": [
     "Main.dc.html",
     "Comparison-Matrix.dc.html",
+    "Color-Foundation.dc.html",
     "Dir-01-Folio-Ink.dc.html",
     "Dir-02-Lattice.dc.html",
     "Dir-03-Meridian.dc.html",
