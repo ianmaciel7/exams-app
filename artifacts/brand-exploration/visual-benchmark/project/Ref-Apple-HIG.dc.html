@@ -10,22 +10,19 @@
 <helmet>
   <style>
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif; background: #fbfbfa; color: #1d1d1f; }
-    .wrap { padding: 36px 40px; display: flex; flex-direction: column; gap: 20px; }
-    .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 1px solid #e5e5e7; padding-bottom: 16px; }
+    .wrap { padding: 32px 38px; display: flex; flex-direction: column; gap: 16px; }
+    .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 1px solid #e5e5e7; padding-bottom: 12px; }
     .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #6e6e73; }
-    h1 { margin: 4px 0 0; font-size: 24px; letter-spacing: -0.02em; }
-    .meta { font-size: 12px; color: #6e6e73; text-align: right; line-height: 1.5; }
+    h1 { margin: 4px 0 0; font-size: 23px; letter-spacing: -0.02em; }
+    .meta { font-size: 11.5px; color: #6e6e73; text-align: right; line-height: 1.5; }
     .meta a { color: #0066cc; text-decoration: none; font-weight: 600; }
-    .cols { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 20px; }
-    .specimen { background: #ffffff; border: 1px solid #e5e5e7; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
-    .bar { display: flex; justify-content: space-between; font-size: 11px; color: #86868b; border-bottom: 1px solid #f0f0f2; padding-bottom: 8px; }
-    .prose-sample { font-size: 15px; line-height: 1.6; color: #1d1d1f; }
-    .prose-sample strong { display: block; font-size: 13px; color: #6e6e73; margin-bottom: 4px; font-weight: 600; }
-    .pillars { display: flex; flex-direction: column; gap: 10px; }
-    .pillar { background: #f5f5f7; border-radius: 10px; padding: 12px 14px; }
-    .pillar h3 { margin: 0 0 4px; font-size: 13px; }
-    .pillar p { margin: 0; font-size: 12px; line-height: 1.45; color: #424245; }
-    .footer { background: #f5f5f7; border-radius: 10px; padding: 14px 16px; font-size: 12.5px; line-height: 1.45; color: #1d1d1f; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .box { background: #ffffff; border: 1px solid #e5e5e7; border-radius: 10px; padding: 15px 17px; display: flex; flex-direction: column; gap: 6px; }
+    .box h2 { margin: 0; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.04em; color: #6e6e73; }
+    .box p, .box li { margin: 0; font-size: 12px; line-height: 1.45; color: #2c2c2e; }
+    .box ul { margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 4px; }
+    .ev { background: #f2f4f8; border: 1px solid #dce2ee; border-radius: 10px; padding: 13px 16px; font-size: 12px; line-height: 1.45; color: #1d1d1f; }
+    .ev a { color: #0066cc; font-weight: 600; }
   </style>
 </helmet>
 <div class="wrap">
@@ -35,44 +32,34 @@
       <h1>Apple Human Interface Guidelines (HIG)</h1>
     </div>
     <div class="meta">
-      <div><strong>Author:</strong> Apple Inc.</div>
-      <div><strong>Source:</strong> <a href="https://developer.apple.com/design/human-interface-guidelines/" target="_blank" rel="noopener">developer.apple.com/design/human-interface-guidelines</a></div>
+      <div><strong>Author:</strong> Apple Inc. · Continuous (2025–2026)</div>
+      <div><strong>Status:</strong> Documented Principles</div>
     </div>
   </div>
 
-  <div class="cols">
-    <div class="specimen">
-      <div class="bar"><span>[Illustrative Structural Diagram — Not a Screenshot]</span><span>2D Flat Text · Zero Chrome</span></div>
-      <div class="prose-sample">
-        <strong>Reading Viewport Principle</strong>
-        Prolonged reading surfaces stay strictly 2D and sharp. Navigation bars recede or collapse; body copy keeps comfortable line length, regular/medium weight, and Dynamic Type scaling without 3D distortion or decorative shadows.
-      </div>
-      <div style="display:flex;gap:8px;margin-top:4px;">
-        <span style="width:28px;height:28px;border-radius:6px;background:#ffffff;border:1px solid #d2d2d7;"></span>
-        <span style="width:28px;height:28px;border-radius:6px;background:#f5f5f7;border:1px solid #d2d2d7;"></span>
-        <span style="width:28px;height:28px;border-radius:6px;background:#1d1d1f;"></span>
-        <span style="width:28px;height:28px;border-radius:6px;background:#0066cc;"></span>
-      </div>
-    </div>
-
-    <div class="pillars">
-      <div class="pillar">
-        <h3>1. Clarity</h3>
-        <p>Typography-led hierarchy and crisp iconography; zero ambiguity between active and inactive states.</p>
-      </div>
-      <div class="pillar">
-        <h3>2. Deference</h3>
-        <p>Chrome stays invisible during reading; content (the exam question) owns the viewport.</p>
-      </div>
-      <div class="pillar">
-        <h3>3. Depth (Controlled)</h3>
-        <p>Reserved for structural overlays and sidebar transitions—never applied to prolonged reading text.</p>
-      </div>
-    </div>
+  <div class="ev">
+    <strong>Direct Visual Evidence &amp; Limitation:</strong>
+    <a href="https://developer.apple.com/design/human-interface-guidelines/typography" target="_blank" rel="noopener">HIG: Typography</a> ·
+    <a href="https://developer.apple.com/design/human-interface-guidelines/materials" target="_blank" rel="noopener">HIG: Materials</a> ·
+    <a href="https://developer.apple.com/design/human-interface-guidelines/layout" target="_blank" rel="noopener">HIG: Layout</a>.
+    <em>Limitation:</em> Official Apple documentation screenshots/assets are copyrighted; linked directly instead of redistributed.
   </div>
 
-  <div class="footer">
-    <strong>Justification for Exams App:</strong> Directly supports R3, R6, and R9—ensuring 70 DATAPREV and 60 PPSA questions remain effortless to read on desktop and mobile without UI chrome competing with statements, tables, or SQL/Java code.
+  <div class="grid">
+    <div class="box">
+      <h2>Documented Principles</h2>
+      <ul>
+        <li><strong>Clarity &amp; Deference:</strong> Chrome recedes so content owns the viewport.</li>
+        <li><strong>Prolonged Reading Flatness:</strong> Text meant for extended reading stays strictly 2D and sharp, avoiding 3D distortion or thin/ultralight weights.</li>
+        <li><strong>Dynamic Type &amp; Reading Order:</strong> Scales cleanly across desktop and mobile.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h2>Learnings &amp; Applicability</h2>
+      <p>Directly anchors R3, R6, and R9: 70 DATAPREV and 60 PPSA questions stay crisp and distraction-free across desktop and phone-width screens.</p>
+      <h2 style="margin-top:8px;">Limitations &amp; What to Avoid</h2>
+      <p>Do not copy OS-specific blur/translucency (Liquid Glass) behind dense tables or SQL/Java code blocks where contrast drops.</p>
+    </div>
   </div>
 </div>
 </x-dc>

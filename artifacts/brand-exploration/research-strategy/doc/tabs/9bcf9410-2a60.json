@@ -1,5 +1,5 @@
 {
-  "rev": 4,
+  "rev": 5,
   "blocks": [
     {
       "id": "nhv93etb74e.1",
@@ -1053,129 +1053,3131 @@
       ]
     },
     {
-      "id": "nhv93etb74e.11671",
+      "id": "nhv93etb74e.17075",
       "type": "paragraph",
       "inline": [
         {
-          "id": "nhv93etb74e.11672",
-          "text": "Recorded Gap — Design Direction & Research Brief 2026 (32 references):",
+          "id": "nhv93etb74e.17076",
+          "text": "The "
+        },
+        {
+          "id": "nhv93etb74e.17080",
+          "text": "Design Direction & Research Brief 2026",
+          "marks": {
+            "italic": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.17118",
+          "text": " (32 concepts) was recovered and evaluated below as an "
+        },
+        {
+          "id": "nhv93etb74e.17173",
+          "text": "investigative reference base",
           "marks": {
             "bold": true
           }
         },
         {
-          "id": "nhv93etb74e.11742",
-          "text": " Searched across "
+          "id": "nhv93etb74e.17201",
+          "text": "—not a mandatory checklist. Each concept is classified by its real epistemological category ("
         },
         {
-          "id": "nhv93etb74e.11759",
-          "text": "dev",
+          "id": "nhv93etb74e.17294",
+          "text": "Principle",
           "marks": {
-            "code": true
+            "bold": true
           }
         },
         {
-          "id": "nhv93etb74e.11762",
-          "text": ", Git history ("
-        },
-        {
-          "id": "nhv93etb74e.11777",
-          "text": "PR #34–#37",
-          "marks": {
-            "code": true
-          }
-        },
-        {
-          "id": "nhv93etb74e.11787",
+          "id": "nhv93etb74e.17303",
           "text": ", "
         },
         {
-          "id": "nhv93etb74e.11789",
-          "text": "9fe5702b",
-          "marks": {
-            "code": true
-          }
-        },
-        {
-          "id": "nhv93etb74e.11797",
-          "text": "), "
-        },
-        {
-          "id": "nhv93etb74e.11800",
-          "text": "ianmaciel7/exams-app-archive",
-          "marks": {
-            "code": true
-          }
-        },
-        {
-          "id": "nhv93etb74e.11828",
-          "text": ", and reachable Open Artifact / Claude / Codex records; "
-        },
-        {
-          "id": "nhv93etb74e.11884",
-          "text": "this brief was not found",
+          "id": "nhv93etb74e.17305",
+          "text": "Methodology",
           "marks": {
             "bold": true
           }
         },
         {
-          "id": "nhv93etb74e.11908",
-          "text": " (same gap noted in PR #36). No unverified references are fabricated here. Instead, this section synthesizes verifiable primary sources, "
+          "id": "nhv93etb74e.17316",
+          "text": ", "
         },
         {
-          "id": "nhv93etb74e.12045",
-          "text": "exams-app-archive",
+          "id": "nhv93etb74e.17318",
+          "text": "Technical Standard",
           "marks": {
-            "code": true
+            "bold": true
           }
         },
         {
-          "id": "nhv93etb74e.12062",
-          "text": " research files, and product benchmarks, explicitly separating "
+          "id": "nhv93etb74e.17336",
+          "text": ", "
         },
         {
-          "id": "nhv93etb74e.12125",
+          "id": "nhv93etb74e.17338",
+          "text": "Trend/Aesthetic",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.17353",
+          "text": ", or "
+        },
+        {
+          "id": "nhv93etb74e.17358",
+          "text": "Proprietary Language",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.17378",
+          "text": ") and separated into "
+        },
+        {
+          "id": "nhv93etb74e.17399",
           "text": "Documented Principle",
           "marks": {
             "bold": true
           }
         },
         {
-          "id": "nhv93etb74e.12145",
+          "id": "nhv93etb74e.17419",
           "text": ", "
         },
         {
-          "id": "nhv93etb74e.12147",
+          "id": "nhv93etb74e.17421",
           "text": "Observed Evidence",
           "marks": {
             "bold": true
           }
         },
         {
-          "id": "nhv93etb74e.12164",
+          "id": "nhv93etb74e.17438",
           "text": ", "
         },
         {
-          "id": "nhv93etb74e.12166",
+          "id": "nhv93etb74e.17440",
           "text": "Interpretation",
           "marks": {
             "bold": true
           }
         },
         {
-          "id": "nhv93etb74e.12180",
+          "id": "nhv93etb74e.17454",
           "text": ", and "
         },
         {
-          "id": "nhv93etb74e.12186",
+          "id": "nhv93etb74e.17460",
           "text": "Hypothesis",
           "marks": {
             "bold": true
           }
         },
         {
-          "id": "nhv93etb74e.12196",
+          "id": "nhv93etb74e.17470",
           "text": "."
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.17471",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.17472",
+          "text": "3.1 Design Direction & Research Brief 2026 — 32 Reference Concepts"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.17538",
+      "type": "table",
+      "children": [
+        {
+          "id": "nhv93etb74e.17539",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.17540",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.17541",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.17542",
+                      "text": "# & Concept"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.17553",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.17554",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.17555",
+                      "text": "Classification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.17569",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.17570",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.17571",
+                      "text": "Origin & Definition"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.17590",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.17591",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.17592",
+                      "text": "Relevance & Applicability to Exams App"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.17630",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.17631",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.17632",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.17633",
+                      "text": "1. "
+                    },
+                    {
+                      "id": "nhv93etb74e.17636",
+                      "text": "Quiet Design",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.17648",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.17649",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.17650",
+                      "text": "Aesthetic / Approach"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.17670",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.17671",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.17672",
+                      "text": "Subdued visual noise, restrained contrast, calm hierarchy."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.17730",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.17731",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.17732",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.17737",
+                      "text": " Directly supports prolonged exam reading without chrome distraction."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.17806",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.17807",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.17808",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.17809",
+                      "text": "2. "
+                    },
+                    {
+                      "id": "nhv93etb74e.17812",
+                      "text": "Calm Design",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.17823",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.17824",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.17825",
+                      "text": "Principle / Philosophy"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.17847",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.17848",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.17849",
+                      "text": "Coined from "
+                    },
+                    {
+                      "id": "nhv93etb74e.17861",
+                      "text": "Calm Technology",
+                      "marks": {
+                        "italic": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.17876",
+                      "text": " (Mark Weiser & John Seely Brown, Xerox PARC, 1995): informs without demanding attention."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.17965",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.17966",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.17967",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.17972",
+                      "text": " Core alignment; sidebar and transitions must stay peripheral during reading."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.18049",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.18050",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18051",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18052",
+                      "text": "3. "
+                    },
+                    {
+                      "id": "nhv93etb74e.18055",
+                      "text": "Essentialism",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18067",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18068",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18069",
+                      "text": "Design Approach"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18084",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18085",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18086",
+                      "text": "Stripping to what is essential for the user's task (Dieter Rams / minimalist industrial lineage)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18183",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18184",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18185",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.18190",
+                      "text": " Matches "
+                    },
+                    {
+                      "id": "nhv93etb74e.18199",
+                      "text": "R11",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.18202",
+                      "text": "—zero unrequested features or decorative clutter."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.18251",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.18252",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18253",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18254",
+                      "text": "4. "
+                    },
+                    {
+                      "id": "nhv93etb74e.18257",
+                      "text": "Utilitarian Minimalism",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18279",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18280",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18281",
+                      "text": "Aesthetic / Approach"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18301",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18302",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18303",
+                      "text": "Function-first structure, minimal ornament, honest materials/typography."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18375",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18376",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18377",
+                      "text": "Medium-High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.18389",
+                      "text": " Useful for technical tables and SQL/Java blocks; balance with warmth so it is not sterile."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.18480",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.18481",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18482",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18483",
+                      "text": "5. "
+                    },
+                    {
+                      "id": "nhv93etb74e.18486",
+                      "text": "Quiet Luxury",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18498",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18499",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18500",
+                      "text": "Contemporary Trend"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18518",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18519",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18520",
+                      "text": "Understated elegance, generous whitespace, refined proportions without loud branding."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18605",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18606",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18607",
+                      "text": "Medium:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.18614",
+                      "text": " Helpful as a restraint cue (avoiding cheap portal noise), but avoid elitist marketing tropes."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.18708",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.18709",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18710",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18711",
+                      "text": "6. "
+                    },
+                    {
+                      "id": "nhv93etb74e.18714",
+                      "text": "Reductive Minimalism",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18734",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18735",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18736",
+                      "text": "Aesthetic / Approach"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18756",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18757",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18758",
+                      "text": "Removing elements until nothing more can be removed."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18810",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18811",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18812",
+                      "text": "Medium:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.18819",
+                      "text": " Good for chrome, "
+                    },
+                    {
+                      "id": "nhv93etb74e.18837",
+                      "text": "risky",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.18842",
+                      "text": " if applied too aggressively to exam navigation affordances ("
+                    },
+                    {
+                      "id": "nhv93etb74e.18903",
+                      "text": "R2",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.18905",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.18907",
+                      "text": "R4",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.18909",
+                      "text": ")."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.18911",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.18912",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18913",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18914",
+                      "text": "7. "
+                    },
+                    {
+                      "id": "nhv93etb74e.18917",
+                      "text": "Timeless Minimalism",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18936",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18937",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18938",
+                      "text": "Aesthetic Goal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.18952",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.18953",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.18954",
+                      "text": "Avoiding short-lived visual fads in favor of durable proportion and typography."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.19033",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19034",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19035",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.19040",
+                      "text": " Matches Criterion 7 (Timelessness)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.19076",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.19077",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19078",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19079",
+                      "text": "8. "
+                    },
+                    {
+                      "id": "nhv93etb74e.19082",
+                      "text": "Humanistic Design",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.19099",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19100",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19101",
+                      "text": "Principle / Philosophy"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.19123",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19124",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19125",
+                      "text": "Design centered on human cognition, comfort, and warmth rather than machine rigidity."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.19210",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19211",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19212",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.19217",
+                      "text": " Keeps a personal study tool approachable across multi-hour sessions."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.19286",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.19287",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19288",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19289",
+                      "text": "9. "
+                    },
+                    {
+                      "id": "nhv93etb74e.19292",
+                      "text": "Neural Expressive",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.19309",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19310",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19311",
+                      "text": "Proprietary Language"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.19331",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19332",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19333",
+                      "text": "Google's 2025–2026 Gemini / Material 3 Expressive visual language (focal Spark + fluid motion)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.19428",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19429",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19430",
+                      "text": "Selective (Not Universal):",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.19456",
+                      "text": " Treat as a proprietary benchmark, not a universal standard; adopt focal restraint, reject neon gradients."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.19562",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.19563",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19564",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19565",
+                      "text": "10. "
+                    },
+                    {
+                      "id": "nhv93etb74e.19569",
+                      "text": "Typographic Design",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.19587",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19588",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19589",
+                      "text": "Discipline / Approach"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.19610",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19611",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19612",
+                      "text": "Typography carries primary hierarchy, rhythm, and character."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.19672",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19673",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19674",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.19679",
+                      "text": " Essential for 130 real exam questions, Portuguese prose, options A–E, and code."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.19759",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.19760",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19761",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19762",
+                      "text": "11. "
+                    },
+                    {
+                      "id": "nhv93etb74e.19766",
+                      "text": "Expressive Motion",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.19783",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19784",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19785",
+                      "text": "Proprietary / Approach"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.19807",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19808",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19809",
+                      "text": "Motion used to communicate personality and state (e.g., M3 Expressive), not just utility."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.19898",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19899",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19900",
+                      "text": "Selective:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.19910",
+                      "text": " Investigate for "
+                    },
+                    {
+                      "id": "nhv93etb74e.19927",
+                      "text": "Brand Motion",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.19939",
+                      "text": " (Block D); keep reading plane motion-free."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.19982",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.19983",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.19984",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.19985",
+                      "text": "12. "
+                    },
+                    {
+                      "id": "nhv93etb74e.19989",
+                      "text": "Organic Motion",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20003",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20004",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20005",
+                      "text": "Motion Style"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20017",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20018",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20019",
+                      "text": "Natural easing and continuity inspired by physical/living movement."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20086",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20087",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20088",
+                      "text": "Selective:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.20098",
+                      "text": " Useful for subtle brand presence; never slow down question switching."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.20168",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.20169",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20170",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20171",
+                      "text": "13. "
+                    },
+                    {
+                      "id": "nhv93etb74e.20175",
+                      "text": "Restrained Motion",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20192",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20193",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20194",
+                      "text": "Principle / Approach"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20214",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20215",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20216",
+                      "text": "Minimal, purposeful movement with short durations and calm settles."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20283",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20284",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20285",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.20290",
+                      "text": " Default posture for a study environment; respects cognitive focus."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.20357",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.20358",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20359",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20360",
+                      "text": "14. "
+                    },
+                    {
+                      "id": "nhv93etb74e.20364",
+                      "text": "Spring-based Animation",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20386",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20387",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20388",
+                      "text": "Technical Method"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20404",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20405",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20406",
+                      "text": "Physics-driven motion (stiffness, damping, mass) used in Apple/modern UI frameworks."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20490",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20491",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20492",
+                      "text": "Medium:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.20499",
+                      "text": " Worth evaluating in "
+                    },
+                    {
+                      "id": "nhv93etb74e.20520",
+                      "text": "Motion System",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.20533",
+                      "text": " (later stage) for natural drawer/sidebar feel."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.20580",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.20581",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20582",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20583",
+                      "text": "15. "
+                    },
+                    {
+                      "id": "nhv93etb74e.20587",
+                      "text": "Shape Morphing",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20601",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20602",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20603",
+                      "text": "Technical / Visual Pattern"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20629",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20630",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20631",
+                      "text": "Smooth geometric interpolation between states or symbols."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20688",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20689",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20690",
+                      "text": "Low-Medium:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.20701",
+                      "text": " Optional for a brand mark in Block D; irrelevant for exam text."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.20765",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.20766",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20767",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20768",
+                      "text": "16. "
+                    },
+                    {
+                      "id": "nhv93etb74e.20772",
+                      "text": "State-driven Animation",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20794",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20795",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20796",
+                      "text": "Architectural Pattern"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20817",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20818",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20819",
+                      "text": "Animation triggered strictly by explicit state transitions (idle, active, selected)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.20903",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20904",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20905",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.20910",
+                      "text": " Ensures motion communicates real state rather than decorative loops."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.20979",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.20980",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.20981",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.20982",
+                      "text": "17. "
+                    },
+                    {
+                      "id": "nhv93etb74e.20986",
+                      "text": "Purposeful Motion",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21003",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21004",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21005",
+                      "text": "Principle (Material / HIG)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21031",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21032",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21033",
+                      "text": "Every animation must aid orientation, feedback, or continuity."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21095",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21096",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21097",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.21102",
+                      "text": " Core filter against gratuitous AI slop animations."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.21153",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.21154",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21155",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21156",
+                      "text": "18. "
+                    },
+                    {
+                      "id": "nhv93etb74e.21160",
+                      "text": "Animated Character Identity",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21187",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21188",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21189",
+                      "text": "Brand Pattern"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21202",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21203",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21204",
+                      "text": "A character/mascot carries brand identity and states (e.g., xAI Grok Bot)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21278",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21279",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21280",
+                      "text": "Investigate (Optional):",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.21303",
+                      "text": " Study in Block B/D without mandating a mascot; must pass 16–32px & focus tests."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.21383",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.21384",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21385",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21386",
+                      "text": "19. "
+                    },
+                    {
+                      "id": "nhv93etb74e.21390",
+                      "text": "Minimalist Character Design",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21417",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21418",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21419",
+                      "text": "Brand Pattern"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21432",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21433",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21434",
+                      "text": "Reduced 2D geometric figure/motif legible at tiny scales."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21491",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21492",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21493",
+                      "text": "Investigate (Optional):",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.21516",
+                      "text": " Only viable if it avoids chat-bot/gamified clichés."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.21568",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.21569",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21570",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21571",
+                      "text": "20. "
+                    },
+                    {
+                      "id": "nhv93etb74e.21575",
+                      "text": "Living Identity",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21590",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21591",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21592",
+                      "text": "Brand Concept"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21605",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21606",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21607",
+                      "text": "Brand mark subtly responds to context or lifecycle states."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21665",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21666",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21667",
+                      "text": "Investigate (Optional):",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.21690",
+                      "text": " Fits "
+                    },
+                    {
+                      "id": "nhv93etb74e.21696",
+                      "text": "expressiveness in behaviour",
+                      "marks": {
+                        "italic": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.21723",
+                      "text": " if kept calm and static-first."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.21754",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.21755",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21756",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21757",
+                      "text": "21. "
+                    },
+                    {
+                      "id": "nhv93etb74e.21761",
+                      "text": "Ambient Interaction",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21780",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21781",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21782",
+                      "text": "Interaction Pattern"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21801",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21802",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21803",
+                      "text": "Subtle peripheral feedback that does not interrupt primary focus."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21868",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21869",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21870",
+                      "text": "Medium:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.21877",
+                      "text": " Applicable to subtle active-exam or brand presence cues."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.21934",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.21935",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21936",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21937",
+                      "text": "22. "
+                    },
+                    {
+                      "id": "nhv93etb74e.21941",
+                      "text": "Microinteraction Design",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21964",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21965",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21966",
+                      "text": "Interaction Discipline"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.21988",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.21989",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.21990",
+                      "text": "Trigger → Rules → Feedback → Loops (Dan Saffer) on discrete controls."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22059",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22060",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22061",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.22066",
+                      "text": " Vital for crisp button, option, and navigation feedback."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.22123",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.22124",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22125",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22126",
+                      "text": "23. "
+                    },
+                    {
+                      "id": "nhv93etb74e.22130",
+                      "text": "Adaptive UI",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22141",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22142",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22143",
+                      "text": "Interaction Pattern"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22162",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22163",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22164",
+                      "text": "Interface adapts layout/density to viewport or user context."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22224",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22225",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22226",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.22231",
+                      "text": " Required for desktop + phone-width responsiveness ("
+                    },
+                    {
+                      "id": "nhv93etb74e.22283",
+                      "text": "R9",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.22285",
+                      "text": ")."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.22287",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.22288",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22289",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22290",
+                      "text": "24. "
+                    },
+                    {
+                      "id": "nhv93etb74e.22294",
+                      "text": "Contextual UI",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22307",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22308",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22309",
+                      "text": "Interaction Pattern"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22328",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22329",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22330",
+                      "text": "Controls appear where and when relevant to the current task."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22390",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22391",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22392",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.22397",
+                      "text": " Keeps sidebar and question navigation focused without extra chrome."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.22465",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.22466",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22467",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22468",
+                      "text": "25. "
+                    },
+                    {
+                      "id": "nhv93etb74e.22472",
+                      "text": "Fluid Layout",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22484",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22485",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22486",
+                      "text": "Layout Technique"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22502",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22503",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22504",
+                      "text": "Proportional, continuous adaptation across screen widths without rigid breakpoints failing."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22595",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22596",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22597",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.22602",
+                      "text": " Supports "
+                    },
+                    {
+                      "id": "nhv93etb74e.22612",
+                      "text": "R9",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.22614",
+                      "text": " across desktop and mobile."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.22641",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.22642",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22643",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22644",
+                      "text": "26. "
+                    },
+                    {
+                      "id": "nhv93etb74e.22648",
+                      "text": "Progressive Disclosure",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22670",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22671",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22672",
+                      "text": "UX Principle"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22684",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22685",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22686",
+                      "text": "Showing only essential controls upfront, deferring secondary detail."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22754",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22755",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22756",
+                      "text": "Medium:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.22763",
+                      "text": " Useful for mobile sidebar drawer; v0.1.0 flow itself is already minimal ("
+                    },
+                    {
+                      "id": "nhv93etb74e.22837",
+                      "text": "R11",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.22840",
+                      "text": ")."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.22842",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.22843",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22844",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22845",
+                      "text": "27. "
+                    },
+                    {
+                      "id": "nhv93etb74e.22849",
+                      "text": "Multimodal Interaction",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22871",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22872",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22873",
+                      "text": "Interaction Paradigm"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22893",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22894",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22895",
+                      "text": "Combining text, voice, vision, or haptics."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.22937",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.22938",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.22939",
+                      "text": "Low / Out of Scope:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.22958",
+                      "text": " Not applicable to v0.1.0 static exam-reading prototype ("
+                    },
+                    {
+                      "id": "nhv93etb74e.23015",
+                      "text": "R11",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.23018",
+                      "text": ")."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.23020",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.23021",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23022",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23023",
+                      "text": "28. "
+                    },
+                    {
+                      "id": "nhv93etb74e.23027",
+                      "text": "AI-native UX",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23039",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23040",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23041",
+                      "text": "Emerging Paradigm"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23058",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23059",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23060",
+                      "text": "Interfaces built around probabilistic/agentic AI workflows."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23119",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23120",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23121",
+                      "text": "Out of Scope in v0.1.0:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.23144",
+                      "text": " "
+                    },
+                    {
+                      "id": "nhv93etb74e.23145",
+                      "text": "Intent",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.23151",
+                      "text": " explicitly excludes AI features in this prototype; only relevant as visual/behavioural benchmark (Gemini, Grok)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.23264",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.23265",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23266",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23267",
+                      "text": "29. "
+                    },
+                    {
+                      "id": "nhv93etb74e.23271",
+                      "text": "Content-first Design",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23291",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23292",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23293",
+                      "text": "Principle"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23302",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23303",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23304",
+                      "text": "Content structure and readability drive layout before chrome."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23365",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23366",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23367",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.23372",
+                      "text": " Primary rule for 130 faithful exam questions ("
+                    },
+                    {
+                      "id": "nhv93etb74e.23419",
+                      "text": "R3",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.23421",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.23423",
+                      "text": "R5",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.23425",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.23427",
+                      "text": "R6",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.23429",
+                      "text": ")."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.23431",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.23432",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23433",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23434",
+                      "text": "30. "
+                    },
+                    {
+                      "id": "nhv93etb74e.23438",
+                      "text": "Cognitive Accessibility",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23461",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23462",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23463",
+                      "text": "Technical Standard (W3C WAI)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23491",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23492",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23493",
+                      "text": "Reducing cognitive load, clear headings, predictable navigation, plain structure."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23574",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23575",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23576",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.23581",
+                      "text": " Essential for long technical reading and WCAG 2.2 AA alignment."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.23645",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.23646",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23647",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23648",
+                      "text": "31. "
+                    },
+                    {
+                      "id": "nhv93etb74e.23652",
+                      "text": "Inclusive Design",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23668",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23669",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23670",
+                      "text": "Methodology (Microsoft / W3C)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23699",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23700",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23701",
+                      "text": "Designing for diverse abilities, contrast needs, keyboard use, and reduced motion."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23783",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23784",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23785",
+                      "text": "High:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.23790",
+                      "text": " Drives Light/Dark contrast, keyboard nav, and "
+                    },
+                    {
+                      "id": "nhv93etb74e.23837",
+                      "text": "prefers-reduced-motion",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.23859",
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.23860",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.23861",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23862",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23863",
+                      "text": "32. "
+                    },
+                    {
+                      "id": "nhv93etb74e.23867",
+                      "text": "Data Visualization Design",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23892",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23893",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23894",
+                      "text": "Discipline"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23904",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23905",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23906",
+                      "text": "Clear visual encoding of quantitative/structured data."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.23960",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.23961",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.23962",
+                      "text": "Low / Targeted:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.23977",
+                      "text": " Relevant only to faithful rendering of existing exam charts/tables ("
+                    },
+                    {
+                      "id": "nhv93etb74e.24046",
+                      "text": "R6",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.24048",
+                      "text": "), not analytics dashboards ("
+                    },
+                    {
+                      "id": "nhv93etb74e.24077",
+                      "text": "R11",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.24080",
+                      "text": ")."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
