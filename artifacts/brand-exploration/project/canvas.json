@@ -4,51 +4,185 @@
                            "v":  1,
                            "at":  "2026-12-01T11:36:59.062Z"
                        },
-    "title":  "Leia no seu ritmo",
+    "title":  "Exams App — Brand Exploration",
     "launch":  {
-                   "view":  "focused",
-                   "file":  "Linha-Margem-Vinco.dc.html"
+                   "view":  "canvas",
+                   "page":  "brand-01"
                },
     "pages":  [
-
+                  {
+                      "id":  "brand-01",
+                      "name":  "01 — Discovery \u0026 Brand Strategy"
+                  },
+                  {
+                      "id":  "brand-02",
+                      "name":  "02 — Visual Research \u0026 Benchmark"
+                  },
+                  {
+                      "id":  "brand-03",
+                      "name":  "03 — Moodboards"
+                  },
+                  {
+                      "id":  "brand-04",
+                      "name":  "04 — Creative Territories \u0026 Stylescapes"
+                  },
+                  {
+                      "id":  "brand-05",
+                      "name":  "05 — Symbol \u0026 Logo Exploration"
+                  },
+                  {
+                      "id":  "brand-06",
+                      "name":  "06 — Character \u0026 Living Identity Exploration"
+                  },
+                  {
+                      "id":  "brand-07",
+                      "name":  "07 — Visual Language"
+                  },
+                  {
+                      "id":  "brand-08",
+                      "name":  "08 — Brand in Use"
+                  },
+                  {
+                      "id":  "brand-09",
+                      "name":  "09 — Comparison \u0026 Review"
+                  },
+                  {
+                      "id":  "brand-10",
+                      "name":  "10 — Previous Explorations"
+                  }
               ],
     "boards":  {
                    "Main.dc.html":  {
                                         "x":  0,
                                         "y":  0,
                                         "w":  1200,
-                                        "h":  575
+                                        "h":  575,
+                                        "page":  "brand-10"
                                     },
                    "Identity-in-use.dc.html":  {
                                                    "y":  0,
                                                    "w":  1440,
                                                    "h":  750,
                                                    "title":  "Identidade em uso",
-                                                   "x":  1320
+                                                   "x":  1320,
+                                                   "page":  "brand-10"
                                                },
                    "Mono.dc.html":  {
                                         "y":  870,
                                         "w":  1200,
                                         "h":  660,
                                         "title":  "Mono",
-                                        "x":  0
+                                        "x":  0,
+                                        "page":  "brand-10"
                                     },
                    "Intervalo-e-Dobra.dc.html":  {
                                                      "y":  870,
                                                      "w":  1200,
                                                      "h":  545,
                                                      "title":  "Intervalo e Dobra",
-                                                     "x":  1320
+                                                     "x":  1320,
+                                                     "page":  "brand-10"
                                                  },
                    "Linha-Margem-Vinco.dc.html":  {
                                                       "y":  1650,
                                                       "w":  1440,
                                                       "h":  675,
                                                       "title":  "Linha, Margem e Vinco",
-                                                      "x":  0
-                                                  }
+                                                      "x":  0,
+                                                      "page":  "brand-10"
+                                                  },
+                   "Brand-01.dc.html":  {
+                                            "h":  710,
+                                            "y":  0,
+                                            "page":  "brand-01",
+                                            "x":  0,
+                                            "w":  1440,
+                                            "title":  "Discovery \u0026 Brand Strategy"
+                                        },
+                   "Brand-02.dc.html":  {
+                                            "h":  1120,
+                                            "y":  0,
+                                            "page":  "brand-02",
+                                            "x":  0,
+                                            "w":  1440,
+                                            "title":  "Visual Research \u0026 Benchmark"
+                                        },
+                   "Brand-03.dc.html":  {
+                                            "h":  680,
+                                            "y":  0,
+                                            "page":  "brand-03",
+                                            "x":  0,
+                                            "w":  1440,
+                                            "title":  "Moodboards"
+                                        },
+                   "Brand-04.dc.html":  {
+                                            "h":  710,
+                                            "y":  0,
+                                            "page":  "brand-04",
+                                            "x":  0,
+                                            "w":  1440,
+                                            "title":  "Creative Territories \u0026 Stylescapes"
+                                        },
+                   "Brand-05.dc.html":  {
+                                            "h":  680,
+                                            "y":  0,
+                                            "page":  "brand-05",
+                                            "x":  0,
+                                            "w":  1440,
+                                            "title":  "Symbol \u0026 Logo Exploration"
+                                        },
+                   "Brand-06.dc.html":  {
+                                            "h":  655,
+                                            "y":  0,
+                                            "page":  "brand-06",
+                                            "x":  0,
+                                            "w":  1440,
+                                            "title":  "Character \u0026 Living Identity Exploration"
+                                        },
+                   "Brand-07.dc.html":  {
+                                            "h":  690,
+                                            "y":  0,
+                                            "page":  "brand-07",
+                                            "x":  0,
+                                            "w":  1440,
+                                            "title":  "Visual Language"
+                                        },
+                   "Brand-08.dc.html":  {
+                                            "h":  720,
+                                            "y":  0,
+                                            "page":  "brand-08",
+                                            "x":  0,
+                                            "w":  1440,
+                                            "title":  "Brand in Use"
+                                        },
+                   "Brand-09.dc.html":  {
+                                            "h":  730,
+                                            "y":  0,
+                                            "page":  "brand-09",
+                                            "x":  0,
+                                            "w":  1440,
+                                            "title":  "Comparison \u0026 Review"
+                                        },
+                   "Brand-10.dc.html":  {
+                                            "h":  580,
+                                            "y":  -700,
+                                            "page":  "brand-10",
+                                            "x":  0,
+                                            "w":  1440,
+                                            "title":  "Previous Explorations"
+                                        }
                },
     "order":  [
+                  "Brand-01.dc.html",
+                  "Brand-02.dc.html",
+                  "Brand-03.dc.html",
+                  "Brand-04.dc.html",
+                  "Brand-05.dc.html",
+                  "Brand-06.dc.html",
+                  "Brand-07.dc.html",
+                  "Brand-08.dc.html",
+                  "Brand-09.dc.html",
+                  "Brand-10.dc.html",
                   "Main.dc.html",
                   "Identity-in-use.dc.html",
                   "Mono.dc.html",
