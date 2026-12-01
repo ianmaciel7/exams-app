@@ -1,0 +1,1209 @@
+{
+  "rev": 2,
+  "blocks": [
+    {
+      "id": "m0f8g0ettgs.1",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 1
+      },
+      "inline": [
+        {
+          "id": "m0f8g0ettgs.2",
+          "text": "Spec: Exams App first-release prototype"
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.41",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "m0f8g0ettgs.42",
+          "text": "From: the Intent doc, v0.1.0 (exported at "
+        },
+        {
+          "id": "m0f8g0ettgs.84",
+          "text": "intent/intent.md",
+          "marks": {
+            "code": true
+          }
+        },
+        {
+          "id": "m0f8g0ettgs.100",
+          "text": "). Author: Claude. Approver: Ian. Date: 2026-12-01. Status: approved by Ian on 2026-12-01. Stage 2 (Design) of Anthropic's AI-native SDLC playbook. Editable source: the separate \"Spec\" doc in Claude; this file is its export at "
+        },
+        {
+          "id": "m0f8g0ettgs.327",
+          "text": "intent/spec.md",
+          "marks": {
+            "code": true
+          }
+        },
+        {
+          "id": "m0f8g0ettgs.341",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.342",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "m0f8g0ettgs.343",
+          "text": "Skills applied: none. The playbook expects organization skills for brand, security, compliance and UX, and this project has none yet. See Areas of concern, item 2, for the skills that are available and applicable."
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.556",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "m0f8g0ettgs.557",
+          "text": "Requirements"
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.569",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "m0f8g0ettgs.570",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.571",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.572",
+                  "text": "R1. The app opens with no exam selected. The sidebar lists exactly two exams, DATAPREV 2026 and PPSA 2025, each with enough context (position, exam board) to tell them apart."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.746",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.747",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.748",
+                  "text": "R2. Selecting an exam shows its questions, and the sidebar shows which exam is selected."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.836",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.837",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.838",
+                  "text": "R3. A question shows its number, statement, all answer options with their letters, and every image, table or code block that belongs to it. Questions that share a base text show that text with each of them."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.1044",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.1045",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.1046",
+                  "text": "R4. The user can move between the questions of the selected exam. Nothing else can be done with a question."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.1153",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.1154",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.1155",
+                  "text": "R5. Every question of both official files is present, in the original order and numbering: 70 for DATAPREV 2026 (options A to E) and 60 for PPSA 2025 (options A to D)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.1322",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.1323",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.1324",
+                  "text": "R6. Statements and options reproduce the official text word for word, including formatting that carries meaning. Images are the ones embedded in the official file, not redrawn. Tables and code keep their structure."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.1538",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.1539",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.1540",
+                  "text": "R7. Every question is verified directly against the official documents before the prototype is approved."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.1644",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.1645",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.1646",
+                  "text": "R8. Annulled questions are presented as in the original content. No correction or answer key information is shown anywhere. The PPSA file prints \"(Correta: X)\" under each question, and that is removed from the content."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.1864",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.1865",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.1866",
+                  "text": "R9. The whole flow works on desktop and on a phone-width screen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.1930",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.1931",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.1932",
+                  "text": "R10. Visual identity, Design System, layout and animations are consistent across the prototype. Appearance, themes and accessibility are discussed while the Design System is written."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.2114",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.2115",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.2116",
+                  "text": "R11. Nothing outside the intent's flow is added: no filters, search, answering, checking, mock exams, timer, reports, notes, memory of the last question, or states for features that do not exist in the prototype."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.2328",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "m0f8g0ettgs.2329",
+          "text": "Design"
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.2335",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "m0f8g0ettgs.2336",
+          "text": "One Stage 2 (Design), with separate internal approval points.",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "m0f8g0ettgs.2397",
+          "text": " The playbook treats Design as one stage. At Ian's request this spec keeps one stage and adds internal approvals, each given explicitly before the next piece of work starts. This is an adaptation, not part of the playbook. In order:"
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.2629",
+      "type": "list",
+      "attrs": {
+        "kind": "ordered"
+      },
+      "children": [
+        {
+          "id": "m0f8g0ettgs.2630",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.2631",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.2632",
+                  "text": "This spec."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.2642",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.2643",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.2644",
+                  "text": "Brand Guidelines."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.2661",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.2662",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.2663",
+                  "text": "Design System."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.2677",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.2678",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.2679",
+                  "text": "Motion."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.2686",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.2687",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.2688",
+                  "text": "Screens and the whole flow."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.2715",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.2716",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.2717",
+                  "text": "Interactive prototype, then Design Review against the intent's approval criteria."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.2798",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "m0f8g0ettgs.2799",
+          "text": "Tools.",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "m0f8g0ettgs.2805",
+          "text": " Per the intent, standalone Claude Design shuts down on 2026-12-14, so the Design System and prototype are made with the Artifacts built into Claude: a Design System artifact for tokens and components, and Design artifacts for screens and the prototype."
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.3058",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "m0f8g0ettgs.3059",
+          "text": "Structure of the experience.",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "m0f8g0ettgs.3087",
+          "text": " Two regions: a sidebar with the two exams, and a reading area for one question at a time. On a phone the sidebar collapses into a navigation that does not cover the question while reading. Brand, type, color, themes, motion and the exact navigation controls are decided at their own approval points, not here."
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.3397",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "m0f8g0ettgs.3398",
+          "text": "Content.",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "m0f8g0ettgs.3406",
+          "text": " Content comes from the two official files named in the intent and is verified question by question (R7). The app itself does not read PDFs."
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.3546",
+      "type": "table",
+      "children": [
+        {
+          "id": "m0f8g0ettgs.3547",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.3548",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3549",
+                  "type": "paragraph",
+                  "inline": []
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.3550",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3551",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3552",
+                      "text": "DATAPREV 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.3565",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3566",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3567",
+                      "text": "PPSA 2025"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.3576",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.3577",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3578",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3579",
+                      "text": "File"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.3583",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3584",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3585",
+                      "text": "dataprev-2026-desenvolvimento-de-software-tipo-1.pdf"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.3637",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3638",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3639",
+                      "text": "ppsa-2025-prova-matriz-desenvolvimento-de-sistemas.pdf"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.3693",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.3694",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3695",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3696",
+                      "text": "Questions"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.3705",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3706",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3707",
+                      "text": "70, options A to E"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.3725",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3726",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3727",
+                      "text": "60, options A to D"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.3745",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.3746",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3747",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3748",
+                      "text": "Content seen in the file"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.3772",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3773",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3774",
+                      "text": "Shared base texts, photos, a chart, a cartoon, diagrams, a table, SQL and Java code"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.3857",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3858",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3859",
+                      "text": "Shared base texts, photos, diagrams, an algorithm figure"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.3915",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "m0f8g0ettgs.3916",
+          "text": "How each constraint in the intent is met"
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.3956",
+      "type": "table",
+      "children": [
+        {
+          "id": "m0f8g0ettgs.3957",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.3958",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3959",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3960",
+                      "text": "Constraint"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.3970",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3971",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3972",
+                      "text": "Met by"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.3978",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.3979",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.3980",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.3981",
+                      "text": "Scope limited to the flow (no filters, search, answering, checking, mock exams, timer, reports, notes, graphs, flashcards, spaced repetition, advanced PDF reading, AI)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.4148",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.4149",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.4150",
+                      "text": "R1 to R4 and R11. Nothing beyond the flow is specified."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.4205",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.4206",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.4207",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.4208",
+                      "text": "A prototype, not production (no authentication, users, database, backend, payments, infrastructure)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.4307",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.4308",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.4309",
+                      "text": "The prototype is made of Artifacts with static content. This spec defines no architecture, data model or infrastructure."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.4429",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.4430",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.4431",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.4432",
+                      "text": "Architecture and implementation only after the prototype is approved; nothing implemented with Claude Code before"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.4545",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.4546",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.4547",
+                      "text": "Stage 3 (Build) is not started. The prototype stays in Artifacts until Ian approves it."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.4634",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.4635",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.4636",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.4637",
+                      "text": "Process follows the playbook, no extra stages, each stage moves only on Ian's explicit approval"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.4732",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.4733",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.4734",
+                      "text": "One Stage 2. The internal approval points are an adaptation requested by Ian and are labeled as such. Each needs his explicit approval before the next starts."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.4892",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.4893",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.4894",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.4895",
+                      "text": "Design tool: Artifacts built into Claude"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.4935",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.4936",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.4937",
+                      "text": "Design stage section, Tools."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.4965",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.4966",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.4967",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.4968",
+                      "text": "Traceability: the editable source is the document, exported once to git after approval"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "m0f8g0ettgs.5054",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "m0f8g0ettgs.5055",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "m0f8g0ettgs.5056",
+                      "text": "This doc is the source. On approval it is exported to "
+                    },
+                    {
+                      "id": "m0f8g0ettgs.5110",
+                      "text": "intent/spec.md",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "m0f8g0ettgs.5124",
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.5125",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "m0f8g0ettgs.5126",
+          "text": "Open questions from the intent"
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.5156",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "m0f8g0ettgs.5157",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.5158",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.5159",
+                  "text": "How does exam content move from the PDF into the prototype while staying faithful? Answered: content is taken from the official files and every question is verified directly against them (R5 to R8)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.5357",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.5358",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.5359",
+                  "text": "How should the Design stage be split into approval points? Answered: one Stage 2 with separate internal approval points for Brand Guidelines, Design System, Motion, Screens and the Interactive Prototype (Design section)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.5579",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "m0f8g0ettgs.5580",
+          "text": "Areas of concern"
+        }
+      ]
+    },
+    {
+      "id": "m0f8g0ettgs.5596",
+      "type": "list",
+      "attrs": {
+        "kind": "ordered"
+      },
+      "children": [
+        {
+          "id": "m0f8g0ettgs.5597",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.5598",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.5599",
+                  "text": "The PPSA file is a \"prova matriz\" that contains the answer key.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "m0f8g0ettgs.5662",
+                  "text": " It is the only official file for that position in the project, and it prints \"(Correta: X)\" under each question. It must be removed from the content (R8). Its layout is also reflowed, so \"faithful to the original\" means faithful to this official file. If the printed booklet exists, adding it would let the fidelity check use it. Owner: Ian."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.6004",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.6005",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.6006",
+                  "text": "No organization skills for brand, security, compliance or UX exist, so no policy conflict could be checked.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "m0f8g0ettgs.6113",
+                  "text": " Skills available in this environment that apply to this work, to be loaded at the matching approval point and logged with their versions: design-systems, accessibility-audit, interaction-design, ux-writing and design-critique (design-skills plugin); design-system, accessibility-review and design-handoff (design plugin); frontend-design; artifact-design; and the pdf skill for checking content against the official files. These are general-purpose, not Ian's own policies. Not applicable: Figma, video, marketing-site, animation-library and analytics skills. Owner: Ian decides whether to adopt any of them as the project's standard."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.6748",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.6749",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.6750",
+                  "text": "Annulled questions.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "m0f8g0ettgs.6769",
+                  "text": " In DATAPREV's definitive answer key, question 58 of this booklet is annulled. It is shown as in the original (R8). Whether the PPSA exam has annulled questions was not checked and will be seen during verification. Owner: Claude, reported to Ian."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.7015",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.7016",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.7017",
+                  "text": "Verification volume.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "m0f8g0ettgs.7037",
+                  "text": " 130 questions with shared texts, images, tables and code, each checked against the official documents (R7). This is the largest effort in the stage and the main risk of a silent transcription error. Owner: Ian reviews the result."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.7267",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.7268",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.7269",
+                  "text": "Image rights.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "m0f8g0ettgs.7282",
+                  "text": " Some images in the official files carry third-party credits (a cartoon, stock photos). They are shown with the captions the exam prints, for personal prototype use. A rights review is needed before the product is opened to others. Owner: Ian."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.7525",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.7526",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.7527",
+                  "text": "The playbook's mock-up path ends in Claude Code.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "m0f8g0ettgs.7575",
+                  "text": " The playbook has the product owner mock the design up and then export it to Claude Code to build. Here the prototype stays in Artifacts and nothing goes to Claude Code until Ian approves it, which follows the intent's constraint. Owner: Ian."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m0f8g0ettgs.7817",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "m0f8g0ettgs.7818",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "m0f8g0ettgs.7819",
+                  "text": "Design tool transition.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "m0f8g0ettgs.7842",
+                  "text": " Standalone Claude Design shuts down on 2026-12-14. This spec relies only on the Artifact types available today. If they change before approval, this spec needs updating. Owner: Ian."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
