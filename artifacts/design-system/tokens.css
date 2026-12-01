@@ -1,4 +1,4 @@
-/* Exams App design tokens v0.3. Hand-kept mirror of tokens.json (same names) plus layout. */
+/* Exams App design tokens v0.4. Hand-kept mirror of tokens.json (same names), light and dark. Theme: <html data-theme="light|dark">; no attribute follows the system. */
 :root {
   --ex-violet: #8b5cf6;
   --ex-violet-ink: #6d3fd6;
@@ -22,6 +22,9 @@
   --ex-annulled-fg: #b45309;
   --ex-bubble: #efeff1;
   --ex-teal: #14b8a6;
+  --ex-on-ink: #ffffff;
+  --ex-shadow-1: 0 1px 2px rgba(0,0,0,0.06);
+  --ex-shadow-2: 0 8px 30px rgba(20,40,90,0.12);
   --ex-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, system-ui, sans-serif;  --ex-font-mono: ui-monospace, "SF Mono", Menlo, monospace;  --font-sans: var(--ex-font);
   --ex-1: 4px;
   --ex-2: 8px;
@@ -44,8 +47,48 @@
   --ex-ease-in-out: cubic-bezier(.65, 0, .35, 1);
   --ex-ease-spring: cubic-bezier(.34, 1.56, .64, 1);
   --ex-ease-spring-soft: linear(0, 0.16, 0.49, 0.81, 1.02, 1.12, 1.13, 1.1, 1.06, 1.02, 0.99, 0.98, 0.98, 0.99, 0.99, 1, 1, 1, 1);
-  --ex-shadow-1: 0 1px 2px rgba(0,0,0,0.06);
-  --ex-shadow-2: 0 8px 30px rgba(20,40,90,0.12);
   --ex-sidebar-w: 320px; --ex-content-max: 760px; --ex-bp-mobile: 760px;
+  color-scheme: light;
 }
-body{font-family:var(--ex-font)}
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme="light"]) {
+  --ex-violet-ink: #b9a2ff;
+  --ex-link: #6aa8ff;
+  --ex-ink: #f2f2f3;
+  --ex-text: #ececec;
+  --ex-text-2: #a0a0a6;
+  --ex-line: #2c2c2e;
+  --ex-surface: #1c1c1c;
+  --ex-surface-2: #161616;
+  --ex-surface-3: #2a2a2c;
+  --ex-canvas: #0e0e10;
+  --ex-focus: #6aa8ff;
+  --ex-annulled-bg: #3a2414;
+  --ex-annulled-fg: #fdba74;
+  --ex-bubble: #2a2a2c;
+  --ex-on-ink: #111113;
+  --ex-shadow-1: 0 1px 2px rgba(0,0,0,0.5);
+  --ex-shadow-2: 0 8px 30px rgba(0,0,0,0.6);
+  color-scheme: dark;
+}}
+:root[data-theme="dark"], [data-theme="dark"] {
+  --ex-violet-ink: #b9a2ff;
+  --ex-link: #6aa8ff;
+  --ex-ink: #f2f2f3;
+  --ex-text: #ececec;
+  --ex-text-2: #a0a0a6;
+  --ex-line: #2c2c2e;
+  --ex-surface: #1c1c1c;
+  --ex-surface-2: #161616;
+  --ex-surface-3: #2a2a2c;
+  --ex-canvas: #0e0e10;
+  --ex-focus: #6aa8ff;
+  --ex-annulled-bg: #3a2414;
+  --ex-annulled-fg: #fdba74;
+  --ex-bubble: #2a2a2c;
+  --ex-on-ink: #111113;
+  --ex-shadow-1: 0 1px 2px rgba(0,0,0,0.5);
+  --ex-shadow-2: 0 8px 30px rgba(0,0,0,0.6);
+  color-scheme: dark;
+}
+body{font-family:var(--ex-font);background:var(--ex-surface);color:var(--ex-text)}

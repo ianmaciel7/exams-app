@@ -5,12 +5,12 @@
 .ex-av{width:40px;height:40px;flex:none;transition:transform 220ms cubic-bezier(.34,1.56,.64,1)}.ex-row:hover .ex-av{transform:scale(1.08) rotate(-4deg)}
 .ex-eye{transform-box:fill-box;transform-origin:center;animation:ex-blink 5s infinite}.ex-av .b{animation:ex-bob 3.4s var(--ex-ease-in-out) infinite;transform-box:fill-box;transform-origin:center}.ex-look{transition:transform var(--ex-dur-fast) var(--ex-ease-out)}.ex-row[aria-pressed=true] .ex-av{animation:ex-pop var(--ex-dur-slow) var(--ex-ease-spring)}@keyframes ex-blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
 .ex-opt{display:flex;gap:var(--ex-3);width:100%;padding:var(--ex-3) var(--ex-4);border:0;border-radius:18px;background:var(--ex-bubble);font:inherit;font-size:15px;line-height:22px;text-align:left;color:var(--ex-text);cursor:pointer;transition:background 220ms,color 220ms,transform 120ms}
-.ex-opt:hover{transform:translateX(2px);background:var(--ex-surface-3)}.ex-opt[aria-pressed=true]{background:var(--ex-ink);color:#fff}.ex-opt i{font-style:normal;font-weight:600;color:var(--ex-text-2);width:1.2em}.ex-opt[aria-pressed=true] i{color:#fff}
-.ex-pill{display:inline-block;background:var(--ex-ink);color:#fff;border-radius:var(--ex-r-full);padding:2px 12px;font-weight:600;font-size:13px}
+.ex-opt:hover{transform:translateX(2px);background:var(--ex-surface-3)}.ex-opt[aria-pressed=true]{background:var(--ex-ink);color:var(--ex-on-ink)}.ex-opt i{font-style:normal;font-weight:600;color:var(--ex-text-2);width:1.2em}.ex-opt[aria-pressed=true] i{color:var(--ex-on-ink)}
+.ex-pill{display:inline-block;background:var(--ex-ink);color:var(--ex-on-ink);border-radius:var(--ex-r-full);padding:2px 12px;font-weight:600;font-size:13px}
 .ex-meta{color:var(--ex-text-2);font-size:13px}.ex-qh{display:flex;justify-content:space-between;align-items:center}
 .ex-note{background:var(--ex-annulled-bg);color:var(--ex-annulled-fg);border-radius:18px;padding:var(--ex-3) var(--ex-4);font-size:15px}
 .ex-btn{border:0;background:var(--ex-bubble);color:var(--ex-text);border-radius:var(--ex-r-full);padding:10px 20px;font:inherit;font-size:15px;cursor:pointer;transition:transform 120ms,background 220ms}
-.ex-btn:hover{background:var(--ex-surface-3)}.ex-btn:active{transform:scale(.97)}.ex-btn.primary{background:var(--ex-ink);color:#fff}.ex-nav{display:flex;justify-content:space-between;gap:var(--ex-2)}
+.ex-btn:hover{background:var(--ex-surface-3)}.ex-btn:active{transform:scale(.97)}.ex-btn.primary{background:var(--ex-ink);color:var(--ex-on-ink)}.ex-nav{display:flex;justify-content:space-between;gap:var(--ex-2)}
 .ex-btn:focus-visible,.ex-opt:focus-visible,.ex-row:focus-visible{outline:2px solid var(--ex-focus);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.001ms!important}}
 /* Motion (proposal, not approved). Utilities use the motion tokens. */
@@ -26,3 +26,10 @@
 .ex-reduce *,.ex-reduce *::before,.ex-reduce *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
 @keyframes ex-squash{0%{transform:scale(1,1)}30%{transform:scale(1.15,.85)}60%{transform:scale(.92,1.1) translateY(-4px)}100%{transform:scale(1,1)}}
 .ex-squash{animation:ex-squash var(--ex-dur-slow) var(--ex-ease-out)}
+/* Theme switch (proposal, not approved) */
+.ex-theming,.ex-theming *,.ex-theming *::before,.ex-theming *::after{transition:background-color var(--ex-dur-slow) var(--ex-ease-in-out),color var(--ex-dur-slow) var(--ex-ease-in-out),border-color var(--ex-dur-slow) var(--ex-ease-in-out),fill var(--ex-dur-slow) var(--ex-ease-in-out)!important}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+.ex-theme-btn{width:40px;height:40px;border:0;border-radius:50%;background:var(--ex-bubble);color:var(--ex-text);cursor:pointer;display:grid;place-items:center;transition:transform var(--ex-dur-fast) var(--ex-ease-out),background var(--ex-dur-base)}
+.ex-theme-btn:hover{background:var(--ex-surface-3)}.ex-theme-btn:active{transform:scale(.92)}.ex-theme-btn:focus-visible{outline:2px solid var(--ex-focus);outline-offset:2px}
+.ex-theme-btn .moon{transition:transform var(--ex-dur-slow) var(--ex-ease-spring)}.ex-theme-btn .rays{transform-origin:12px 12px;transition:transform var(--ex-dur-slow) var(--ex-ease-spring),opacity var(--ex-dur-base)}
+[data-theme="dark"] .ex-theme-btn .rays{transform:rotate(90deg) scale(.4);opacity:0}[data-theme="dark"] .ex-theme-btn .moon{transform:translate(-5px,-4px)}
