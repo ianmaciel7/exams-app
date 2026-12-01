@@ -21,6 +21,10 @@
     {
       "id": "static-animated",
       "name": "Static & Animated Identity"
+    },
+    {
+      "id": "brand-editorial",
+      "name": "Brand & Editorial Art Direction"
     }
   ],
   "boards": {
@@ -60,7 +64,7 @@
       "x": 1000,
       "y": 0,
       "w": 920,
-      "h": 640,
+      "h": 1450,
       "title": "Google Gemini",
       "page": "references"
     },
@@ -68,31 +72,31 @@
       "x": 0,
       "y": 760,
       "w": 920,
-      "h": 640,
+      "h": 1280,
       "title": "xAI Grok Bot",
       "page": "references"
     },
     "Ref-Reading-Workspaces.dc.html": {
       "x": 1000,
-      "y": 760,
+      "y": 1570,
       "w": 920,
-      "h": 640,
+      "h": 740,
       "title": "Readwise, Linear & Notion",
       "page": "references"
     },
     "Ref-Capacities.dc.html": {
       "x": 0,
-      "y": 1520,
+      "y": 2160,
       "w": 920,
-      "h": 640,
+      "h": 1120,
       "title": "Capacities",
       "page": "references"
     },
     "Ref-Exam-Platforms.dc.html": {
       "x": 1000,
-      "y": 1520,
+      "y": 2430,
       "w": 920,
-      "h": 640,
+      "h": 730,
       "title": "Crucial Exams, QConcursos & ExamTopics",
       "page": "references"
     },
@@ -100,9 +104,41 @@
       "x": 0,
       "y": 0,
       "w": 1120,
-      "h": 700,
+      "h": 3120,
       "title": "Static vs Animated Identity",
       "page": "static-animated"
+    },
+    "Ref-Dropbox-Brand.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1040,
+      "h": 760,
+      "title": "Dropbox Brand Guidelines",
+      "page": "brand-editorial"
+    },
+    "Ref-Aithyra-Identity.dc.html": {
+      "x": 1120,
+      "y": 0,
+      "w": 1040,
+      "h": 760,
+      "title": "Aithyra Identity",
+      "page": "brand-editorial"
+    },
+    "Ref-Rijksmuseum-Collection.dc.html": {
+      "x": 0,
+      "y": 800,
+      "w": 1040,
+      "h": 760,
+      "title": "Rijksmuseum Collection Online",
+      "page": "brand-editorial"
+    },
+    "Ref-iA-Writer-Typography.dc.html": {
+      "x": 1120,
+      "y": 800,
+      "w": 1040,
+      "h": 760,
+      "title": "iA Writer Typography",
+      "page": "brand-editorial"
     }
   },
   "order": [
@@ -115,7 +151,11 @@
     "Ref-Reading-Workspaces.dc.html",
     "Ref-Capacities.dc.html",
     "Ref-Exam-Platforms.dc.html",
-    "Static-vs-Animated.dc.html"
+    "Static-vs-Animated.dc.html",
+    "Ref-Dropbox-Brand.dc.html",
+    "Ref-Aithyra-Identity.dc.html",
+    "Ref-Rijksmuseum-Collection.dc.html",
+    "Ref-iA-Writer-Typography.dc.html"
   ],
   "notes": {},
   "designSystems": []

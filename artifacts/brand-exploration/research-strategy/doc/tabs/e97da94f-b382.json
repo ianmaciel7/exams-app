@@ -880,7 +880,7 @@
       "inline": [
         {
           "id": "nhv93etb74e.10509",
-          "text": "Every candidate direction will be scored and compared in "
+          "text": "Every candidate direction will be reviewed and compared (measurable checks plus explicit qualitative notes, not arbitrary universal scores) in "
         },
         {
           "id": "nhv93etb74e.10566",
@@ -1158,6 +1158,500 @@
                 {
                   "id": "nhv93etb74e.19582",
                   "text": " Preserves deep concentration for DATAPREV 2026 and PPSA 2025 without implying out-of-scope features (AI, timers, scoring, gamification)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e48.2",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "e48.1",
+          "text": "6. Evidence & Approval Gate (Block A)"
+        }
+      ]
+    },
+    {
+      "id": "e48.5",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "e48.3",
+          "text": "Scope: ",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "e48.4",
+          "text": "a short, bounded review of the existing Block A artifacts. It adds no stage, artifact or document, and it does not approve any brand choice. Gates are independent: passing one never implies another. Everything in this tab stays an exploratory hypothesis until the owner approves it explicitly."
+        }
+      ]
+    },
+    {
+      "id": "e48.6",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "e48.7",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "e48.10",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "e48.8",
+                  "text": "[ ] Scope preserved.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "e48.9",
+                  "text": " Approved Intent/Spec, the stage question and inherited constraints are unchanged. Reading-only personal exam prototype: no timers, answer feedback, search or AI features."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e48.11",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "e48.14",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "e48.12",
+                  "text": "[ ] Strategy complete.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "e48.13",
+                  "text": " Audience, positioning, promise, differentiation, personality, voice/tone and anti-goals are present (sections 1–2). Each retired concept has a traceable reason in the Research & Benchmark tab or the visual benchmark."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e48.15",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "e48.18",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "e48.16",
+                  "text": "[ ] Structural validation.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "e48.17",
+                  "text": " Open Artifact check passes for each changed native folder. This shows format only, not legibility, source accuracy, usability or approval."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e48.19",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "e48.22",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "e48.20",
+                  "text": "[ ] Rendered inspection.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "e48.21",
+                  "text": " Native boards were opened as actual renders at useful zoom; links, clipping and legibility were checked. Captures, generated diagrams, stills and motion are labelled as such."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e48.23",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "e48.26",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "e48.24",
+                  "text": "[ ] Source validation.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "e48.25",
+                  "text": " Each external claim has a direct link, access date, historical ref where relevant, and rights note. Anything not opened and read stays labelled unverified. Public and private evidence are kept apart; no private comments, session data or third-party media are copied without permission."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e48.27",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "e48.30",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "e48.28",
+                  "text": "[ ] Accessibility (as the stage allows).",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "e48.29",
+                  "text": " Check applicable pairs against WCAG 2.2 AA: 4.5:1 normal text, 3:1 large text and applicable non-text. Also check keyboard/focus, reflow and reduced motion where relevant. Contrast alone is not a conformance claim."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e48.31",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "e48.34",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "e48.32",
+                  "text": "[ ] Fair comparison (for later blocks).",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "e48.33",
+                  "text": " Directions are compared with identical representative content; no palette, font or mascot is mandated. Use measurable recognition, task legibility and contrast, plus explicit qualitative review."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e48.35",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "e48.38",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "e48.36",
+                  "text": "[ ] Owner approval.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "e48.37",
+                  "text": " Explicit and separate from every item above. Advancing to Creative Directions needs it; Brand Guidelines, Design System, Motion, screens and Build stay out of scope."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2s.1",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2s.2",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2s.3",
+                  "text": "[ ] One evidence packet.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "v2s.4",
+                  "text": " Per the Archive shared contract (Protocol v1.0, 2026-11-25), findings are joined into one packet: stable ID or existing alias, definition, source with date, observed implementation with path or SHA when known, behaviour and trigger, evidence type and confidence, accessibility, tradeoffs, acceptance tests and open gaps. No parallel catalogs."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2s.5",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2s.6",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2s.7",
+                  "text": "[ ] Deduplicated.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "v2s.8",
+                  "text": " Concepts and sources are matched to existing Archive IDs, aliases and normalized sources before a row is added. Link the existing record; if none exists, mark \"No Archive record\". Do not add to the Archive catalog from this review."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2s.9",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2s.10",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2s.11",
+                  "text": "[ ] No motion inferred from stills.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "v2s.12",
+                  "text": " Static images, captions and agency copy never establish behaviour. Motion is recorded only from played clips or demos with source, timestamp, trigger and licence; otherwise it is labelled not observed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2s.13",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2s.14",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2s.15",
+                  "text": "[ ] Structural CI is not visual approval.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "v2s.16",
+                  "text": " Keep five judgements separate: structural check, rendered inspection, source validation, runtime or user testing where applicable, and owner approval. Passing one never implies another."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e48.41",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "e48.39",
+          "text": "Stop condition: ",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "e48.40",
+          "text": "one pass over the twelve items. Mark each as pass, fail with a fix, or unverified with a note; do not open new research rounds or add artifacts to close a gap. Stop and ask the owner once every item has a mark."
+        }
+      ]
+    },
+    {
+      "id": "e48.43",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
+      "inline": [
+        {
+          "id": "e48.42",
+          "text": "Remaining risks",
+          "marks": {
+            "bold": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "e48.44",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "v2s.21",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2s.22",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2s.20",
+                  "text": "Shared UX knowledge contract:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "v2s.17",
+                  "text": " read in the second verification pass (Protocol v1.0, 2026-11-25), at Archive commit d16d1b6, from a local read-only checkout: "
+                },
+                {
+                  "id": "v2s.18",
+                  "text": "shared-ux-knowledge/README.md",
+                  "marks": {
+                    "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/shared-ux-knowledge/README.md"
+                  }
+                },
+                {
+                  "id": "v2s.19",
+                  "text": ". The four contract items above come from it. The contract describes an operational convention, not a universal UX process."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2s.27",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2s.28",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2s.26",
+                  "text": "Anti-slop and fidelity-non-regression guidance:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "v2s.23",
+                  "text": " the anti-slop pre-delivery gate was read in "
+                },
+                {
+                  "id": "v2s.24",
+                  "text": "design-system-practice (follow-up, 2026-11-27)",
+                  "marks": {
+                    "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/design-system-practice-2026-11-27.md#follow-up-anti-slop-pre-delivery-gate-and-independent-visual-studies-2026-11-27"
+                  }
+                },
+                {
+                  "id": "v2s.25",
+                  "text": ". The fidelity-progression gate is only named by the contract and its record was not opened. Archive issues #102, #104 and #77 were not opened; alignment with them stays unverified."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e48.53",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "e48.56",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "e48.54",
+                  "text": "WCAG 2.2:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "e48.55",
+                  "text": " level labels for 1.4.3, 1.4.10 and 2.4.11 (AA) and 2.3.3 (AAA) were read at W3C (Recommendation, 12 December 2024). The 4.5:1 and 3:1 values come from the issue text and 1.4.11 was not re-read."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e48.57",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "e48.60",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "e48.58",
+                  "text": "Skill versions and Impeccable compatibility:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "e48.59",
+                  "text": " applied skill versions are not documented and compatibility is untested. Temporary Markdown exports are not claimed to be recognized by the launcher."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e48.61",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "e48.64",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "e48.62",
+                  "text": "Render and source checks:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "e48.63",
+                  "text": " depend on the Research & Benchmark and visual-benchmark updates owned by other tasks; this tab does not certify them."
                 }
               ]
             }

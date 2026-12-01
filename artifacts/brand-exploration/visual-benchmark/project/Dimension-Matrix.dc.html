@@ -10,36 +10,46 @@
 <helmet>
   <style>
     body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #ffffff; color: #161615; }
-    .wrap { padding: 34px 40px; display: flex; flex-direction: column; gap: 18px; }
+    .wrap { padding: 20px 32px; display: flex; flex-direction: column; gap: 9px; }
     .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #64645f; }
     h1 { margin: 4px 0 0; font-size: 24px; letter-spacing: -0.02em; }
-    .sub { margin: 4px 0 0; font-size: 12.5px; color: #52524d; }
+    .sub { margin: 4px 0 0; font-size: 11.5px; line-height: 1.4; color: #52524d; }
+    .sub a { color: #1d4ed8; }
     .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-    .dim { background: #f8f8f6; border: 1px solid #e4e4df; border-radius: 10px; padding: 13px 14px; display: flex; flex-direction: column; gap: 5px; }
+    .dim { background: #f8f8f6; border: 1px solid #e4e4df; border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; }
     .dim h2 { margin: 0; font-size: 13px; color: #161615; }
-    .dim p { margin: 0; font-size: 11.8px; line-height: 1.42; color: #40403b; }
+    .dim p { margin: 0; font-size: 10.8px; line-height: 1.42; color: #40403b; }
     .badge { display: inline-block; align-self: flex-start; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 4px; background: #e8e8e2; color: #2b2b28; }
+
+    .lg { font-size: 10.5px; line-height: 1.4; color: #4a4a45; margin: 0; }
+    .lb { display: inline-block; font-size: 9px; font-weight: 700; padding: 1px 5px; border-radius: 4px; margin-right: 3px; text-transform: uppercase; letter-spacing: 0.03em; }
+    .lb.doc { background: #e3eefb; color: #174a85; }
+    .lb.obs { background: #e8f5e9; color: #1b5e20; }
+    .lb.inf { background: #fff3d6; color: #7a4b00; }
+    .lb.unv { background: #fdecea; color: #8c1d18; }
+    .tc { background: #ffffff; border: 1px dashed #b9b5aa; border-radius: 10px; padding: 9px 14px; font-size: 11px; line-height: 1.4; color: #2d2d29; }
+    .tc ul { margin: 3px 0 0; padding-left: 16px; }
   </style>
 </helmet>
 <div class="wrap">
   <div>
     <div class="eyebrow">Overview &amp; Comparisons · Structural Breakdown</div>
     <h1>11-Dimension Visual Benchmark Analysis</h1>
-    <p class="sub">Separate evaluation of visual dimensions across Apple HIG, Gemini, Grok Bot, Readwise, Linear, Capacities, and exam portals (documented principles &amp; public observations; no unauthorized third-party media committed).</p>
+    <p class="sub">Sources read 2026-12-01 (links on the reference boards). Labels: <span class="lb doc">Documented</span> <span class="lb obs">Observed</span> <span class="lb inf">Inferred</span> <span class="lb unv">Unverified</span>. No third-party media stored. Neutral MIT baseline (shadcn/ui sidebar demos, not product captures):  <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/visual-evidence-library/README.md" target="_blank" rel="noopener">Archive catalog</a> (link only).</p>
   </div>
 
-  <div class="grid">
-    <div class="dim"><span class="badge">01 · Typography</span><h2>Editorial + Technical Scale</h2><p>Readwise &amp; Apple HIG prioritize readable body scale (16–18px) and line height; Linear pairs crisp sans UI with tabular/code precision.</p></div>
-    <div class="dim"><span class="badge">02 · Composition</span><h2>Two-Region Focus</h2><p>Capacities &amp; Linear keep sidebar navigation anchored and secondary, giving the primary reading/content pane full visual priority.</p></div>
-    <div class="dim"><span class="badge">03 · Colors</span><h2>Neutral-First Restraint</h2><p>Monochrome/low-saturation surfaces (Linear, Grok workspace, Readwise) prevent color fatigue; accent hue signals focus without noise.</p></div>
-    <div class="dim"><span class="badge">04 · Geometry</span><h2>16–32px Silhouette Clarity</h2><p>Gemini Spark &amp; Grok 2D circular motifs prove simple geometric silhouettes stay recognizable at favicon/rail scales.</p></div>
-    <div class="dim"><span class="badge">05 · Iconography</span><h2>Semantic Vector Precision</h2><p>Apple SF Symbols &amp; Linear icons use consistent stroke weight and zero decorative emojis for UI clarity.</p></div>
-    <div class="dim"><span class="badge">06 · Surfaces</span><h2>Flat 2D Reading Plane</h2><p>Apple HIG warns against 3D/heavy effects on prolonged reading text; warm paper or clean neutral surfaces reduce glare.</p></div>
-    <div class="dim"><span class="badge">07 · Spacing</span><h2>Breathing Room as Structure</h2><p>Notion &amp; Readwise use generous margins and vertical rhythm instead of heavy boxes to separate dense content.</p></div>
-    <div class="dim"><span class="badge">08 · Borders</span><h2>1px Hairline Boundaries</h2><p>Linear &amp; Capacities use subtle 1px tonal seams rather than thick card outlines that fragment reading.</p></div>
-    <div class="dim"><span class="badge">09 · Shadows</span><h2>Minimal Elevation</h2><p>Shadows are reserved for transient mobile drawers/overlays—never around static exam question blocks.</p></div>
-    <div class="dim"><span class="badge">10 · Density</span><h2>Controlled Technical Density</h2><p>Crucial Exams avoids QConcursos/ExamTopics ad &amp; filter clutter; dense SQL/tables stay readable through clear alignment.</p></div>
-    <div class="dim"><span class="badge">11 · Visual &amp; Animated ID</span><h2>Static-First, Alive in Behaviour</h2><p>Static mark must work at 16–32px without motion; optional living behaviour (Gemini/Grok) complements rather than gates recognition.</p></div>
+  <div class="grid" style="gap:9px;">
+    <div class="dim"><span class="badge">01 · Typography</span><h2>Size, weight and user control</h2><p><span class="lb doc">Documented</span> Readwise: 20px default (14&ndash;80px), line spacing 1.4, Atkinson Hyperlegible available. Apple: 17pt default on iOS, avoid Light and thinner weights.</p><p class="lg"><strong>Test:</strong> Regular weight or heavier at body size; no clipping at 200% zoom.</p></div>
+    <div class="dim"><span class="badge">02 · Composition</span><h2>Content pane leads</h2><p><span class="lb doc">Documented</span> Capacities (2022) raises the content pane over a darker surround. Linear dims the sidebar so content takes precedence. Readwise lets side panels hide.</p><p class="lg"><strong>Test:</strong> Question pane is the visual priority at 390 and 1280px.</p></div>
+    <div class="dim"><span class="badge">03 · Colors</span><h2>Calm base, few accents</h2><p><span class="lb doc">Documented</span> Linear moved to a warmer, less saturated gray. Capacities keeps calm gray with coloured accents and semantic colours (tags start random).</p><p class="lg"><strong>Test:</strong> <span class="lb inf">Inferred</span> Contrast in light and dark; one meaning per accent.</p></div>
+    <div class="dim"><span class="badge">04 · Geometry</span><h2>Corners; marks not covered</h2><p><span class="lb doc">Documented</span> Rounded corners on Capacities panels and Linear tabs. Gemini and Grok mark claims are carried by their own boards and were not re-checked here.</p><p class="lg"><strong>Test:</strong> Mark legibility at 16&ndash;32px is out of scope of this pack.</p></div>
+    <div class="dim"><span class="badge">05 · Iconography</span><h2>Fewer, smaller icons</h2><p><span class="lb doc">Documented</span> Linear cut icon use, scaled icons down and removed coloured team backgrounds. Apple: SF Symbols scale with Dynamic Type.</p><p class="lg"><strong>Test:</strong> Icons paired with text labels; none carry meaning alone.</p></div>
+    <div class="dim"><span class="badge">06 · Surfaces</span><h2>Content vs controls layer</h2><p><span class="lb doc">Documented</span> Apple: Liquid Glass for controls, standard materials for the content layer. <span class="lb inf">Inferred</span> So keep translucency off question text, tables and code.</p><p class="lg"><strong>Test:</strong> No blur behind prose or code; check contrast on both themes.</p></div>
+    <div class="dim"><span class="badge">07 · Spacing</span><h2>Padding and measure</h2><p><span class="lb doc">Documented</span> Readwise exposes line spacing and line width. Linear&rsquo;s sidebar image notes call out more vertical padding. Notion: <span class="lb unv">Unverified</span>.</p><p class="lg"><strong>Test:</strong> Measure and line height stay stable from phone to desktop.</p></div>
+    <div class="dim"><span class="badge">08 · Borders</span><h2>Fewer, softer lines</h2><p><span class="lb doc">Documented</span> Linear softened border contrast and rounded edges; Capacities removed lines unless they aid structure. The earlier &ldquo;1px&rdquo; claim is <span class="lb unv">Unverified</span>.</p><p class="lg"><strong>Test:</strong> Each divider on the question screen has a stated purpose.</p></div>
+    <div class="dim"><span class="badge">09 · Shadows</span><h2>Lift in light, tone in dark</h2><p><span class="lb doc">Documented</span> Capacities: a shadow lifts the main panel, and shadows weaken in dark mode. &ldquo;Never around question blocks&rdquo; is a project rule, not a source finding.</p><p class="lg"><strong>Test:</strong> Dark theme separation works without a shadow.</p></div>
+    <div class="dim"><span class="badge">10 · Density</span><h2>Chrome around the question</h2><p><span class="lb obs">Observed</span> QConcursos: 11 filter groups and a 7-tab belt per question. ExamTopics: stem, options, then comments. Crucial: mode hub with timers. Visual clutter: <span class="lb unv">Unverified</span>.</p><p class="lg"><strong>Test:</strong> First viewport at 390px shows stem and options only.</p></div>
+    <div class="dim"><span class="badge">11 · Visual &amp; Animated ID</span><h2>Out of scope here</h2><p><span class="lb unv">Unverified</span> This pack holds no evidence on logos or motion. See the Gemini, Grok and Static-vs-Animated boards; the earlier claim is a hypothesis.</p><p class="lg"><strong>Test:</strong> Judge only after those boards are verified.</p></div>
   </div>
 </div>
 </x-dc>

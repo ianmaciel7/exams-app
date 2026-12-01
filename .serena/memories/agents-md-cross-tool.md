@@ -1,15 +1,12 @@
 ---
 name: agents-md-cross-tool
-description: "How the repo is set up so Claude, Codex and Antigravity share the same instructions and can run the prototype"
+description: Shared project instructions across Claude, Codex and Antigravity
 metadata:
-  node_type: memory
   type: project
-  originSessionId: 8934db4b-c055-45dc-a7fb-39b3a7b3519c
-  modified: 2026-11-13T18:28:37.621Z
 ---
 
-The `prototypes` branch has `AGENTS.md` (shared instructions, plain text because Codex has no import syntax), `CLAUDE.md` containing only `@AGENTS.md`, `package.json` with `npm run dev` (python http.server on port 8765, serving `prototypes/`) and `npm run board` (regenerates `BOARD.md`).
+Use root `AGENTS.md` as shared instructions and `CLAUDE.md` to import it. Keep shared instructions compatible with all agents; put tool-specific instructions in their appropriate configuration.
 
-**Why:** the user wants to run and edit the prototype in any AI tool. `board.json` is the source of truth for the whiteboard; `BOARD.md` is generated, never edited by hand.
+Start from current `dev`, use GitHub Flow and obey the current approval gate in `AGENTS.md`. Use native Open Artifact folders as the versioned source of truth. Do not assume the former prototypes branch, static HTTP server, board generator or npm scripts still exist.
 
-**How to apply:** keep `AGENTS.md` free of `@` imports; put Claude-only notes below the import in `CLAUDE.md`. Related: [[prototypes-github-claude-sync]].
+Historical context: the previous prototype used a static HTTP server and generated board document. Those conventions are not current requirements. See [[prototypes-github-claude-sync]] and [[serena-claude-memory-sync]].

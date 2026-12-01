@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Rijksmuseum Collection Online</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f8f9fb; color: #1f1f1f; }
+    .wrap { padding: 28px 34px; display: flex; flex-direction: column; gap: 13px; }
+    .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 1px solid #e1e3e8; padding-bottom: 10px; }
+    .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #5f6368; }
+    h1 { margin: 4px 0 0; font-size: 22px; letter-spacing: -0.02em; }
+    .meta { font-size: 11px; color: #5f6368; text-align: right; line-height: 1.5; max-width: 330px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .box { background: #ffffff; border: 1px solid #e1e3e8; border-radius: 10px; padding: 12px 15px; display: flex; flex-direction: column; gap: 5px; }
+    .box h2 { margin: 0; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #5f6368; }
+    .box li { margin: 0; font-size: 11.5px; line-height: 1.42; color: #303134; }
+    .box ul { margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; }
+    .ev { background: #eef3fd; border: 1px solid #d2e0fa; border-radius: 10px; padding: 11px 15px; font-size: 11.5px; line-height: 1.45; color: #1f1f1f; }
+    .ev a { color: #1a73e8; font-weight: 600; }
+    .t { display: inline-block; font-size: 9.5px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 1px 6px; border-radius: 999px; margin-right: 4px; vertical-align: 1px; }
+    .doc { background: #e3f1e6; color: #1b5e2b; }
+    .inf { background: #fff2d6; color: #7a4b00; }
+    .unv { background: #fde4e1; color: #a1271b; }
+    .fit { background: #161615; color: #f7f7f5; border-radius: 10px; padding: 11px 15px; font-size: 11.5px; line-height: 1.45; }
+  </style>
+</helmet>
+<div class="wrap">
+  <div class="head">
+    <div>
+      <div class="eyebrow">Brand &amp; Editorial 03 &middot; Content-First Editorial Hierarchy</div>
+      <h1>Rijksmuseum Collection Online &middot; Fabrique &amp; Q42</h1>
+    </div>
+    <div class="meta"><div><strong>Author:</strong> Fabrique &amp; Q42 for Rijksmuseum</div><div><strong>Award:</strong> 2025 Webby Winner and People's Voice Winner, Best User Interface (Websites and Mobile Sites)</div><div><strong>Date:</strong> 2025 (Webby); Fabrique case page undated</div></div>
+  </div>
+  <div class="ev"><strong>Sources &amp; Rights:</strong> <a href="https://www.fabrique.com/cases/digital-design/rijksmuseum/" target="_blank" rel="noopener">Fabrique case</a> &middot; <a href="https://winners.webbyawards.com/2025/websites-and-mobile-sites/features-design/best-user-interface/333807/rijksmuseum-collection-online" target="_blank" rel="noopener">2025 Webby record</a>. <em>Rights:</em> collection images and screenshots belong to Rijksmuseum / Fabrique; artworks have separate terms. Linked, not copied.</div>
+  <div class="ev"><strong>Award status cross-check:</strong> <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/award-backed-art-direction-2025-2026.md" target="_blank" rel="noopener">Archive award record (md)</a> / <a href="https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/award-backed-art-direction-2025-2026.json" target="_blank" rel="noopener">(json)</a> (reviewed 2026-11-27) lists &ldquo;2025 Webby Best User Interface jury and audience winner&rdquo; for Rijksmuseum Collection Online: <span class="t doc">matches</span> the Winner and People&rsquo;s Voice status above. The Archive names Fabrique as the studio; the Q42 credit here comes from the source read and is not in the Archive record.</div>
+  <div class="grid">
+    <div class="box"><h2>Brand Concept, Mark &amp; Typography</h2><ul>
+      <li><span class="t doc">Documented</span>Fabrique states the goal as putting the collection "at the fingertips" of the public, "majestically, but also simply".</li>
+      <li><span class="t doc">Documented</span>Fabrique says the 2013 website's use of large pictures was copied by many; the case also covers Rijksstudio, webshop and app with visuals at the centre.</li>
+      <li><span class="t unv">Unverified</span>Typefaces and wordmark specifics: not stated in the text read.</li>
+    </ul></div>
+    <div class="box"><h2>Composition, Colour, Geometry &amp; Behaviour</h2><ul>
+      <li><span class="t doc">Documented</span>Content (artwork imagery) leads; Rijksstudio offers free high-resolution downloads and deep zoom.</li>
+      <li><span class="t inf">Inferred</span>Hierarchy is image-first with restrained chrome; inferred from Fabrique text, rendered pages were not inspected.</li>
+      <li><span class="t unv">Unverified</span>Colour relationships and geometry.</li>
+    </ul></div>
+    <div class="box"><h2>Task Fit for Exams App</h2><ul>
+      <li><span class="t inf">Inferred</span>Supports the principle that interface chrome should defer to content, as in other benchmark boards; here the content is images, whereas Exams App content is long text.</li>
+      <li><span class="t inf">Inferred</span>A collection-browsing product: more relevant to browse and discovery flows than to exam practice.</li>
+    </ul></div>
+    <div class="box"><h2>Limits &amp; Not Verified</h2><ul>
+      <li><span class="t doc">Documented</span>The Webby shows peer recognition. An award does not prove usability.</li>
+      <li><span class="t doc">Documented</span>The recognised work is a collection product, not an identity; image-heavy composition does not transfer directly to text-heavy exams.</li>
+      <li><span class="t unv">Unverified</span>Whether the live site still matches the 2025 entry (not opened).</li>
+    </ul></div>
+  </div>
+  <div class="fit"><strong>Block A boundary:</strong> evidence for owner review only. No layout, colour or typeface is chosen for Exams App. Findings tagged Documented were read in the linked source; Inferred is reasoning from that text; Unverified was not read. Connection to the 32-concept research and decision criteria is left to owner review.</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1040,"height":760}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

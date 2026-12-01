@@ -1402,8 +1402,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.17825",
-                      "text": "Principle / Philosophy"
+                      "id": "c45.1",
+                      "text": "Principle (derived label)"
                     }
                   ]
                 }
@@ -1418,19 +1418,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.17849",
-                      "text": "Coined from "
-                    },
-                    {
-                      "id": "nhv93etb74e.17861",
-                      "text": "Calm Technology",
-                      "marks": {
-                        "italic": true
-                      }
-                    },
-                    {
-                      "id": "nhv93etb74e.17876",
-                      "text": " (Mark Weiser & John Seely Brown, Xerox PARC, 1995): informs without demanding attention."
+                      "id": "c45.2",
+                      "text": "Derives from Calm Technology (Mark Weiser & John Seely Brown, Xerox PARC; \"The Coming Age of Calm Technology\", 1996-10-05; read at calmtech.com). \"Calm Design\" as a label is an informal extension of that work; its own origin is unknown. An earlier 1995 date given in the previous draft was not verified and is removed."
                     }
                   ]
                 }
@@ -1513,8 +1502,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.18086",
-                      "text": "Stripping to what is essential for the user's task (Dieter Rams / minimalist industrial lineage)."
+                      "id": "c45.3",
+                      "text": "Informal / ambiguous label (unverified). Stripping to what the task needs; the previous attribution to a Dieter Rams lineage was not verified and is not asserted. Do not confuse with the self-help book of the same name."
                     }
                   ]
                 }
@@ -2045,8 +2034,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.19311",
-                      "text": "Proprietary Language"
+                      "id": "c45.4",
+                      "text": "Proprietary Language (Google, Gemini app) — documented"
                     }
                   ]
                 }
@@ -2061,8 +2050,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.19333",
-                      "text": "Google's 2025–2026 Gemini / Material 3 Expressive visual language (focal Spark + fluid motion)."
+                      "id": "c45.5",
+                      "text": "Name used by Google for the Gemini app design language: \"fluid animations, vibrant colors, new typography and haptic feedback\" (blog.google, Josh Woodward, 2026-05-19; read). It is NOT the same artifact as Material 3 Expressive (Google design system and research; see 3.2.2), and no source read equates them. The Gemini brand identity (Spark, logo, motion) is credited to Porto Rocha on the agency page; the \"Illustrating the Gemini App\" article (Google Design; Garcia, Gillaizeau; no date seen) covers gradients, circles and intentional motion and does not use the term Neural Expressive."
                     }
                   ]
                 }
@@ -2077,15 +2066,15 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.19430",
+                      "id": "c45.6",
                       "text": "Selective (Not Universal):",
                       "marks": {
                         "bold": true
                       }
                     },
                     {
-                      "id": "nhv93etb74e.19456",
-                      "text": " Treat as a proprietary benchmark, not a universal standard; adopt focal restraint, reject neon gradients."
+                      "id": "c45.7",
+                      "text": " treat as a vendor benchmark for a conversational AI product, not a standard. \"Focal restraint\" is our interpretation, not a Google guideline. Reject neon gradients for the reading plane."
                     }
                   ]
                 }
@@ -2213,8 +2202,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.19785",
-                      "text": "Proprietary / Approach"
+                      "id": "c45.8",
+                      "text": "Umbrella term (technique / principle / style / vendor term)"
                     }
                   ]
                 }
@@ -2229,8 +2218,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.19809",
-                      "text": "Motion used to communicate personality and state (e.g., M3 Expressive), not just utility."
+                      "id": "c45.9",
+                      "text": "No single origin. Separate: (a) technique, e.g. easing or spring physics; (b) principle, e.g. motion that aids orientation or feedback; (c) style, e.g. playful vs restrained; (d) vendor terminology, e.g. Material 3 Expressive names color, shape, size, motion and containment as its fundamentals (Google Design research article; read). The generic idea that motion can carry personality or state is broader than any proprietary implementation."
                     }
                   ]
                 }
@@ -2324,8 +2313,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.20019",
-                      "text": "Natural easing and continuity inspired by physical/living movement."
+                      "id": "c45.10",
+                      "text": "Informal label (origin unknown, no primary source read). Natural easing and continuity inspired by physical or living movement."
                     }
                   ]
                 }
@@ -2739,8 +2728,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.21005",
-                      "text": "Principle (Material / HIG)"
+                      "id": "c45.11",
+                      "text": "Principle (attribution to Material / HIG unverified)"
                     }
                   ]
                 }
@@ -2755,8 +2744,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.21033",
-                      "text": "Every animation must aid orientation, feedback, or continuity."
+                      "id": "c45.12",
+                      "text": "Every animation should aid orientation, feedback or continuity. Documented in the Gemini case: \"Movement in Gemini is not merely decorative\" (Google Design; read). The Material and Apple HIG attributions in the previous draft were not verified (those pages could not be read as text)."
                     }
                   ]
                 }
@@ -2839,8 +2828,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.21204",
-                      "text": "A character/mascot carries brand identity and states (e.g., xAI Grok Bot)."
+                      "id": "c45.13",
+                      "text": "A character or avatar carries identity and lifecycle state. Documented case: Grok Bot avatars use simple shapes and expressive eyes, and avatar motion shows idle, thinking, working, waiting, blocked and done (grok.com/news/designing-grok-bot; read; publication date not shown on the page)."
                     }
                   ]
                 }
@@ -2923,8 +2912,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.21434",
-                      "text": "Reduced 2D geometric figure/motif legible at tiny scales."
+                      "id": "c45.14",
+                      "text": "Reduced figure built from simple shapes, with controlled variation. Documented case: Grok Bot avatar system (\"keeps the basic construction consistent\", distinction through variations and accessories; same article). The article states no 16–32px target; that figure in the previous draft is removed."
                     }
                   ]
                 }
@@ -3186,8 +3175,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.21990",
-                      "text": "Trigger → Rules → Feedback → Loops (Dan Saffer) on discrete controls."
+                      "id": "c45.15",
+                      "text": "Trigger → Rules → Feedback → Loops/Modes, attributed to Dan Saffer (book \"Microinteractions\"). Attribution and year NOT verified in this pass (source not opened)."
                     }
                   ]
                 }
@@ -3930,8 +3919,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.23463",
-                      "text": "Technical Standard (W3C WAI)"
+                      "id": "c45.16",
+                      "text": "Accessibility domain (normative + supplemental)"
                     }
                   ]
                 }
@@ -3946,8 +3935,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.23493",
-                      "text": "Reducing cognitive load, clear headings, predictable navigation, plain structure."
+                      "id": "c45.17",
+                      "text": "Cognitive accessibility is a domain, not a single standard. Normative: WCAG 2.2 (W3C Recommendation, 2024-12-12; read) contains success criteria that address cognitive needs (e.g. 3.2.3 Consistent Navigation, AA); no success criterion is titled \"cognitive\". Supplemental: W3C COGA guidance and the Content Usable Working Group Note (29 April 2021; \"an informative Working Group Note (not a W3C standard)\"; read); following it is not required to meet WCAG."
                     }
                   ]
                 }
@@ -3962,15 +3951,15 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.23576",
+                      "id": "c45.18",
                       "text": "High:",
                       "marks": {
                         "bold": true
                       }
                     },
                     {
-                      "id": "nhv93etb74e.23581",
-                      "text": " Essential for long technical reading and WCAG 2.2 AA alignment."
+                      "id": "c45.19",
+                      "text": " meet WCAG 2.2 AA as the normative floor; treat COGA patterns as supplemental design guidance, not as compliance requirements."
                     }
                   ]
                 }
@@ -4014,8 +4003,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.23670",
-                      "text": "Methodology (Microsoft / W3C)"
+                      "id": "c45.20",
+                      "text": "Methodology (Microsoft Inclusive Design) + WCAG for requirements"
                     }
                   ]
                 }
@@ -4030,8 +4019,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.23701",
-                      "text": "Designing for diverse abilities, contrast needs, keyboard use, and reduced motion."
+                      "id": "c45.21",
+                      "text": "Microsoft Inclusive Design describes itself as \"a methodology that enables and draws on the full range of human diversity\" with three principles: recognize exclusion, learn from diversity, solve for one extend to many (read). The previous \"Microsoft / W3C\" attribution is corrected: W3C supplies normative requirements (WCAG), not this methodology."
                     }
                   ]
                 }
@@ -4046,26 +4035,15 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.23785",
+                      "id": "c45.22",
                       "text": "High:",
                       "marks": {
                         "bold": true
                       }
                     },
                     {
-                      "id": "nhv93etb74e.23790",
-                      "text": " Drives Light/Dark contrast, keyboard nav, and "
-                    },
-                    {
-                      "id": "nhv93etb74e.23837",
-                      "text": "prefers-reduced-motion",
-                      "marks": {
-                        "code": true
-                      }
-                    },
-                    {
-                      "id": "nhv93etb74e.23859",
-                      "text": "."
+                      "id": "c45.23",
+                      "text": " drives Light/Dark contrast, keyboard navigation and reduced motion. Note: WCAG 2.2 SC 2.3.3 Animation from Interactions is Level AAA (read), so prefers-reduced-motion is a project target, not an AA requirement."
                     }
                   ]
                 }
@@ -4368,8 +4346,19 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.12413",
-                      "text": "Clarity, Deference, controlled Depth; keeps prolonged reading text strictly 2D and sharp with receding chrome."
+                      "id": "c45.24",
+                      "text": "Documented guidance (page could not be read as text; the \"Clarity, Deference, Depth\" wording is "
+                    },
+                    {
+                      "id": "c45.25",
+                      "text": "unverified",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "c45.26",
+                      "text": " and may be historical). Keep reading text sharp and chrome receding as a design hypothesis until the current HIG pages are read."
                     }
                   ]
                 }
@@ -4406,36 +4395,40 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.12623",
-                      "text": "Google Gemini · Neural Expressive",
+                      "id": "c45.27",
+                      "text": "Google Gemini — Neural Expressive and Gemini visual design ("
+                    },
+                    {
+                      "id": "c45.28",
+                      "text": "blog.google",
                       "marks": {
-                        "bold": true
+                        "link": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/"
                       }
                     },
                     {
-                      "id": "nhv93etb74e.12656",
-                      "text": " ("
-                    },
-                    {
-                      "id": "nhv93etb74e.12658",
-                      "text": "design.google",
-                      "marks": {
-                        "link": "https://design.google/"
-                      }
-                    },
-                    {
-                      "id": "nhv93etb74e.12671",
+                      "id": "c45.29",
                       "text": ", "
                     },
                     {
-                      "id": "nhv93etb74e.12673",
-                      "text": "portorocha.com",
+                      "id": "c45.30",
+                      "text": "design.google",
                       "marks": {
-                        "link": "https://portorocha.com/"
+                        "link": "https://design.google/library/gemini-ai-visual-design"
                       }
                     },
                     {
-                      "id": "nhv93etb74e.12687",
+                      "id": "c45.31",
+                      "text": ", "
+                    },
+                    {
+                      "id": "c45.32",
+                      "text": "portorocha.com",
+                      "marks": {
+                        "link": "https://www.portorocha.com/gemini"
+                      }
+                    },
+                    {
+                      "id": "c45.33",
                       "text": ")"
                     }
                   ]
@@ -4451,8 +4444,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.12690",
-                      "text": "Google & Porto Rocha · 2024–2026"
+                      "id": "c45.34",
+                      "text": "Neural Expressive: Google, Josh Woodward, 2026-05-19. Illustration system article: Google Design (Anna Sera Garcia, Olivier Gillaizeau; date not shown). Brand identity: Porto Rocha (year not shown on page)."
                     }
                   ]
                 }
@@ -4467,22 +4460,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.12724",
-                      "text": "Documented Principle",
-                      "marks": {
-                        "bold": true
-                      }
-                    },
-                    {
-                      "id": "nhv93etb74e.12744",
-                      "text": " + "
-                    },
-                    {
-                      "id": "nhv93etb74e.12747",
-                      "text": "Observed Case Study",
-                      "marks": {
-                        "bold": true
-                      }
+                      "id": "c45.35",
+                      "text": "Documented product case (vendor) + Observed case study"
                     }
                   ]
                 }
@@ -4497,19 +4476,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.12768",
-                      "text": "Minimalist containers anchored by a single living focal mark ("
-                    },
-                    {
-                      "id": "nhv93etb74e.12830",
-                      "text": "Spark",
-                      "marks": {
-                        "italic": true
-                      }
-                    },
-                    {
-                      "id": "nhv93etb74e.12835",
-                      "text": ") that signals state through fluid motion."
+                      "id": "c45.36",
+                      "text": "Gradients, circle-based shapes and intentional motion (each animation has a defined start and end) used to signal thinking state and guide attention. The Spark is the brand symbol per the agency page. A \"single living focal mark\" is our interpretation, not a quoted claim."
                     }
                   ]
                 }
@@ -4524,8 +4492,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.12879",
-                      "text": "Avoid multi-color glowing gradients or oversized cards that compete with technical exam reading."
+                      "id": "c45.37",
+                      "text": "Avoid multi-color glowing gradients or oversized cards that compete with technical exam reading. Not a Material 3 Expressive source; do not generalize."
                     }
                   ]
                 }
@@ -4546,26 +4514,19 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.12978",
-                      "text": "xAI Grok Bot",
+                      "id": "c45.38",
+                      "text": "Grok Bot ("
+                    },
+                    {
+                      "id": "c45.39",
+                      "text": "grok.com/news/designing-grok-bot",
                       "marks": {
-                        "bold": true
+                        "link": "https://grok.com/news/designing-grok-bot"
                       }
                     },
                     {
-                      "id": "nhv93etb74e.12990",
-                      "text": " ("
-                    },
-                    {
-                      "id": "nhv93etb74e.12992",
-                      "text": "x.ai/news/designing-grok-bot",
-                      "marks": {
-                        "link": "https://x.ai/news/designing-grok-bot"
-                      }
-                    },
-                    {
-                      "id": "nhv93etb74e.13020",
-                      "text": ")"
+                      "id": "c45.40",
+                      "text": "; formerly x.ai/news)"
                     }
                   ]
                 }
@@ -4580,8 +4541,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.13023",
-                      "text": "xAI · 2025–2026"
+                      "id": "c45.41",
+                      "text": "xAI; the article shows no date. The site lists Grok Bot 1.0 on 2026-11-11."
                     }
                   ]
                 }
@@ -4596,22 +4557,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.13040",
-                      "text": "Documented Principle",
-                      "marks": {
-                        "bold": true
-                      }
-                    },
-                    {
-                      "id": "nhv93etb74e.13060",
-                      "text": " + "
-                    },
-                    {
-                      "id": "nhv93etb74e.13063",
-                      "text": "Observed Media",
-                      "marks": {
-                        "bold": true
-                      }
+                      "id": "c45.42",
+                      "text": "Documented product case (vendor)"
                     }
                   ]
                 }
@@ -4626,8 +4573,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.13079",
-                      "text": "Monochrome workspace paired with simple 2D geometric marks readable at 16–32px and calm lifecycle states."
+                      "id": "c45.43",
+                      "text": "Avatars built from simple shapes and expressive eyes; avatar motion shows lifecycle state; hover reveals the current action; the team removed controls to reduce management burden. \"Monochrome workspace\" and \"readable at 16–32px\" from the previous draft are not in the article and are removed."
                     }
                   ]
                 }
@@ -4642,8 +4589,8 @@
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.13186",
-                      "text": "Do not force eyes, mascot, or chat-bot tropes; static recognition must stand on its own."
+                      "id": "c45.44",
+                      "text": "Do not force eyes, mascot or chat-bot tropes; static recognition must stand on its own. Agent-persistence UX is out of scope for v0.1.0."
                     }
                   ]
                 }
@@ -4863,7 +4810,7 @@
                   "inline": [
                     {
                       "id": "nhv93etb74e.13631",
-                      "text": "Calmer monochrome surfaces, dimmer navigation, 1px hairline boundaries, high density without clutter."
+                      "text": "Redesign of sidebar, tabs and separators (official article, March 12, 2026). Specific colour, border and density values are not verified here."
                     }
                   ]
                 }
@@ -5362,6 +5309,5273 @@
       ]
     },
     {
+      "id": "c45.45",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
+      "inline": [
+        {
+          "id": "c45.46",
+          "text": "3.2 Block A Verification Ledger and Corrections (2026-12-01, issue #45)"
+        }
+      ]
+    },
+    {
+      "id": "c45.47",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "c45.48",
+          "text": "Status:",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "c45.49",
+          "text": " corrections to the Research & Benchmark record. This section does not approve any logo, palette, typeface, mascot or direction. The guiding hypothesis, "
+        },
+        {
+          "id": "c45.50",
+          "text": "minimalism in appearance, expressiveness in behaviour",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "c45.51",
+          "text": ", remains a hypothesis to be tested in later blocks, not a universal rule and not an approved visual identity. Claim labels used below: "
+        },
+        {
+          "id": "c45.52",
+          "text": "Normative",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "c45.53",
+          "text": " (standard requirement), "
+        },
+        {
+          "id": "c45.54",
+          "text": "Documented",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "c45.55",
+          "text": " (stated in a primary source that was read), "
+        },
+        {
+          "id": "c45.56",
+          "text": "Observed",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "c45.57",
+          "text": " (seen in a product or case), "
+        },
+        {
+          "id": "c45.58",
+          "text": "Interpretation",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "c45.59",
+          "text": " (our reading), "
+        },
+        {
+          "id": "c45.60",
+          "text": "Hypothesis",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "c45.61",
+          "text": " (to be tested), "
+        },
+        {
+          "id": "c45.62",
+          "text": "Unverified",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "c45.63",
+          "text": " (not read in this pass), "
+        },
+        {
+          "id": "c45.64",
+          "text": "Informal label",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "c45.65",
+          "text": " (circulating term with no primary source found)."
+        }
+      ]
+    },
+    {
+      "id": "c45.66",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
+      "inline": [
+        {
+          "id": "c45.67",
+          "text": "3.2.1 Source verification ledger"
+        }
+      ]
+    },
+    {
+      "id": "c45.68",
+      "type": "table",
+      "children": [
+        {
+          "id": "c45.69",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.70",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "c45.71",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.72",
+                      "text": "Source"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.73",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "c45.74",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.75",
+                      "text": "What was read"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.76",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "c45.77",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.78",
+                      "text": "Result"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.79",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "c45.80",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.81",
+                      "text": "Status"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.82",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.83",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.84",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.85",
+                      "text": "W3C: Cognitive Accessibility",
+                      "marks": {
+                        "link": "https://www.w3.org/WAI/cognitive/"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.86",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.87",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.88",
+                      "text": "Full page"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.89",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.90",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.91",
+                      "text": "Cognitive accessibility is addressed partly by WCAG success criteria and partly by supplemental guidance that is not required for WCAG conformance."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.92",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.93",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.94",
+                      "text": "Verified"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.95",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.96",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.97",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.98",
+                      "text": "Content Usable (W3C Note)",
+                      "marks": {
+                        "link": "https://www.w3.org/TR/coga-usable/"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.99",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.100",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.101",
+                      "text": "Header and abstract"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.102",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.103",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.104",
+                      "text": "\"W3C Working Group Note 29 April 2021\"; editors Seeman-Horwitz, Bradley Montgomery, Lee, Ran; informative, not a standard (per the W3C COGA page)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.105",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.106",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.107",
+                      "text": "Verified"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.108",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.109",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.110",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.111",
+                      "text": "WCAG 2.2",
+                      "marks": {
+                        "link": "https://www.w3.org/TR/WCAG22/"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.112",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.113",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.114",
+                      "text": "Status line and selected criteria"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.115",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.116",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.117",
+                      "text": "W3C Recommendation 12 December 2024; SC 2.3.3 is Level AAA; SC 3.2.3 is Level AA; no criterion titled cognitive."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.118",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.119",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.120",
+                      "text": "Verified (selected criteria only)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.121",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.122",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.123",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.124",
+                      "text": "Google Design: Illustrating the Gemini App",
+                      "marks": {
+                        "link": "https://design.google/library/gemini-ai-visual-design"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.125",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.126",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.127",
+                      "text": "Full page"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.128",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.129",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.130",
+                      "text": "Gradients, circle shapes and intentional motion; contributors Anna Sera Garcia, Olivier Gillaizeau; partner agency Buck credited; no publication date and no use of the term Neural Expressive or Material 3 Expressive."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.131",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.132",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.133",
+                      "text": "Verified"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.134",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.135",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.136",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.137",
+                      "text": "Google Design: Better, Easier, Emotional UX",
+                      "marks": {
+                        "link": "https://design.google/library/expressive-material-design-google-research"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.138",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.139",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.140",
+                      "text": "Full page"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.141",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.142",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.143",
+                      "text": "Material 3 Expressive research: 46 studies, 18,000+ participants; \"a strong minority of users preferred calmer, less intense versions\"; \"context still matters\"; expressive patterns can reduce usability when basic paradigms are broken. Authors listed: Bentley, Feldman, Schmidt, Pielot, Gilbert. No date shown on the page."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.144",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.145",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.146",
+                      "text": "Verified"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.147",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.148",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.149",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.150",
+                      "text": "blog.google: Gemini app next evolution",
+                      "marks": {
+                        "link": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.151",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.152",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.153",
+                      "text": "Targeted extraction (answer mode)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.154",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.155",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.156",
+                      "text": "Published 2026-05-19, author Josh Woodward; defines \"Neural Expressive\" as the Gemini app design language; does not mention Material 3 Expressive, Porto Rocha or a Spark focal mark."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.157",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.158",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.159",
+                      "text": "Verified (extraction, not full read)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.160",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.161",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.162",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.163",
+                      "text": "Porto Rocha: Gemini",
+                      "marks": {
+                        "link": "https://www.portorocha.com/gemini"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.164",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.165",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.166",
+                      "text": "Targeted extraction (answer mode)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.167",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.168",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.169",
+                      "text": "Agency case study of the Gemini visual and verbal identity, reclaiming the Spark through motion; no project year shown; no mention of Neural Expressive."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.170",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.171",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.172",
+                      "text": "Verified (extraction, not full read)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.173",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.174",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.175",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.176",
+                      "text": "Grok Bot design article",
+                      "marks": {
+                        "link": "https://grok.com/news/designing-grok-bot"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.177",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.178",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.179",
+                      "text": "Full page"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.180",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.181",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.182",
+                      "text": "Avatars, lifecycle states shown by avatar motion, hover for current action; no 16–32px claim; no date on the page."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.183",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.184",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.185",
+                      "text": "Verified"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.186",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.187",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.188",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.189",
+                      "text": "calmtech.com: The Coming Age of Calm Technology",
+                      "marks": {
+                        "link": "https://calmtech.com/papers/coming-age-calm-technology"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.190",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.191",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.192",
+                      "text": "Targeted extraction"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.193",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.194",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.195",
+                      "text": "Weiser & Brown, Xerox PARC, 1996-10-05. The exact definition sentence was not located by the extraction."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.196",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.197",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.198",
+                      "text": "Verified (date and authors only)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.199",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.200",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.201",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.202",
+                      "text": "Microsoft Inclusive Design",
+                      "marks": {
+                        "link": "https://inclusive.microsoft.design/"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.203",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.204",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.205",
+                      "text": "Targeted extraction"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.206",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.207",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.208",
+                      "text": "Methodology definition and three principles."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.209",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.210",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.211",
+                      "text": "Verified (extraction)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.212",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.213",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.214",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.215",
+                      "text": "Apple HIG",
+                      "marks": {
+                        "link": "https://developer.apple.com/design/human-interface-guidelines/"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.216",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.217",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.218",
+                      "text": "Landing page only"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.219",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.220",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.221",
+                      "text": "No design-principle text extracted; page appears script-rendered."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.222",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.223",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.224",
+                      "text": "Unverified / inaccessible as text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.225",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.226",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.227",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.228",
+                      "text": "Material 3 motion",
+                      "marks": {
+                        "link": "https://m3.material.io/styles/motion/overview/how-it-works"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.229",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.230",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.231",
+                      "text": "Landing page only"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.232",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.233",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.234",
+                      "text": "Principle and spring statements not extracted; page appears script-rendered."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.235",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.236",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.237",
+                      "text": "Unverified / inaccessible as text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.238",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.239",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.240",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.241",
+                      "text": "Readwise, Linear, Capacities, Crucial Exams, QConcursos, ExamTopics, Wheeler & Meyerson (3.1 benchmark rows)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.242",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.243",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.244",
+                      "text": "Not opened in this pass"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.245",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.246",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.247",
+                      "text": "Rows kept as previously recorded; owned and re-checked by the visual-benchmark work (issue #46)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.248",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.249",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.250",
+                      "text": "Unverified in this pass"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.251",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.252",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.253",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.254",
+                      "text": "Saffer (Microinteractions), Rams, Nielsen Norman (progressive disclosure)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.255",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.256",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.257",
+                      "text": "Not opened in this pass"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.258",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.259",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.260",
+                      "text": "Attributions remain bibliographic recollections, not verified."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.261",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.262",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.263",
+                      "text": "Unverified"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.264",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.265",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.266",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.267",
+                      "text": "Exams Archive shared knowledge contract and research-sources index"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.142",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.143",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.144",
+                      "text": "Shared contract README in full (Protocol v1.0, 2026-11-25); research-sources README; cited sections of the records linked in 3.3; grok-bot and visual-evidence manifests (SHA recomputed)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.145",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.146",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.147",
+                      "text": "Read from a local read-only checkout at commit d16d1b6. Whole records were not read, only the cited sections. Archive issues #77, #102 and #104 were not opened (no API access to that repository in this pass)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.148",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.149",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.150",
+                      "text": "Verified (cited sections); issues unopened"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c45.277",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
+      "inline": [
+        {
+          "id": "c45.278",
+          "text": "3.2.2 Terminology separation"
+        }
+      ]
+    },
+    {
+      "id": "c45.279",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "c45.280",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "c45.281",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "c45.282",
+                  "text": "Gemini visual language vs Material 3 Expressive.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "c45.283",
+                  "text": " Neural Expressive is Google's name for the Gemini app design language (2026-05-19). Material 3 Expressive is the Material design system update backed by Google Design research. The sources read do not link them; do not equate them or reuse findings from one for the other. The Gemini brand identity is credited to Porto Rocha on the agency page."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.284",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "c45.285",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "c45.286",
+                  "text": "Provenance of \"Neural Expressive\".",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "c45.287",
+                  "text": " Verified: Google uses the term officially (blog.google, 2026-05-19). Not verified: any relationship to Material 3 Expressive, who coined the phrase inside Google, and the earlier \"2024–2026\" and \"Google & Porto Rocha\" attribution in the previous draft (removed)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.288",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "c45.289",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "c45.290",
+                  "text": "Expressive motion layers.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "c45.291",
+                  "text": " Technique (easing, spring physics, shape morphing); principle (purposeful, state-driven, restrained); style (organic, playful); vendor terminology (Material 3 Expressive, Neural Expressive). Findings about one layer must not be transferred to another without a source."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.292",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "c45.293",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "c45.294",
+                  "text": "Cognitive accessibility.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "c45.295",
+                  "text": " Normative: WCAG 2.2 success criteria. Supplemental: W3C COGA guidance and the Content Usable Note. Neither is a design direction; M3 Expressive research itself recommends keeping to accessibility standards."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.296",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "c45.297",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "c45.298",
+                  "text": "Informal labels without a primary source.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "c45.299",
+                  "text": " Quiet Design, Utilitarian Minimalism, Reductive Minimalism, Timeless Minimalism, Humanistic Design, Organic Motion, Restrained Motion, Living Identity and Ambient Interaction are recorded as informal labels. No person or date is attributed to them; origin is unknown."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.300",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "c45.301",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "c45.302",
+                  "text": "Counter-evidence kept.",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "c45.303",
+                  "text": " M3 Expressive research reports that a strong minority preferred calmer, less intense designs and that context matters; this supports the hypothesis of calm reading with expressive behaviour only as an open question, not as proof."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c45.304",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
+      "inline": [
+        {
+          "id": "c45.305",
+          "text": "3.3 Evidence Register — 32 Concepts"
+        }
+      ]
+    },
+    {
+      "id": "c45.306",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "v2.141",
+          "text": "Definitions and relevance stay in table 3.1. This register adds evidence class, source status, contraindications and a proposed evaluation. \"Source read\" means opened in the 2026-12-01 audit. Archive column, second pass: the read-only Archive checkout at commit d16d1b6 was searched and the cited sections or rows were read. Links point to existing records at that pinned commit and mean \"record exists with related content\", not that the Archive validates the concept. \"No Archive record\" means no match for the term in docs/references (md and json) at that commit; related-only links are labelled. Evaluations are proposals for later blocks, not tests run."
+        }
+      ]
+    },
+    {
+      "id": "c45.308",
+      "type": "table",
+      "children": [
+        {
+          "id": "c45.309",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.310",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "c45.311",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.312",
+                      "text": "# & Concept (group)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.313",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "c45.314",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.315",
+                      "text": "Evidence class"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.316",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "c45.317",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.318",
+                      "text": "Primary source and status"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.319",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "c45.320",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.321",
+                      "text": "Contraindication"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.322",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "c45.323",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.324",
+                      "text": "Proposed evaluation"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.137",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "v2.138",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.139",
+                      "text": "Archive cross-reference (pinned d16d1b6)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.328",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.329",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.330",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.331",
+                      "text": "1. Quiet Design (visual)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.332",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.333",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.334",
+                      "text": "Informal label; Interpretation"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.335",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.336",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.337",
+                      "text": "None found. Unverified."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.338",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.339",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.340",
+                      "text": "Low contrast can hurt dense text and code."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.341",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.342",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.343",
+                      "text": "Contrast and legibility check of question text, tables and code in Light and Dark."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.1",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.2",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.3",
+                      "text": "No Archive record for the label. Related context only: "
+                    },
+                    {
+                      "id": "v2.4",
+                      "text": "calm product minimalism vs expressive branding",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/design-system-practice-2026-11-27.md#follow-up-calm-product-minimalism-versus-expressive-branding"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.347",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.348",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.349",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.350",
+                      "text": "2. Calm Design (visual)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.351",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.352",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.353",
+                      "text": "Documented (Calm Technology); label informal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.354",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.355",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.356",
+                      "text": "Weiser & Brown 1996-10-05; read."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.357",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.358",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.359",
+                      "text": "Calm must not hide navigation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.360",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.361",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.362",
+                      "text": "First-use findability of sidebar and question navigation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.5",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.6",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.7",
+                      "text": "No Archive record for Calm Technology or the label. Related: "
+                    },
+                    {
+                      "id": "v2.8",
+                      "text": "Content-first / calm UI",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/interface-pattern-library/catalog.md"
+                      }
+                    },
+                    {
+                      "id": "v2.9",
+                      "text": " (pattern id content-first)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.366",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.367",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.368",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.369",
+                      "text": "3. Essentialism (visual)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.370",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.371",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.372",
+                      "text": "Informal / ambiguous label"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.373",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.374",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.375",
+                      "text": "Unverified (Rams and book both unread)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.376",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.377",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.378",
+                      "text": "Removing needed affordances (R2, R4)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.379",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.380",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.381",
+                      "text": "Trace each remaining control to an approved requirement."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.10",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.11",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.12",
+                      "text": "No Archive record"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.385",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.386",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.387",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.388",
+                      "text": "4. Utilitarian Minimalism (visual)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.389",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.390",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.391",
+                      "text": "Informal label"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.392",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.393",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.394",
+                      "text": "None found."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.395",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.396",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.397",
+                      "text": "Can feel sterile in multi-hour sessions."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.398",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.399",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.400",
+                      "text": "Hypothesis test: tables and code legibility versus perceived warmth."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.13",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.14",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.15",
+                      "text": "No Archive record"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.404",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.405",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.406",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.407",
+                      "text": "5. Quiet Luxury (visual)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.408",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.409",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.410",
+                      "text": "Trend term (fashion origin); Interpretation"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.411",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.412",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.413",
+                      "text": "None read. Unverified."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.414",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.415",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.416",
+                      "text": "Elitist or low-contrast tropes."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.417",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.418",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.419",
+                      "text": "Use only as a restraint cue; screen against the anti-reference list."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.16",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.17",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.18",
+                      "text": "No Archive record"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.423",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.424",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.425",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.426",
+                      "text": "6. Reductive Minimalism (visual)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.427",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.428",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.429",
+                      "text": "Informal label"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.430",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.431",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.432",
+                      "text": "None found."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.433",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.434",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.435",
+                      "text": "Over-removal of navigation cues."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.436",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.437",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.438",
+                      "text": "Navigation affordance visibility test."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.19",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.20",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.21",
+                      "text": "No Archive record"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.442",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.443",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.444",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.445",
+                      "text": "7. Timeless Minimalism (visual)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.446",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.447",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.448",
+                      "text": "Hypothesis (aspiration)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.449",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.450",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.451",
+                      "text": "None. Not directly testable."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.452",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.453",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.454",
+                      "text": "Used to justify taste-based choices."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.455",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.456",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.457",
+                      "text": "Qualitative review against Criterion 7 at later approval points."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.22",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.23",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.24",
+                      "text": "No Archive record"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.461",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.462",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.463",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.464",
+                      "text": "8. Humanistic Design (visual)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.465",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.466",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.467",
+                      "text": "Broad label; Interpretation"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.468",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.469",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.470",
+                      "text": "None read. Unverified."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.471",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.472",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.473",
+                      "text": "Vague; can license decoration."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.474",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.475",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.476",
+                      "text": "Owner reading-session notes over several multi-hour sessions (hypothesis)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.25",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.26",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.27",
+                      "text": "No Archive record"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.480",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.481",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.482",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.483",
+                      "text": "9. Neural Expressive (visual)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.484",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.485",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.486",
+                      "text": "Documented (vendor language)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.487",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.488",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.489",
+                      "text": "blog.google, 2026-05-19; read."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.490",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.491",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.492",
+                      "text": "Conversational-AI language; neon gradients; not a standard."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.493",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.494",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.495",
+                      "text": "Link-only benchmark; test any \"focal restraint\" idea as a hypothesis with static-first boards."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.28",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.29",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.30",
+                      "text": "No Archive record for the term (the earlier Gemini product-views link was removed: that record has no visual-language content). Distinct, not equivalent: "
+                    },
+                    {
+                      "id": "v2.31",
+                      "text": "Material 3 Expressive pattern",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/interface-pattern-library/patterns.json"
+                      }
+                    },
+                    {
+                      "id": "v2.32",
+                      "text": " (id expressive-material)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.499",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.500",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.501",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.502",
+                      "text": "10. Typographic Design (visual)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.503",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.504",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.505",
+                      "text": "Discipline (generic)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.506",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.507",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.508",
+                      "text": "No single primary source."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.509",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.510",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.511",
+                      "text": "No typeface is approved; choices out of scope here."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.512",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.513",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.514",
+                      "text": "Reading test with Portuguese prose, options A–E and SQL/Java blocks at three sizes (later block)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.33",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.34",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.35",
+                      "text": "Related: "
+                    },
+                    {
+                      "id": "v2.36",
+                      "text": "Apple HIG craft (typographic roles)",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/apple-hig-design-craft-2026-11-27.md"
+                      }
+                    },
+                    {
+                      "id": "v2.37",
+                      "text": "; "
+                    },
+                    {
+                      "id": "v2.38",
+                      "text": "materiality and type roles",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/design-system-practice-2026-11-27.md#follow-up-materiality-shape-grammar-and-depth-in-product-ui-2026-11-27"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.518",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.519",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.520",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.521",
+                      "text": "11. Expressive Motion (motion)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.522",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.523",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.524",
+                      "text": "Umbrella; vendor term documented"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.525",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.526",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.527",
+                      "text": "Google Design M3 Expressive research; read."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.528",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.529",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.530",
+                      "text": "Motion in the reading plane."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.531",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.532",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.533",
+                      "text": "Check reading plane stays motion-free; reduced-motion variant."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.39",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.40",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.41",
+                      "text": "Motion and animation decision framework",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/design-foundations-and-state-transitions-2026-11-25.md#motion-and-animation-decision-framework"
+                      }
+                    },
+                    {
+                      "id": "v2.42",
+                      "text": "; related, distinct vendor system: "
+                    },
+                    {
+                      "id": "v2.43",
+                      "text": "Material 3 Expressive pattern",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/interface-pattern-library/patterns.json"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.537",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.538",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.539",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.540",
+                      "text": "12. Organic Motion (motion)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.541",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.542",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.543",
+                      "text": "Informal label"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.544",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.545",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.546",
+                      "text": "None found."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.547",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.548",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.549",
+                      "text": "Slowing question switching."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.550",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.551",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.552",
+                      "text": "Measure transition duration against a budget in Block D (hypothesis)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.44",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.45",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.46",
+                      "text": "No Archive record"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.556",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.557",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.558",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.559",
+                      "text": "13. Restrained Motion (motion)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.560",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.561",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.562",
+                      "text": "Informal label / principle"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.563",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.564",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.565",
+                      "text": "None read. WCAG 2.2 SC 2.3.3 (AAA) is the normative motion reference; read."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.566",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.567",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.568",
+                      "text": "Under-communicating state."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.569",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.570",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.571",
+                      "text": "Reduced-motion and interruption tests."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.47",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.48",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.49",
+                      "text": "Motion and animation decision framework",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/design-foundations-and-state-transitions-2026-11-25.md#motion-and-animation-decision-framework"
+                      }
+                    },
+                    {
+                      "id": "v2.50",
+                      "text": " (quiet, fast frequent actions; reduced motion)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.575",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.576",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.577",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.578",
+                      "text": "14. Spring-based Animation (motion)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.579",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.580",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.581",
+                      "text": "Technique"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.582",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.583",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.584",
+                      "text": "Platform docs not read. Unverified."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.585",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.586",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.587",
+                      "text": "Overshoot on dense layouts; interruptibility."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.588",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.589",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.590",
+                      "text": "Compare spring and easing on the mobile drawer, with interruption."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.51",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.52",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.53",
+                      "text": "Physics-based spring",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/interface-pattern-library/catalog.md"
+                      }
+                    },
+                    {
+                      "id": "v2.54",
+                      "text": "; "
+                    },
+                    {
+                      "id": "v2.55",
+                      "text": "Spring Animation (id spring-animation)",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/microinteraction-state-and-polish.md"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.594",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.595",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.596",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.597",
+                      "text": "15. Shape Morphing (motion)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.598",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.599",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.600",
+                      "text": "Technique; Documented case"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.601",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.602",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.603",
+                      "text": "Gemini illustration article describes morphing shapes for thinking state; read."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.604",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.605",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.606",
+                      "text": "Irrelevant to exam text."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.607",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.608",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.609",
+                      "text": "Optional brand-mark study in Block D only."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.56",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.57",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.58",
+                      "text": "Related only: "
+                    },
+                    {
+                      "id": "v2.59",
+                      "text": "Icon Morphing (id icon-morphing)",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/microinteraction-state-and-polish.md"
+                      }
+                    },
+                    {
+                      "id": "v2.60",
+                      "text": "; independent MIT demo "
+                    },
+                    {
+                      "id": "v2.61",
+                      "text": "blooby morph preset",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/grok-bot/media/README.md"
+                      }
+                    },
+                    {
+                      "id": "v2.62",
+                      "text": " (technique reference, not production motion)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.613",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.614",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.615",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.616",
+                      "text": "16. State-driven Animation (motion)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.617",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.618",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.619",
+                      "text": "Architectural pattern"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.134",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.135",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.136",
+                      "text": "Archive design-foundations record: cited sections read (2026-12-01 review of d16d1b6). No external primary source opened. Unverified."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.623",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.624",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.625",
+                      "text": "Decorative loops disguised as state."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.626",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.627",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.628",
+                      "text": "Map each animation to an explicit state and event."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.63",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.64",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.65",
+                      "text": "Interaction and component state modeling",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/design-foundations-and-state-transitions-2026-11-25.md#interaction-and-component-state-modeling"
+                      }
+                    },
+                    {
+                      "id": "v2.66",
+                      "text": "; "
+                    },
+                    {
+                      "id": "v2.67",
+                      "text": "Logical state transition contract",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/design-foundations-and-state-transitions-2026-11-25.md#logical-state-transition-contract"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.632",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.633",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.634",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.635",
+                      "text": "17. Purposeful Motion (motion)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.636",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.637",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.638",
+                      "text": "Principle; Documented in Gemini case"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.639",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.640",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.641",
+                      "text": "Gemini article (\"not merely decorative\"); read. Material and HIG attributions unverified."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.642",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.643",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.644",
+                      "text": "Used as a slogan without criteria."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.645",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.646",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.647",
+                      "text": "Per-animation purpose statement (orientation, feedback, continuity)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.68",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.69",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.70",
+                      "text": "Motion decision framework (start with purpose)",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/design-foundations-and-state-transitions-2026-11-25.md#motion-and-animation-decision-framework"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.651",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.652",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.653",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.654",
+                      "text": "18. Animated Character Identity (identity)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.655",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.656",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.657",
+                      "text": "Documented case (vendor)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.658",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.659",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.660",
+                      "text": "Grok Bot article; read; no date shown."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.661",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.662",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.663",
+                      "text": "Mascot cliché; no mascot approved."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.664",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.665",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.666",
+                      "text": "Only in Block B/D, optional; small-size and focus tests defined then."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.71",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.72",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.73",
+                      "text": "Canonical: "
+                    },
+                    {
+                      "id": "v2.74",
+                      "text": "Animated character identity and presence (Grok Bot case, 2026-11-29)",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/brand-identity-color-systems-2026-11-27.md#animated-character-identity-and-presence--grok-bot-case-study-2026-11-29"
+                      }
+                    },
+                    {
+                      "id": "v2.75",
+                      "text": "; "
+                    },
+                    {
+                      "id": "v2.76",
+                      "text": "Grok Bot research index",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/grok-bot/README.md"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.670",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.671",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.672",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.673",
+                      "text": "19. Minimalist Character Design (identity)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.674",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.675",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.676",
+                      "text": "Documented case (vendor)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.677",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.678",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.679",
+                      "text": "Grok Bot article; read."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.680",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.681",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.682",
+                      "text": "Chat-bot or gamified clichés."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.683",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.684",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.685",
+                      "text": "As 18."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.77",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.78",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.79",
+                      "text": "Same canonical record as 18 (silhouette and expression-grammar method): "
+                    },
+                    {
+                      "id": "v2.80",
+                      "text": "Animated character identity and presence",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/brand-identity-color-systems-2026-11-27.md#animated-character-identity-and-presence--grok-bot-case-study-2026-11-29"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.689",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.690",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.691",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.692",
+                      "text": "20. Living Identity (identity)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.693",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.694",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.695",
+                      "text": "Informal label; agency case Documented"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.696",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.697",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.698",
+                      "text": "Porto Rocha Gemini page (Spark activated through motion); read by extraction."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.699",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.700",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.701",
+                      "text": "Animated identity near reading text."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.702",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.703",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.704",
+                      "text": "Static-first review; motion variant only if static passes."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.81",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.82",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.83",
+                      "text": "No Archive record for the label. Related: "
+                    },
+                    {
+                      "id": "v2.84",
+                      "text": "animated character identity record",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/brand-identity-color-systems-2026-11-27.md#animated-character-identity-and-presence--grok-bot-case-study-2026-11-29"
+                      }
+                    },
+                    {
+                      "id": "v2.85",
+                      "text": "; "
+                    },
+                    {
+                      "id": "v2.86",
+                      "text": "award-backed catalog (Aithyra, evolving identity)",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/award-backed-art-direction-2025-2026.md"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.708",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.709",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.710",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.711",
+                      "text": "21. Ambient Interaction (interaction)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.712",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.713",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.714",
+                      "text": "Informal label"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.715",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.716",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.717",
+                      "text": "Related to Calm Technology periphery; label unverified."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.718",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.719",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.720",
+                      "text": "Peripheral cues missed or distracting."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.721",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.722",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.723",
+                      "text": "Peripheral-cue noticeability test."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.87",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.88",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.89",
+                      "text": "No Archive record"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.727",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.728",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.729",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.730",
+                      "text": "22. Microinteraction Design (interaction)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.731",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.732",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.733",
+                      "text": "Documented methodology (attribution unverified)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.734",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.735",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.736",
+                      "text": "Saffer; not opened."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.737",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.738",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.739",
+                      "text": "Polish before function."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.740",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.741",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.742",
+                      "text": "State coverage review of buttons and options."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.90",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.91",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.92",
+                      "text": "Microinteraction states and polish",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/microinteraction-state-and-polish.md"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.746",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.747",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.748",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.749",
+                      "text": "23. Adaptive UI (interaction)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.750",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.751",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.752",
+                      "text": "Pattern (generic)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.753",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.754",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.755",
+                      "text": "No single primary source."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.756",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.757",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.758",
+                      "text": "Layout jumps between viewports."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.759",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.760",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.761",
+                      "text": "Viewport review from 360 px to 1440 px (R9)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.93",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.94",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.95",
+                      "text": "Related: "
+                    },
+                    {
+                      "id": "v2.96",
+                      "text": "App shell selection guide (adaptive row)",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.765",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.766",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.767",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.768",
+                      "text": "24. Contextual UI (interaction)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.769",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.770",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.771",
+                      "text": "Pattern (generic)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.772",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.773",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.774",
+                      "text": "No single primary source."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.775",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.776",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.777",
+                      "text": "Hidden controls hurt discoverability."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.778",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.779",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.780",
+                      "text": "Task-based findability test."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.97",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.98",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.99",
+                      "text": "Contextual tools taxonomy (README)",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/README.md"
+                      }
+                    },
+                    {
+                      "id": "v2.100",
+                      "text": "; "
+                    },
+                    {
+                      "id": "v2.101",
+                      "text": "Behavioral UX quality (contextual)",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/behavioral-ux-quality-2026.md"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.784",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.785",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.786",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.787",
+                      "text": "25. Fluid Layout (interaction)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.788",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.789",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.790",
+                      "text": "Layout technique (generic)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.791",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.792",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.793",
+                      "text": "No single primary source."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.794",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.795",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.796",
+                      "text": "Line length extremes."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.797",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.798",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.799",
+                      "text": "Measure line length at extreme widths."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.102",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.103",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.104",
+                      "text": "No dedicated Archive record. Related: "
+                    },
+                    {
+                      "id": "v2.105",
+                      "text": "Screen architecture and composition",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/design-foundations-and-state-transitions-2026-11-25.md#screen-architecture-and-composition"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.803",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.804",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.805",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.806",
+                      "text": "26. Progressive Disclosure (interaction)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.807",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.808",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.809",
+                      "text": "Principle (attribution unverified)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.810",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.811",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.812",
+                      "text": "Not opened. Archive index notes it is broader than hover."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.813",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.814",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.815",
+                      "text": "Hiding required controls."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.816",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.817",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.818",
+                      "text": "Mobile drawer: reachability by keyboard and touch."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.106",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.107",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.108",
+                      "text": "Progressive Disclosure (id progressive-disclosure)",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/behavioral-ux-quality-2026.md"
+                      }
+                    },
+                    {
+                      "id": "v2.109",
+                      "text": "; "
+                    },
+                    {
+                      "id": "v2.110",
+                      "text": "contextual tools README",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/README.md"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.822",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.823",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.824",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.825",
+                      "text": "27. Multimodal Interaction (interaction)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.826",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.827",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.828",
+                      "text": "Paradigm; out of scope"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.829",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.830",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.831",
+                      "text": "None read."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.832",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.833",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.834",
+                      "text": "Not in v0.1.0."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.835",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.836",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.837",
+                      "text": "None; keep out of scope."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.111",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.112",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.113",
+                      "text": "Label only (Multimodal Input) in "
+                    },
+                    {
+                      "id": "v2.114",
+                      "text": "AI-native product design",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/ai-native-product-design.md"
+                      }
+                    },
+                    {
+                      "id": "v2.115",
+                      "text": "; no standalone record; out of scope"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.841",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.842",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.843",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.844",
+                      "text": "28. AI-native UX (interaction)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.845",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.846",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.847",
+                      "text": "Emerging paradigm; out of scope"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.848",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.849",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.850",
+                      "text": "Grok and Gemini articles are product cases, not standards."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.851",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.852",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.853",
+                      "text": "AI features excluded by Intent."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.854",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.855",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.856",
+                      "text": "None; benchmark only."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.116",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.117",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.118",
+                      "text": "AI-native product design and Beyond Chat",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/ai-native-product-design.md"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.860",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.861",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.862",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.863",
+                      "text": "29. Content-first Design (content)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.864",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.865",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.866",
+                      "text": "Principle (generic)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.867",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.868",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.869",
+                      "text": "No single primary source."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.870",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.871",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.872",
+                      "text": "Content never styled for readability."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.873",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.874",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.875",
+                      "text": "Reading trial with real questions."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.119",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.120",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.121",
+                      "text": "Content-first / calm UI",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/interface-pattern-library/catalog.md"
+                      }
+                    },
+                    {
+                      "id": "v2.122",
+                      "text": " (pattern id content-first)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.879",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.880",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.881",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.882",
+                      "text": "30. Cognitive Accessibility (content)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.883",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.884",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.885",
+                      "text": "Normative (WCAG 2.2) + supplemental (COGA)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.886",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.887",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.888",
+                      "text": "W3C COGA page, WCAG 2.2 and Content Usable Note; read."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.889",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.890",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.891",
+                      "text": "Treating the Note as a requirement."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.892",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.893",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.894",
+                      "text": "WCAG 2.2 AA checklist plus COGA-pattern review."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.123",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.124",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.125",
+                      "text": "No Archive record for COGA or cognitive accessibility (the Laws of UX Cognitive Load entry is a different concept and is not equated)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.898",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.899",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.900",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.901",
+                      "text": "31. Inclusive Design (content)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.902",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.903",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.904",
+                      "text": "Methodology (Microsoft); Documented"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.905",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.906",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.907",
+                      "text": "Microsoft Inclusive Design; read by extraction."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.908",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.909",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.910",
+                      "text": "Confusing methodology with compliance."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.911",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.912",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.913",
+                      "text": "Contrast, keyboard and reduced-motion checks in both themes."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.126",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.127",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.128",
+                      "text": "No Archive record"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.917",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "c45.918",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.919",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.920",
+                      "text": "32. Data Visualization Design (content)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.921",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.922",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.923",
+                      "text": "Discipline (generic)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.924",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.925",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.926",
+                      "text": "No single primary source."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.927",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.928",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.929",
+                      "text": "Dashboards out of scope (R11)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c45.930",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "c45.931",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "c45.932",
+                      "text": "Render check of existing exam charts and tables only."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "v2.129",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "v2.130",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "v2.131",
+                      "text": "Data visualization color selection",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/design-foundations-and-state-transitions-2026-11-25.md#data-visualization-color-selection"
+                      }
+                    },
+                    {
+                      "id": "v2.132",
+                      "text": "; related: "
+                    },
+                    {
+                      "id": "v2.133",
+                      "text": "data visualization and evidence coverage",
+                      "marks": {
+                        "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/ui-ux-research-sources/ai-product-dataviz-and-evidence-coverage-2026-11-26.md"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c45.936",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
+      "inline": [
+        {
+          "id": "c45.937",
+          "text": "3.4 Archive Cross-References and Open Items"
+        }
+      ]
+    },
+    {
+      "id": "c45.938",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "v2.151",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2.152",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2.153",
+                  "text": "Shared knowledge contract read: "
+                },
+                {
+                  "id": "v2.154",
+                  "text": "Shared UI/UX knowledge contract (Protocol v1.0, 2026-11-25)",
+                  "marks": {
+                    "link": "https://github.com/ianmaciel7/exams-app-archive/blob/d16d1b6446792aea100ea055defaeb76530c3aa5/docs/references/shared-ux-knowledge/README.md"
+                  }
+                },
+                {
+                  "id": "v2.155",
+                  "text": ". Rules applied: one joined evidence packet; deduplicate by existing stable ID, alias and normalized source; observed, documented, tested, normative and proposed claims kept separate; never infer animation from still imagery; unavailable sources not fabricated; archived revisions not treated as current; structural CI, visual approval and runtime or user testing kept distinct. Read at commit d16d1b6."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2.156",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2.157",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2.158",
+                  "text": "Related archive issues named in the audit (ianmaciel7/exams-app-archive#104, #102, #77) were still not opened; no claim is made about their content. The Archive records cited in 3.3 carry their own provenance notes (for example, the foundations guide lists #102 to #105 as research backlog)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2.159",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2.160",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2.161",
+                  "text": "Neural Expressive: no Archive record or alias exists for the term. The only source remains blog.google (2026-05-19). It must not be mapped to the Material 3 Expressive pattern record."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2.162",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2.163",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2.164",
+                  "text": "Date divergence, unresolved: the Archive records the Grok Bot design case study as 2026-09-03 and the designer guide as 2026-08-24 (see the canonical animated-character-identity record). The page text read on 2026-12-01 showed no date. The Archive date is recorded as secondary and is not confirmed on the page."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2.165",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2.166",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2.167",
+                  "text": "Concepts with no Archive record (3 to 8, 12, 21, 31 and the labels in 1, 20, 30) stay informal or unverified; they were not added to the Archive catalog. Related-only links (15, 23, 25, 27, 32) must not be read as definitions."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2.168",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2.169",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2.170",
+                  "text": "Open: reading current Apple HIG and Material motion pages in a rendered browser, opening the unread bibliographic sources (Saffer, Rams, Nielsen Norman), and opening Archive issues #77, #102 and #104."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v2.171",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "v2.172",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "v2.173",
+                  "text": "Historical records in section 5 are preserved unchanged. Nothing here selects a logo, palette, typeface or mascot, and Creative Directions has not started."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "nhv93etb74e.5833",
       "type": "paragraph",
       "attrs": {
@@ -5567,6 +10781,230 @@
                 {
                   "id": "nhv93etb74e.15442",
                   "text": ")."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.953",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "c45.954",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "c45.955",
+                  "text": "W3C WAI (read 2026-12-01):",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "c45.956",
+                  "text": " "
+                },
+                {
+                  "id": "c45.957",
+                  "text": "Cognitive Accessibility",
+                  "marks": {
+                    "link": "https://www.w3.org/WAI/cognitive/"
+                  }
+                },
+                {
+                  "id": "c45.958",
+                  "text": ", "
+                },
+                {
+                  "id": "c45.959",
+                  "text": "Content Usable Note, 29 April 2021",
+                  "marks": {
+                    "link": "https://www.w3.org/TR/coga-usable/"
+                  }
+                },
+                {
+                  "id": "c45.960",
+                  "text": ", "
+                },
+                {
+                  "id": "c45.961",
+                  "text": "WCAG 2.2, Recommendation 12 December 2024",
+                  "marks": {
+                    "link": "https://www.w3.org/TR/WCAG22/"
+                  }
+                },
+                {
+                  "id": "c45.962",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.963",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "c45.964",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "c45.965",
+                  "text": "Google (read 2026-12-01):",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "c45.966",
+                  "text": " "
+                },
+                {
+                  "id": "c45.967",
+                  "text": "Illustrating the Gemini App",
+                  "marks": {
+                    "link": "https://design.google/library/gemini-ai-visual-design"
+                  }
+                },
+                {
+                  "id": "c45.968",
+                  "text": ", "
+                },
+                {
+                  "id": "c45.969",
+                  "text": "Better, Easier, Emotional UX",
+                  "marks": {
+                    "link": "https://design.google/library/expressive-material-design-google-research"
+                  }
+                },
+                {
+                  "id": "c45.970",
+                  "text": ", "
+                },
+                {
+                  "id": "c45.971",
+                  "text": "Gemini app announcement, 2026-05-19",
+                  "marks": {
+                    "link": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/"
+                  }
+                },
+                {
+                  "id": "c45.972",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.973",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "c45.974",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "c45.975",
+                  "text": "Other primary sources (read 2026-12-01):",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "c45.976",
+                  "text": " "
+                },
+                {
+                  "id": "c45.977",
+                  "text": "Porto Rocha: Gemini",
+                  "marks": {
+                    "link": "https://www.portorocha.com/gemini"
+                  }
+                },
+                {
+                  "id": "c45.978",
+                  "text": ", "
+                },
+                {
+                  "id": "c45.979",
+                  "text": "Grok Bot design article",
+                  "marks": {
+                    "link": "https://grok.com/news/designing-grok-bot"
+                  }
+                },
+                {
+                  "id": "c45.980",
+                  "text": ", "
+                },
+                {
+                  "id": "c45.981",
+                  "text": "Weiser & Brown 1996",
+                  "marks": {
+                    "link": "https://calmtech.com/papers/coming-age-calm-technology"
+                  }
+                },
+                {
+                  "id": "c45.982",
+                  "text": ", "
+                },
+                {
+                  "id": "c45.983",
+                  "text": "Microsoft Inclusive Design",
+                  "marks": {
+                    "link": "https://inclusive.microsoft.design/"
+                  }
+                },
+                {
+                  "id": "c45.984",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c45.985",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "c45.986",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "c45.987",
+                  "text": "Exams Archive:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "c45.988",
+                  "text": " "
+                },
+                {
+                  "id": "c45.989",
+                  "text": "Shared UI/UX knowledge contract",
+                  "marks": {
+                    "link": "https://github.com/ianmaciel7/exams-app-archive/blob/main/docs/references/shared-ux-knowledge/README.md"
+                  }
+                },
+                {
+                  "id": "c45.990",
+                  "text": " and "
+                },
+                {
+                  "id": "c45.991",
+                  "text": "research-sources index",
+                  "marks": {
+                    "link": "https://github.com/ianmaciel7/exams-app-archive/blob/main/docs/references/ui-ux-research-sources/README.md"
+                  }
+                },
+                {
+                  "id": "c45.992",
+                  "text": "."
                 }
               ]
             }
