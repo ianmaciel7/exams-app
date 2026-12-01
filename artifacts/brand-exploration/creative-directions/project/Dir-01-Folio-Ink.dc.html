@@ -716,33 +716,22 @@
           <span>DATAPREV 2026 · IT ANALYST (SOFTWARE DEVELOPMENT) · FGV</span>
           <span>QUESTION 14 OF 70</span>
         </div>
-        <p class="spec-stem">
-          Considere a tabela <strong>BENEFICIO</strong> em um banco de dados relacional previdenciário. Um analista precisa listar os titulares cuja soma dos benefícios com situação ativa ultrapasse R$ 5.000,00, ordenados do maior para o menor valor consolidado.
-        </p>
+        <p class="spec-stem">Na tabela BENEFICIO, como listar, do maior para o menor total, os titulares cujos benefícios ativos somam mais de R$ 5.000,00?</p>
         <div class="spec-split">
-          <pre class="code-block"><span class="kw">SELECT</span> cpf_titular, <span class="kw">SUM</span>(valor_mensal) <span class="kw">AS</span> total_ativo
-<span class="kw">FROM</span> BENEFICIO
-<span class="kw">WHERE</span> situacao = 'ATIVO'
-<span class="kw">GROUP BY</span> cpf_titular
-<span class="kw">HAVING SUM</span>(valor_mensal) &gt; 5000.00
-<span class="kw">ORDER BY</span> total_ativo <span class="kw">DESC</span>;</pre>
-          <table class="spec-table">
-            <thead>
-              <tr><th>Coluna</th><th>Tipo</th><th>Restrição</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>id_beneficio</td><td>BIGINT</td><td>PRIMARY KEY</td></tr>
-              <tr><td>cpf_titular</td><td>CHAR(11)</td><td>NOT NULL</td></tr>
-              <tr><td>valor_mensal</td><td>DECIMAL(10,2)</td><td>&gt; 0</td></tr>
-              <tr><td>situacao</td><td>VARCHAR(16)</td><td>ATIVO | SUSP.</td></tr>
-            </tbody>
-          </table>
+          <pre class="code-block">SELECT cpf_titular, SUM(valor_mensal) AS total_ativo
+FROM BENEFICIO
+WHERE situacao = 'ATIVO'
+GROUP BY cpf_titular
+HAVING SUM(valor_mensal) &gt; 5000
+ORDER BY total_ativo DESC;</pre>
+          <table class="spec-table"><thead><tr><th>Coluna</th><th>Tipo</th></tr></thead><tbody><tr><td>cpf_titular</td><td>CHAR(11)</td></tr><tr><td>valor_mensal</td><td>DECIMAL(10,2)</td></tr><tr><td>situacao</td><td>VARCHAR(16)</td></tr></tbody></table>
         </div>
         <div class="options-mini">
-          <div class="opt-item"><span class="opt-key">A</span><span>Filtrar na cláusula WHERE, agrupar por titular e aplicar HAVING na soma.</span></div>
-          <div class="opt-item"><span class="opt-key">B</span><span>Aplicar a agregação SUM diretamente na cláusula WHERE antes do agrupamento.</span></div>
-          <div class="opt-item"><span class="opt-key">C</span><span>Substituir GROUP BY por DISTINCT mantendo a condição agregada em HAVING.</span></div>
-          <div class="opt-item"><span class="opt-key">D</span><span>Restringir o valor total agregado somente na cláusula ORDER BY final.</span></div>
+          <div class="opt-item"><span class="opt-key">A</span><span>Filtrar em WHERE, agrupar por titular e filtrar a soma em HAVING.</span></div>
+          <div class="opt-item"><span class="opt-key">B</span><span>Filtrar a soma em WHERE antes de agrupar.</span></div>
+          <div class="opt-item"><span class="opt-key">C</span><span>Usar DISTINCT no lugar de GROUP BY e manter HAVING.</span></div>
+          <div class="opt-item"><span class="opt-key">D</span><span>Filtrar o total agregado em ORDER BY.</span></div>
+          <div class="opt-item"><span class="opt-key">E</span><span>Agrupar por benefício e titular, sem filtrar os ativos em WHERE.</span></div>
         </div>
       </div>
     </div>

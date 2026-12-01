@@ -522,23 +522,21 @@
               <span class="q-index">Question 14 of 70</span>
             </div>
 
-            <p class="q-stem">
-              Considere a tabela relacional <code>BENEFICIO(id_beneficio, cpf_titular, valor_mensal, situacao)</code>. Um analista de desenvolvimento precisa listar, em ordem decrescente de valor total, apenas os titulares cuja soma dos benefícios com situação <code>'ATIVO'</code> ultrapasse R$ 5.000,00. Qual estrutura SQL atende exatamente a esse requisito?
-            </p>
+            <p class="q-stem">Na tabela BENEFICIO, como listar, do maior para o menor total, os titulares cujos benefícios ativos somam mais de R$ 5.000,00?</p>
 
-            <pre class="q-code"><span class="kw-l">SELECT</span> cpf_titular, <span class="kw-l">SUM</span>(valor_mensal) <span class="kw-l">AS</span> total_ativo
-<span class="kw-l">FROM</span> BENEFICIO
-<span class="kw-l">WHERE</span> situacao = 'ATIVO'
-<span class="kw-l">GROUP BY</span> cpf_titular
-<span class="kw-l">HAVING SUM</span>(valor_mensal) &gt; 5000.00
-<span class="kw-l">ORDER BY</span> total_ativo <span class="kw-l">DESC</span>;</pre>
+            <pre class="q-code">SELECT cpf_titular, SUM(valor_mensal) AS total_ativo
+FROM BENEFICIO
+WHERE situacao = 'ATIVO'
+GROUP BY cpf_titular
+HAVING SUM(valor_mensal) &gt; 5000
+ORDER BY total_ativo DESC;</pre>
 
             <ul class="options-list">
-              <li class="opt-row"><span class="opt-letter">A</span><span>Filtrar situacao = 'ATIVO' na cláusula WHERE, agrupar por cpf_titular, aplicar HAVING SUM(valor_mensal) &gt; 5000.00 e ordenar por total_ativo DESC.</span></li>
-              <li class="opt-row"><span class="opt-letter">B</span><span>Aplicar SUM(valor_mensal) &gt; 5000.00 na cláusula WHERE, agrupar por cpf_titular e ordenar por valor_mensal DESC.</span></li>
-              <li class="opt-row"><span class="opt-letter">C</span><span>Substituir GROUP BY cpf_titular por DISTINCT cpf_titular mantendo a restrição agregada na cláusula HAVING.</span></li>
-              <li class="opt-row"><span class="opt-letter">D</span><span>Utilizar WHERE situacao = 'ATIVO' após GROUP BY cpf_titular e restringir o total agregado por meio de ORDER BY.</span></li>
-              <li class="opt-row"><span class="opt-letter">E</span><span>Agrupar por id_beneficio e cpf_titular, aplicando HAVING situacao = 'ATIVO' sem filtro prévio na cláusula WHERE.</span></li>
+              <li class="opt-row"><span class="opt-letter">A</span><span>Filtrar em WHERE, agrupar por titular e filtrar a soma em HAVING.</span></li>
+              <li class="opt-row"><span class="opt-letter">B</span><span>Filtrar a soma em WHERE antes de agrupar.</span></li>
+              <li class="opt-row"><span class="opt-letter">C</span><span>Usar DISTINCT no lugar de GROUP BY e manter HAVING.</span></li>
+              <li class="opt-row"><span class="opt-letter">D</span><span>Filtrar o total agregado em ORDER BY.</span></li>
+              <li class="opt-row"><span class="opt-letter">E</span><span>Agrupar por benefício e titular, sem filtrar os ativos em WHERE.</span></li>
             </ul>
           </div>
 
@@ -574,23 +572,21 @@
 
         <div class="p-body">
           <div class="p-q-wrap">
-            <p class="p-stem">
-              Na tabela BENEFICIO(id_beneficio, cpf_titular, valor_mensal, situacao), um analista precisa listar em ordem decrescente apenas os titulares cuja soma dos benefícios com situação 'ATIVO' ultrapasse R$ 5.000,00. Qual estrutura SQL atende ao requisito?
-            </p>
+            <p class="p-stem">Na tabela BENEFICIO, como listar, do maior para o menor total, os titulares cujos benefícios ativos somam mais de R$ 5.000,00?</p>
 
-            <pre class="p-code"><span class="kw-d">SELECT</span> cpf_titular, <span class="kw-d">SUM</span>(valor_mensal) <span class="kw-d">AS</span> total_ativo
-<span class="kw-d">FROM</span> BENEFICIO
-<span class="kw-d">WHERE</span> situacao = 'ATIVO'
-<span class="kw-d">GROUP BY</span> cpf_titular
-<span class="kw-d">HAVING SUM</span>(valor_mensal) &gt; 5000.00
-<span class="kw-d">ORDER BY</span> total_ativo <span class="kw-d">DESC</span>;</pre>
+            <pre class="p-code">SELECT cpf_titular, SUM(valor_mensal) AS total_ativo
+FROM BENEFICIO
+WHERE situacao = 'ATIVO'
+GROUP BY cpf_titular
+HAVING SUM(valor_mensal) &gt; 5000
+ORDER BY total_ativo DESC;</pre>
 
             <ul class="p-options">
-              <li class="p-opt"><span class="p-opt-k">A</span><span>Filtrar em WHERE, agrupar por cpf_titular, aplicar HAVING na soma e ordenar por total_ativo DESC.</span></li>
-              <li class="p-opt"><span class="p-opt-k">B</span><span>Aplicar SUM(valor_mensal) &gt; 5000.00 em WHERE, agrupar por cpf_titular e ordenar por valor_mensal DESC.</span></li>
-              <li class="p-opt"><span class="p-opt-k">C</span><span>Substituir GROUP BY por DISTINCT cpf_titular mantendo a restrição agregada na cláusula HAVING.</span></li>
-              <li class="p-opt"><span class="p-opt-k">D</span><span>Utilizar WHERE situacao = 'ATIVO' após GROUP BY e restringir o total agregado em ORDER BY.</span></li>
-              <li class="p-opt"><span class="p-opt-k">E</span><span>Agrupar por id_beneficio e cpf_titular, aplicando HAVING situacao = 'ATIVO' sem cláusula WHERE.</span></li>
+              <li class="p-opt"><span class="p-opt-k">A</span><span>Filtrar em WHERE, agrupar por titular e filtrar a soma em HAVING.</span></li>
+              <li class="p-opt"><span class="p-opt-k">B</span><span>Filtrar a soma em WHERE antes de agrupar.</span></li>
+              <li class="p-opt"><span class="p-opt-k">C</span><span>Usar DISTINCT no lugar de GROUP BY e manter HAVING.</span></li>
+              <li class="p-opt"><span class="p-opt-k">D</span><span>Filtrar o total agregado em ORDER BY.</span></li>
+              <li class="p-opt"><span class="p-opt-k">E</span><span>Agrupar por benefício e titular, sem filtrar os ativos em WHERE.</span></li>
             </ul>
           </div>
 
