@@ -217,13 +217,6 @@ body{margin:0}
         </div>
         <div class="stage" id="exstage" onScroll="{{onScroll}}">
           <div class="q">
-            <div class="titlebox"><b>{{cur.name}} · Questões da prova</b><span>{{cur.cargo}} · {{cur.banca}}</span></div>
-            <section class="prog" aria-label="Progresso">
-              <div class="pg-top"><span class="big">{{st.pct}}%</span><span>concluído · {{st.answered}} de {{st.eligible}} respondíveis</span></div>
-              <div class="stack"><sc-for list="{{st.segs}}" as="s" hint-placeholder-count="4"><i style="{{s.style}}"></i></sc-for></div>
-              <div class="tiles"><sc-for list="{{st.tiles}}" as="t" hint-placeholder-count="8"><div class="tile"><b style="{{t.style}}">{{t.value}}</b><span>{{t.label}}</span></div></sc-for></div>
-              <p class="pgnote">{{st.note}}</p>
-            </section>
             <sc-for list="{{cards}}" as="c" hint-placeholder-count="2">
               <article class="qcard" id="{{c.dom}}" data-qn="{{c.n}}" style="--i:{{c.i}}">
                 <header class="qhead" style="--c:{{cur.color}}">
@@ -282,6 +275,7 @@ body{margin:0}
             </sc-for>
             <footer class="foot2">
               <div class="vp"><span>Página {{pageNum}} de {{pageCount}}</span><span>Questões {{rangeA}}-{{rangeB}} de {{cur.count}}</span></div>
+              <div class="vp"><span>{{st.line}}</span></div>
               <div class="vbar"><i style="width:{{st.pctW}}"></i></div>
               <div class="pager"><sc-for list="{{pager}}" as="p" hint-placeholder-count="7"><button type="button" aria-label="Página {{p.n}}" style="{{p.style}}" onClick="{{p.go}}">{{p.n}}</button></sc-for></div>
               <div class="fb"><button class="pill" type="button" style="opacity:{{prevOp}}" onClick="{{prev}}">← Anteriores</button><button class="next2" type="button" style="opacity:{{nextOp}}" onClick="{{next}}">Próximas questões →</button></div>
@@ -369,7 +363,7 @@ class Component extends DCLogic {
       knobStyle: 'left:' + (auto ? '16px' : '2px'),
       cur: { name: '', cargo: '', banca: '', meta: '', count: 0, color: '#8b5cf6', persona: 'curious' },
       cards: [], pager: [], gridItems: [], pageNum: 1, pageCount: 1, rangeA: 0, rangeB: 0, prevOp: 1, nextOp: 1, prev: () => {}, next: () => {}, gridOpen,
-      st: { pct: 0, pctW: '0%', answered: 0, eligible: 0, segs: [], tiles: [], note: '' },
+      st: { line: '', pct: 0, pctW: '0%', answered: 0, eligible: 0, segs: [], tiles: [], note: '' },
       jumpVal: this.gv('jumpVal', ''), jumpChange: (ev) => this.setState({ jumpVal: ev.target.value }), jumpSubmit: (ev) => { ev.preventDefault(); },
       onScroll: () => {}
     };
@@ -392,6 +386,7 @@ class Component extends DCLogic {
         { label: 'Acertos', value: hits, style: 'color:var(--ok)' }, { label: 'Erros', value: miss, style: 'color:var(--bad)' },
         { label: 'Conclusão', value: pct + '%', style: '' }, { label: 'Aproveitamento', value: corrected ? Math.round(hits / corrected * 100) + '%' : '—', style: '' }
       ],
+      line: answered + ' respondidas · ' + hits + ' acertos · ' + miss + ' erros · ' + annulled + ' anuladas · ' + pct + '% concluído' + (corrected ? ' · ' + Math.round(hits / corrected * 100) + '% de acerto' : ''),
       note: 'Conclusão = respondidas ÷ respondíveis (sem anuladas). Aproveitamento só conta questões corrigidas com o gabarito oficial' + (noKey ? '; ' + noKey + ' resposta(s) aguardam gabarito.' : '.')
     };
     const goPage = (p) => () => { this.upd({ page: p, grid: false, curN: p * PER + 1, last: Object.assign({}, last, { [cur0.id]: p * PER + 1 }) }); const st = document.getElementById('exstage'); if (st) st.scrollTop = 0; };
