@@ -2,7 +2,7 @@
 
 Author: Ian · 2026-12-01
 
-Exams App, first-release prototype. Version: v0.1.0. Status: approved by Ian on 2026-12-01. Stage: Stage 1 (Plan) of Anthropic's AI-native SDLC playbook. Editable source: the "Intent" doc in Claude; this file is its export at `intent/intent.md` in the repository.
+Exams App, first-release prototype. Version: v0.1.0. Status: approved by Ian on 2026-12-01. Stage: Stage 1 (Plan) of Anthropic's AI-native SDLC playbook. Editable source: the "Intent" doc in Claude; this file is its export at `artifacts/intent/intent.md` in the repository.
 
 ## Problem
 
@@ -57,7 +57,7 @@ Previous attempts to build the product stalled for three reasons: scope that gre
 - **Architecture and implementation** are decided only after the prototype is approved. Nothing is implemented with Claude Code before that.
 - **Process:** follow Anthropic's AI-native SDLC playbook, with no extra stages, documents or methodologies. Each stage moves forward only with Ian's explicit approval, and the Design stage starts only after this intent is approved.
 - **Design tool:** since standalone Claude Design shuts down on 2026-12-14, the Design System and prototypes are made with the Artifacts built into Claude, per the current official documentation.
-- **Traceability:** this document is the editable source. Once approved, it is exported once to intent/intent.md, versioned in git.
+- **Traceability:** this document is the editable source. Once approved, it is exported once to artifacts/intent/intent.md, versioned in git.
 
 ## Open questions
 
