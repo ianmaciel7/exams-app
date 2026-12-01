@@ -1,5 +1,5 @@
 {
-  "rev": 3,
+  "rev": 4,
   "blocks": [
     {
       "id": "nhv93etb74e.1",
@@ -1053,116 +1053,230 @@
       ]
     },
     {
-      "id": "nhv93etb74e.3162",
+      "id": "nhv93etb74e.11671",
       "type": "paragraph",
       "inline": [
         {
-          "id": "nhv93etb74e.3163",
-          "text": "The "
-        },
-        {
-          "id": "nhv93etb74e.3167",
-          "text": "Design Direction & Research Brief 2026",
-          "marks": {
-            "italic": true
-          }
-        },
-        {
-          "id": "nhv93etb74e.3205",
-          "text": " serves as an "
-        },
-        {
-          "id": "nhv93etb74e.3219",
-          "text": "investigative starting point",
+          "id": "nhv93etb74e.11672",
+          "text": "Recorded Gap — Design Direction & Research Brief 2026 (32 references):",
           "marks": {
             "bold": true
           }
         },
         {
-          "id": "nhv93etb74e.3247",
-          "text": ", not a mandatory checklist. Below is the critical synthesis of the reference systems and adjacent reading/study products."
+          "id": "nhv93etb74e.11742",
+          "text": " Searched across "
+        },
+        {
+          "id": "nhv93etb74e.11759",
+          "text": "dev",
+          "marks": {
+            "code": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.11762",
+          "text": ", Git history ("
+        },
+        {
+          "id": "nhv93etb74e.11777",
+          "text": "PR #34–#37",
+          "marks": {
+            "code": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.11787",
+          "text": ", "
+        },
+        {
+          "id": "nhv93etb74e.11789",
+          "text": "9fe5702b",
+          "marks": {
+            "code": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.11797",
+          "text": "), "
+        },
+        {
+          "id": "nhv93etb74e.11800",
+          "text": "ianmaciel7/exams-app-archive",
+          "marks": {
+            "code": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.11828",
+          "text": ", and reachable Open Artifact / Claude / Codex records; "
+        },
+        {
+          "id": "nhv93etb74e.11884",
+          "text": "this brief was not found",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.11908",
+          "text": " (same gap noted in PR #36). No unverified references are fabricated here. Instead, this section synthesizes verifiable primary sources, "
+        },
+        {
+          "id": "nhv93etb74e.12045",
+          "text": "exams-app-archive",
+          "marks": {
+            "code": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.12062",
+          "text": " research files, and product benchmarks, explicitly separating "
+        },
+        {
+          "id": "nhv93etb74e.12125",
+          "text": "Documented Principle",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.12145",
+          "text": ", "
+        },
+        {
+          "id": "nhv93etb74e.12147",
+          "text": "Observed Evidence",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.12164",
+          "text": ", "
+        },
+        {
+          "id": "nhv93etb74e.12166",
+          "text": "Interpretation",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.12180",
+          "text": ", and "
+        },
+        {
+          "id": "nhv93etb74e.12186",
+          "text": "Hypothesis",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.12196",
+          "text": "."
         }
       ]
     },
     {
-      "id": "nhv93etb74e.3369",
+      "id": "nhv93etb74e.12197",
       "type": "table",
       "children": [
         {
-          "id": "nhv93etb74e.3370",
+          "id": "nhv93etb74e.12198",
           "type": "tableRow",
           "children": [
             {
-              "id": "nhv93etb74e.3371",
+              "id": "nhv93etb74e.12199",
               "type": "cell",
               "attrs": {
                 "header": true
               },
               "children": [
                 {
-                  "id": "nhv93etb74e.3372",
+                  "id": "nhv93etb74e.12200",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.3373",
-                      "text": "Reference"
+                      "id": "nhv93etb74e.12201",
+                      "text": "Reference & Source"
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.3382",
+              "id": "nhv93etb74e.12219",
               "type": "cell",
               "attrs": {
                 "header": true
               },
               "children": [
                 {
-                  "id": "nhv93etb74e.3383",
+                  "id": "nhv93etb74e.12220",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.3384",
-                      "text": "Core Visual & Behavioural Pattern"
+                      "id": "nhv93etb74e.12221",
+                      "text": "Author / Date / Version"
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.3417",
+              "id": "nhv93etb74e.12244",
               "type": "cell",
               "attrs": {
                 "header": true
               },
               "children": [
                 {
-                  "id": "nhv93etb74e.3418",
+                  "id": "nhv93etb74e.12245",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.3419",
-                      "text": "What to Explore for Exams App"
+                      "id": "nhv93etb74e.12246",
+                      "text": "Epistemic Status"
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.3448",
+              "id": "nhv93etb74e.12262",
               "type": "cell",
               "attrs": {
                 "header": true
               },
               "children": [
                 {
-                  "id": "nhv93etb74e.3449",
+                  "id": "nhv93etb74e.12263",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.3450",
-                      "text": "What to Reject / Caution"
+                      "id": "nhv93etb74e.12264",
+                      "text": "Core Pattern & Relevance to Exams App"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.12301",
+              "type": "cell",
+              "attrs": {
+                "header": true
+              },
+              "children": [
+                {
+                  "id": "nhv93etb74e.12302",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.12303",
+                      "text": "Limitations & What to Avoid"
                     }
                   ]
                 }
@@ -1171,78 +1285,105 @@
           ]
         },
         {
-          "id": "nhv93etb74e.3474",
+          "id": "nhv93etb74e.12330",
           "type": "tableRow",
           "children": [
             {
-              "id": "nhv93etb74e.3475",
+              "id": "nhv93etb74e.12331",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.3476",
+                  "id": "nhv93etb74e.12332",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.3477",
-                      "text": "Apple Human Interface Guidelines (HIG)",
-                      "marks": {
-                        "bold": true
-                      }
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "nhv93etb74e.3515",
-              "type": "cell",
-              "children": [
-                {
-                  "id": "nhv93etb74e.3516",
-                  "type": "paragraph",
-                  "inline": [
-                    {
-                      "id": "nhv93etb74e.3517",
-                      "text": "Clarity, Deference, Depth.",
+                      "id": "nhv93etb74e.12333",
+                      "text": "Apple HIG",
                       "marks": {
                         "bold": true
                       }
                     },
                     {
-                      "id": "nhv93etb74e.3543",
-                      "text": " Typography-led hierarchy (Dynamic Type), invisible/receding chrome in reading views, strict 2D flatness on prolonged reading text."
+                      "id": "nhv93etb74e.12342",
+                      "text": " ("
+                    },
+                    {
+                      "id": "nhv93etb74e.12344",
+                      "text": "developer.apple.com",
+                      "marks": {
+                        "link": "https://developer.apple.com/design/human-interface-guidelines/"
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.12363",
+                      "text": ")"
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.3674",
+              "id": "nhv93etb74e.12364",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.3675",
+                  "id": "nhv93etb74e.12365",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.3676",
-                      "text": "Deference in the reading viewport; keeping long exam statements and code blocks completely flat, sharp, and distraction-free; clear spatial hierarchy between sidebar and reading plane."
+                      "id": "nhv93etb74e.12366",
+                      "text": "Apple Inc. · Continuous"
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.3860",
+              "id": "nhv93etb74e.12389",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.3861",
+                  "id": "nhv93etb74e.12390",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.3862",
-                      "text": "Over-reliance on generic OS chrome or heavy translucency/blur that reduces contrast on dense tables and code."
+                      "id": "nhv93etb74e.12391",
+                      "text": "Documented Principle",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.12411",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.12412",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.12413",
+                      "text": "Clarity, Deference, controlled Depth; keeps prolonged reading text strictly 2D and sharp with receding chrome."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.12523",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.12524",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.12525",
+                      "text": "Do not copy OS-specific blur/translucency where it lowers contrast on dense SQL/Java or tables."
                     }
                   ]
                 }
@@ -1251,35 +1392,92 @@
           ]
         },
         {
-          "id": "nhv93etb74e.3971",
+          "id": "nhv93etb74e.12620",
           "type": "tableRow",
           "children": [
             {
-              "id": "nhv93etb74e.3972",
+              "id": "nhv93etb74e.12621",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.3973",
+                  "id": "nhv93etb74e.12622",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.3974",
-                      "text": "Google Gemini Visual Design (",
+                      "id": "nhv93etb74e.12623",
+                      "text": "Google Gemini · Neural Expressive",
                       "marks": {
                         "bold": true
                       }
                     },
                     {
-                      "id": "nhv93etb74e.4003",
-                      "text": "Neural Expressive",
+                      "id": "nhv93etb74e.12656",
+                      "text": " ("
+                    },
+                    {
+                      "id": "nhv93etb74e.12658",
+                      "text": "design.google",
                       "marks": {
-                        "bold": true,
-                        "italic": true
+                        "link": "https://design.google/"
                       }
                     },
                     {
-                      "id": "nhv93etb74e.4020",
-                      "text": ")",
+                      "id": "nhv93etb74e.12671",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.12673",
+                      "text": "portorocha.com",
+                      "marks": {
+                        "link": "https://portorocha.com/"
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.12687",
+                      "text": ")"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.12688",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.12689",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.12690",
+                      "text": "Google & Porto Rocha · 2024–2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.12722",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.12723",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.12724",
+                      "text": "Documented Principle",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.12744",
+                      "text": " + "
+                    },
+                    {
+                      "id": "nhv93etb74e.12747",
+                      "text": "Observed Case Study",
                       "marks": {
                         "bold": true
                       }
@@ -1289,77 +1487,397 @@
               ]
             },
             {
-              "id": "nhv93etb74e.4021",
+              "id": "nhv93etb74e.12766",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.4022",
+                  "id": "nhv93etb74e.12767",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.4023",
-                      "text": "Minimalism + Expressiveness.",
-                      "marks": {
-                        "bold": true
-                      }
+                      "id": "nhv93etb74e.12768",
+                      "text": "Minimalist containers anchored by a single living focal mark ("
                     },
                     {
-                      "id": "nhv93etb74e.4051",
-                      "text": " Clean, uncluttered containers paired with a living catalyst ("
-                    },
-                    {
-                      "id": "nhv93etb74e.4113",
-                      "text": "the Spark",
+                      "id": "nhv93etb74e.12830",
+                      "text": "Spark",
                       "marks": {
                         "italic": true
                       }
                     },
                     {
-                      "id": "nhv93etb74e.4122",
-                      "text": "), tactile scaling, and fluid morphing/state feedback."
+                      "id": "nhv93etb74e.12835",
+                      "text": ") that signals state through fluid motion."
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.4176",
+              "id": "nhv93etb74e.12877",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.4177",
+                  "id": "nhv93etb74e.12878",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.4178",
-                      "text": "Balancing calm, uncluttered surfaces with a clear, responsive focal signal that communicates state changes smoothly ("
-                    },
+                      "id": "nhv93etb74e.12879",
+                      "text": "Avoid multi-color glowing gradients or oversized cards that compete with technical exam reading."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.12975",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.12976",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.12977",
+                  "type": "paragraph",
+                  "inline": [
                     {
-                      "id": "nhv93etb74e.4295",
-                      "text": "minimalism in appearance, expressiveness in behaviour",
+                      "id": "nhv93etb74e.12978",
+                      "text": "xAI Grok Bot",
                       "marks": {
-                        "italic": true
+                        "bold": true
                       }
                     },
                     {
-                      "id": "nhv93etb74e.4348",
+                      "id": "nhv93etb74e.12990",
+                      "text": " ("
+                    },
+                    {
+                      "id": "nhv93etb74e.12992",
+                      "text": "x.ai/news/designing-grok-bot",
+                      "marks": {
+                        "link": "https://x.ai/news/designing-grok-bot"
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.13020",
+                      "text": ")"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13021",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13022",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13023",
+                      "text": "xAI · 2025–2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13038",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13039",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13040",
+                      "text": "Documented Principle",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.13060",
+                      "text": " + "
+                    },
+                    {
+                      "id": "nhv93etb74e.13063",
+                      "text": "Observed Media",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13077",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13078",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13079",
+                      "text": "Monochrome workspace paired with simple 2D geometric marks readable at 16–32px and calm lifecycle states."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13184",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13185",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13186",
+                      "text": "Do not force eyes, mascot, or chat-bot tropes; static recognition must stand on its own."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.13274",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.13275",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13276",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13277",
+                      "text": "Readwise Reader",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.13292",
+                      "text": " ("
+                    },
+                    {
+                      "id": "nhv93etb74e.13294",
+                      "text": "docs.readwise.io",
+                      "marks": {
+                        "link": "https://docs.readwise.io/reader/docs/faqs/appearance"
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.13310",
+                      "text": ")"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13311",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13312",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13313",
+                      "text": "Readwise · 2025–2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13333",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13334",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13335",
+                      "text": "Documented Principle",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13355",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13356",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13357",
+                      "text": "Long-form reading ergonomics, typographic control, reduced chrome, paper-inspired tonal calm."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13450",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13451",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13452",
+                      "text": "Exclude highlighter/annotation workflows not in v0.1.0 ("
+                    },
+                    {
+                      "id": "nhv93etb74e.13508",
+                      "text": "R11",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.13511",
                       "text": ")."
                     }
                   ]
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.13513",
+          "type": "tableRow",
+          "children": [
             {
-              "id": "nhv93etb74e.4350",
+              "id": "nhv93etb74e.13514",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.4351",
+                  "id": "nhv93etb74e.13515",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.4352",
-                      "text": "Multi-color glowing gradients or oversized decorative cards that compete with technical exam content."
+                      "id": "nhv93etb74e.13516",
+                      "text": "Linear",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.13522",
+                      "text": " ("
+                    },
+                    {
+                      "id": "nhv93etb74e.13524",
+                      "text": "linear.app/now/behind-the-latest-design-refresh",
+                      "marks": {
+                        "link": "https://linear.app/now/behind-the-latest-design-refresh"
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.13571",
+                      "text": ")"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13572",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13573",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13574",
+                      "text": "Linear · 2026-03-12"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13593",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13594",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13595",
+                      "text": "Documented Principle",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.13615",
+                      "text": " + "
+                    },
+                    {
+                      "id": "nhv93etb74e.13618",
+                      "text": "Observed UI",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13629",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13630",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13631",
+                      "text": "Calmer monochrome surfaces, dimmer navigation, 1px hairline boundaries, high density without clutter."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13732",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13733",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13734",
+                      "text": "Avoid dark sci-fi marketing aesthetics or issue-tracker chrome."
                     }
                   ]
                 }
@@ -1368,78 +1886,116 @@
           ]
         },
         {
-          "id": "nhv93etb74e.4453",
+          "id": "nhv93etb74e.13797",
           "type": "tableRow",
           "children": [
             {
-              "id": "nhv93etb74e.4454",
+              "id": "nhv93etb74e.13798",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.4455",
+                  "id": "nhv93etb74e.13799",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.4456",
-                      "text": "xAI Grok Bot",
-                      "marks": {
-                        "bold": true
-                      }
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "nhv93etb74e.4468",
-              "type": "cell",
-              "children": [
-                {
-                  "id": "nhv93etb74e.4469",
-                  "type": "paragraph",
-                  "inline": [
-                    {
-                      "id": "nhv93etb74e.4470",
-                      "text": "Extreme contrast minimalism + living 2D mark.",
+                      "id": "nhv93etb74e.13800",
+                      "text": "Capacities",
                       "marks": {
                         "bold": true
                       }
                     },
                     {
-                      "id": "nhv93etb74e.4515",
-                      "text": " Strict black/white/gray workspace paired with simple 2D circular/dot-eye motifs readable at tiny sidebar scales and ambient lifecycle motion."
+                      "id": "nhv93etb74e.13810",
+                      "text": " ("
+                    },
+                    {
+                      "id": "nhv93etb74e.13812",
+                      "text": "capacities.io/blog/redesign",
+                      "marks": {
+                        "link": "https://capacities.io/blog/redesign"
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.13839",
+                      "text": ")"
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.4657",
+              "id": "nhv93etb74e.13840",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.4658",
+                  "id": "nhv93etb74e.13841",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.4659",
-                      "text": "Testing whether a minimal geometric mark or subtle living indicator stays legible at 16–24px in the sidebar and expresses calm presence without clutter."
+                      "id": "nhv93etb74e.13842",
+                      "text": "Capacities · 2025–2026"
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.4811",
+              "id": "nhv93etb74e.13864",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.4812",
+                  "id": "nhv93etb74e.13865",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.4813",
-                      "text": "Anthropomorphic/chat-bot tropes or playful distractions that undermine serious exam focus."
+                      "id": "nhv93etb74e.13866",
+                      "text": "Documented Principle",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.13886",
+                      "text": " + "
+                    },
+                    {
+                      "id": "nhv93etb74e.13889",
+                      "text": "Observed UI",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13900",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13901",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13902",
+                      "text": "Contextual workspace structure, clear sidebar/reading-pane separation, semantic use of color."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.13995",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.13996",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.13997",
+                      "text": "Exclude PKM graph/object-editing features outside v0.1.0 scope."
                     }
                   ]
                 }
@@ -1448,78 +2004,127 @@
           ]
         },
         {
-          "id": "nhv93etb74e.4903",
+          "id": "nhv93etb74e.14060",
           "type": "tableRow",
           "children": [
             {
-              "id": "nhv93etb74e.4904",
+              "id": "nhv93etb74e.14061",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.4905",
+                  "id": "nhv93etb74e.14062",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.4906",
-                      "text": "Readwise Reader / Linear / Notion",
-                      "marks": {
-                        "bold": true
-                      }
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "nhv93etb74e.4939",
-              "type": "cell",
-              "children": [
-                {
-                  "id": "nhv93etb74e.4940",
-                  "type": "paragraph",
-                  "inline": [
-                    {
-                      "id": "nhv93etb74e.4941",
-                      "text": "Content-first workspaces.",
+                      "id": "nhv93etb74e.14063",
+                      "text": "Crucial Exams",
                       "marks": {
                         "bold": true
                       }
                     },
                     {
-                      "id": "nhv93etb74e.4966",
-                      "text": " Monochromatic/low-saturation canvas, typography as structure instead of heavy borders, warm paper-inspired tones, fast frame-accurate transitions."
+                      "id": "nhv93etb74e.14076",
+                      "text": " ("
+                    },
+                    {
+                      "id": "nhv93etb74e.14078",
+                      "text": "crucialexams.com",
+                      "marks": {
+                        "link": "https://crucialexams.com/"
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.14094",
+                      "text": ")"
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.5113",
+              "id": "nhv93etb74e.14095",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.5114",
+                  "id": "nhv93etb74e.14096",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.5115",
-                      "text": "Typographic discipline for long-form reading + code/tables; subtle 1px structural boundaries; fast, weightless navigation feel."
+                      "id": "nhv93etb74e.14097",
+                      "text": "Crucial Exams · Public site"
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.5242",
+              "id": "nhv93etb74e.14124",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.5243",
+                  "id": "nhv93etb74e.14125",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.5244",
-                      "text": "Dark-mode sci-fi aesthetics (Linear) or block-editing chrome (Notion) that imply authoring tools not in v0.1.0."
+                      "id": "nhv93etb74e.14126",
+                      "text": "Observed Evidence",
+                      "marks": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.14143",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.14144",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.14145",
+                      "text": "Focused exam-prep framing and clear presentation of question stems and lettered options."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.14233",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.14234",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.14235",
+                      "text": "Exclude test-scoring, timers, and answer-checking states ("
+                    },
+                    {
+                      "id": "nhv93etb74e.14293",
+                      "text": "R8",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.14295",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.14297",
+                      "text": "R11",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.14300",
+                      "text": ")."
                     }
                   ]
                 }
@@ -1528,20 +2133,188 @@
           ]
         },
         {
-          "id": "nhv93etb74e.5355",
+          "id": "nhv93etb74e.14302",
           "type": "tableRow",
           "children": [
             {
-              "id": "nhv93etb74e.5356",
+              "id": "nhv93etb74e.14303",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.5357",
+                  "id": "nhv93etb74e.14304",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.5358",
-                      "text": "Designing Brand Identity (Wheeler & Meyerson) & The Futur",
+                      "id": "nhv93etb74e.14305",
+                      "text": "QConcursos / ExamTopics",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.14328",
+                      "text": " ("
+                    },
+                    {
+                      "id": "nhv93etb74e.14330",
+                      "text": "qconcursos.com",
+                      "marks": {
+                        "link": "https://www.qconcursos.com/"
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.14344",
+                      "text": ", "
+                    },
+                    {
+                      "id": "nhv93etb74e.14346",
+                      "text": "examtopics.com",
+                      "marks": {
+                        "link": "https://www.examtopics.com/"
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.14360",
+                      "text": ")"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.14361",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.14362",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.14363",
+                      "text": "QConcursos / ExamTopics · Public sites"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.14401",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.14402",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.14403",
+                      "text": "Observed Evidence",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.14420",
+                      "text": " (anti-reference)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.14437",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.14438",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.14439",
+                      "text": "Real-world Brazilian civil-service and IT exam portals."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.14494",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.14495",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.14496",
+                      "text": "Avoid:",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.14502",
+                      "text": " ad clutter, crowded filters, visual fatigue, and noisy gamification."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.14571",
+          "type": "tableRow",
+          "children": [
+            {
+              "id": "nhv93etb74e.14572",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.14573",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.14574",
+                      "text": "Designing Brand Identity",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.14598",
+                      "text": " (Wiley, 6th ed.)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.14615",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.14616",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.14617",
+                      "text": "Alina Wheeler & Rob Meyerson"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhv93etb74e.14645",
+              "type": "cell",
+              "children": [
+                {
+                  "id": "nhv93etb74e.14646",
+                  "type": "paragraph",
+                  "inline": [
+                    {
+                      "id": "nhv93etb74e.14647",
+                      "text": "Documented Methodology",
                       "marks": {
                         "bold": true
                       }
@@ -1551,59 +2324,32 @@
               ]
             },
             {
-              "id": "nhv93etb74e.5415",
+              "id": "nhv93etb74e.14669",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.5416",
+                  "id": "nhv93etb74e.14670",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.5417",
-                      "text": "Research → Strategy → Identity → Touchpoints → Guidelines; "
-                    },
-                    {
-                      "id": "nhv93etb74e.5476",
-                      "text": "Stylescapes",
-                      "marks": {
-                        "bold": true
-                      }
-                    },
-                    {
-                      "id": "nhv93etb74e.5487",
-                      "text": " to test concept, type, color, and context together before locking final assets."
+                      "id": "nhv93etb74e.14671",
+                      "text": "Research → Strategy → Identity → Touchpoints → Guidelines; prevents subjective taste-based rework."
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.5567",
+              "id": "nhv93etb74e.14769",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.5568",
+                  "id": "nhv93etb74e.14770",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.5569",
-                      "text": "Conceptually distinct directions (different theses and personalities, not mere intensity variations); recording discarded alternatives and rationale."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "nhv93etb74e.5718",
-              "type": "cell",
-              "children": [
-                {
-                  "id": "nhv93etb74e.5719",
-                  "type": "paragraph",
-                  "inline": [
-                    {
-                      "id": "nhv93etb74e.5720",
-                      "text": "Agency-scale multi-touchpoint bloat (packaging, merch, marketing sites) irrelevant to a personal study prototype."
+                      "id": "nhv93etb74e.14771",
+                      "text": "Scale down agency-level touchpoints (merch/packaging) to fit a personal study prototype."
                     }
                   ]
                 }
@@ -1627,84 +2373,642 @@
       ]
     },
     {
-      "id": "nhv93etb74e.5853",
+      "id": "nhv93etb74e.14859",
       "type": "list",
       "attrs": {
         "kind": "bullet"
       },
       "children": [
         {
-          "id": "nhv93etb74e.5854",
+          "id": "nhv93etb74e.14860",
           "type": "listItem",
           "children": [
             {
-              "id": "nhv93etb74e.5855",
+              "id": "nhv93etb74e.14861",
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "nhv93etb74e.5856",
+                  "id": "nhv93etb74e.14862",
+                  "text": "Exams Archive — Brand Identity & Color Systems (2026-11-27):",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.14922",
+                  "text": " "
+                },
+                {
+                  "id": "nhv93etb74e.14923",
+                  "text": "brand-identity-color-systems-2026-11-27.md",
+                  "marks": {
+                    "link": "https://github.com/ianmaciel7/exams-app-archive/blob/main/docs/references/ui-ux-research-sources/brand-identity-color-systems-2026-11-27.md"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.14965",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.14966",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.14967",
+                  "text": "Exams Archive — Award-Backed Art Direction (2025–2026):",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.15022",
+                  "text": " "
+                },
+                {
+                  "id": "nhv93etb74e.15023",
+                  "text": "award-backed-art-direction-2025-2026.md",
+                  "marks": {
+                    "link": "https://github.com/ianmaciel7/exams-app-archive/blob/main/docs/references/ui-ux-research-sources/award-backed-art-direction-2025-2026.md"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.15062",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.15063",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.15064",
+                  "text": "Exams Archive — Design Foundations & State Transitions (2026-11-25):",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.15132",
+                  "text": " "
+                },
+                {
+                  "id": "nhv93etb74e.15133",
+                  "text": "design-foundations-and-state-transitions-2026-11-25.md",
+                  "marks": {
+                    "link": "https://github.com/ianmaciel7/exams-app-archive/blob/main/docs/references/ui-ux-research-sources/design-foundations-and-state-transitions-2026-11-25.md"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.15187",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.15188",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.15189",
                   "text": "Anthropic AI-Native SDLC & Artifacts:",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.5893",
-                  "text": " Anthropic documentation on Intent/Spec/Plan/Build artifact workflows, Claude Projects ("
+                  "id": "nhv93etb74e.15226",
+                  "text": " Official docs on Stage 2 (Design), Claude Projects, and built-in Artifacts (standalone Claude Design sunsets 2026-12-14)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.15348",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.15349",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.15350",
+                  "text": "Open Artifact 0.17.0 Runtime:",
+                  "marks": {
+                    "bold": true
+                  }
                 },
                 {
-                  "id": "nhv93etb74e.5981",
-                  "text": "CLAUDE.md",
+                  "id": "nhv93etb74e.15379",
+                  "text": " Local type registry ("
+                },
+                {
+                  "id": "nhv93etb74e.15401",
+                  "text": "docs",
                   "marks": {
                     "code": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.5990",
-                  "text": "), and built-in Artifact types ("
-                },
-                {
-                  "id": "nhv93etb74e.6022",
-                  "text": "Docs",
-                  "marks": {
-                    "code": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6026",
+                  "id": "nhv93etb74e.15405",
                   "text": ", "
                 },
                 {
-                  "id": "nhv93etb74e.6028",
-                  "text": "Design",
+                  "id": "nhv93etb74e.15407",
+                  "text": "design",
                   "marks": {
                     "code": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.6034",
+                  "id": "nhv93etb74e.15413",
                   "text": ", "
                 },
                 {
-                  "id": "nhv93etb74e.6036",
-                  "text": "Whiteboards",
+                  "id": "nhv93etb74e.15415",
+                  "text": "motion",
                   "marks": {
                     "code": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.6047",
+                  "id": "nhv93etb74e.15421",
                   "text": ", "
                 },
                 {
-                  "id": "nhv93etb74e.6049",
-                  "text": "Code/Interactive",
+                  "id": "nhv93etb74e.15423",
+                  "text": "page",
                   "marks": {
                     "code": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.6065",
+                  "id": "nhv93etb74e.15427",
+                  "text": ", "
+                },
+                {
+                  "id": "nhv93etb74e.15429",
+                  "text": "design-system",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.15442",
+                  "text": ")."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.15444",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.15445",
+          "text": "5. Previous Explorations Recovered from Exams Archive & Git History"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.15512",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "nhv93etb74e.15513",
+          "text": "To avoid repeating past rework, these previously explored identities were recovered from repository history ("
+        },
+        {
+          "id": "nhv93etb74e.15622",
+          "text": "PR #34–#37",
+          "marks": {
+            "code": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.15632",
+          "text": ", "
+        },
+        {
+          "id": "nhv93etb74e.15634",
+          "text": "9fe5702b",
+          "marks": {
+            "code": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.15642",
+          "text": ") and are "
+        },
+        {
+          "id": "nhv93etb74e.15652",
+          "text": "explicitly retired",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.15670",
+          "text": ":"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.15671",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "nhv93etb74e.15672",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.15673",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.15674",
+                  "text": "First Brand Guidelines proposal",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.15705",
+                  "text": " ("
+                },
+                {
+                  "id": "nhv93etb74e.15707",
+                  "text": "claude.ai/artifact/HwgBwNkiGVFRt49VtAm578",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.15748",
+                  "text": "): Proposed guidelines before grounded research/strategy; superseded."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.15817",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.15818",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.15819",
+                  "text": "\"Leia no seu ritmo\" & PR #34",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.15847",
+                  "text": " ("
+                },
+                {
+                  "id": "nhv93etb74e.15849",
+                  "text": "claude.ai/artifact/Uf94W67DG4MVWuL1mcLXn4",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.15890",
+                  "text": "): Explored "
+                },
+                {
+                  "id": "nhv93etb74e.15902",
+                  "text": "Atlas, Horizonte, Vetor, Mono, Intervalo e Dobra, Linha, Margem, Vinco",
+                  "marks": {
+                    "italic": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.15972",
+                  "text": ". Retired because visual marks were drafted before strategy alignment and diverged across 4 vs. 5 boards."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.16077",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.16078",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.16079",
+                  "text": "Restructured Brand Exploration — PR #36",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16118",
+                  "text": " ("
+                },
+                {
+                  "id": "nhv93etb74e.16120",
+                  "text": "claude.ai/artifact/FcPJErU9Pmvk5yp3ysuSeG",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16161",
+                  "text": "): Explored "
+                },
+                {
+                  "id": "nhv93etb74e.16173",
+                  "text": "Marginalia, Gauge, Hush, Presence",
+                  "marks": {
+                    "italic": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16206",
+                  "text": " across 36 boards. Deleted in PR #37 due to disproportionate bloat, missing Design Brief 2026, and uncommitted "
+                },
+                {
+                  "id": "nhv93etb74e.16317",
+                  "text": "/_blob/",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16324",
+                  "text": " image errors."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.16338",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.16339",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.16340",
+                  "text": "Earlier v0.1.0 ",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16355",
+                  "text": "Quiet Editorial Proctor",
+                  "marks": {
+                    "bold": true,
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16378",
+                  "text": " ("
+                },
+                {
+                  "id": "nhv93etb74e.16380",
+                  "text": "9fe5702b",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16388",
+                  "text": "): Tied to superseded Stage 11 wireframes ("
+                },
+                {
+                  "id": "nhv93etb74e.16431",
+                  "text": "Retry",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16436",
+                  "text": " / answer-checking buttons) that violate the approved "
+                },
+                {
+                  "id": "nhv93etb74e.16490",
+                  "text": "Intent",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16496",
+                  "text": " and "
+                },
+                {
+                  "id": "nhv93etb74e.16501",
+                  "text": "Spec",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16505",
+                  "text": " ("
+                },
+                {
+                  "id": "nhv93etb74e.16507",
+                  "text": "R8",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16509",
+                  "text": ", "
+                },
+                {
+                  "id": "nhv93etb74e.16511",
+                  "text": "R11",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16514",
+                  "text": ")."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.16516",
+      "type": "paragraph",
+      "attrs": {
+        "heading": 2
+      },
+      "inline": [
+        {
+          "id": "nhv93etb74e.16517",
+          "text": "6. Impeccable Workflow Integration & Applied Skills"
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.16568",
+      "type": "list",
+      "attrs": {
+        "kind": "bullet"
+      },
+      "children": [
+        {
+          "id": "nhv93etb74e.16569",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.16570",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.16571",
+                  "text": "Impeccable (",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16583",
+                  "text": "v4.3.1",
+                  "marks": {
+                    "bold": true,
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16589",
+                  "text": ") without duplicating truth:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16617",
+                  "text": " Do "
+                },
+                {
+                  "id": "nhv93etb74e.16621",
+                  "text": "not",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16624",
+                  "text": " create "
+                },
+                {
+                  "id": "nhv93etb74e.16632",
+                  "text": "PRODUCT.md",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16642",
+                  "text": " or "
+                },
+                {
+                  "id": "nhv93etb74e.16646",
+                  "text": "DESIGN.md",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16655",
+                  "text": " as competing sources of truth. When running Impeccable "
+                },
+                {
+                  "id": "nhv93etb74e.16711",
+                  "text": "critique",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16719",
+                  "text": " or "
+                },
+                {
+                  "id": "nhv93etb74e.16723",
+                  "text": "audit",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16728",
+                  "text": " workflows, generate temporary Markdown exports from "
+                },
+                {
+                  "id": "nhv93etb74e.16781",
+                  "text": "artifacts/intent",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16797",
+                  "text": " and "
+                },
+                {
+                  "id": "nhv93etb74e.16802",
+                  "text": "artifacts/spec",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16816",
+                  "text": " on demand ("
+                },
+                {
+                  "id": "nhv93etb74e.16828",
+                  "text": "docs/scripts/cli.mjs export ... --out <temp>",
+                  "marks": {
+                    "code": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.16872",
                   "text": ")."
                 }
               ]
@@ -1712,315 +3016,100 @@
           ]
         },
         {
-          "id": "nhv93etb74e.6067",
+          "id": "nhv93etb74e.16874",
           "type": "listItem",
           "children": [
             {
-              "id": "nhv93etb74e.6068",
+              "id": "nhv93etb74e.16875",
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "nhv93etb74e.6069",
-                  "text": "Open Artifact 0.17.0 Runtime:",
+                  "id": "nhv93etb74e.16876",
+                  "text": "Applied skills & versions in this audit:",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.6098",
-                  "text": " Local type registry ("
-                },
-                {
-                  "id": "nhv93etb74e.6120",
-                  "text": "Artifact {action: \"list\", scope: \"types\"}",
-                  "marks": {
-                    "code": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6161",
-                  "text": ") verifying "
-                },
-                {
-                  "id": "nhv93etb74e.6173",
-                  "text": "docs",
-                  "marks": {
-                    "code": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6177",
-                  "text": ", "
-                },
-                {
-                  "id": "nhv93etb74e.6179",
-                  "text": "design",
-                  "marks": {
-                    "code": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6185",
-                  "text": ", "
-                },
-                {
-                  "id": "nhv93etb74e.6187",
-                  "text": "motion",
-                  "marks": {
-                    "code": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6193",
-                  "text": ", "
-                },
-                {
-                  "id": "nhv93etb74e.6195",
-                  "text": "page",
-                  "marks": {
-                    "code": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6199",
-                  "text": ", "
-                },
-                {
-                  "id": "nhv93etb74e.6201",
-                  "text": "whiteboard",
-                  "marks": {
-                    "code": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6211",
-                  "text": ", "
-                },
-                {
-                  "id": "nhv93etb74e.6213",
-                  "text": "sheets",
-                  "marks": {
-                    "code": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6219",
-                  "text": ", "
-                },
-                {
-                  "id": "nhv93etb74e.6221",
-                  "text": "data",
-                  "marks": {
-                    "code": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6225",
-                  "text": ", "
-                },
-                {
-                  "id": "nhv93etb74e.6227",
-                  "text": "slides",
-                  "marks": {
-                    "code": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6233",
-                  "text": ", "
-                },
-                {
-                  "id": "nhv93etb74e.6235",
-                  "text": "design-system",
-                  "marks": {
-                    "code": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6248",
-                  "text": "."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "nhv93etb74e.6249",
-          "type": "listItem",
-          "children": [
-            {
-              "id": "nhv93etb74e.6250",
-              "type": "paragraph",
-              "inline": [
-                {
-                  "id": "nhv93etb74e.6251",
-                  "text": "Alina Wheeler & Rob Meyerson:",
-                  "marks": {
-                    "bold": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6280",
+                  "id": "nhv93etb74e.16916",
                   "text": " "
                 },
                 {
-                  "id": "nhv93etb74e.6281",
-                  "text": "Designing Brand Identity: A Comprehensive Guide to the World of Brands and Branding",
+                  "id": "nhv93etb74e.16917",
+                  "text": "open-artifact",
                   "marks": {
-                    "italic": true
+                    "code": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.6364",
-                  "text": " (6th ed., Wiley) — 5-phase methodology."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "nhv93etb74e.6404",
-          "type": "listItem",
-          "children": [
-            {
-              "id": "nhv93etb74e.6405",
-              "type": "paragraph",
-              "inline": [
+                  "id": "nhv93etb74e.16930",
+                  "text": " ("
+                },
                 {
-                  "id": "nhv93etb74e.6406",
-                  "text": "The Futur (Chris Do):",
+                  "id": "nhv93etb74e.16932",
+                  "text": "0.17.0",
                   "marks": {
-                    "bold": true
+                    "code": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.6427",
-                  "text": " Stylescapes methodology for visual direction alignment prior to final identity production."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "nhv93etb74e.6518",
-          "type": "listItem",
-          "children": [
-            {
-              "id": "nhv93etb74e.6519",
-              "type": "paragraph",
-              "inline": [
+                  "id": "nhv93etb74e.16938",
+                  "text": "), "
+                },
                 {
-                  "id": "nhv93etb74e.6520",
-                  "text": "Apple:",
+                  "id": "nhv93etb74e.16941",
+                  "text": "impeccable",
                   "marks": {
-                    "bold": true
+                    "code": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.6526",
-                  "text": " "
+                  "id": "nhv93etb74e.16951",
+                  "text": " ("
                 },
                 {
-                  "id": "nhv93etb74e.6527",
-                  "text": "Human Interface Guidelines",
+                  "id": "nhv93etb74e.16953",
+                  "text": "v4.3.1",
                   "marks": {
-                    "italic": true
+                    "code": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.6553",
-                  "text": " — Clarity, Deference, Depth, and typography/2D flatness rules for prolonged reading."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "nhv93etb74e.6638",
-          "type": "listItem",
-          "children": [
-            {
-              "id": "nhv93etb74e.6639",
-              "type": "paragraph",
-              "inline": [
+                  "id": "nhv93etb74e.16959",
+                  "text": "), "
+                },
                 {
-                  "id": "nhv93etb74e.6640",
-                  "text": "Google:",
+                  "id": "nhv93etb74e.16962",
+                  "text": "especialista-ui-ux",
                   "marks": {
-                    "bold": true
+                    "code": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.6647",
-                  "text": " "
+                  "id": "nhv93etb74e.16980",
+                  "text": " (local plugin), "
                 },
                 {
-                  "id": "nhv93etb74e.6648",
-                  "text": "Gemini Visual Design / Neural Expressive",
+                  "id": "nhv93etb74e.16997",
+                  "text": "visual-evidence-discovery",
                   "marks": {
-                    "italic": true
+                    "code": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.6688",
-                  "text": " — Spark catalyst, tactile minimalism, and expressive motion."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "nhv93etb74e.6749",
-          "type": "listItem",
-          "children": [
-            {
-              "id": "nhv93etb74e.6750",
-              "type": "paragraph",
-              "inline": [
+                  "id": "nhv93etb74e.17022",
+                  "text": " (local plugin), and "
+                },
                 {
-                  "id": "nhv93etb74e.6751",
-                  "text": "xAI:",
+                  "id": "nhv93etb74e.17043",
+                  "text": "archive-research",
                   "marks": {
-                    "bold": true
+                    "code": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.6755",
-                  "text": " "
-                },
-                {
-                  "id": "nhv93etb74e.6756",
-                  "text": "Grok Bot",
-                  "marks": {
-                    "italic": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6764",
-                  "text": " design & motion notes — high-contrast monochrome workspace, small-scale 2D mark legibility, and ambient lifecycle behaviour."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "nhv93etb74e.6889",
-          "type": "listItem",
-          "children": [
-            {
-              "id": "nhv93etb74e.6890",
-              "type": "paragraph",
-              "inline": [
-                {
-                  "id": "nhv93etb74e.6891",
-                  "text": "Readwise Reader, Linear, Notion:",
-                  "marks": {
-                    "bold": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.6923",
-                  "text": " Comparative analysis of distraction-free reading, typographic hierarchy, and low-chrome workspaces."
+                  "id": "nhv93etb74e.17059",
+                  "text": " (local plugin)."
                 }
               ]
             }

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>11-Dimension Visual Analysis</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #ffffff; color: #161615; }
+    .wrap { padding: 34px 40px; display: flex; flex-direction: column; gap: 18px; }
+    .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #64645f; }
+    h1 { margin: 4px 0 0; font-size: 24px; letter-spacing: -0.02em; }
+    .sub { margin: 4px 0 0; font-size: 12.5px; color: #52524d; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .dim { background: #f8f8f6; border: 1px solid #e4e4df; border-radius: 10px; padding: 13px 14px; display: flex; flex-direction: column; gap: 5px; }
+    .dim h2 { margin: 0; font-size: 13px; color: #161615; }
+    .dim p { margin: 0; font-size: 11.8px; line-height: 1.42; color: #40403b; }
+    .badge { display: inline-block; align-self: flex-start; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 4px; background: #e8e8e2; color: #2b2b28; }
+  </style>
+</helmet>
+<div class="wrap">
+  <div>
+    <div class="eyebrow">Overview &amp; Comparisons · Structural Breakdown</div>
+    <h1>11-Dimension Visual Benchmark Analysis</h1>
+    <p class="sub">Separate evaluation of visual dimensions across Apple HIG, Gemini, Grok Bot, Readwise, Linear, Capacities, and exam portals (documented principles &amp; public observations; no unauthorized third-party media committed).</p>
+  </div>
+
+  <div class="grid">
+    <div class="dim"><span class="badge">01 · Typography</span><h2>Editorial + Technical Scale</h2><p>Readwise &amp; Apple HIG prioritize readable body scale (16–18px) and line height; Linear pairs crisp sans UI with tabular/code precision.</p></div>
+    <div class="dim"><span class="badge">02 · Composition</span><h2>Two-Region Focus</h2><p>Capacities &amp; Linear keep sidebar navigation anchored and secondary, giving the primary reading/content pane full visual priority.</p></div>
+    <div class="dim"><span class="badge">03 · Colors</span><h2>Neutral-First Restraint</h2><p>Monochrome/low-saturation surfaces (Linear, Grok workspace, Readwise) prevent color fatigue; accent hue signals focus without noise.</p></div>
+    <div class="dim"><span class="badge">04 · Geometry</span><h2>16–32px Silhouette Clarity</h2><p>Gemini Spark &amp; Grok 2D circular motifs prove simple geometric silhouettes stay recognizable at favicon/rail scales.</p></div>
+    <div class="dim"><span class="badge">05 · Iconography</span><h2>Semantic Vector Precision</h2><p>Apple SF Symbols &amp; Linear icons use consistent stroke weight and zero decorative emojis for UI clarity.</p></div>
+    <div class="dim"><span class="badge">06 · Surfaces</span><h2>Flat 2D Reading Plane</h2><p>Apple HIG warns against 3D/heavy effects on prolonged reading text; warm paper or clean neutral surfaces reduce glare.</p></div>
+    <div class="dim"><span class="badge">07 · Spacing</span><h2>Breathing Room as Structure</h2><p>Notion &amp; Readwise use generous margins and vertical rhythm instead of heavy boxes to separate dense content.</p></div>
+    <div class="dim"><span class="badge">08 · Borders</span><h2>1px Hairline Boundaries</h2><p>Linear &amp; Capacities use subtle 1px tonal seams rather than thick card outlines that fragment reading.</p></div>
+    <div class="dim"><span class="badge">09 · Shadows</span><h2>Minimal Elevation</h2><p>Shadows are reserved for transient mobile drawers/overlays—never around static exam question blocks.</p></div>
+    <div class="dim"><span class="badge">10 · Density</span><h2>Controlled Technical Density</h2><p>Crucial Exams avoids QConcursos/ExamTopics ad &amp; filter clutter; dense SQL/tables stay readable through clear alignment.</p></div>
+    <div class="dim"><span class="badge">11 · Visual &amp; Animated ID</span><h2>Static-First, Alive in Behaviour</h2><p>Static mark must work at 16–32px without motion; optional living behaviour (Gemini/Grok) complements rather than gates recognition.</p></div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1120,"height":720}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

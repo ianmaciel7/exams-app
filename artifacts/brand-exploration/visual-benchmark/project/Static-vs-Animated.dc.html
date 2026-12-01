@@ -10,15 +10,17 @@
 <helmet>
   <style>
     body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f7f7f5; color: #161615; }
-    .wrap { padding: 36px 44px; display: flex; flex-direction: column; gap: 22px; }
+    .wrap { padding: 36px 44px; display: flex; flex-direction: column; gap: 20px; }
     .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #64645f; }
     h1 { margin: 4px 0 0; font-size: 26px; letter-spacing: -0.02em; }
     .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-    .panel { background: #ffffff; border: 1px solid #e4e4e0; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
-    .panel h2 { margin: 0; font-size: 17px; }
-    .row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 12px; background: #f7f7f5; border-radius: 8px; font-size: 12.5px; line-height: 1.4; }
+    .panel { background: #ffffff; border: 1px solid #e4e4e0; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+    .panel h2 { margin: 0; font-size: 16px; }
+    .row { display: flex; justify-content: space-between; gap: 12px; padding: 9px 12px; background: #f7f7f5; border-radius: 8px; font-size: 12.2px; line-height: 1.4; }
     .badge { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #161615; color: #ffffff; align-self: flex-start; }
-    .rule { background: #161615; color: #f7f7f5; border-radius: 10px; padding: 14px 18px; font-size: 12.5px; line-height: 1.45; }
+    .sources { background: #ffffff; border: 1px solid #e4e4e0; border-radius: 12px; padding: 14px 18px; font-size: 12px; line-height: 1.5; color: #363632; }
+    .sources a { color: #1d4ed8; font-weight: 600; text-decoration: none; }
+    .rule { background: #161615; color: #f7f7f5; border-radius: 10px; padding: 14px 18px; font-size: 12.2px; line-height: 1.45; }
   </style>
 </helmet>
 <div class="wrap">
@@ -29,28 +31,35 @@
 
   <div class="cols">
     <div class="panel">
-      <span class="badge">Static Identity</span>
+      <span class="badge">Static Brand Identity</span>
       <h2>Mark, Wordmark &amp; Surface</h2>
-      <div class="row"><strong>Small-Size Legibility:</strong><span>Must read clearly at 16px favicon &amp; 24px sidebar header (Apple HIG, Grok Bot).</span></div>
-      <div class="row"><strong>Light &amp; Dark Contrast:</strong><span>Works in pure monochrome before any accent color is applied.</span></div>
-      <div class="row"><strong>Reading Restraint:</strong><span>Content plane stays strictly 2D and uncluttered (Readwise, Apple HIG).</span></div>
+      <div class="row"><strong>16–32px Legibility:</strong><span>Must read unmistakably at 16px favicon &amp; 20–32px sidebar header without animation.</span></div>
+      <div class="row"><strong>Light &amp; Dark Contrast:</strong><span>Works in pure monochrome before any accent color is applied (WCAG 2.2 AA).</span></div>
+      <div class="row"><strong>Editorial + Technical Plane:</strong><span>Content plane stays strictly 2D and uncluttered (Apple HIG, Readwise, Linear).</span></div>
     </div>
 
     <div class="panel">
       <span class="badge">Animated Identity (Optional)</span>
-      <h2>Brand Behaviour vs. Product Motion</h2>
-      <div class="row"><strong>Brand Motion Probe:</strong><span>Tests whether a mark/character has idle, focus, or transition expression (Gemini, Grok Bot).</span></div>
-      <div class="row"><strong>Non-Mandatory Rule:</strong><span>Neither animation nor a character is forced if static clarity is stronger.</span></div>
-      <div class="row"><strong>Motion System Boundary:</strong><span>UI transitions &amp; reduced-motion rules belong to the later Motion approval point.</span></div>
+      <h2>Brand Motion vs. Product Motion System</h2>
+      <div class="row"><strong>Animated Brandmark / Living ID:</strong><span>Expressive, organic, state-driven behaviour (morphing, spring, idle/focus) studied in Block D.</span></div>
+      <div class="row"><strong>Character Investigation:</strong><span>Minimalist 2D character is studied as an option, never forced (no mandatory eyes/mascot).</span></div>
+      <div class="row"><strong>Evidence Rule:</strong><span>Motion is analyzed from real videos/demos—never deduced from static screenshots.</span></div>
     </div>
   </div>
 
+  <div class="sources">
+    <strong>Verified Motion &amp; Case Study Sources (Video / Interactive Demos):</strong>
+    <a href="https://x.ai/news/designing-grok-bot" target="_blank" rel="noopener">xAI — Designing Grok Bot</a> (official motion clips &amp; lifecycle states) ·
+    <a href="https://portorocha.com/" target="_blank" rel="noopener">Porto Rocha — Google Gemini</a> (kinetic Spark reels, featured on Brand New &amp; Forward Festival) ·
+    <a href="https://linear.app/now/behind-the-latest-design-refresh" target="_blank" rel="noopener">Linear — 2026 UI Refresh</a> (navigation &amp; chrome restraint).
+  </div>
+
   <div class="rule">
-    <strong>Next Gate Boundary:</strong> This Visual Benchmark documents existing references and evaluation criteria only. Original concepts will be explored in <em>Creative Directions</em> only after owner approval of Block A.
+    <strong>Next Gate Boundary:</strong> Visual Benchmark documents existing references and motion sources only. Original concepts belong to <em>Creative Directions</em> only after owner approval of Research &amp; Strategy + Visual Benchmark.
   </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1120,"height":680}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1120,"height":700}}'>
 class Component extends DCLogic {}
 </script>
 </body>

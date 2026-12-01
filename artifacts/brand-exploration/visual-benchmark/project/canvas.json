@@ -40,6 +40,14 @@
       "title": "Comparison Matrix",
       "page": "overview"
     },
+    "Dimension-Matrix.dc.html": {
+      "x": 0,
+      "y": 760,
+      "w": 1120,
+      "h": 720,
+      "title": "11-Dimension Visual Analysis",
+      "page": "overview"
+    },
     "Ref-Apple-HIG.dc.html": {
       "x": 0,
       "y": 0,
@@ -72,11 +80,27 @@
       "title": "Readwise, Linear & Notion",
       "page": "references"
     },
+    "Ref-Capacities.dc.html": {
+      "x": 0,
+      "y": 1520,
+      "w": 920,
+      "h": 640,
+      "title": "Capacities",
+      "page": "references"
+    },
+    "Ref-Exam-Platforms.dc.html": {
+      "x": 1000,
+      "y": 1520,
+      "w": 920,
+      "h": 640,
+      "title": "Crucial Exams, QConcursos & ExamTopics",
+      "page": "references"
+    },
     "Static-vs-Animated.dc.html": {
       "x": 0,
       "y": 0,
       "w": 1120,
-      "h": 680,
+      "h": 700,
       "title": "Static vs Animated Identity",
       "page": "static-animated"
     }
@@ -84,10 +108,13 @@
   "order": [
     "Main.dc.html",
     "Comparison-Matrix.dc.html",
+    "Dimension-Matrix.dc.html",
     "Ref-Apple-HIG.dc.html",
     "Ref-Google-Gemini.dc.html",
     "Ref-xAI-Grok-Bot.dc.html",
     "Ref-Reading-Workspaces.dc.html",
+    "Ref-Capacities.dc.html",
+    "Ref-Exam-Platforms.dc.html",
     "Static-vs-Animated.dc.html"
   ],
   "notes": {},

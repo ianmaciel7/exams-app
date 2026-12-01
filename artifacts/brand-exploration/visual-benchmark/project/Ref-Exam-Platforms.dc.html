@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Crucial Exams, QConcursos &amp; ExamTopics</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f7f7f5; color: #161615; }
+    .wrap { padding: 36px 40px; display: flex; flex-direction: column; gap: 18px; }
+    .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 1px solid #e2e2dc; padding-bottom: 14px; }
+    .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #64645f; }
+    h1 { margin: 4px 0 0; font-size: 23px; letter-spacing: -0.02em; }
+    .meta { font-size: 12px; color: #64645f; text-align: right; line-height: 1.5; }
+    .meta a { color: #1d4ed8; text-decoration: none; font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .card { background: #ffffff; border: 1px solid #e2e2dc; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+    .tag { display: inline-block; align-self: flex-start; font-size: 10.5px; font-weight: 700; padding: 2px 7px; border-radius: 6px; }
+    .adopt { background: #e8f5e9; color: #1b5e20; }
+    .avoid { background: #fdecea; color: #8c1d18; }
+    .card h2 { margin: 0; font-size: 15px; }
+    .card p { margin: 0; font-size: 12px; line-height: 1.45; color: #40403b; }
+    .footer { background: #161615; color: #f7f7f5; border-radius: 10px; padding: 13px 16px; font-size: 12.2px; line-height: 1.45; }
+  </style>
+</helmet>
+<div class="wrap">
+  <div class="head">
+    <div>
+      <div class="eyebrow">Visual Reference 06 · Exam-Prep Domain Benchmark</div>
+      <h1>Crucial Exams · QConcursos · ExamTopics</h1>
+    </div>
+    <div class="meta">
+      <div><strong>Sources:</strong> <a href="https://crucialexams.com/" target="_blank" rel="noopener">crucialexams.com</a> · <a href="https://www.qconcursos.com/" target="_blank" rel="noopener">qconcursos.com</a> · <a href="https://www.examtopics.com/" target="_blank" rel="noopener">examtopics.com</a></div>
+      <div><strong>Evidence:</strong> Public sites (no unauthorized captures committed)</div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <span class="tag adopt">Adapt · Study Framing</span>
+      <h2>Crucial Exams</h2>
+      <p>Clean question-stem framing and clear lettered option hierarchy that keeps attention on the technical problem.</p>
+      <p><strong>Avoid:</strong> Timers, scoring badges, and interactive answer checking (`R8`, `R11`).</p>
+    </div>
+    <div class="card">
+      <span class="tag avoid">Anti-Reference · Visual Noise</span>
+      <h2>QConcursos</h2>
+      <p>Real Brazilian civil-service exam domain (`concursos`), but heavy filter bars, dense metadata, and portal chrome induce fatigue.</p>
+      <p><strong>Avoid:</strong> Crowded toolbars, promotional banners, and noisy gamification.</p>
+    </div>
+    <div class="card">
+      <span class="tag avoid">Anti-Reference · Clutter</span>
+      <h2>ExamTopics</h2>
+      <p>Demonstrates high-volume technical questions, but ads, comment threads, and competing UI blocks fragment focus.</p>
+      <p><strong>Avoid:</strong> Multi-column ad clutter, visual inconsistency, and unstyled tables.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <strong>Domain Takeaway:</strong> Exams App differentiates itself by pairing Crucial Exams' clean question focus with Editorial Calm + Technical Precision—eliminating the portal noise of QConcursos and ExamTopics.
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":920,"height":640}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>
