@@ -108,12 +108,9 @@ tr:last-child td{border-bottom:0}tr:first-child td{font-weight:600;background:va
 /* ExamTopics-style reading list + living avatars */
 .av{width:44px;height:44px;display:block;flex:none;overflow:visible;transition:transform .5s var(--spring);cursor:pointer}
 .item .av,.card .av{width:44px;height:44px}.item{grid-template-columns:44px 1fr}
-.av .eyes{transition:transform .18s var(--ease);transform:translate(var(--ex,0px),var(--ey,0px))}
-.av .ex-eye{transform-box:fill-box;transform-origin:center;animation:ex-blink 4.6s infinite;animation-delay:var(--bd,0s)}
-.item:hover .av,.card:hover .av{transform:scale(1.1) rotate(-6deg)}
+.av .ex-eye{transform-box:fill-box;transform-origin:center}
 .av.bounce{animation:squash .6s var(--spring)}
 @keyframes squash{0%{transform:scale(1)}25%{transform:scale(1.18,.8)}55%{transform:scale(.9,1.14) translateY(-6px)}100%{transform:scale(1)}}
-.av.idle{animation:bob 4.5s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-3px) rotate(2deg)}}
 .hero>.av{width:112px;height:112px;margin-bottom:10px}
 .top .av{width:30px;height:30px}
@@ -133,6 +130,26 @@ tr:last-child td{border-bottom:0}tr:first-child td{font-weight:600;background:va
 .pagehead b{font-size:15px;color:var(--ink);font-weight:600}
 .nav{justify-content:center}
 @keyframes ex-blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+
+/* avatar personalities (mirrors design-system Animated brand identity) */
+.av .b{transform-box:fill-box;transform-origin:center}
+.av .eyes{transform:translate(var(--ex,0px),var(--ey,0px)) scale(1,var(--es,1));transform-box:fill-box;transform-origin:center;transition:transform .2s var(--ease)}
+.av[data-p=curious] .b{animation:av-bob 3.4s ease-in-out infinite}
+.av[data-p=curious] .ex-eye{animation:ex-blink 5s infinite}
+.av[data-p=curious]:hover{--es:1.18}
+.av[data-p=shy] .b{animation:av-sway 5.2s ease-in-out infinite}
+.av[data-p=shy] .ex-eye{animation:av-dblink 3.6s infinite}
+.av[data-p=shy]:hover{--es:.5;transform:scale(.94)}
+.av[data-p=playful] .b{animation:av-hop 1.9s ease-in-out infinite}
+.av[data-p=playful] .ex-eye{animation:ex-blink 2.8s infinite}
+.av[data-p=playful]:hover{animation:av-wiggle .6s var(--spring)}
+.av[data-p=playful] .eyes{transition-duration:.5s;transition-timing-function:var(--spring)}
+.item:hover .av[data-p=curious]{transform:scale(1.1) rotate(-5deg)}
+@keyframes av-bob{50%{transform:translateY(-3px)}}
+@keyframes av-sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes av-hop{0%,55%,100%{transform:translateY(0) scale(1)}15%{transform:translateY(-6px) scale(.96,1.05)}30%{transform:translateY(0) scale(1.08,.9)}}
+@keyframes av-wiggle{0%{transform:rotate(0)}25%{transform:rotate(-14deg) scale(1.1)}55%{transform:rotate(10deg) scale(1.1)}80%{transform:rotate(-4deg)}100%{transform:none}}
+@keyframes av-dblink{0%,86%,100%{transform:scaleY(1)}88%,92%{transform:scaleY(.1)}90%,94%{transform:scaleY(1)}}
 @media (max-width:760px){
   body{padding:0;display:block}
   .app{height:100dvh;width:100%;border-radius:0;display:block;position:relative;animation:none}
@@ -167,20 +184,19 @@ tr:last-child td{border-bottom:0}tr:first-child td{font-weight:600;background:va
 <script>
 (function(){
 const EX=(window.EXAMS||[]).slice(), PER=10;
-const COLOR={'dataprev-2026':'#8b5cf6','ppsa-2025':'#22c55e'};
-const SHAPE='M24 3C36 3 45 12 45 24S37 45 24 45 3 36 3 24 12 3 24 3z';
+const COLOR={'dataprev-2026':'#8b5cf6','ppsa-2025':'#22c55e','logo':'#f97316'};
+const PERSONA={'dataprev-2026':'curious','ppsa-2025':'shy','logo':'playful'};
 const $=s=>document.querySelector(s), app=$('#app'), main=$('#main'), list=$('#list');
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-let n=0;
-const av=(id,cls='')=>{const d=(n++%5)*-.9;return `<svg class="av ${cls}" viewBox="0 0 48 48" aria-hidden="true" style="--bd:${d}s"><path d="${SHAPE}" fill="${COLOR[id]||'#3b8cf5'}"/><g class="eyes"><ellipse class="ex-eye" cx="18" cy="19" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 19)"/><ellipse class="ex-eye" cx="30" cy="18" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 18)"/></g></svg>`};
-let cur=null,page=0;$('#logo').innerHTML=av('dataprev-2026','idle');
+const av=(id)=>`<svg class="av" data-p="${PERSONA[id]||'curious'}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="${COLOR[id]||'#3b8cf5'}"/><g class="eyes"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>`;
+let cur=null,page=0;$('#logo').innerHTML=av('logo');
 const pages=()=>Math.ceil(cur.questions.length/PER);
-function renderList(){list.innerHTML=EX.map(e=>`<button class="item" data-id="${e.id}" aria-current="${!!cur&&cur.id===e.id}">${av(e.id,'idle')}<span><b>${esc(e.name)}</b><small>${esc(e.cargo)} · ${esc(e.banca)}</small><small>${e.questions.length} questões</small></span></button>`).join('')}
+function renderList(){list.innerHTML=EX.map(e=>`<button class="item" data-id="${e.id}" aria-current="${!!cur&&cur.id===e.id}">${av(e.id)}<span><b>${esc(e.name)}</b><small>${esc(e.cargo)} · ${esc(e.banca)}</small><small>${e.questions.length} questões</small></span></button>`).join('')}
 function welcome(){cur=null;app.classList.remove('reading');renderList();
- main.innerHTML=`<div class="hero">${av('dataprev-2026','idle')}<h1>Escolha um concurso</h1><p>Selecione uma prova na barra lateral para ler as questões originais.</p><div class="cards">${EX.map(e=>`<button class="card" data-id="${e.id}">${av(e.id)}<span><b>${esc(e.name)}</b><small>${esc(e.cargo)}</small></span></button>`).join('')}</div></div>`}
+ main.innerHTML=`<div class="hero">${av('dataprev-2026')}<h1>Escolha um concurso</h1><p>Selecione uma prova na barra lateral para ler as questões originais.</p><div class="cards">${EX.map(e=>`<button class="card" data-id="${e.id}">${av(e.id)}<span><b>${esc(e.name)}</b><small>${esc(e.cargo)}</small></span></button>`).join('')}</div></div>`}
 function open(id,pg=0){cur=EX.find(e=>e.id===id);if(!cur)return;app.classList.add('reading');renderList();
  const chev=d=>`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="${d}"/></svg>`;
- main.innerHTML=`<div class="top"><button class="back" aria-label="Concursos" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>${av(cur.id,'idle')}<h1>${esc(cur.name)}<small>${esc(cur.cargo)} · ${esc(cur.banca)}${cur.date?' · '+esc(cur.date.split('-').reverse().join('/')):''}</small></h1><span class="sp"></span><button class="pill" id="cnt">Questões</button></div><div class="bar"><i id="prog"></i></div><div class="stage" id="stage"></div><div class="grid" id="grid" hidden></div><div class="nav"><button class="pill" id="prev">${chev('m15 5-7 7 7 7')}<span>Anteriores</span></button><button class="pill next" id="next">Próximas${chev('m9 5 7 7-7 7')}</button></div>`;
+ main.innerHTML=`<div class="top"><button class="back" aria-label="Concursos" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>${av(cur.id)}<h1>${esc(cur.name)}<small>${esc(cur.cargo)} · ${esc(cur.banca)}${cur.date?' · '+esc(cur.date.split('-').reverse().join('/')):''}</small></h1><span class="sp"></span><button class="pill" id="cnt">Questões</button></div><div class="bar"><i id="prog"></i></div><div class="stage" id="stage"></div><div class="grid" id="grid" hidden></div><div class="nav"><button class="pill" id="prev">${chev('m15 5-7 7 7 7')}<span>Anteriores</span></button><button class="pill next" id="next">Próximas${chev('m9 5 7 7-7 7')}</button></div>`;
  $('#grid').innerHTML=cur.questions.map((q,i)=>`<button data-q="${i}" class="${q.annulled?'an':''}">${q.n}</button>`).join('');
  show(pg,0)}
 const card=(q,i)=>{const sp=q.supportId&&cur.supports&&cur.supports[q.supportId];
@@ -215,8 +231,9 @@ document.addEventListener('click',e=>{
  else if(t.dataset.p!==undefined)go(+t.dataset.p);
  else if(t.closest('#grid')){const q=+t.dataset.q;grid(false);go(Math.floor(q/PER),q)}});
 document.addEventListener('keydown',e=>{if(!cur)return;if(e.key==='ArrowRight')go(page+1);if(e.key==='ArrowLeft')go(page-1);if(e.key==='Escape')grid(false)});
-// eyes follow the pointer
-document.addEventListener('pointermove',e=>{document.querySelectorAll('.av').forEach(v=>{const r=v.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),d=Math.hypot(dx,dy)||1,k=Math.min(1,d/160)*2.6;v.style.setProperty('--ex',(dx/d*k).toFixed(2)+'px');v.style.setProperty('--ey',(dy/d*k).toFixed(2)+'px')})},{passive:true});
+// each personality looks differently: curious follows, shy looks away, playful follows with a spring lag
+const GAZE={curious:p=>[p[0],p[1],2.6],shy:p=>[-p[0],-p[1]*.4+.3,1.7],playful:p=>[p[0],p[1],2.9],sleepy:p=>[p[0]*.4,.8,1.8]};
+document.addEventListener('pointermove',e=>{document.querySelectorAll('.av').forEach(v=>{const r=v.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),d=Math.hypot(dx,dy)||1,m=Math.min(1,d/160),[x,y,k]=(GAZE[v.dataset.p]||GAZE.curious)([dx/d,dy/d]);v.style.setProperty('--ex',(x*m*k).toFixed(2)+'px');v.style.setProperty('--ey',(y*m*k).toFixed(2)+'px')})},{passive:true});
 let sx=null;main.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
 main.addEventListener('touchend',e=>{if(sx===null||!cur)return;const d=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(d)>90)go(page+(d<0?1:-1))});
 let h={};try{h=JSON.parse(location.hash.slice(1))}catch(e){}

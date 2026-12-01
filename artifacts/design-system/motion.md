@@ -105,6 +105,15 @@ The standard exam avatar is a simple round character (a "dot") in one vivid colo
 | Thinking | Eyes narrow, bob speeds up | state class |
 | Happy | Eyes become happy arcs, repeated squash | state class |
 
+**Personalities.** Each exam avatar has its own temperament, so no two characters behave alike. The same character keeps its temperament everywhere it appears (sidebar, header, cards).
+
+| Personality | Gaze | Idle | Blink | Hover |
+| --- | --- | --- | --- | --- |
+| Curious (e.g. DATAPREV, violet) | Follows the pointer, up to 2.6px | 3px bob, 3.4s | 5s | Eyes widen (scaleY 1.18), tilt −5° |
+| Shy (e.g. PPSA, green) | Looks away from the pointer, up to 1.7px | ±3° sway, 5.2s | Double blink, 3.6s | Eyes squint to 50%, shrinks to 0.94 |
+| Playful (orange) | Follows with a springy lag, up to 2.9px | Hop with squash, 1.9s | 2.8s | Wiggle (−14°, +10°, −4°), 600ms |
+| Sleepy | Looks down, slightly toward the pointer, 1.8px | Slow 3px bob, 5.5s | Slow, 7s | Wakes up: eyes open, pop |
+
 Characters never gain mouths or limbs, and no third-party mascot is copied. Alternate silhouettes (`blob`, `drop`, `cloud`, `square`) remain available. This is an exploration of the direction, not an approved identity.
 
 ```js
