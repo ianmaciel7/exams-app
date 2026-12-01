@@ -134,7 +134,7 @@ body{margin:0}
 .ex .opt:disabled{cursor:default}
 .ex .elim{width:44px;flex:none;border-radius:16px;background:var(--ex-bubble);color:var(--ex-text-2);display:grid;place-items:center;transition:background .2s,transform .25s var(--spring)}
 .ex .elim:hover:not(:disabled){background:var(--ex-surface-3);transform:scale(1.06)}.ex .elim:disabled{opacity:.3;cursor:default}
-.ex .acts{display:flex;gap:10px;margin-top:14px;align-items:center}
+.ex .acts{display:flex;gap:10px;margin-top:14px;align-items:center;flex-wrap:wrap}.ex .statbtn{height:36px;padding:0 14px;border-radius:999px;background:var(--ex-bubble);font-size:13px;font-weight:550;display:inline-flex;align-items:center;gap:6px}.ex .statbtn:hover{background:var(--ex-surface-3)}.ex .statbtn[aria-expanded=true]{background:var(--ex-ink);color:var(--ex-on-ink)}
 .ex .respond{height:44px;padding:0 24px;border-radius:999px;background:var(--ex-ink);color:var(--ex-on-ink);font-weight:600;font-size:14px;transition:transform .25s var(--spring),opacity .2s}
 .ex .respond:hover:not(:disabled){transform:translateY(-2px)}.ex .respond:active:not(:disabled){transform:scale(.96)}.ex .respond:disabled{opacity:.3;cursor:default}
 .ex .redo{height:44px;padding:0 18px;border-radius:999px;background:var(--ex-bubble);font-weight:550;font-size:14px}.ex .redo:hover{background:var(--ex-surface-3)}
@@ -144,7 +144,7 @@ body{margin:0}
 .ex .fb2.bad{background:var(--bad-bg);color:var(--bad)}.ex .fb2.bad span{color:var(--ex-text)}
 .ex .fb2.info{background:var(--info-bg);color:var(--ex-link)}.ex .fb2.info span{color:var(--ex-text)}
 .ex .fb2.an{background:var(--ex-warn-bg);color:var(--ex-warn)}.ex .fb2.an span{color:var(--ex-text)}
-.ex .stats{margin-top:14px;border-top:1px solid var(--ex-line);padding-top:4px}
+.ex .stats{margin-top:12px;padding:12px 16px;background:var(--ex-bubble);border-radius:16px;animation:exrise .3s var(--ease) both}
 .ex .stats summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ex-text-2);padding:8px 0}
 .ex .stats ul{list-style:none;padding:0;display:grid;gap:6px;font-size:13.5px}.ex .stats li{display:flex;justify-content:space-between;gap:12px}.ex .stats li span{color:var(--ex-text-2)}
 .ex .prog{border:1px solid var(--ex-line);border-radius:18px;padding:16px 20px;margin-bottom:20px;display:grid;gap:12px}
@@ -162,8 +162,8 @@ body{margin:0}
 .ex .g.an{text-decoration:line-through;color:var(--ex-warn);background:var(--ex-warn-bg)}
 .ex .g.cur{box-shadow:inset 0 0 0 2px var(--ex-ink)}
 .ex .legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11.5px;color:var(--ex-text-2)}.ex .legend span{display:flex;align-items:center;gap:5px}.ex .legend .g{width:12px;height:12px;border-radius:4px;display:inline-block}
-.ex.ph .top .av{display:none}.ex.ph .top h1 small{display:none}.ex.ph .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.ex.ph .auto .lbl{display:none}
-@media (max-width:760px){.ex .top .av{display:none}.ex .top h1 small{display:none}.ex .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.ex .auto .lbl{display:none}}
+.ex.ph .top .av{display:none}.ex.ph .top h1 small{display:none}.ex.ph .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:760px){.ex .top .av{display:none}.ex .top h1 small{display:none}.ex .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.ex *{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </helmet>
@@ -213,7 +213,6 @@ body{margin:0}
           <svg class="av" data-p="{{cur.persona}}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="{{cur.color}}"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
           <h1>{{cur.name}}<small>{{cur.meta}}</small></h1>
           <span class="sp"></span>
-          <button class="auto" type="button" aria-label="Auto-check" role="switch" aria-checked="{{autoAria}}" onClick="{{toggleAuto}}"><span class="sw" style="{{swStyle}}"><i style="{{knobStyle}}"></i></span><span class="lbl">Auto-check</span></button>
           <button class="pill" type="button" onClick="{{toggleGrid}}">Questões</button>
         </div>
         <div class="stage" id="exstage" onScroll="{{onScroll}}">
@@ -265,8 +264,11 @@ body{margin:0}
                     </sc-for>
                   </ol>
                   <div class="acts">
+                    <button class="auto" type="button" aria-label="Auto-check" role="switch" aria-checked="{{autoAria}}" onClick="{{toggleAuto}}"><span class="sw" style="{{swStyle}}"><i style="{{knobStyle}}"></i></span><span class="lbl">Auto-check</span></button>
+                    <button class="statbtn" type="button" aria-expanded="{{c.statsAria}}" onClick="{{c.toggleStats}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Statistics</button>
+                    <span class="sp"></span>
+                    <sc-if value="{{c.isDone}}" hint-placeholder-val="{{ false }}"><button type="button" class="redo" onClick="{{c.redo}}">Refazer</button></sc-if>
                     <sc-if value="{{c.canRespond}}" hint-placeholder-val="{{ true }}"><button type="button" class="respond" style="{{c.respStyle}}" disabled="{{c.respDisabled}}" onClick="{{c.respond}}">Responder</button></sc-if>
-                    <sc-if value="{{c.isDone}}" hint-placeholder-val="{{ false }}"><button type="button" class="redo" onClick="{{c.redo}}">Refazer questão</button></sc-if>
                   </div>
                   <sc-if value="{{c.hasFb}}" hint-placeholder-val="{{ false }}">
                     <div class="fb2 {{c.fbCls}}" role="status">
@@ -274,10 +276,7 @@ body{margin:0}
                       <div><b>{{c.fbTitle}}</b><span>{{c.fbText}}</span></div>
                     </div>
                   </sc-if>
-                  <details class="stats">
-                    <summary>Estatísticas</summary>
-                    <ul><sc-for list="{{c.stats}}" as="s" hint-placeholder-count="3"><li><span>{{s.k}}</span><b>{{s.v}}</b></li></sc-for></ul>
-                  </details>
+                  <sc-if value="{{c.statsOpen}}" hint-placeholder-val="{{ false }}"><div class="stats"><ul><sc-for list="{{c.stats}}" as="s" hint-placeholder-count="3"><li><span>{{s.k}}</span><b>{{s.v}}</b></li></sc-for></ul></div></sc-if>
                 </div>
               </article>
             </sc-for>
@@ -459,7 +458,7 @@ class Component extends DCLogic {
         tables: (q.tables || []).map(t => ({ caption: t.caption || '', rows: t.rows.map((r, ri) => ({ style: ri === 0 ? 'font-weight:600;background:var(--ex-bubble)' : '', cells: r.map(c => ({ t: c })) })) })),
         options,
         canRespond: !auto && !isDone && !q.annulled, respDisabled: !sel || !!el[sel], respStyle: '', respond: () => { if (sel && !el[sel]) confirm(sel); },
-        isDone, redo, hasFb: !!fbCls, fbCls, fbTitle, fbText, fbIsOk: fbCls === 'ok', fbIsBad: fbCls === 'bad', fbIsInfo: fbCls === 'info' || fbCls === 'an', stats
+        statsOpen: !!(this.gv('statsOpen', {}))[kq], statsAria: (this.gv('statsOpen', {}))[kq] ? 'true' : 'false', toggleStats: () => this.setState({ statsOpen: Object.assign({}, this.gv('statsOpen', {}), { [kq]: !(this.gv('statsOpen', {}))[kq] }) }), isDone, redo, hasFb: !!fbCls, fbCls, fbTitle, fbText, fbIsOk: fbCls === 'ok', fbIsBad: fbCls === 'bad', fbIsInfo: fbCls === 'info' || fbCls === 'an', stats
       };
     });
     out.pager = Array.from({ length: pages }, (_, p) => ({ n: p + 1, style: p === pg ? 'background:var(--ex-ink);color:var(--ex-on-ink)' : '', go: goPage(p) }));
