@@ -1,46 +1,20 @@
-<!-- @dsCard group="Motion" height=430 page -->
-<style>body{margin:0;font-family:var(--ex-font);color:var(--ex-text);font-size:15px}.p{padding:16px;display:grid;gap:12px;max-width:760px}.tag{display:inline-block;font-size:12px;font-weight:600;background:var(--ex-annulled-bg);color:var(--ex-annulled-fg);border-radius:999px;padding:2px 10px}.m{color:var(--ex-text-2);font-size:13px}.box{background:var(--ex-surface-2);border-radius:var(--ex-r-md);padding:12px}.btn{border:0;background:var(--ex-bubble);color:var(--ex-text);border-radius:999px;padding:8px 16px;font:inherit;cursor:pointer}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center}
-.ch{cursor:pointer;transition:transform var(--ex-dur-slow) var(--ex-ease-spring)}.ch:hover{transform:scale(1.1) rotate(-5deg)}.ch .b{transform-box:fill-box;transform-origin:center}.eye{transform-box:fill-box;transform-origin:center;transition:transform var(--ex-dur-base)}.g{transition:transform var(--ex-dur-fast) var(--ex-ease-out)}
-@keyframes ex-blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
-.thinking .eye{animation:none;transform:scaleY(.4) translateY(1px)}.thinking .b{animation-duration:1.2s}.happy .eye{transform:scaleY(.55) translateY(2px)}.happy .b{animation:ex-squash 900ms var(--ex-ease-out) infinite}.ch[data-p=shy]:hover .g{scale:1 .5}.ch[data-p=playful]:hover{animation:pb-wiggle .6s var(--ex-ease-spring)}
-@keyframes pb-wiggle{25%{transform:rotate(-14deg) scale(1.1)}55%{transform:rotate(10deg) scale(1.1)}100%{transform:none}}
-</style>
+<!-- @dsCard group="Motion" height=520 page -->
+<style>body{margin:0;font-family:var(--ex-font);color:var(--ex-text);font-size:15px}.p{padding:16px;display:grid;gap:12px;max-width:760px}.tag{display:inline-block;font-size:12px;font-weight:600;background:var(--ex-annulled-bg);color:var(--ex-annulled-fg);border-radius:999px;padding:2px 10px}.m{color:var(--ex-text-2);font-size:13px}.box{background:var(--ex-surface-2);border-radius:var(--ex-r-md);padding:12px}.btn{border:0;background:var(--ex-bubble);color:var(--ex-text);border-radius:999px;padding:8px 14px;font:inherit;cursor:pointer}.btn[aria-pressed=true]{background:var(--ex-ink);color:var(--ex-on-ink)}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center}.ch{cursor:pointer}.lab{font-size:12px;color:var(--ex-text-2);text-align:center;min-width:64px}</style>
 <div class="p"><span class="tag">Proposal · not approved</span>
-<h3 style="margin:0">Animated brand identity</h3>
-<p class="m" style="margin:0">Simple round characters, one color per exam. They bob, blink, follow the pointer, squash when clicked and change state. Exploration only; the brand direction is not approved.</p>
-<div class="box"><div class="row" id="ch" style="gap:28px"></div>
-<div class="row" style="margin-top:12px"><button class="btn" data-s="idle">Idle</button><button class="btn" data-s="thinking">Thinking</button><button class="btn" data-s="happy">Happy</button></div></div></div>
+<h3 style="margin:0">Animated brand identity: procedural characters</h3>
+<p class="m" style="margin:0">Each character has its own seed, random starting phase and weighted action queue (blink, glance, expression, bob, tilt, hop). Gaze follows the pointer with limited reach. Click one to squash and stretch.</p>
+<div class="box"><div class="row" id="big" style="gap:24px"></div><div class="row" id="labs" style="gap:24px;margin-top:4px"></div></div>
+<div class="box"><b>Compact mode (under 48px)</b> <span class="m">no tilt, hop, expressions or double blink; smaller gaze reach</span><div class="row" id="small" style="justify-content:flex-start;margin-top:8px"></div></div>
+<div class="box"><div class="row" style="justify-content:flex-start"><span class="m">Expression:</span><button class="btn" data-e="neutral">Neutral</button><button class="btn" data-e="wide">Wide</button><button class="btn" data-e="squint">Squint</button><button class="btn" data-e="happy">Happy</button><button class="btn" data-e="sleepy">Sleepy</button></div>
+<div class="row" style="justify-content:flex-start;margin-top:8px"><button class="btn" id="off" aria-pressed="false">Simulate off-screen (paused)</button><button class="btn" id="stat" aria-pressed="false">Static (reduced motion)</button></div></div></div>
 <script>
-/* Random life engine: every avatar draws its own next action at random (never a fixed loop). */
-function startAlive(svg){
-  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-  const g=svg.querySelector('.g'),b=svg.querySelector('.b'),eyes=[...svg.querySelectorAll('.eye')],r=(a,z)=>a+Math.random()*(z-a),pick=a=>a[Math.random()*a.length|0];
-  const W={curious:{glance:5,blink:4,dbl:1,tilt:2,hop:1,widen:3,squint:0,wig:0,spin:0,bob:2,fast:1},
-           shy:{glance:4,blink:5,dbl:3,tilt:3,hop:0,widen:0,squint:3,wig:0,spin:0,bob:1,fast:1.1},
-           playful:{glance:3,blink:3,dbl:1,tilt:2,hop:5,widen:1,squint:0,wig:3,spin:1,bob:1,fast:.65},
-           sleepy:{glance:2,blink:6,dbl:0,tilt:2,hop:0,widen:0,squint:4,wig:0,spin:0,bob:3,fast:1.5}}[svg.dataset.p]||{glance:3,blink:4,dbl:1,tilt:2,hop:1,widen:1,squint:1,wig:0,spin:0,bob:1,fast:1};
-  const bag=[];for(const k in W)if(k!=='fast')for(let i=0;i<W[k];i++)bag.push(k);
-  const blink=()=>eyes.forEach(e=>e.animate([{transform:'scaleY(1)'},{transform:'scaleY(.1)'},{transform:'scaleY(1)'}],{duration:r(110,190)}));
-  const hold=(s,ms)=>{eyes.forEach(e=>e.animate([{transform:'scaleY(1)'},{transform:s,offset:.15},{transform:s,offset:.8},{transform:'scaleY(1)'}],{duration:ms,easing:'ease-in-out'}))};
-  const body=(kf,ms,ease='cubic-bezier(.34,1.56,.64,1)')=>b.animate(kf,{duration:ms,easing:ease});
-  const A={
-    blink,dbl(){blink();setTimeout(blink,r(160,260))},
-    glance(){const x=r(-2.6,2.6),y=r(-2,2);g.style.transform='translate('+x+'px,'+y+'px)';setTimeout(()=>{g.style.transform=''},r(500,1500))},
-    tilt(){const d=r(4,12)*pick([-1,1]);body([{transform:'rotate(0)'},{transform:`rotate(${d}deg)`,offset:.35},{transform:`rotate(${d}deg)`,offset:.7},{transform:'rotate(0)'}],r(900,1800),'ease-in-out')},
-    hop(){const h=r(3,9);body([{transform:'translateY(0) scale(1)'},{transform:`translateY(${-h}px) scale(.96,1.06)`,offset:.35},{transform:'translateY(0) scale(1.08,.9)',offset:.65},{transform:'none'}],r(500,800),'ease-out')},
-    wig(){const a=r(8,16);body([{transform:'rotate(0)'},{transform:`rotate(${-a}deg)`},{transform:`rotate(${a*.8}deg)`},{transform:`rotate(${-a*.4}deg)`},{transform:'rotate(0)'}],r(500,800))},
-    spin(){body([{transform:'rotate(0) scale(1)'},{transform:'rotate(360deg) scale(1.1)',offset:.7},{transform:'rotate(360deg) scale(1)'}],r(650,950))},
-    bob(){const h=r(2,4);body([{transform:'translateY(0)'},{transform:`translateY(${-h}px)`},{transform:'translateY(0)'}],r(1400,2600),'ease-in-out')},
-    widen(){hold('scaleY(1.2)',r(500,1000))},squint(){hold('scaleY(.5)',r(600,1300))}};
-  (function next(){setTimeout(()=>{if(document.hidden||!svg.isConnected){if(svg.isConnected)next();return}
-    A[pick(bag)]();next()},r(900,4800)*W.fast)})();
-}
-
-var P=["curious","playful","shy","sleepy","curious","shy"],GZ={curious:function(x,y){return[x,y,2.6]},shy:function(x,y){return[-x,-y*.4+.3,1.7]},playful:function(x,y){return[x,y,2.9]},sleepy:function(x,y){return[x*.4,.8,1.8]}};
-var C=["#8b5cf6","#3b8cf5","#22c55e","#f97316","#ec4899","#14b8a6"];
-C.forEach(function(c,i){var s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("viewBox","0 0 48 48");s.setAttribute("width","64");s.setAttribute("height","64");s.setAttribute("class","ch");s.dataset.p=P[i];
-s.innerHTML="<g class=\"b\" style=\"animation-delay:"+i*0.5+"s\"><circle cx=\"24\" cy=\"24\" r=\"21\" fill=\""+c+"\"/><g class=\"g\"><ellipse class=\"eye\" cx=\"18\" cy=\"22\" rx=\"2.8\" ry=\"4\" fill=\"#fff\" transform=\"rotate(-12 18 22)\"/><ellipse class=\"eye\" cx=\"30\" cy=\"21\" rx=\"2.8\" ry=\"4\" fill=\"#fff\" transform=\"rotate(-12 30 21)\"/></g></g>";
-startAlive(s);s.onclick=function(){s.classList.remove("ex-squash");void s.getBoundingClientRect();s.classList.add("ex-squash")};ch.appendChild(s)});
-document.addEventListener("pointermove",function(e){[].forEach.call(document.querySelectorAll(".ch"),function(s){var r=s.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),m=Math.max(1,Math.hypot(dx,dy)),q=Math.min(1,m/160),z=GZ[s.dataset.p](dx/m,dy/m);s.querySelector(".g").style.transform="translate("+z[0]*q*z[2]+"px,"+z[1]*q*z[2]+"px) scale(1,"+(s.dataset.p=="sleepy"?.7:1)+")"})});
-[].forEach.call(document.querySelectorAll("[data-s]"),function(b){b.onclick=function(){ch.className="row "+b.dataset.s}});
+var COLORS=["#8b5cf6","#3b8cf5","#22c55e","#f97316","#ec4899","#14b8a6"],NAMES=["DATAPREV","PPSA","Exemplo A","Exemplo B","Exemplo C","Exemplo D"],chars=[];
+function mk(host,size,color,seed){var s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("viewBox","0 0 48 48");s.setAttribute("width",size);s.setAttribute("height",size);s.setAttribute("class","ch");
+s.innerHTML="<g class=\"b\"><circle cx=\"24\" cy=\"24\" r=\"21\" fill=\""+color+"\"/><g class=\"ex-look\"><ellipse class=\"ex-eye\" cx=\"18\" cy=\"22\" rx=\"2.8\" ry=\"4\" fill=\"#fff\" transform=\"rotate(-12 18 22)\"/><ellipse class=\"ex-eye\" cx=\"30\" cy=\"21\" rx=\"2.8\" ry=\"4\" fill=\"#fff\" transform=\"rotate(-12 30 21)\"/></g></g>";
+host.appendChild(s);var c=ExamsCharacter.create(s,{seed:seed});s.onclick=function(){c.squash()};chars.push(c);return c}
+COLORS.forEach(function(c,i){mk(big,64,c,"demo-"+NAMES[i]);var l=document.createElement("div");l.className="lab";l.textContent=NAMES[i];labs.appendChild(l)});
+COLORS.slice(0,4).forEach(function(c,i){mk(small,32,c,"compact-"+i)});
+[].forEach.call(document.querySelectorAll("[data-e]"),function(b){b.onclick=function(){chars.forEach(function(c){c.setExpression(b.dataset.e)})}});
+off.onclick=function(){var on=off.getAttribute("aria-pressed")!=="true";off.setAttribute("aria-pressed",on);chars.forEach(function(c){c.visible=!on})};
+stat.onclick=function(){var on=stat.getAttribute("aria-pressed")!=="true";stat.setAttribute("aria-pressed",on);chars.forEach(function(c){c.setStatic(on)})};
 </script>

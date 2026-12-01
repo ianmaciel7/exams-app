@@ -117,6 +117,30 @@ The standard exam avatar is a simple round character (a "dot") in one vivid colo
 | Playful (orange) | Follows with a springy lag, up to 2.9px | Hops, wiggles, the rare spin | ×0.65 (busier) | Wiggle (−14°, +10°, −4°), 600ms |
 | Sleepy | Looks down, slightly toward the pointer, 1.8px | Slow blinks, squints, slow bobs | ×1.5 (calmer) | Wakes up: eyes open, pop |
 
+### Procedural character engine (proposal)
+
+`character.js` (embedded in `bundle.js` as `ExamsUI.createCharacter`) is our own framework-free engine that drives the avatar SVG. It implements the random behavior above with these rules; no third-party assets, recipes or code are used.
+
+| Aspect | Rule |
+| --- | --- |
+| Randomness | One small PRNG (mulberry32) per avatar, seeded from the avatar's name, so each character is different but reproducible |
+| Initial phase | The first action waits a random 0 to 3s, so a list of avatars never starts in sync |
+| Action queue | A weighted shuffle bag (blink 5, glance 4, expression 2, bob 2, tilt 1, hop 1) is shuffled with the PRNG, drained one action at a time, never repeats the previous action, then refilled. Wait between actions: 0.9 to 4.8s |
+| Blink | 260ms; the eyes are fully closed at 45%; ease-in-out both ways. About 14% of blinks are double blinks (second blink 120ms later) |
+| Through the blink | 40% of gaze changes and half of expression changes are applied at the closed moment of a blink, so the change is hidden |
+| Gaze and expression | Gaze target and expression (neutral, wide, squint, happy, sleepy) change at random intervals and return to neutral after 1 to 2.5s |
+| Springs | Semi-implicit Euler at a fixed 120Hz step for gaze, squash, tilt, hop and eye openness |
+| Squash and stretch | Click or hop injects velocity into a spring; the body scales (1 + s, 1 − s) so volume feels conserved |
+| Pointer | Gaze points toward the pointer, limited to 2.5px (1.4px in compact), eased with tanh and a spring; random glances are suppressed for 1.8s after the last pointer move |
+| Compact mode | Under 48px: no tilt, hop, expressions or double blink; smaller gaze reach |
+| Performance | One shared loop for all characters; IntersectionObserver pauses off-screen characters; the loop stops on a hidden tab and when nothing is active |
+| Reduced motion | Static rest pose, no loop, no pointer listener work; reacts live to the system setting |
+
+```js
+const c = ExamsCharacter.create(svgEl, { seed: 'DATAPREV 2026' }); // svg built like .ex-av
+c.squash(); c.setExpression('happy'); c.setStatic(true); c.destroy();
+```
+
 Characters never gain mouths or limbs, and no third-party mascot is copied. Alternate silhouettes (`blob`, `drop`, `cloud`, `square`) remain available. This is an exploration of the direction, not an approved identity.
 
 ```js
