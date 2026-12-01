@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Exams App Design System</title>
-<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="motion.css">
+<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="../motion/motion.css">
 <style>
 *{box-sizing:border-box}body{margin:0;font:var(--ex-text-md)/var(--ex-lh) var(--ex-font);color:var(--ex-text);background:linear-gradient(180deg,var(--ex-canvas),#fff 420px) fixed var(--ex-surface)}
 main{max-width:980px;margin:0 auto;padding:var(--ex-6) var(--ex-4) var(--ex-7)}
@@ -35,38 +35,7 @@ table{border-collapse:collapse;width:100%;font-size:var(--ex-text-sm)}th,td{bord
 .btn{border:1px solid var(--ex-line);background:#fff;border-radius:var(--ex-r-full);padding:8px 18px;font:inherit;cursor:pointer}.btn.p{background:var(--ex-ink);color:#fff;border-color:var(--ex-ink)}
 .bub{background:var(--ex-ink);color:#fff;border-radius:var(--ex-r-lg);padding:10px 16px;display:inline-block}.bub2{background:var(--ex-surface-3);border-radius:var(--ex-r-lg);padding:10px 16px;display:inline-block;color:var(--ex-text)}
 .chips{display:flex;gap:var(--ex-2);flex-wrap:wrap}
-</style></head><body><main>
-<span class="tag">Stage 2 · Design · v0.1</span>
-<h1 class="ex-rise">Exams App — Brand, Design System &amp; Motion</h1>
-<p class="ex-rise" style="--i:1">Prototype-only identity: light, calm, playful. Original to Exams App; inspired by (not copying) light chat apps with colorful character avatars. Source of truth for code: <code>tokens.css</code> and <code>motion.css</code>.</p>
-
-<h2>1 · Brand Guidelines</h2>
-<div class="two"><div class="card"><h3 style="margin-top:0">Principles</h3><ul>
-<li><b>Calm focus.</b> The question is the hero; chrome stays quiet.</li>
-<li><b>Friendly, not childish.</b> Color and character live in avatars and small moments.</li>
-<li><b>Faithful content.</b> Exam text, tables and images are shown exactly as the original.</li>
-<li><b>Alive but gentle.</b> Motion confirms actions; it never blocks reading.</li></ul></div>
-<div class="card"><h3 style="margin-top:0">Voice &amp; naming</h3><ul>
-<li>Wordmark: <b>Exams</b>, set in Inter 700, with a violet dot-eye mark.</li>
-<li>Short, direct Portuguese UI copy (“Escolha um concurso”).</li>
-<li>Each exam gets a character avatar: a simple colored shape with two eyes that blink.</li>
-<li>Don’t use third-party names, mascots or exact shapes.</li></ul></div></div>
-<h3>Color</h3>
-<div class="grid">
-<div class="sw" style="background:var(--ex-violet)"><b>Violet</b>#8B5CF6 · accent</div>
-<div class="sw" style="background:var(--ex-blue)"><b>Blue</b>#3B8CF5 · links</div>
-<div class="sw" style="background:var(--ex-green)"><b>Green</b>#22C55E</div>
-<div class="sw" style="background:var(--ex-orange)"><b>Orange</b>#F97316</div>
-<div class="sw" style="background:var(--ex-pink)"><b>Pink</b>#EC4899</div>
-<div class="sw" style="background:var(--ex-ink)"><b>Ink</b>#0B0B0C · bubbles</div>
-<div class="sw l" style="background:var(--ex-surface-2)"><b>Surface 2</b>#F6F6F8 · sidebar</div>
-<div class="sw l" style="background:var(--ex-canvas)"><b>Canvas</b>#EAF2FF · backdrop</div></div>
-<p>Rules: text on white uses Ink/Text (≥ 4.5:1); secondary text <code>#6B6B72</code>. Saturated colors are for avatars, accents and the question-number pill, never large text blocks.</p>
-<h3>Type &amp; shape</h3>
-<p>Inter (fallback system-ui). Scale 12/14/16/18/24/32. Radii 8/14/22/pill. 4px spacing grid. Shadows are soft and blue-tinted, used only on the app window.</p>
-<div class="chips"><span class="bub">User/ink bubble</span><span class="bub2">Neutral bubble</span></div>
-
-<h2>2 · Design System components</h2>
+</style></head><body><main><span class="tag">Stage 2 · Design · v0.1</span><h1>Exams App — Design System</h1><p>Tokens: <code>tokens.css</code> (color, type, spacing, radius, layout). Components below.</p>
 <p>Live reference of the prototype screens. Click the sidebar and options; use the arrows to navigate.</p>
 <div class="app" id="app">
 <aside class="side"><h4>Concursos</h4>
@@ -82,14 +51,6 @@ table{border-collapse:collapse;width:100%;font-size:var(--ex-text-sm)}th,td{bord
 <li><b>Annulled notice</b> — shown as in the original, no answer key (DATAPREV Q58).</li>
 <li><b>Nav</b> — previous/next, position “n / total”; sidebar becomes a top sheet &lt; 760px.</li></ul>
 
-<h2>3 · Motion</h2>
-<table><tr><th>Moment</th><th>Effect</th><th>Duration / easing</th></tr>
-<tr><td>Screen/list load</td><td><code>ex-rise</code> staggered 40ms</td><td>380ms · ease-out</td></tr>
-<tr><td>Press / hover rows</td><td><code>ex-press</code> scale .97, bg fade</td><td>120–220ms</td></tr>
-<tr><td>Concurso selected</td><td>avatar pop + eyes blink</td><td>380ms · spring</td></tr>
-<tr><td>Question change</td><td><code>ex-slide</code> from right (left when going back)</td><td>220ms · ease-out</td></tr>
-<tr><td>Option hover</td><td>2px nudge + border color</td><td>120ms</td></tr></table>
-<p>Reduced motion: <code>prefers-reduced-motion</code> collapses all durations to ~0 and stops blinking. Only <code>transform</code>/<code>opacity</code> are animated. Motion never delays reading or navigation.</p>
 </main>
 <script>
 const Q=[[{n:1,t:"Texto da questão de exemplo, mostrado exatamente como na prova original.",o:["Alternativa A","Alternativa B","Alternativa C","Alternativa D","Alternativa E"]},{n:2,t:"Questão com tabela:",tb:1,o:["Alternativa A","Alternativa B","Alternativa C","Alternativa D","Alternativa E"]},{n:58,t:"",an:1,o:[]}],[{n:1,t:"Questão com figura:",fig:1,o:["Alternativa A","Alternativa B","Alternativa C","Alternativa D"]},{n:2,t:"Outra questão de exemplo.",o:["Alternativa A","Alternativa B","Alternativa C","Alternativa D"]}]];
