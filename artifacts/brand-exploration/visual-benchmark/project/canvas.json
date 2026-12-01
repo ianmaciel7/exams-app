@@ -21,6 +21,10 @@
     {
       "id": "static-animated",
       "name": "Static & Animated Identity"
+    },
+    {
+      "id": "brand-editorial",
+      "name": "Brand & Editorial Art Direction"
     }
   ],
   "boards": {
@@ -103,6 +107,38 @@
       "h": 700,
       "title": "Static vs Animated Identity",
       "page": "static-animated"
+    },
+    "Ref-Dropbox-Brand.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1040,
+      "h": 720,
+      "title": "Dropbox Brand Guidelines",
+      "page": "brand-editorial"
+    },
+    "Ref-Aithyra-Identity.dc.html": {
+      "x": 1120,
+      "y": 0,
+      "w": 1040,
+      "h": 720,
+      "title": "Aithyra Identity",
+      "page": "brand-editorial"
+    },
+    "Ref-Rijksmuseum-Collection.dc.html": {
+      "x": 0,
+      "y": 800,
+      "w": 1040,
+      "h": 720,
+      "title": "Rijksmuseum Collection Online",
+      "page": "brand-editorial"
+    },
+    "Ref-iA-Writer-Typography.dc.html": {
+      "x": 1120,
+      "y": 800,
+      "w": 1040,
+      "h": 720,
+      "title": "iA Writer Typography",
+      "page": "brand-editorial"
     }
   },
   "order": [
@@ -115,7 +151,11 @@
     "Ref-Reading-Workspaces.dc.html",
     "Ref-Capacities.dc.html",
     "Ref-Exam-Platforms.dc.html",
-    "Static-vs-Animated.dc.html"
+    "Static-vs-Animated.dc.html",
+    "Ref-Dropbox-Brand.dc.html",
+    "Ref-Aithyra-Identity.dc.html",
+    "Ref-Rijksmuseum-Collection.dc.html",
+    "Ref-iA-Writer-Typography.dc.html"
   ],
   "notes": {},
   "designSystems": []
