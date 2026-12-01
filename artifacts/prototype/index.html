@@ -28,7 +28,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* sidebar */
 .side{background:var(--side);display:flex;flex-direction:column;border-right:1px solid var(--line);min-height:0}
 .brand{display:flex;align-items:center;gap:10px;padding:18px 18px 10px;font-weight:600;font-size:15px;letter-spacing:-.01em}
-.brand .dot{width:26px;height:26px}
+.brand .av{width:28px;height:28px}
 .side h2{font-size:12px;font-weight:600;color:var(--ink3);text-transform:uppercase;letter-spacing:.06em;padding:10px 20px 6px}
 .list{padding:0 10px;display:flex;flex-direction:column;gap:2px;overflow:auto;flex:1}
 .item{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;padding:8px 12px;border-radius:var(--ex-r-md);text-align:left;transition:background .2s,transform .25s var(--spring);position:relative;animation:rise .5s var(--ease) both}
@@ -104,6 +104,35 @@ tr:last-child td{border-bottom:0}tr:first-child td{font-weight:600;background:va
 .card:hover{background:var(--hover);transform:translateY(-3px)}.card:active{transform:scale(.97)}
 .card b{display:block;font-size:14.5px}.card small{color:var(--ink2);font-size:12.5px}
 /* mobile */
+
+/* ExamTopics-style reading list + living avatars */
+.av{width:44px;height:44px;display:block;flex:none;overflow:visible;transition:transform .5s var(--spring);cursor:pointer}
+.item .av,.card .av{width:44px;height:44px}.item{grid-template-columns:44px 1fr}
+.av .eyes{transition:transform .18s var(--ease);transform:translate(var(--ex,0px),var(--ey,0px))}
+.av .ex-eye{transform-box:fill-box;transform-origin:center;animation:ex-blink 4.6s infinite;animation-delay:var(--bd,0s)}
+.item:hover .av,.card:hover .av{transform:scale(1.1) rotate(-6deg)}
+.av.bounce{animation:squash .6s var(--spring)}
+@keyframes squash{0%{transform:scale(1)}25%{transform:scale(1.18,.8)}55%{transform:scale(.9,1.14) translateY(-6px)}100%{transform:scale(1)}}
+.av.idle{animation:bob 4.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-3px) rotate(2deg)}}
+.hero>.av{width:112px;height:112px;margin-bottom:10px}
+.top .av{width:30px;height:30px}
+.top .av.bounce{animation-duration:.5s}
+.qcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--ex-r-lg);padding:18px 20px 20px;margin-bottom:18px;box-shadow:0 1px 2px rgba(0,0,0,.04);opacity:0;transform:translateY(14px);transition:opacity .5s var(--ease),transform .5s var(--ease),box-shadow .25s}
+.qcard.in{opacity:1;transform:none}
+.qcard:hover{box-shadow:0 10px 30px -14px rgba(20,60,130,.35)}
+.qcard .meta{margin-bottom:12px}
+.qcard .opts{margin-top:16px}
+.q{max-width:780px}
+.pager{display:flex;align-items:center;gap:6px;padding:8px 0 4px;justify-content:center;flex-wrap:wrap}
+.pager button{min-width:38px;height:38px;border-radius:999px;font-size:13px;font-weight:550;background:var(--bubble);padding:0 12px;transition:transform .25s var(--spring),background .2s}
+.pager button:hover{background:var(--hover);transform:translateY(-2px)}
+.pager button.on{background:var(--black);color:var(--surface)}
+.pager button[disabled]{opacity:.35;pointer-events:none}
+.pagehead{display:flex;align-items:baseline;gap:10px;margin:0 0 16px;color:var(--ink2);font-size:13px}
+.pagehead b{font-size:15px;color:var(--ink);font-weight:600}
+.nav{justify-content:center}
+@keyframes ex-blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
 @media (max-width:760px){
   body{padding:0;display:block}
   .app{height:100dvh;width:100%;border-radius:0;display:block;position:relative;animation:none}
@@ -126,75 +155,72 @@ tr:last-child td{border-bottom:0}tr:first-child td{font-weight:600;background:va
 <body>
 <div class="app" id="app">
   <aside class="side">
-    <div class="brand"><svg class="dot" viewBox="0 0 48 48"><use href="#b-drop"/></svg> Exams</div>
+    <div class="brand"><span id="logo"></span> Exams</div>
     <h2>Concursos</h2>
     <div class="list" id="list"></div>
     <div class="foot">Protótipo · provas oficiais de referência</div>
   </aside>
   <section class="main" id="main"></section>
 </div>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-  <g id="b-drop"><path d="M24 2c7 11 20 18 20 29a20 20 0 0 1-40 0C4 20 17 13 24 2z" fill="#3b8cf5"/><ellipse class="eye" cx="18" cy="29" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 29)"/><ellipse class="eye" cx="30" cy="28" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 28)"/></g>
-  <g id="b-cloud"><path d="M14 18a9 9 0 0 1 16-5 9 9 0 0 1 14 8 9 9 0 0 1-4 17H14A10 10 0 0 1 14 18z" fill="#22c55e"/><ellipse class="eye" cx="19" cy="26" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 19 26)"/><ellipse class="eye" cx="30" cy="25" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 25)"/></g>
-</defs></svg>
-<script src="data/dataprev-2026.js" ></script>
-<script src="data/ppsa-2025.js" ></script>
+<script src="data/dataprev-2026.js"></script>
+<script src="data/ppsa-2025.js"></script>
 <script>
 (function(){
-const EX=(window.EXAMS||[]).slice();
-const BLOB={dataprev:'b-drop',ppsa:'b-cloud'};
+const EX=(window.EXAMS||[]).slice(), PER=10;
+const COLOR={'dataprev-2026':'#8b5cf6','ppsa-2025':'#22c55e'};
+const SHAPE='M24 3C36 3 45 12 45 24S37 45 24 45 3 36 3 24 12 3 24 3z';
 const $=s=>document.querySelector(s), app=$('#app'), main=$('#main'), list=$('#list');
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const blob=e=>`<svg class="blob" viewBox="0 0 48 48" aria-hidden="true"><use href="#${BLOB[e.id.split('-')[0]]||'b-drop'}"/></svg>`;
-let cur=null,idx=0,gridOpen=false;
-const state=()=>{try{return JSON.parse(location.hash.slice(1))}catch(e){return{}}};
-
-function renderList(){
-  list.innerHTML=EX.map(e=>`<button class="item" data-id="${e.id}" aria-current="${cur&&cur.id===e.id}">${blob(e)}<span><b>${esc(e.name)}</b><small>${esc(e.cargo)} · ${esc(e.banca)}</small><small>${e.questions.length} questões</small></span></button>`).join('');
-}
-function welcome(){
-  cur=null;app.classList.remove('reading');renderList();
-  main.innerHTML=`<div class="hero"><svg class="blob" viewBox="0 0 48 48"><use href="#b-drop"/></svg><h1>Escolha um concurso</h1><p>Selecione uma prova na barra lateral para ler as questões originais.</p><div class="cards">${EX.map(e=>`<button class="card" data-id="${e.id}">${blob(e).replace('class="blob"','class="blob" style="width:40px;height:40px"')}<span><b>${esc(e.name)}</b><small>${esc(e.cargo)}</small></span></button>`).join('')}</div></div>`;
-}
-function open(id,n=0){
-  cur=EX.find(e=>e.id===id);if(!cur)return;idx=n;gridOpen=false;
-  app.classList.add('reading');renderList();
-  main.innerHTML=`<div class="top"><button class="back" aria-label="Concursos" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>${blob(cur)}<h1>${esc(cur.name)}<small>${esc(cur.cargo)} · ${esc(cur.banca)}${cur.date?' · '+esc(cur.date.split('-').reverse().join('/')):''}</small></h1><span class="sp"></span></div><div class="bar"><i id="prog"></i></div><div class="stage" id="stage"></div><div class="grid" id="grid" hidden></div><div class="nav"><button class="pill" id="prev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m15 5-7 7 7 7"/></svg>Anterior</button><button class="pill count" id="cnt" aria-label="Ir para questão"></button><button class="pill next" id="next">Próxima<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button></div>`;
-  $('#grid').innerHTML=cur.questions.map((q,i)=>`<button data-i="${i}" class="${q.annulled?'an':''}">${q.n}</button>`).join('');
-  show(0);
-}
-function show(dir){
-  const q=cur.questions[idx],N=cur.questions.length;
-  const imgs=(q.images||[]).map(s=>`<figure><img src="${esc(s)}" alt="Figura da questão ${q.n}" loading="lazy"></figure>`).join('');
-  const tbls=(q.tables||[]).map(t=>`<div class="tbl"><table>${t.caption?`<caption>${esc(t.caption)}</caption>`:''}${t.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`).join('');
-  const opts=(q.options||[]).map((o,i)=>`<li class="opt" style="--i:${i}"><span class="k">${esc(o.key)}</span><div>${esc(o.text)}${(o.images||[]).map(s=>`<img src="${esc(s)}" alt="">`).join('')}</div></li>`).join('');
-  const sp=q.supportId&&cur.supports&&cur.supports[q.supportId];
-  const supHtml=sp?`<details class="sup" open><summary>Texto de apoio</summary><div class="text">${esc(sp.text)}</div>${(sp.images||[]).map(s=>`<figure><img src="${esc(s)}" alt="Figura de apoio" loading="lazy"></figure>`).join('')}</details>`:'';
-  const st=$('#stage');
-  st.innerHTML=`<article class="q ${dir>0?'in-next':dir<0?'in-prev':''}"><div class="meta"><span class="qn">Questão ${q.n}</span>${q.subject?`<span class="chip">${esc(q.subject)}</span>`:''}${q.annulled?'<span class="chip warn">Anulada</span>':''}</div>${supHtml}<div class="text">${esc(q.text)}</div>${imgs}${tbls}<ol class="opts">${opts}</ol>${q.annulled?'<p class="note">Questão anulada pela banca organizadora.</p>':''}</article>`;
-  st.scrollTop=0;
-  $('#prog').style.width=((idx+1)/N*100)+'%';
-  $('#cnt').textContent=`${idx+1} / ${N}`;
-  $('#prev').disabled=idx===0;$('#next').disabled=idx===N-1;
-  document.querySelectorAll('#grid button').forEach((b,i)=>b.classList.toggle('on',i===idx));
-  history.replaceState(null,'','#'+JSON.stringify({e:cur.id,q:idx}));
-}
-function go(i){if(!cur||i<0||i>=cur.questions.length||i===idx)return;const d=i>idx?1:-1;idx=i;show(d)}
+let n=0;
+const av=(id,cls='')=>{const d=(n++%5)*-.9;return `<svg class="av ${cls}" viewBox="0 0 48 48" aria-hidden="true" style="--bd:${d}s"><path d="${SHAPE}" fill="${COLOR[id]||'#3b8cf5'}"/><g class="eyes"><ellipse class="ex-eye" cx="18" cy="19" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 19)"/><ellipse class="ex-eye" cx="30" cy="18" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 18)"/></g></svg>`};
+let cur=null,page=0;$('#logo').innerHTML=av('dataprev-2026','idle');
+const pages=()=>Math.ceil(cur.questions.length/PER);
+function renderList(){list.innerHTML=EX.map(e=>`<button class="item" data-id="${e.id}" aria-current="${!!cur&&cur.id===e.id}">${av(e.id,'idle')}<span><b>${esc(e.name)}</b><small>${esc(e.cargo)} · ${esc(e.banca)}</small><small>${e.questions.length} questões</small></span></button>`).join('')}
+function welcome(){cur=null;app.classList.remove('reading');renderList();
+ main.innerHTML=`<div class="hero">${av('dataprev-2026','idle')}<h1>Escolha um concurso</h1><p>Selecione uma prova na barra lateral para ler as questões originais.</p><div class="cards">${EX.map(e=>`<button class="card" data-id="${e.id}">${av(e.id)}<span><b>${esc(e.name)}</b><small>${esc(e.cargo)}</small></span></button>`).join('')}</div></div>`}
+function open(id,pg=0){cur=EX.find(e=>e.id===id);if(!cur)return;app.classList.add('reading');renderList();
+ const chev=d=>`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="${d}"/></svg>`;
+ main.innerHTML=`<div class="top"><button class="back" aria-label="Concursos" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>${av(cur.id,'idle')}<h1>${esc(cur.name)}<small>${esc(cur.cargo)} · ${esc(cur.banca)}${cur.date?' · '+esc(cur.date.split('-').reverse().join('/')):''}</small></h1><span class="sp"></span><button class="pill" id="cnt">Questões</button></div><div class="bar"><i id="prog"></i></div><div class="stage" id="stage"></div><div class="grid" id="grid" hidden></div><div class="nav"><button class="pill" id="prev">${chev('m15 5-7 7 7 7')}<span>Anteriores</span></button><button class="pill next" id="next">Próximas${chev('m9 5 7 7-7 7')}</button></div>`;
+ $('#grid').innerHTML=cur.questions.map((q,i)=>`<button data-q="${i}" class="${q.annulled?'an':''}">${q.n}</button>`).join('');
+ show(pg,0)}
+const card=(q,i)=>{const sp=q.supportId&&cur.supports&&cur.supports[q.supportId];
+ const sup=sp?`<details class="sup" open><summary>Texto de apoio</summary><div class="text">${esc(sp.text)}</div>${(sp.images||[]).map(s=>`<figure><img src="${esc(s)}" alt="Figura de apoio" loading="lazy"></figure>`).join('')}</details>`:'';
+ const imgs=(q.images||[]).map(s=>`<figure><img src="${esc(s)}" alt="Figura da questão ${q.n}" loading="lazy"></figure>`).join('');
+ const tb=(q.tables||[]).map(t=>`<div class="tbl"><table>${t.caption?`<caption>${esc(t.caption)}</caption>`:''}${t.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`).join('');
+ const op=(q.options||[]).map((o,k)=>`<li class="opt"><span class="k">${esc(o.key)}</span><div>${esc(o.text)}${(o.images||[]).map(s=>`<img src="${esc(s)}" alt="">`).join('')}</div></li>`).join('');
+ return `<article class="qcard" id="q${i}" style="transition-delay:${(i%PER)*40}ms"><div class="meta"><span class="qn">Questão ${q.n}</span>${q.subject?`<span class="chip">${esc(q.subject)}</span>`:''}${q.annulled?'<span class="chip warn">Anulada</span>':''}</div>${sup}<div class="text">${esc(q.text)}</div>${imgs}${tb}<ol class="opts">${op}</ol>${q.annulled?'<p class="note">Questão anulada pela banca organizadora.</p>':''}</article>`};
+let io;
+function show(pg,dir,focus){page=pg;const N=cur.questions.length,a=pg*PER,b=Math.min(a+PER,N);
+ const st=$('#stage');
+ const pager=Array.from({length:pages()},(_,p)=>`<button data-p="${p}" class="${p===pg?'on':''}" aria-label="Página ${p+1}">${p+1}</button>`).join('');
+ st.innerHTML=`<div class="q ${dir>0?'in-next':dir<0?'in-prev':''}"><div class="pagehead"><b>Questões ${a+1} a ${b}</b><span>de ${N}</span></div>${cur.questions.slice(a,b).map((q,k)=>card(q,a+k)).join('')}<div class="pager">${pager}</div></div>`;
+ st.scrollTop=0;
+ if(io)io.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{root:st,threshold:.05});
+ st.querySelectorAll('.qcard').forEach(c=>io.observe(c));
+ $('#prog').style.width=((pg+1)/pages()*100)+'%';
+ $('#prev').disabled=pg===0;$('#next').disabled=pg===pages()-1;
+ document.querySelectorAll('#grid button').forEach(x=>x.classList.toggle('on',+x.dataset.q>=a&&+x.dataset.q<b));
+ history.replaceState(null,'','#'+JSON.stringify({e:cur.id,p:pg}));
+ if(focus!=null){const c=$('#q'+focus);if(c)setTimeout(()=>c.scrollIntoView({behavior:'smooth',block:'start'}),60)}}
+const go=(p,f)=>{if(!cur||p<0||p>=pages())return;show(p,p>page?1:p<page?-1:0,f)};
+let gridOpen=false;const grid=o=>{gridOpen=o;$('#grid').hidden=!o};
 document.addEventListener('click',e=>{
-  const t=e.target.closest('button');
-  if(!t){if(gridOpen&&!e.target.closest('#grid')){gridOpen=false;$('#grid').hidden=true}return}
-  if(t.dataset.id){open(t.dataset.id);return}
-  if(t.id==='back'){app.classList.remove('reading');return}
-  if(t.id==='prev')go(idx-1);
-  else if(t.id==='next')go(idx+1);
-  else if(t.id==='cnt'){gridOpen=!gridOpen;$('#grid').hidden=!gridOpen}
-  else if(t.closest('#grid')){go(+t.dataset.i);gridOpen=false;$('#grid').hidden=true}
-});
-document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(idx+1);if(e.key==='ArrowLeft')go(idx-1);if(e.key==='Escape'&&gridOpen){gridOpen=false;$('#grid').hidden=true}});
+ const bl=e.target.closest('.av');if(bl){bl.classList.remove('bounce');void bl.getBoundingClientRect();bl.classList.add('bounce')}
+ const t=e.target.closest('button');
+ if(!t){if(gridOpen&&!e.target.closest('#grid'))grid(false);return}
+ if(t.dataset.id){open(t.dataset.id);return}
+ if(t.id==='back'){app.classList.remove('reading');return}
+ if(t.id==='prev')go(page-1);else if(t.id==='next')go(page+1);
+ else if(t.id==='cnt')grid(!gridOpen);
+ else if(t.dataset.p!==undefined)go(+t.dataset.p);
+ else if(t.closest('#grid')){const q=+t.dataset.q;grid(false);go(Math.floor(q/PER),q)}});
+document.addEventListener('keydown',e=>{if(!cur)return;if(e.key==='ArrowRight')go(page+1);if(e.key==='ArrowLeft')go(page-1);if(e.key==='Escape')grid(false)});
+// eyes follow the pointer
+document.addEventListener('pointermove',e=>{document.querySelectorAll('.av').forEach(v=>{const r=v.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),d=Math.hypot(dx,dy)||1,k=Math.min(1,d/160)*2.6;v.style.setProperty('--ex',(dx/d*k).toFixed(2)+'px');v.style.setProperty('--ey',(dy/d*k).toFixed(2)+'px')})},{passive:true});
 let sx=null;main.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
-main.addEventListener('touchend',e=>{if(sx===null||!cur)return;const d=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(d)>70)go(idx+(d<0?1:-1))});
-const s=state();if(s.e&&EX.find(e=>e.id===s.e)){renderList();open(s.e,0);go(Math.min(s.q||0,0)||0);if(s.q)go(s.q)}else welcome();
-if(!s.e)renderList();
+main.addEventListener('touchend',e=>{if(sx===null||!cur)return;const d=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(d)>90)go(page+(d<0?1:-1))});
+let h={};try{h=JSON.parse(location.hash.slice(1))}catch(e){}
+if(h.e&&EX.find(x=>x.id===h.e)){open(h.e,h.p||0)}else welcome();
 })();
 </script>
 </body>
