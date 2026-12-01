@@ -1,5 +1,5 @@
 {
-  "rev": 1,
+  "rev": 2,
   "blocks": [
     {
       "id": "nhv93etb74e.7023",
@@ -67,83 +67,150 @@
       ]
     },
     {
-      "id": "nhv93etb74e.7206",
+      "id": "nhv93etb74e.17075",
       "type": "list",
       "attrs": {
         "kind": "bullet"
       },
       "children": [
         {
-          "id": "nhv93etb74e.7207",
+          "id": "nhv93etb74e.17076",
           "type": "listItem",
           "children": [
             {
-              "id": "nhv93etb74e.7208",
+              "id": "nhv93etb74e.17077",
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "nhv93etb74e.7209",
-                  "text": "Who it is for:",
+                  "id": "nhv93etb74e.17078",
+                  "text": "Working name & audience:",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.7223",
-                  "text": " A personal, high-focus study environment for technical public-service exams (starting with DATAPREV 2026 and PPSA 2025)."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "nhv93etb74e.7344",
-          "type": "listItem",
-          "children": [
-            {
-              "id": "nhv93etb74e.7345",
-              "type": "paragraph",
-              "inline": [
-                {
-                  "id": "nhv93etb74e.7346",
-                  "text": "What it replaces:",
-                  "marks": {
-                    "bold": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.7363",
-                  "text": " Scattered PDFs, noisy exam portals, and ad-hoc note windows that break concentration and lose visual continuity."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "nhv93etb74e.7476",
-          "type": "listItem",
-          "children": [
-            {
-              "id": "nhv93etb74e.7477",
-              "type": "paragraph",
-              "inline": [
-                {
-                  "id": "nhv93etb74e.7478",
-                  "text": "Positioning statement:",
-                  "marks": {
-                    "bold": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.7500",
+                  "id": "nhv93etb74e.17102",
                   "text": " "
                 },
                 {
-                  "id": "nhv93etb74e.7501",
-                  "text": "Exams App is a calm, precision-built reading and exam-study environment that stays visually quiet so technical questions take center stage, while expressing intelligence and care through crisp, purposeful behaviour.",
+                  "id": "nhv93etb74e.17103",
+                  "text": "Exams App",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.17112",
+                  "text": " (in English regardless of exam language). Initial user is Ian (personal use); long-term vision is a personal knowledge base where each exam contributes to intellectual growth. Quality must be professional and scalable without inventing commercial features now."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.17373",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.17374",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.17375",
+                  "text": "Positioning:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.17387",
+                  "text": " A personal, high-focus reading and exam-preparation environment centered on knowledge, concentration, and precision."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.17504",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.17505",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.17506",
+                  "text": "Brand Promise:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.17520",
+                  "text": " "
+                },
+                {
+                  "id": "nhv93etb74e.17521",
+                  "text": "Every past exam becomes a calm, distraction-free study space where technical content stays faithful and effortless to read.",
                   "marks": {
                     "italic": true
                   }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.17644",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.17645",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.17646",
+                  "text": "Differentiation:",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.17662",
+                  "text": " Unlike cluttered Brazilian/IT exam portals (QConcursos, ExamTopics) or generic note apps, Exams App pairs "
+                },
+                {
+                  "id": "nhv93etb74e.17769",
+                  "text": "Editorial Calm",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.17783",
+                  "text": " (for long-form statements) with "
+                },
+                {
+                  "id": "nhv93etb74e.17816",
+                  "text": "Technical Precision",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.17835",
+                  "text": " (for SQL/Java, tables, and diagrams) and "
+                },
+                {
+                  "id": "nhv93etb74e.17877",
+                  "text": "Expressive Behaviour",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.17897",
+                  "text": " without decorative noise."
                 }
               ]
             }
@@ -165,65 +232,65 @@
       ]
     },
     {
-      "id": "nhv93etb74e.7750",
+      "id": "nhv93etb74e.17923",
       "type": "table",
       "children": [
         {
-          "id": "nhv93etb74e.7751",
+          "id": "nhv93etb74e.17924",
           "type": "tableRow",
           "children": [
             {
-              "id": "nhv93etb74e.7752",
+              "id": "nhv93etb74e.17925",
               "type": "cell",
               "attrs": {
                 "header": true
               },
               "children": [
                 {
-                  "id": "nhv93etb74e.7753",
+                  "id": "nhv93etb74e.17926",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.7754",
-                      "text": "Attribute"
+                      "id": "nhv93etb74e.17927",
+                      "text": "Dimension"
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.7763",
+              "id": "nhv93etb74e.17936",
               "type": "cell",
               "attrs": {
                 "header": true
               },
               "children": [
                 {
-                  "id": "nhv93etb74e.7764",
+                  "id": "nhv93etb74e.17937",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.7765",
-                      "text": "Meaning in Practice"
+                      "id": "nhv93etb74e.17938",
+                      "text": "Strategic Definition"
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.7784",
+              "id": "nhv93etb74e.17958",
               "type": "cell",
               "attrs": {
                 "header": true
               },
               "children": [
                 {
-                  "id": "nhv93etb74e.7785",
+                  "id": "nhv93etb74e.17959",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.7786",
-                      "text": "What It Is NOT"
+                      "id": "nhv93etb74e.17960",
+                      "text": "Anti-Goals (What It Is NOT)"
                     }
                   ]
                 }
@@ -232,20 +299,20 @@
           ]
         },
         {
-          "id": "nhv93etb74e.7800",
+          "id": "nhv93etb74e.17987",
           "type": "tableRow",
           "children": [
             {
-              "id": "nhv93etb74e.7801",
+              "id": "nhv93etb74e.17988",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.7802",
+                  "id": "nhv93etb74e.17989",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.7803",
-                      "text": "Focused (Focado)",
+                      "id": "nhv93etb74e.17990",
+                      "text": "Personality Traits",
                       "marks": {
                         "bold": true
                       }
@@ -255,32 +322,32 @@
               ]
             },
             {
-              "id": "nhv93etb74e.7819",
+              "id": "nhv93etb74e.18008",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.7820",
+                  "id": "nhv93etb74e.18009",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.7821",
-                      "text": "Uncluttered reading plane, generous breathing room, zero decorative noise."
+                      "id": "nhv93etb74e.18010",
+                      "text": "Intelligence, Curiosity, Knowledge, Precision, Concentration, Serenity, Trust, Autonomy, Intellectual Evolution, Functional Sophistication."
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.7895",
+              "id": "nhv93etb74e.18149",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.7896",
+                  "id": "nhv93etb74e.18150",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.7897",
-                      "text": "Sterile, cramped, or spreadsheet-like."
+                      "id": "nhv93etb74e.18151",
+                      "text": "Overly corporate, childish, gamified, sci-fi futuristic, or ornamental."
                     }
                   ]
                 }
@@ -289,20 +356,20 @@
           ]
         },
         {
-          "id": "nhv93etb74e.7935",
+          "id": "nhv93etb74e.18222",
           "type": "tableRow",
           "children": [
             {
-              "id": "nhv93etb74e.7936",
+              "id": "nhv93etb74e.18223",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.7937",
+                  "id": "nhv93etb74e.18224",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.7938",
-                      "text": "Precise (Preciso)",
+                      "id": "nhv93etb74e.18225",
+                      "text": "Aesthetic Direction",
                       "marks": {
                         "bold": true
                       }
@@ -312,32 +379,39 @@
               ]
             },
             {
-              "id": "nhv93etb74e.7955",
+              "id": "nhv93etb74e.18244",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.7956",
+                  "id": "nhv93etb74e.18245",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.7957",
-                      "text": "Faithful typography for prose, tables, diagrams, and SQL/Java code; clear structural boundaries."
+                      "id": "nhv93etb74e.18246",
+                      "text": "Editorial Calm + Technical Precision",
+                      "marks": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.18282",
+                      "text": " (Quiet/Calm/Essentialist/Typographic Design + Neural Expressive restraint)."
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.8053",
+              "id": "nhv93etb74e.18358",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.8054",
+                  "id": "nhv93etb74e.18359",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.8055",
-                      "text": "Loose, approximate, or overly artistic at the expense of legibility."
+                      "id": "nhv93etb74e.18360",
+                      "text": "Sterile spreadsheets, neon dark-mode hype, or heavy card-framed clutter."
                     }
                   ]
                 }
@@ -346,20 +420,20 @@
           ]
         },
         {
-          "id": "nhv93etb74e.8123",
+          "id": "nhv93etb74e.18432",
           "type": "tableRow",
           "children": [
             {
-              "id": "nhv93etb74e.8124",
+              "id": "nhv93etb74e.18433",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.8125",
+                  "id": "nhv93etb74e.18434",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.8126",
-                      "text": "Calm (Sereno)",
+                      "id": "nhv93etb74e.18435",
+                      "text": "Brand Voice & Tone",
                       "marks": {
                         "bold": true
                       }
@@ -369,89 +443,54 @@
               ]
             },
             {
-              "id": "nhv93etb74e.8139",
+              "id": "nhv93etb74e.18453",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.8140",
+                  "id": "nhv93etb74e.18454",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.8141",
-                      "text": "Balanced Light and Dark modes designed for multi-hour reading sessions without eye strain."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "nhv93etb74e.8231",
-              "type": "cell",
-              "children": [
-                {
-                  "id": "nhv93etb74e.8232",
-                  "type": "paragraph",
-                  "inline": [
+                      "id": "nhv93etb74e.18455",
+                      "text": "Direct, concise, calm, and terminology-consistent across "
+                    },
                     {
-                      "id": "nhv93etb74e.8233",
-                      "text": "Harsh neon contrast or gamified urgency."
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "nhv93etb74e.8273",
-          "type": "tableRow",
-          "children": [
-            {
-              "id": "nhv93etb74e.8274",
-              "type": "cell",
-              "children": [
-                {
-                  "id": "nhv93etb74e.8275",
-                  "type": "paragraph",
-                  "inline": [
-                    {
-                      "id": "nhv93etb74e.8276",
-                      "text": "Expressive in Behaviour (Expressivo no Comportamento)",
+                      "id": "nhv93etb74e.18512",
+                      "text": "en",
                       "marks": {
-                        "bold": true
+                        "code": true
                       }
+                    },
+                    {
+                      "id": "nhv93etb74e.18514",
+                      "text": " and "
+                    },
+                    {
+                      "id": "nhv93etb74e.18519",
+                      "text": "pt-BR",
+                      "marks": {
+                        "code": true
+                      }
+                    },
+                    {
+                      "id": "nhv93etb74e.18524",
+                      "text": " UI labels (zero emojis in UI; semantic icons only)."
                     }
                   ]
                 }
               ]
             },
             {
-              "id": "nhv93etb74e.8329",
+              "id": "nhv93etb74e.18576",
               "type": "cell",
               "children": [
                 {
-                  "id": "nhv93etb74e.8330",
+                  "id": "nhv93etb74e.18577",
                   "type": "paragraph",
                   "inline": [
                     {
-                      "id": "nhv93etb74e.8331",
-                      "text": "Responsive, intentional micro-feedback and an optional living/animated brand signature that feels attentive without distracting."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "nhv93etb74e.8459",
-              "type": "cell",
-              "children": [
-                {
-                  "id": "nhv93etb74e.8460",
-                  "type": "paragraph",
-                  "inline": [
-                    {
-                      "id": "nhv93etb74e.8461",
-                      "text": "Static deadness or gratuitous bounce/confetti animations."
+                      "id": "nhv93etb74e.18578",
+                      "text": "Motivational fluff, punitive exam messaging, or informal chat-bot banter."
                     }
                   ]
                 }
@@ -879,224 +918,246 @@
       ]
     },
     {
-      "id": "nhv93etb74e.10672",
+      "id": "nhv93etb74e.18651",
       "type": "list",
       "attrs": {
         "kind": "ordered"
       },
       "children": [
         {
-          "id": "nhv93etb74e.10673",
+          "id": "nhv93etb74e.18652",
           "type": "listItem",
           "children": [
             {
-              "id": "nhv93etb74e.10674",
+              "id": "nhv93etb74e.18653",
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "nhv93etb74e.10675",
-                  "text": "Originality",
+                  "id": "nhv93etb74e.18654",
+                  "text": "Originality:",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.10686",
-                  "text": " — Distinct from generic exam-prep platforms and derivative clones of reference apps."
+                  "id": "nhv93etb74e.18666",
+                  "text": " Clearly distinct from QConcursos/ExamTopics and not a visual clone of Linear, Readwise, Gemini, or Grok."
                 }
               ]
             }
           ]
         },
         {
-          "id": "nhv93etb74e.10771",
+          "id": "nhv93etb74e.18771",
           "type": "listItem",
           "children": [
             {
-              "id": "nhv93etb74e.10772",
+              "id": "nhv93etb74e.18772",
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "nhv93etb74e.10773",
-                  "text": "Small-Size Recognition",
+                  "id": "nhv93etb74e.18773",
+                  "text": "Small-Size Recognition:",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.10795",
-                  "text": " — Logo/symbol remains crisp and unmistakable at 16px–24px (favicon, app icon, compact sidebar)."
+                  "id": "nhv93etb74e.18796",
+                  "text": " Static brandmark remains crisp and unmistakable at "
+                },
+                {
+                  "id": "nhv93etb74e.18848",
+                  "text": "16px–32px",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.18857",
+                  "text": " (favicon, compact sidebar rail, header)."
                 }
               ]
             }
           ]
         },
         {
-          "id": "nhv93etb74e.10891",
+          "id": "nhv93etb74e.18898",
           "type": "listItem",
           "children": [
             {
-              "id": "nhv93etb74e.10892",
+              "id": "nhv93etb74e.18899",
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "nhv93etb74e.10893",
-                  "text": "Legibility",
+                  "id": "nhv93etb74e.18900",
+                  "text": "Legibility:",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.10903",
-                  "text": " — Typography and hierarchy sustain long-form Portuguese exam statements, alternatives A–E, tables, and SQL/Java code without fatigue."
+                  "id": "nhv93etb74e.18911",
+                  "text": " Typography and hierarchy sustain long-form Portuguese statements, options A–E, tables, and SQL/Java code without eye strain."
                 }
               ]
             }
           ]
         },
         {
-          "id": "nhv93etb74e.11037",
+          "id": "nhv93etb74e.19036",
           "type": "listItem",
           "children": [
             {
-              "id": "nhv93etb74e.11038",
+              "id": "nhv93etb74e.19037",
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "nhv93etb74e.11039",
-                  "text": "Accessibility",
+                  "id": "nhv93etb74e.19038",
+                  "text": "Accessibility:",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.11052",
-                  "text": " — Strong contrast in both "
+                  "id": "nhv93etb74e.19052",
+                  "text": " Meets "
                 },
                 {
-                  "id": "nhv93etb74e.11079",
+                  "id": "nhv93etb74e.19059",
+                  "text": "WCAG 2.2 AA",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.19070",
+                  "text": " contrast targets (≥ 4.5:1 body text, ≥ 3:1 UI components/large text) in both "
+                },
+                {
+                  "id": "nhv93etb74e.19148",
                   "text": "Light Mode and Dark Mode",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.11103",
-                  "text": ", never relying on color alone to convey meaning."
+                  "id": "nhv93etb74e.19172",
+                  "text": ", with zero color-only state cues."
                 }
               ]
             }
           ]
         },
         {
-          "id": "nhv93etb74e.11152",
+          "id": "nhv93etb74e.19206",
           "type": "listItem",
           "children": [
             {
-              "id": "nhv93etb74e.11153",
+              "id": "nhv93etb74e.19207",
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "nhv93etb74e.11154",
-                  "text": "Personality",
+                  "id": "nhv93etb74e.19208",
+                  "text": "Personality:",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.11165",
-                  "text": " — Authentic alignment with the 4 Brand Attributes ("
+                  "id": "nhv93etb74e.19220",
+                  "text": " Evokes the 10 defined traits and balances Editorial Calm with Technical Precision."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhv93etb74e.19303",
+          "type": "listItem",
+          "children": [
+            {
+              "id": "nhv93etb74e.19304",
+              "type": "paragraph",
+              "inline": [
+                {
+                  "id": "nhv93etb74e.19305",
+                  "text": "Expressiveness:",
+                  "marks": {
+                    "bold": true
+                  }
                 },
                 {
-                  "id": "nhv93etb74e.11217",
-                  "text": "Focused, Precise, Calm, Expressive in Behaviour",
+                  "id": "nhv93etb74e.19320",
+                  "text": " Realizes "
+                },
+                {
+                  "id": "nhv93etb74e.19330",
+                  "text": "Minimalism in Appearance, Expressiveness in Behaviour",
                   "marks": {
                     "italic": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.11264",
-                  "text": ")."
+                  "id": "nhv93etb74e.19383",
+                  "text": " coherently; works "
+                },
+                {
+                  "id": "nhv93etb74e.19402",
+                  "text": "statically first",
+                  "marks": {
+                    "bold": true
+                  }
+                },
+                {
+                  "id": "nhv93etb74e.19418",
+                  "text": ", with animation complementing rather than gating recognition."
                 }
               ]
             }
           ]
         },
         {
-          "id": "nhv93etb74e.11266",
+          "id": "nhv93etb74e.19480",
           "type": "listItem",
           "children": [
             {
-              "id": "nhv93etb74e.11267",
+              "id": "nhv93etb74e.19481",
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "nhv93etb74e.11268",
-                  "text": "Expressiveness",
+                  "id": "nhv93etb74e.19482",
+                  "text": "Timelessness:",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.11282",
-                  "text": " — Realizes "
-                },
-                {
-                  "id": "nhv93etb74e.11294",
-                  "text": "\"minimalism in appearance, expressiveness in behaviour\"",
-                  "marks": {
-                    "italic": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.11349",
-                  "text": " coherently across static and animated studies."
+                  "id": "nhv93etb74e.19495",
+                  "text": " Avoids short-lived visual trends and scales cleanly beyond v0.1.0."
                 }
               ]
             }
           ]
         },
         {
-          "id": "nhv93etb74e.11396",
+          "id": "nhv93etb74e.19562",
           "type": "listItem",
           "children": [
             {
-              "id": "nhv93etb74e.11397",
+              "id": "nhv93etb74e.19563",
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "nhv93etb74e.11398",
-                  "text": "Timelessness",
+                  "id": "nhv93etb74e.19564",
+                  "text": "Study-Context Fit:",
                   "marks": {
                     "bold": true
                   }
                 },
                 {
-                  "id": "nhv93etb74e.11410",
-                  "text": " — Avoids short-lived visual trends and scales cleanly as the product grows beyond v0.1.0."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "nhv93etb74e.11500",
-          "type": "listItem",
-          "children": [
-            {
-              "id": "nhv93etb74e.11501",
-              "type": "paragraph",
-              "inline": [
-                {
-                  "id": "nhv93etb74e.11502",
-                  "text": "Study-Context Fit",
-                  "marks": {
-                    "bold": true
-                  }
-                },
-                {
-                  "id": "nhv93etb74e.11519",
-                  "text": " — Inspires concentration, trust, and technical clarity appropriate for high-stakes exam preparation."
+                  "id": "nhv93etb74e.19582",
+                  "text": " Preserves deep concentration for DATAPREV 2026 and PPSA 2025 without implying out-of-scope features (AI, timers, scoring, gamification)."
                 }
               ]
             }

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Capacities</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f8f7f5; color: #191918; }
+    .wrap { padding: 36px 40px; display: flex; flex-direction: column; gap: 18px; }
+    .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 1px solid #e4e2dc; padding-bottom: 14px; }
+    .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #67655e; }
+    h1 { margin: 4px 0 0; font-size: 24px; letter-spacing: -0.02em; }
+    .meta { font-size: 12px; color: #67655e; text-align: right; line-height: 1.5; }
+    .meta a { color: #1f5f8b; text-decoration: none; font-weight: 600; }
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .diag { background: #ffffff; border: 1px solid #e4e2dc; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 12px; }
+    .diag-tag { font-size: 10.5px; font-weight: 700; color: #67655e; text-transform: uppercase; }
+    .shell { display: grid; grid-template-columns: 110px 1fr; gap: 10px; height: 150px; }
+    .sb { background: #f1efe9; border-radius: 8px; padding: 10px; font-size: 11px; color: #4e4d47; }
+    .pane { background: #fbfaf8; border: 1px solid #e8e6e0; border-radius: 8px; padding: 12px; font-size: 11.5px; color: #2b2b28; line-height: 1.45; }
+    .notes { display: flex; flex-direction: column; gap: 10px; }
+    .note { background: #ffffff; border: 1px solid #e4e2dc; border-radius: 10px; padding: 13px 15px; }
+    .note h3 { margin: 0 0 4px; font-size: 13px; }
+    .note p { margin: 0; font-size: 12px; line-height: 1.45; color: #464540; }
+    .footer { background: #efede7; border-radius: 10px; padding: 13px 16px; font-size: 12.2px; line-height: 1.45; color: #191918; }
+  </style>
+</helmet>
+<div class="wrap">
+  <div class="head">
+    <div>
+      <div class="eyebrow">Visual Reference 05 · Contextual Workspace &amp; Structural Hierarchy</div>
+      <h1>Capacities</h1>
+    </div>
+    <div class="meta">
+      <div><strong>Author:</strong> Capacities Team · 2025–2026</div>
+      <div><strong>Source:</strong> <a href="https://capacities.io/blog/redesign" target="_blank" rel="noopener">capacities.io/blog/redesign</a></div>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div class="diag">
+      <div class="diag-tag">[Illustrative Structural Diagram — Not a Screenshot]</div>
+      <div class="shell">
+        <div class="sb"><strong>Sidebar</strong><br>• Object list<br>• Semantic cues</div>
+        <div class="pane"><strong>Primary Content Pane</strong><br>Clean structural separation between navigation and focused study content; color is used semantically rather than decoratively.</div>
+      </div>
+      <div style="font-size:11.5px;color:#5e5d56;">Direct visual inspection requires visiting the official Capacities redesign blog above; no unauthorized third-party screenshot is committed.</div>
+    </div>
+
+    <div class="notes">
+      <div class="note">
+        <h3>Adopt / Adapt</h3>
+        <p>Clear two-region composition (contextual sidebar + calm primary pane) and meaningful semantic color restraint.</p>
+      </div>
+      <div class="note">
+        <h3>Avoid (Scope Guardrail)</h3>
+        <p>Do not bring PKM object graphs, backlinks, daily notes, or multi-panel editing chrome into Exams App v0.1.0 (`R11`).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <strong>Epistemic Status:</strong> Documented product redesign principles (`capacities.io/blog/redesign`). Relevant to Exams App's sidebar-to-reading-pane hierarchy without copying PKM features.
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":920,"height":640}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>
