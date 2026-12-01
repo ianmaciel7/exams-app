@@ -1,4 +1,4 @@
-/* Exams App design tokens v0.4. Hand-kept mirror of tokens.json (same names), light and dark. Theme: <html data-theme="light|dark">; no attribute follows the system. */
+/* Exams App design tokens v0.5. Hand-kept mirror of tokens.json (same names), light and dark. Theme: <html data-theme="light|dark">; no attribute follows the system. */
 :root {
   --ex-violet: #8b5cf6;
   --ex-violet-ink: #6d3fd6;
@@ -18,11 +18,17 @@
   --ex-canvas: #eaf2ff;
   --ex-focus: #2563eb;
   --ex-accent: var(--ex-violet);
-  --ex-annulled-bg: #fff4ed;
-  --ex-annulled-fg: #b45309;
+  --ex-annulled-bg: var(--ex-warn-bg);
+  --ex-annulled-fg: var(--ex-warn);
   --ex-bubble: #efeff1;
   --ex-teal: #14b8a6;
   --ex-on-ink: #ffffff;
+  --ex-ok: #15803d;
+  --ex-ok-bg: #e6f7ec;
+  --ex-bad: #c62828;
+  --ex-bad-bg: #fdeaea;
+  --ex-warn: #b45309;
+  --ex-warn-bg: #fff4ed;
   --ex-shadow-1: 0 1px 2px rgba(0,0,0,0.06);
   --ex-shadow-2: 0 8px 30px rgba(20,40,90,0.12);
   --ex-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, system-ui, sans-serif;  --ex-font-mono: ui-monospace, "SF Mono", Menlo, monospace;  --font-sans: var(--ex-font);
@@ -63,10 +69,14 @@
   --ex-surface-3: #2a2a2c;
   --ex-canvas: #0e0e10;
   --ex-focus: #6aa8ff;
-  --ex-annulled-bg: #3a2414;
-  --ex-annulled-fg: #fdba74;
   --ex-bubble: #2a2a2c;
   --ex-on-ink: #111113;
+  --ex-ok: #4ade80;
+  --ex-ok-bg: #12301d;
+  --ex-bad: #f87171;
+  --ex-bad-bg: #3a1717;
+  --ex-warn: #fdba74;
+  --ex-warn-bg: #3a2414;
   --ex-shadow-1: 0 1px 2px rgba(0,0,0,0.5);
   --ex-shadow-2: 0 8px 30px rgba(0,0,0,0.6);
   color-scheme: dark;
@@ -83,10 +93,14 @@
   --ex-surface-3: #2a2a2c;
   --ex-canvas: #0e0e10;
   --ex-focus: #6aa8ff;
-  --ex-annulled-bg: #3a2414;
-  --ex-annulled-fg: #fdba74;
   --ex-bubble: #2a2a2c;
   --ex-on-ink: #111113;
+  --ex-ok: #4ade80;
+  --ex-ok-bg: #12301d;
+  --ex-bad: #f87171;
+  --ex-bad-bg: #3a1717;
+  --ex-warn: #fdba74;
+  --ex-warn-bg: #3a2414;
   --ex-shadow-1: 0 1px 2px rgba(0,0,0,0.5);
   --ex-shadow-2: 0 8px 30px rgba(0,0,0,0.6);
   color-scheme: dark;
