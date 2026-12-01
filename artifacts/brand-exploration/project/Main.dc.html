@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exams App — Exploração de identidade</title>
+<script src="./support.js"></script></head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=DM+Sans:wght@400;500;700&family=Fraunces:wght@600;700&family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+* { box-sizing:border-box; }
+body { margin:0; background:#eeede9; color:#212222; font:15px/1.4 Inter,system-ui,sans-serif; }
+main { width:min(100%,1200px); margin:auto; padding:28px; }
+h1 { font-size:31px; letter-spacing:-.055em; margin:0 0 6px; }
+.intro { margin:0 0 19px; color:#514f49; }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+article { overflow:hidden; border:1px solid #d8d6cf; background:#fff; border-radius:12px; }
+.identity { height:182px; padding:16px 19px; background:var(--base); color:var(--text); position:relative; isolation:isolate; }
+.identity::after { content:''; position:absolute; z-index:-1; pointer-events:none; }
+.atlas .identity::after { inset:0; opacity:.42; background-image:linear-gradient(90deg,transparent 31px,#385850 32px),linear-gradient(transparent 31px,#385850 32px); background-size:32px 32px; }
+.horizonte .identity::after { right:-39px; top:-80px; width:185px; height:185px; border:35px solid var(--other); border-radius:50%; opacity:.75; }
+.vetor .identity::after { right:-22px; top:-54px; width:66px; height:148px; transform:rotate(33deg); background:var(--other); }
+.direction { font-size:13px; font-weight:700; }
+.logo { display:flex; align-items:center; gap:12px; margin-top:29px; }
+.logo strong { font:700 38px/.94 var(--display),system-ui,sans-serif; letter-spacing:-.04em; white-space:nowrap; }
+.vetor .logo strong { text-transform:uppercase; font-size:47px; letter-spacing:.015em; }
+.mood { margin-top:13px; font:500 13px var(--body),system-ui,sans-serif; }
+.mark { position:relative; flex:0 0 40px; height:40px; }
+.atlas .mark i { position:absolute; width:16px; height:16px; background:var(--accent); }
+.atlas .mark i:nth-child(2) { left:20px; }.atlas .mark i:nth-child(3) { top:20px; }
+.horizonte .mark i { position:absolute; top:5px; right:1px; width:35px; height:31px; border:4px solid var(--accent); border-radius:100% 100% 0 0; border-bottom:0; }
+.horizonte .mark i:nth-child(2) { width:22px; height:19px; top:17px; right:7px; }.horizonte .mark i:last-child { display:none; }
+.vetor .mark i { position:absolute; left:4px; width:12px; height:37px; background:var(--accent); transform:skew(-25deg); }
+.vetor .mark i:nth-child(2) { left:21px; top:0; width:9px; height:28px; }.vetor .mark i:last-child { display:none; }
+.detail { padding:15px 16px 13px; }
+.swatches { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; }
+.swatches span { display:block; height:23px; border:1px solid #0002; border-radius:4px; }
+.swatches b,.swatches code { display:block; font-size:10px; margin-top:3px; }
+.swatches code { color:#4a4a47; }
+.family { margin:14px 0 8px; font-weight:700; font-size:13px; }
+.reading { border:1px solid #191a2428; padding:10px 11px; background:var(--base); color:var(--text); font-family:var(--body),sans-serif; }
+.horizonte .reading { border-radius:14px; }.atlas .reading { border-radius:2px; }.vetor .reading { border-left:4px solid var(--accent); }
+.reading header,.reading footer { display:flex; justify-content:space-between; align-items:center; gap:4px; font-size:10px; font-weight:700; }
+.reading div { font-family:var(--display),system-ui,sans-serif; font-size:17px; padding:9px 0; }
+.reading footer b { color:var(--base); background:var(--accent); border-radius:3px; padding:3px 6px; }
+.horizonte .reading footer b,.vetor .reading footer b { color:#fff; }
+.why { margin:9px 0 0; font-size:12px; color:#44443f; min-height:33px; }
+@media(max-width:840px){ .grid{grid-template-columns:1fr} main{max-width:510px;padding:20px} }
+</style></helmet>
+<main><h1>Exams App — exploração de identidade</h1><p class="intro">Três propostas de marca. O mesmo contexto de leitura, com texto ilustrativo.</p><div class="grid">
+<article class="atlas" style="--base:#102421;--text:#EAF4EA;--accent:#B9F36C;--other:#385850;--display:'Space Grotesk';--body:'DM Sans'">
+<div class="identity"><span class="direction">Atlas</span><div class="logo"><div class="mark" role="img" aria-label="grade de quatro módulos com um vazio"><i></i><i></i><i></i></div><strong>Exams App</strong></div><div class="mood">Estruturada · técnica · precisa</div></div>
+<div class="detail"><div class="swatches"><div><span style="background:#102421"></span><b>fundo</b><code>#102421</code></div><div><span style="background:#EAF4EA"></span><b>texto</b><code>#EAF4EA</code></div><div><span style="background:#B9F36C"></span><b>acento</b><code>#B9F36C</code></div><div><span style="background:#385850"></span><b>apoio</b><code>#385850</code></div></div><p class="family">Space Grotesk + DM Sans</p><div class="reading"><header><span>DATAPREV 2026</span><span>Questão 12 de 70</span></header><div>Leia o enunciado e as alternativas.</div><footer><span>Anterior</span><b>Próxima →</b></footer></div><p class="why">A grade evoca um índice. O verde-lima orienta a navegação.</p></div></article>
+<article class="horizonte" style="--base:#F8E9DD;--text:#341F3F;--accent:#A24664;--other:#F4B69E;--display:'Fraunces';--body:'DM Sans'">
+<div class="identity"><span class="direction">Horizonte</span><div class="logo"><div class="mark" role="img" aria-label="dois arcos que se encontram no horizonte"><i></i><i></i><i></i></div><strong>Exams App</strong></div><div class="mood">Clara · acolhedora · serena</div></div>
+<div class="detail"><div class="swatches"><div><span style="background:#F8E9DD"></span><b>fundo</b><code>#F8E9DD</code></div><div><span style="background:#341F3F"></span><b>texto</b><code>#341F3F</code></div><div><span style="background:#A24664"></span><b>acento</b><code>#A24664</code></div><div><span style="background:#F4B69E"></span><b>apoio</b><code>#F4B69E</code></div></div><p class="family">Fraunces + DM Sans</p><div class="reading"><header><span>DATAPREV 2026</span><span>Questão 12 de 70</span></header><div>Leia o enunciado e as alternativas.</div><footer><span>Anterior</span><b>Próxima →</b></footer></div><p class="why">Curvas e tons quentes dão ritmo tranquilo à leitura.</p></div></article>
+<article class="vetor" style="--base:#EFF1FF;--text:#151C49;--accent:#2946D9;--other:#F26B3F;--display:'Barlow Condensed';--body:'Inter'">
+<div class="identity"><span class="direction">Vetor</span><div class="logo"><div class="mark" role="img" aria-label="duas faixas diagonais de avanço"><i></i><i></i><i></i></div><strong>Exams App</strong></div><div class="mood">Assertiva · compacta · urbana</div></div>
+<div class="detail"><div class="swatches"><div><span style="background:#EFF1FF"></span><b>fundo</b><code>#EFF1FF</code></div><div><span style="background:#151C49"></span><b>texto</b><code>#151C49</code></div><div><span style="background:#2946D9"></span><b>acento</b><code>#2946D9</code></div><div><span style="background:#F26B3F"></span><b>apoio</b><code>#F26B3F</code></div></div><p class="family">Barlow Condensed + Inter</p><div class="reading"><header><span>DATAPREV 2026</span><span>Questão 12 de 70</span></header><div>Leia o enunciado e as alternativas.</div><footer><span>Anterior</span><b>Próxima →</b></footer></div><p class="why">O desenho direcional destaca posição e passagem entre questões.</p></div></article>
+</div></main>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {}
+</script>
+</body></html>
