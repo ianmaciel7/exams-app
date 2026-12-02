@@ -18,7 +18,7 @@ Each pattern below has a live, interactive demo in the **Motion** group of the C
 ## Principles
 
 1. **Calm.** Only `transform` and `opacity` animate; nothing moves while someone reads.
-2. **Confirm, never block.** Feedback is at most 220ms. Navigation is never delayed by an animation.
+2. **Confirm, never block.** Functional feedback (state changes) is at most 220ms. Decorative celebration (pop 380ms, shake 240ms) never blocks input or navigation, and navigation is never delayed by an animation.
 3. **Character, not decoration.** Personality lives in the exam avatars (blink, pop, tilt), not in the chrome.
 4. **Always optional.** Every pattern has a reduced-motion fallback; state never depends on motion alone.
 
@@ -76,7 +76,7 @@ function morph(el, from, to, ms = 480, ease = t => 1 - Math.pow(1 - t, 3)) {
 | Exam row, button | Press | Scale to .97 | 120ms, ease-out |
 | Option | Hover | 2px nudge | 120ms |
 | Option | Select | Bubble turns black, text white | 220ms |
-| Avatar | Idle | Eyes blink every 5s | scaleY to .1 at 96% |
+| Avatar | Idle | Eyes blink at random moments (see Random behavior: each avatar runs its own scheduler, 0.9 to 4.8s wait), never on a fixed rhythm | 260ms, scaleY to .1 |
 
 ## Component transitions
 

@@ -30,3 +30,10 @@ Current state on `dev`: `ianmaciel7/exams-app` is in **Stage 2 (Design) prototyp
 
 **Why:** keep a single inventory so other memories do not drift out of sync.
 **How to apply:** update this file whenever artifacts or top-level folders change; see [[ai-native-sdlc]] for stage gates.
+
+## Consistency audit decisions (Ian, 2026-12-02)
+- Refazer keeps the last confirmed result in progress/navigator/statistics until the new attempt is confirmed; it clears the selection and eliminations.
+- Theme follows the system preference on first visit, then persists the user's choice.
+- No community statistic in Estatísticas (field removed, no placeholder).
+- Keyboard shortcuts (A–E, Enter, arrows, Escape/focus in the navigator) and right-click elimination are in scope for the prototype (implemented in the prototype thread).
+- Inventory note: `manifest.json` has 24 entries (16 product components + 8 Motion pages, `AnimatedBrand` counted with the Motion pages). Open items for a later round: D01–D09, M03/M05/M06/M08/M09 need real execution.

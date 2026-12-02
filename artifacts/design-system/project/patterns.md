@@ -32,9 +32,12 @@ When the user clicks **`Refazer`** on a confirmed question:
 ## 4. Personal Statistics (`StatisticsPanel`)
 
 - Starts **collapsed** on every question (`R4`), opens only on explicit click, and collapses automatically when navigating to another question.
+- Contains only real personal data (attempts, subject accuracy, official answer key source). There is no community statistic and no placeholder for one.
 - Uses `tabular-nums` (`Inter` / `JetBrains Mono` `uid`) and excludes annulled questions (`DATAPREV Q58`) from completion and accuracy denominators (`R8`).
 
 ## 5. Keyboard & Accessibility (WCAG 2.2 AA)
+
+- Theme: the first visit follows the system preference (`prefers-color-scheme`); once the user toggles, the choice is persisted and wins over the system.
 
 - Shortcuts (`A–E` for non-eliminated options, `Enter` to confirm, `←/→` non-circular navigation) are ignored when focus is inside `<input>`, `<textarea>`, or interactive form controls.
 - `AnswerFeedback` uses `role="status"` + `aria-live="polite"`.
