@@ -107,7 +107,7 @@ The standard exam avatar is a simple round character (a "dot") in one vivid colo
 | Thinking | Eyes narrow, bob speeds up | state class |
 | Happy | Eyes become happy arcs, repeated squash | state class |
 
-**Random behavior.** Nothing loops on a fixed rhythm. Each avatar runs its own scheduler: after a random wait (0.9 to 4.8s, scaled by personality) it draws one action at random from a weighted pool, so avatars never move in sync and the pattern is never readable. Actions: blink (110 to 190ms), double blink, glance in a random direction (0.5 to 1.5s), tilt (4 to 12°), hop with squash (3 to 9px), wiggle, a rare quick spin, slow bob, widen eyes, squint. While the pointer is moving, the avatar follows its personality's gaze rule instead of glancing at random. With reduced motion nothing runs.
+**Random behavior.** Nothing loops on a fixed rhythm. Each avatar runs its own scheduler: after a random wait (0.9 to 4.8s, scaled by personality) it draws one action at random from a weighted pool, so avatars never move in sync and the pattern is never readable. Actions: blink (260ms), double blink, glance in a random direction (0.5 to 1.5s), tilt (4 to 12°), hop with squash (3 to 9px), wiggle, a rare quick spin, slow bob, widen eyes, squint. While the pointer is moving, the avatar follows its personality's gaze rule instead of glancing at random. With reduced motion nothing runs.
 
 **Personalities.** A personality is only a bias on the random draw and on the gaze rule. Each exam avatar has its own temperament, so no two characters behave alike. The same character keeps its temperament everywhere it appears (sidebar, header, cards).
 
