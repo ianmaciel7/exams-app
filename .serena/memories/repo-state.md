@@ -22,7 +22,7 @@ Current state on `dev`: `ianmaciel7/exams-app` is in **Stage 2 (Design) prototyp
 ## Other tracked folders and files
 
 - `artifacts/prototype/data/` & `artifacts/prototype/img/` — official exam data (`dataprev-2026.js`, `ppsa-2025.js`) and question images.
-- `pages/brand-exploration/` — static comparison HTML and PNG captures for Brand Exploration review.
+- `docs/portal/brand-exploration/` — static comparison HTML and PNG captures for Brand Exploration review.
 - `scripts/` & `docs/portal/` — Open Artifact Playground build scripts (`build-native-playground.cjs`, `playground-catalog.mjs`, `prepare-playground-editors.cjs`, `open-artifact-pin.json`) and HTML portal templates for GitHub Pages (`/playground/`).
 - `AGENTS.md` and `CLAUDE.md` (`@AGENTS.md`) — shared agent instructions.
 - `.serena/memories/` — project memory mirror.
