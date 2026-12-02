@@ -37,6 +37,8 @@ Themes: `light` (Light), `dark` (Dark).
 | `--ex-bad-bg` | `#fdeaea` | `#3a1717` | Background of an incorrect option or message. |
 | `--ex-warn` | `#b45309` | `#fdba74` | Annulled question and warnings: text and border (4.6:1 on ex-warn-bg). |
 | `--ex-warn-bg` | `#fff4ed` | `#3a2414` | Background of the annulled notice and warnings. |
+| `--ex-info` | `{ex-link}` | `{ex-link}` | Informational feedback and answered-without-key text/icon (4.9:1 on light, 5.2:1 on dark). |
+| `--ex-info-bg` | `#eaf1ff` | `#17283f` | Background of informational feedback banners and answered-without-key pills. |
 
 ## Text styles
 
@@ -49,6 +51,8 @@ Themes: `light` (Light), `dark` (Dark).
 | `.row-title` | var(--font-sans) | 15px / 20px | 500 | Exam name in the sidebar. |
 | `.small` | var(--font-sans) | 13px / 18px | 400 | Meta and secondary text. |
 | `.caption` | var(--font-sans) | 12px / 16px | 600 | Labels, uppercase section titles. |
+| `.code` | var(--font-mono) | 14px / 22px | 400 | SQL, Java, and technical code blocks inside official exam statements. |
+| `.uid` | var(--font-mono) | 12px / 16px | 500 | Question identifiers, token values, and tabular numeric metrics. |
 
 ## Font families
 
@@ -109,3 +113,11 @@ Themes: `light` (Light), `dark` (Dark).
 | `--ex-ease-in-out` | `cubic-bezier(.65, 0, .35, 1)` | Moves between two resting places. |
 | `--ex-ease-spring` | `cubic-bezier(.34, 1.56, .64, 1)` | Playful overshoot: avatar pop. |
 | `--ex-ease-spring-soft` | `linear(0, 0.16, 0.49, 0.81, 1.02, 1.12, 1.13, 1.1, 1.06, 1.02, 0.99, 0.98, 0.98, 0.99, 0.99, 1, 1, 1, 1)` | Spring-like settle (stiffness 170, damping 14) as CSS linear(). |
+
+## Layout
+
+| Token | Value | Usage |
+|---|---|---|
+| `--ex-sidebar-w` | `320px` | Desktop exam sidebar width. |
+| `--ex-content-max` | `760px` | Maximum comfortable reading column width for question statements and options. |
+| `--ex-bp-mobile` | `900px` | Primary responsive breakpoint below which the sidebar collapses so tables and code stay readable. |

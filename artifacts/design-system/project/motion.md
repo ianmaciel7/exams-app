@@ -1,6 +1,6 @@
 # Motion
 
-> **Status: proposal, not approved.** The project is still at the Brand Exploration approval point. Everything in this section is an experiment built from the existing tokens and components. Nothing here is a final brand decision.
+> **Status: Stage 2 active specification (pending final visual approval).** Built from `tokens.json`, `components/bundle.css`, and `character.js`, and showcased in the dedicated `Motion System` artifact (`artifacts/motion/`). Technical alignment here does not constitute final visual approval.
 
 Each pattern below has a live, interactive demo in the **Motion** group of the Components view, with reusable code and behavior notes in that component's README. All values come from `tokens.json` (`duration`, `easing`) and the utilities in `components/bundle.css`.
 
@@ -100,7 +100,7 @@ The standard exam avatar is a simple round character (a "dot") in one vivid colo
 | Behavior | Effect | Timing |
 | --- | --- | --- |
 | Idle | Random actions drawn per avatar (see Random behavior); no fixed loop | 0.9 to 4.8s between actions |
-| Blink | Eyes squash to 10% height, at random moments | 110 to 190ms |
+| Blink | Eyes squash to 10% height, at random moments (14% double blink) | 260ms (canonical) |
 | Look | Eyes move up to 2.5px toward the pointer (`ExamsUI.lookAt()`) | 120ms |
 | Hover | Scale 1.1 and tilt −5° | 380ms, spring |
 | Click or select | Squash and stretch, or pop on selection | 380ms |
@@ -118,9 +118,9 @@ The standard exam avatar is a simple round character (a "dot") in one vivid colo
 | Playful (orange) | Follows with a springy lag, up to 2.9px | Hops, wiggles, the rare spin | ×0.65 (busier) | Wiggle (−14°, +10°, −4°), 600ms |
 | Sleepy | Looks down, slightly toward the pointer, 1.8px | Slow blinks, squints, slow bobs | ×1.5 (calmer) | Wakes up: eyes open, pop |
 
-### Procedural character engine (proposal)
+### Procedural character engine (single source of truth)
 
-`character.js` (embedded in `bundle.js` as `ExamsUI.createCharacter`) is our own framework-free engine that drives the avatar SVG. It implements the random behavior above with these rules; no third-party assets, recipes or code are used.
+`artifacts/design-system/project/character.js` is the single source of truth for the framework-free procedural engine (`window.ExamsCharacter`), synchronized to the embedded copy in `components/bundle.js` (`ExamsUI.createCharacter`) and the portable copy in `artifacts/prototype/canvas/`. No third-party assets, recipes, or code are used.
 
 | Aspect | Rule |
 | --- | --- |

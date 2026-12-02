@@ -20,15 +20,19 @@ Decision from Ian, 2026-12-01: a light, friendly direction inspired by light cha
 
 **Characters.** Each exam gets a simple round character (a "dot") in its own vivid color, with two slanted eyes that blink; they idle-bob and follow the pointer. Other silhouettes are alternates, not the default. Eyes are the only face detail. Do not add mouths, limbs or third-party mascots.
 
-**Iconography.** Simple 1.5px line icons (search, chevron, close) in `ex-text-2`; avatars are the only filled color shapes.
+**Iconography.** Lucide-compatible inline SVGs (for offline artifact portability) on a `24×24` viewBox, `stroke-width: 1.75` (`round` caps and joins), in `currentColor` / `ex-text-2`. Standard optical sizes: `16px` (inline/badges), `20px` (buttons/controls), `24px` (header). Preserve existing identity icons (`ThemeToggle`, avatars); never mix filled icons with avatars (avatars are the only filled color shapes).
 
 **Dark theme.** A dark theme (near-black `ex-surface` #1c1c1c, sidebar #161616, hairlines #2c2c2e, text #ececec) follows the dark Grok Bot reference. Brand colors stay the same; `ex-ink` flips to near-white with `ex-on-ink` text, so the selected option is a light bubble on dark. Switch with the ThemeToggle (`ExamsUI.setTheme`); with no choice the system setting applies.
 
-**Feedback colors.** Semantic tokens for answering: `ex-ok` (correct), `ex-bad` (incorrect) and `ex-warn` (annulled, warnings), each with a `-bg` pair, in light and dark. Never rely on color alone: correct and incorrect options also show a ✓ or ✕ mark; eliminated options are struck through.
+**Feedback colors.** Semantic tokens for answering: `ex-ok` (correct), `ex-bad` (incorrect), `ex-info` (answered without key / info), and `ex-warn` (annulled, warnings), each with a `-bg` pair, in light and dark. Never rely on color alone: correct and incorrect options also show a ✓ or ✕ mark; eliminated options are struck through.
 
-**Contrast.** Text meets 4.5:1: use `ex-violet-ink` and `ex-link` for colored text on white, never `ex-violet` or `ex-blue`.
+**Contrast & Accessibility.** Baseline: WCAG 2.2 AA (`≥ 4.5:1` for normal text, `≥ 3:1` for UI controls/borders, keyboard navigation, `aria-live="polite"` feedback announcements, focus management on overlays, `prefers-reduced-motion`). Product usability targets (beyond WCAG AA minimum): touch targets `≥ 44px` on mobile and `≥ 36px` on desktop. Use `ex-text-2`, `ex-violet-ink`, and `ex-link` for colored/secondary text on light surfaces — never low-contrast greys (`#9a9aa6`) or bare `ex-violet`/`ex-blue`.
 
-**Layout.** Sidebar 320px with exams; content column up to 760px. Under 760px the sidebar becomes a top sheet. Questions, options, tables and images stack in one column.
+**Layout & Shape Exceptions.** Sidebar `320px` (`--ex-sidebar-w`) with exams; reading column up to `760px` (`--ex-content-max`). Below `900px` (`--ex-bp-mobile`), the sidebar collapses so tables, images, and code blocks remain readable under continuous resize. Core radii follow `8 / 12 / 18 / 999`; justified visual exceptions (`22px` outer app window frame, `14px` nested data tables/subcards, soft blue canvas gradient) are preserved intentionally.
+
+**Content Guidelines (UI PT-BR, Docs EN).** Official exam statements, options, tables, and captions are reproduced word for word (`Spec R6`). Standardized UI labels: `Responder`, `Refazer`, `Anterior`, `Próxima`, `Correção automática` (`Auto` on mobile, accessible name `Correção automática`), `Estatísticas`, `Questões`, `Correta`, `Incorreta`, `Respondida`, `Anulada`, `Alternativa eliminada`, and `Questão anulada — exibida como na prova original, sem gabarito.`
+
+**Catalog organization.** `manifest.json` lists **reusable product components** (grouped under `Identity`, `Navigation`, `Actions`, `Inputs`, `Question`, `Feedback`, `Data Visualization`) separately from the **8 interactive Motion demo pages** (`Motion` group, `page: true`).
 
 <!-- open-artifact:usage (generated, do not edit) -->
 ## Consuming this system (generated — do not edit)
