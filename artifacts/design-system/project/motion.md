@@ -86,7 +86,7 @@ function morph(el, from, to, ms = 480, ease = t => 1 - Math.pow(1 - t, 3)) {
 | Statistics open | The panel grows from 0 to its height (`grid-template-rows`) while fading and sliding 4px, `ex-dur-base`, `ex-ease-out`; closing reverses it |
 | Feedback in | The correction banner rises 8px and fades in (`ex-rise`, 380ms) when a question is confirmed |
 | List load | Rows rise 8px and fade in, staggered 40ms, 380ms ease-out |
-| Answer feedback | Correct option pops (scale .9 → 1.06 → 1, 380ms spring); incorrect option shakes (±4px, 240ms ease-out); eliminated and disabled fade to 50–55% in 220ms; the elimination scissors fades in on option hover in `ex-dur-fast` with `ex-ease-out` (opacity plus a 4px translate, slot reserved, no layout shift); the strike-through color fades in over `ex-dur-base` | none under reduced motion |
+| Answer feedback | Correct option pops (scale .9 → 1.06 → 1, 380ms spring); incorrect option shakes (±4px, 240ms ease-out); eliminated and disabled fade to 50–55% in 220ms; the elimination scissors fades in on option hover in `ex-dur-fast` with `ex-ease-out` (opacity plus a 4px translate, slot reserved, no layout shift); the strike-through color fades in over `ex-dur-base`; clicking the scissors plays a snip (blades close and reopen, ±17°, `ex-dur-base`) | none under reduced motion |
 | Theme switch | New theme revealed as a circle growing from the toggle button (View Transitions, 480ms ease-out); fallback is a 380ms color cross-fade; none under reduced motion |
 | Mobile sheet | Slides up from the bottom, 220ms ease-out; closing uses ease-in |
 

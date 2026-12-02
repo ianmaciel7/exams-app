@@ -22,4 +22,4 @@ Feedback is never color-only: correct and incorrect add a mark, eliminated strik
 | Touch (`hover: none`) | Always visible at 60% opacity |
 | Locked (`disabled`, correct, incorrect) | Invisible and inert |
 
-Click eliminates (strike-through, option not selectable); a second click restores it. Same icon both ways; tooltip and `aria-label` say "Eliminar alternativa" or "Restaurar alternativa". The click never selects or corrects the option; right-click on the option keeps working. The strike-through fades in/out over `ex-dur-base` (the option also fades to 50%). Under `prefers-reduced-motion` all of it is instant.
+Click eliminates (strike-through, option not selectable); a second click restores it. Each click plays a snip: the two blades close and reopen around the pivot (±17°, `ex-dur-base` 220ms, `ex-ease-out`; transform only). Same icon both ways; tooltip and `aria-label` say "Eliminar alternativa" or "Restaurar alternativa". The click never selects or corrects the option; right-click on the option keeps working. The strike-through fades in/out over `ex-dur-base` (the option also fades to 50%). Under `prefers-reduced-motion` all of it is instant.

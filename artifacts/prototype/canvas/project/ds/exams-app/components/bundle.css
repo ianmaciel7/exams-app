@@ -76,6 +76,10 @@ body{font-family:var(--font-sans);background:var(--ex-surface);color:var(--ex-te
 .ex-opt-elim:focus-visible{outline:2px solid var(--ex-focus);outline-offset:2px}
 .ex-opt-row .ex-opt .ex-ot{text-decoration:line-through;text-decoration-color:transparent;transition:text-decoration-color var(--ex-dur-base) var(--ex-ease-out)}
 .ex-opt-row .ex-opt[data-state=eliminated] .ex-ot{text-decoration-color:currentColor}
+@keyframes ex-snip-a{0%,100%{transform:rotate(0)}45%{transform:rotate(-17deg)}}
+@keyframes ex-snip-b{0%,100%{transform:rotate(0)}45%{transform:rotate(17deg)}}
+.ex-snip .ex-blade-a,.ex-snip .ex-blade-b{transform-box:view-box;transform-origin:12px 12px}
+.ex-snip .ex-blade-a{animation:ex-snip-a var(--ex-dur-base) var(--ex-ease-out)}.ex-snip .ex-blade-b{animation:ex-snip-b var(--ex-dur-base) var(--ex-ease-out)}
 @media(hover:none){.ex-opt-elim:not(:disabled){opacity:.6;transform:none}}
 @media(prefers-reduced-motion:reduce){.ex-opt-elim,.ex-opt-elim svg,.ex-opt-row .ex-ot{transition:none}}
 .ex-fb{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:var(--ex-r-lg);background:var(--ex-info-bg);color:var(--ex-info);font-size:14px;line-height:20px}
