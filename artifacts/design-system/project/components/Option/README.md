@@ -16,10 +16,10 @@ Feedback is never color-only: correct and incorrect add a mark, eliminated strik
 | Situation | Scissors |
 | --- | --- |
 | Default / mouse leave (also for eliminated options) | Invisible (opacity 0) |
-| Hover on the option row | Fades in (opacity, 120ms linear) |
-| Hover on the scissors | Color moves from `ex-text-2` to `ex-text` |
+| Hover on the option row | Fades in with a 4px nudge from the left (`ex-dur-fast` 120ms, `ex-ease-out`; opacity and transform only) |
+| Hover on the scissors | Color to `ex-text` plus a small spring tilt/scale; press scales to .88 |
 | `:focus-visible` | Visible with the focus ring (keyboard) |
 | Touch (`hover: none`) | Always visible at 60% opacity |
 | Locked (`disabled`, correct, incorrect) | Invisible and inert |
 
-Click eliminates (strike-through, option not selectable); a second click restores it. Same icon both ways; tooltip and `aria-label` say "Eliminar alternativa" or "Restaurar alternativa". The click never selects or corrects the option; right-click on the option keeps working. Under `prefers-reduced-motion` the fade is instant.
+Click eliminates (strike-through, option not selectable); a second click restores it. Same icon both ways; tooltip and `aria-label` say "Eliminar alternativa" or "Restaurar alternativa". The click never selects or corrects the option; right-click on the option keeps working. The strike-through fades in/out over `ex-dur-base` (the option also fades to 50%). Under `prefers-reduced-motion` all of it is instant.
