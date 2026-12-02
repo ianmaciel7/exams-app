@@ -1,6 +1,6 @@
 export type ExamShape = "dot" | "blob" | "drop" | "cloud" | "square";
 
-export interface AvatarProps {
+export interface AnimatedCharacterProps {
   /** Solid vivid token color fill. @default "#8b5cf6" */
   color?: string;
   /** Silhouette shape. @default "dot" */
@@ -18,3 +18,6 @@ export interface AvatarProps {
   className?: string;
   onClick?: () => void;
 }
+
+/** @deprecated Use AnimatedCharacterProps. */
+export type AvatarProps = AnimatedCharacterProps;

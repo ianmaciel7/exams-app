@@ -1,0 +1,18 @@
+<!-- @dsCard group="Navigation" height=370 page -->
+<style>
+  html,body,#r{width:100%;min-height:100%;margin:0}
+  body{font-family:var(--ex-font);color:var(--ex-text);background:var(--ex-surface)}
+  .sidebar-demo{width:min(100%,320px);min-height:100vh;box-sizing:border-box;display:flex;flex-direction:column;padding:16px 10px;background:var(--ex-surface-2);border-right:1px solid var(--ex-line)}
+  .sidebar-demo h2{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ex-text-2);margin:0;padding:8px 10px}
+  .sidebar-demo .list{display:grid;gap:2px}
+</style>
+<div id="r"></div>
+<script>
+var h=React.createElement,U=window.ExamsUI;
+function Demo(){
+  var state=React.useState('DATAPREV 2026'),current=state[0],select=state[1];
+  var exams=[{title:'DATAPREV 2026',meta:'Analista de TI · FGV · 70 questões',color:'#8b5cf6'},{title:'PPSA 2025',meta:'Analista de TI · IDCAP · 60 questões',color:'#22c55e'}];
+  return h('nav',{className:'sidebar-demo','aria-label':'Concursos'},h('h2',null,'Concursos'),h('div',{className:'list'},exams.map(function(e){return h(U.ExamRow,{key:e.title,title:e.title,meta:e.meta,color:e.color,selected:current===e.title,onClick:function(){select(e.title)}})})));
+}
+ReactDOM.createRoot(document.getElementById('r')).render(h(Demo));
+</script>

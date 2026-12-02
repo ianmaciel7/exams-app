@@ -1,6 +1,6 @@
-# Avatar
+# AnimatedCharacter
 
-Flat procedural brand character (`ExamsUI.Avatar`).
+Flat procedural brand character (`ExamsUI.AnimatedCharacter`). `ExamsUI.Avatar` remains available as a compatibility alias. Use `ExamMark` to represent an exam.
 
 ## Rules
 
@@ -9,6 +9,6 @@ Flat procedural brand character (`ExamsUI.Avatar`).
 - **Compact mode:** sizes under `48px` automatically limit gaze reach and disable tilt, hop, expressions, and double blinks.
 
 ```jsx
-const { Avatar } = window.ExamsUI;
-<Avatar color="#8b5cf6" seed="DATAPREV 2026" size={56} interactive />
+const { AnimatedCharacter } = window.ExamsUI;
+<AnimatedCharacter color="#8b5cf6" seed="DATAPREV 2026" size={56} interactive />
 ```

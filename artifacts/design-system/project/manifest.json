@@ -4,18 +4,21 @@
   "namespace": "ExamsUI",
   "files": [
     "components/AnimatedBrand/README.md",
+    "components/AnimatedCharacter/AnimatedCharacter.d.ts",
+    "components/AnimatedCharacter/README.md",
     "components/AnnulledNotice/AnnulledNotice.d.ts",
     "components/AnnulledNotice/README.md",
     "components/AnswerFeedback/AnswerFeedback.d.ts",
     "components/AnswerFeedback/README.md",
-    "components/Avatar/Avatar.d.ts",
-    "components/Avatar/README.md",
+    "components/AppShell/README.md",
     "components/Badge/Badge.d.ts",
     "components/Badge/README.md",
     "components/Button/Button.d.ts",
     "components/Button/README.md",
     "components/ComponentTransitions/README.md",
     "components/EasingSpring/README.md",
+    "components/ExamMark/ExamMark.d.ts",
+    "components/ExamMark/README.md",
     "components/ExamRow/ExamRow.d.ts",
     "components/ExamRow/README.md",
     "components/Microinteractions/README.md",
@@ -33,6 +36,7 @@
     "components/QuestionNavigator/README.md",
     "components/ReducedMotion/README.md",
     "components/ShapeMorph/README.md",
+    "components/Sidebar/README.md",
     "components/Switch/README.md",
     "components/Switch/Switch.d.ts",
     "components/ThemeToggle/README.md",
@@ -58,9 +62,46 @@
   ],
   "components": [
     {
-      "name": "Avatar",
+      "name": "AnimatedCharacter",
       "group": "Identity",
-      "summary": "Flat procedural brand character (ExamsUI.Avatar)."
+      "summary": "Flat procedural brand character (ExamsUI.AnimatedCharacter)."
+    },
+    {
+      "name": "ExamMark",
+      "group": "Identity",
+      "summary": "A decorative flat sheet with a folded corner and legible item lines representing an exam."
+    },
+    {
+      "name": "ExamRow",
+      "group": "Navigation",
+      "summary": "Sidebar row for one exam: a decorative exam mark, title and one-line metadata."
+    },
+    {
+      "name": "Sidebar",
+      "group": "Navigation",
+      "summary": "Navigation pattern for selecting an exam.",
+      "page": true
+    },
+    {
+      "name": "AppShell",
+      "group": "Navigation",
+      "summary": "Application layout composition: an exam navigation sidebar and a centered, fluid reading area.",
+      "page": true
+    },
+    {
+      "name": "QuestionNavigator",
+      "group": "Navigation",
+      "summary": "Direct-jump question grid and numeric input (ExamsUI.QuestionNavigator) with status legend and Escape keyboard dismissal (Spec R4, Q9)."
+    },
+    {
+      "name": "NavButtons",
+      "group": "Navigation",
+      "summary": "Previous/next pair."
+    },
+    {
+      "name": "ThemeToggle",
+      "group": "Navigation",
+      "summary": "Icon button that switches light and dark."
     },
     {
       "name": "Button",
@@ -73,14 +114,9 @@
       "summary": "Accessible role=\"switch\" toggle (ExamsUI.Switch) used for Correção automática (Spec R4/R9)."
     },
     {
-      "name": "Badge",
-      "group": "Feedback",
-      "summary": "Compact status and metadata pill (ExamsUI.Badge) in six semantic tones (neutral, correct, incorrect, info, warning, accent)."
-    },
-    {
-      "name": "ExamRow",
-      "group": "Navigation",
-      "summary": "Sidebar row for one exam: character avatar, title and a one-line meta."
+      "name": "QuestionHeader",
+      "group": "Question",
+      "summary": "Ink pill with the original question number and an optional \"n / total\" position on the right."
     },
     {
       "name": "Option",
@@ -88,14 +124,14 @@
       "summary": "Answer alternative with a letter, in six states: idle (not selected), selected, correct, incorrect, eliminated and disabled."
     },
     {
-      "name": "QuestionHeader",
-      "group": "Question",
-      "summary": "Ink pill with the original question number and an optional \"n / total\" position on the right."
-    },
-    {
       "name": "AnnulledNotice",
       "group": "Question",
       "summary": "Notice for annulled questions (DATAPREV Q58)."
+    },
+    {
+      "name": "Badge",
+      "group": "Feedback",
+      "summary": "Compact status and metadata pill (ExamsUI.Badge) in six semantic tones (neutral, correct, incorrect, info, warning, accent)."
     },
     {
       "name": "AnswerFeedback",
@@ -103,24 +139,9 @@
       "summary": "Post-confirmation feedback banner (ExamsUI.AnswerFeedback) with role=\"status\" and aria-live=\"polite\" for WCAG 2.2 AA announcements."
     },
     {
-      "name": "QuestionNavigator",
-      "group": "Navigation",
-      "summary": "Direct-jump question grid and numeric input (ExamsUI.QuestionNavigator) with status legend and Escape keyboard dismissal (Spec R4, Q9)."
-    },
-    {
       "name": "ProgressSummary",
       "group": "Data Visualization",
       "summary": "Segmented exam progress bar and tabular metric tiles (ExamsUI.ProgressSummary)."
-    },
-    {
-      "name": "NavButtons",
-      "group": "Navigation",
-      "summary": "Previous/next pair."
-    },
-    {
-      "name": "ThemeToggle",
-      "group": "Navigation",
-      "summary": "Icon button that switches light and dark."
     },
     {
       "name": "AnimatedBrand",
