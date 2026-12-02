@@ -53,13 +53,14 @@ Themes: `light` (Light), `dark` (Dark).
 ## Font families
 
 - `--font-sans`: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, system-ui, sans-serif
-- `--font-mono`: ui-monospace, "SF Mono", Menlo, monospace
+- `--font-mono`: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace
 
 ## Font files
 
 | Family | File | Weight | Style |
 |---|---|---|---|
 | Inter | `fonts/Inter-Variable.woff2` | 100 900 | normal |
+| JetBrains Mono | `fonts/JetBrainsMono-Variable.woff2` | 100 800 | normal |
 
 ## Shadows
 

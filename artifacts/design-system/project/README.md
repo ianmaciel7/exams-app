@@ -52,6 +52,7 @@ const { ExamRow, Option, QuestionHeader } = window.ExamsUI;
 ```
 
 - Inter (100 900, normal): `fonts/Inter-Variable.woff2`.
+- JetBrains Mono (100 800, normal): `fonts/JetBrainsMono-Variable.woff2`.
 
 ## Index (generated — do not edit)
 

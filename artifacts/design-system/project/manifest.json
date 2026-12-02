@@ -21,6 +21,7 @@
     "components/bundle.js",
     "components/index.d.ts",
     "fonts/Inter-Variable.woff2",
+    "fonts/JetBrainsMono-Variable.woff2",
     "motion.md",
     "tokens.css"
   ],

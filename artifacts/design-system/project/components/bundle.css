@@ -1,4 +1,5 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+:root{--ex-font:var(--font-sans);--ex-font-mono:var(--font-mono)}
+body{font-family:var(--font-sans);color:var(--ex-text)}
 .ex-row{display:flex;gap:var(--ex-3);align-items:center;width:100%;padding:8px var(--ex-3);border:0;border-radius:var(--ex-r-md);background:none;text-align:left;font:inherit;font-size:15px;cursor:pointer;color:var(--ex-text);transition:transform 120ms cubic-bezier(.22,1,.36,1),background 220ms}
 .ex-row:hover{background:var(--ex-surface-3)}.ex-row:active{transform:scale(.97)}.ex-row[aria-pressed=true]{background:var(--ex-surface-3)}
 .ex-row b{display:block;font-weight:500;line-height:20px}.ex-row span{min-width:0;flex:1}.ex-row small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ex-text-2);font-size:13px;line-height:18px}
