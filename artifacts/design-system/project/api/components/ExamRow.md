@@ -14,17 +14,16 @@
 
 | Prop | Type | Default | Description |
 |---|---|---|---|
-| `title` | `string` |  | Exam title (also used as Avatar seed). |
+| `title` | `string` |  | Exam title. |
 | `meta?` | `string` |  | One-line metadata (position · board · question count). |
-| `shape?` | `ExamShape` | `"dot"` | Avatar silhouette shape. |
-| `color?` | `string` | `"#8b5cf6"` | Avatar solid token color. |
+| `shape?` | `ExamShape` |  |  |
+| `color?` | `string` | `"var(--ex-violet)"` | Exam mark color. |
 | `selected?` | `boolean` |  | Active/selected row state. |
 | `onClick?` | `() => void` |  |  |
 
 ## Notes
 
-Sidebar row for one exam: character avatar, title and a one-line meta.
-Provide `title`, `meta`, an avatar `shape` (default `dot`: a simple round character; `blob`, `drop`, `cloud` and `square` are alternates) and `color`. Selected rows use `ex-surface-3` and `aria-pressed`. Eyes blink every 5s; hover rotates the avatar 4°. Use one distinct color per exam.
-Avatars idle-bob, blink, pop on selection and can follow the pointer with `ExamsUI.lookAt()`.
+Sidebar row for one exam: a decorative exam mark, title and one-line metadata.
+Provide `title`, `meta` and a `color`. Selected rows use `ex-surface-3` and `aria-pressed`. The mark responds subtly on hover and keyboard focus, and remains still when reduced motion is requested. The visible title identifies the exam without relying on color.
 
 Preview: `components/ExamRow/preview.html`.

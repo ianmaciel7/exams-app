@@ -1,0 +1,20 @@
+<!-- @dsCard group="Navigation" height=430 page -->
+<style>
+  html,body,#r{width:100%;min-height:100%;margin:0}
+  body{font-family:var(--ex-font);color:var(--ex-text)}
+  .shell-demo{box-sizing:border-box;display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);width:100%;min-height:100vh;background:var(--ex-surface);border:1px solid var(--ex-line);border-radius:18px;overflow:hidden}
+  .shell-demo *{box-sizing:border-box}.shell-demo nav{padding:16px 10px;background:var(--ex-surface-2);border-right:1px solid var(--ex-line)}
+  .shell-demo h2{margin:0;padding:8px 10px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ex-text-2)}
+  .shell-demo main{padding:24px;min-width:0}.shell-demo .reading{max-width:760px;margin:auto}.shell-demo h3{margin:0 0 12px;font-size:18px}.shell-demo p{margin:0;color:var(--ex-text-2);line-height:1.5}
+  @media(max-width:600px){.shell-demo{display:block}.shell-demo nav{border-right:0;border-bottom:1px solid var(--ex-line)}.shell-demo main{padding:20px}}
+</style>
+<div id="r"></div>
+<script>
+var h=React.createElement,U=window.ExamsUI;
+function Demo(){
+  var state=React.useState('DATAPREV 2026'),current=state[0],select=state[1];
+  var exams=[{title:'DATAPREV 2026',meta:'Analista de TI · 70 questões',color:'#8b5cf6'},{title:'PPSA 2025',meta:'Analista de TI · 60 questões',color:'#22c55e'}];
+  return h('div',{className:'shell-demo'},h('nav',{'aria-label':'Concursos'},h('h2',null,'Concursos'),exams.map(function(e){return h(U.ExamRow,{key:e.title,title:e.title,meta:e.meta,color:e.color,selected:current===e.title,onClick:function(){select(e.title)}})})),h('main',null,h('div',{className:'reading'},h('h3',null,current),h('p',null,'Área de leitura das questões. O conteúdo permanece centrado e limitado em largura para facilitar a leitura.'))));
+}
+ReactDOM.createRoot(document.getElementById('r')).render(h(Demo));
+</script>

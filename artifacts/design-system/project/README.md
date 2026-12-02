@@ -18,7 +18,7 @@ Decision from Ian, 2026-12-01: a light, friendly direction inspired by light cha
 
 **Visual foundations.** Light surfaces (`ex-surface`, `ex-surface-2` sidebar) on a soft blue canvas. Vivid violet, blue, green, orange and pink are for avatars and accents, never large text blocks. Ink (`ex-ink`) carries the question-number pill and primary buttons. Radii are generous (12 rows, 18 bubbles and cards, pill buttons). Shadows are soft and used only on the app window. Type follows the platform UI font (SF Pro on Apple devices, Inter elsewhere): body 15px, exam names 15px/500, meta 13px, question statement 16px. Bubbles and options use 18px radius; the selected option turns into a black bubble. Spacing follows a 4px grid.
 
-**Characters.** Each exam gets a simple round character (a "dot") in its own vivid color, with two slanted eyes that blink; they idle-bob and follow the pointer. Other silhouettes are alternates, not the default. Eyes are the only face detail. Do not add mouths, limbs or third-party mascots.
+**Identity.** `AnimatedCharacter` preserves the flat animated brand character, including its round default, alternate silhouettes and two slanted eyes. Do not add mouths, limbs or third-party mascots. `ExamMark` represents an exam using a flat sheet with lines; its color supplements the visible exam title.
 
 **Iconography.** Lucide-compatible inline SVGs (for offline artifact portability) on a `24×24` viewBox, `stroke-width: 1.75` (`round` caps and joins), in `currentColor` / `ex-text-2`. Standard optical sizes: `16px` (inline/badges), `20px` (buttons/controls), `24px` (header). Preserve existing identity icons (`ThemeToggle`, avatars); never mix filled icons with avatars (avatars are the only filled color shapes).
 
@@ -52,7 +52,7 @@ Text styles are classes: `<h1 class="title">`.
 Components are React components on `window.ExamsUI` after loading `components/bundle.js` and `components/bundle.css`:
 
 ```js
-const { Avatar, Button, Switch } = window.ExamsUI;
+const { AnimatedCharacter, ExamMark, ExamRow } = window.ExamsUI;
 ```
 
 - Inter (100 900, normal): `fonts/Inter-Variable.woff2`.
@@ -61,19 +61,22 @@ const { Avatar, Button, Switch } = window.ExamsUI;
 ## Index (generated — do not edit)
 
 - `api/tokens.md` — Tokens
-- `api/components/Avatar.md` — Avatar
-- `api/components/Button.md` — Button
-- `api/components/Switch.md` — Switch
-- `api/components/Badge.md` — Badge
+- `api/components/AnimatedCharacter.md` — AnimatedCharacter
+- `api/components/ExamMark.md` — ExamMark
 - `api/components/ExamRow.md` — ExamRow
-- `api/components/Option.md` — Option
-- `api/components/QuestionHeader.md` — QuestionHeader
-- `api/components/AnnulledNotice.md` — AnnulledNotice
-- `api/components/AnswerFeedback.md` — AnswerFeedback
+- `api/components/Sidebar.md` — Sidebar
+- `api/components/AppShell.md` — AppShell
 - `api/components/QuestionNavigator.md` — QuestionNavigator
-- `api/components/ProgressSummary.md` — ProgressSummary
 - `api/components/NavButtons.md` — NavButtons
 - `api/components/ThemeToggle.md` — ThemeToggle
+- `api/components/Button.md` — Button
+- `api/components/Switch.md` — Switch
+- `api/components/QuestionHeader.md` — QuestionHeader
+- `api/components/Option.md` — Option
+- `api/components/AnnulledNotice.md` — AnnulledNotice
+- `api/components/Badge.md` — Badge
+- `api/components/AnswerFeedback.md` — AnswerFeedback
+- `api/components/ProgressSummary.md` — ProgressSummary
 - `api/components/AnimatedBrand.md` — AnimatedBrand
 - `api/components/ComponentTransitions.md` — ComponentTransitions
 - `api/components/EasingSpring.md` — EasingSpring

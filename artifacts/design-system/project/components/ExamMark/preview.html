@@ -1,0 +1,7 @@
+<!-- @dsCard group="Identity" height=120 -->
+<div id="r" style="padding:20px 24px;font-family:var(--ex-font)"></div>
+<script>
+var U=window.ExamsUI,h=React.createElement;
+ReactDOM.createRoot(r).render(h('div',{style:{display:'flex',gap:24,alignItems:'end'}},
+  [{color:'var(--ex-violet)',size:56},{color:'var(--ex-blue)',size:40},{color:'var(--ex-green)',size:32}].map(function(item){return h('div',{key:item.size,style:{display:'grid',justifyItems:'center',gap:8}},h(U.ExamMark,item),h('span',{style:{fontSize:12,color:'var(--ex-text-2)'}},item.size+' px'))})));
+</script>

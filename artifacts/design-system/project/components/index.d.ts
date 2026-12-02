@@ -1,7 +1,7 @@
 export type ExamShape = "dot" | "blob" | "drop" | "cloud" | "square";
 export type ThemeMode = "light" | "dark";
 
-export interface AvatarProps {
+export interface AnimatedCharacterProps {
   /** Solid token color fill. @default "#8b5cf6" */
   color?: string;
   /** Silhouette shape. @default "dot" */
@@ -19,6 +19,9 @@ export interface AvatarProps {
   className?: string;
   onClick?: () => void;
 }
+/** @deprecated Use AnimatedCharacterProps. */
+export type AvatarProps = AnimatedCharacterProps;
+export interface ExamMarkProps { color?: string; size?: number; className?: string }
 export type ButtonVariant = "primary" | "secondary" | "ghost" | "icon";
 export type BadgeTone = "neutral" | "correct" | "incorrect" | "info" | "warning" | "accent";
 export interface ButtonProps { variant?: ButtonVariant; size?: "md" | "sm"; disabled?: boolean; ariaLabel?: string; pressed?: boolean; expanded?: boolean; className?: string; onClick?: () => void; children?: React.ReactNode }
@@ -38,7 +41,10 @@ export interface CharacterOptions { seed?: string | number; compact?: boolean; s
 export interface CharacterInstance { destroy(): void; setStatic(isStatic: boolean): void }
 
 export interface ExamsUIAPI {
-  Avatar: React.FC<AvatarProps>;
+  AnimatedCharacter: React.FC<AnimatedCharacterProps>;
+  /** @deprecated Use AnimatedCharacter. */
+  Avatar: React.FC<AnimatedCharacterProps>;
+  ExamMark: React.FC<ExamMarkProps>;
   Button: React.FC<ButtonProps>;
   Switch: React.FC<SwitchProps>;
   Badge: React.FC<BadgeProps>;
