@@ -5,7 +5,6 @@ on:
     paths:
       - '.github/workflows/brand-exploration-pages.yml'
       - 'artifacts/**'
-      - 'pages/brand-exploration/**'
       - 'scripts/**'
       - 'docs/portal/**'
   workflow_dispatch:
@@ -45,7 +44,7 @@ jobs:
       - name: Add Brand Exploration gallery to Pages package
         run: |
           mkdir -p _site/brand-exploration
-          cp -R pages/brand-exploration/. _site/brand-exploration/
+          cp -R docs/portal/brand-exploration/. _site/brand-exploration/
           test -s _site/index.html
           test -s _site/playground/index.html
           test -s _site/playground/demo.html
