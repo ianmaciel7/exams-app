@@ -8,7 +8,7 @@ export interface OptionProps {
   /** Locks selection and elimination after confirmation. */
   disabled?: boolean;
   onClick?: () => void;
-  /** Enables explicit X button and right-click elimination/restoration (Spec R4). */
+  /** Enables the ghost scissors button (left of the letter; same icon to eliminate and restore) and right-click elimination/restoration (Spec R4). The button never selects or corrects the option. */
   onEliminate?: () => void;
   children: React.ReactNode;
 }
