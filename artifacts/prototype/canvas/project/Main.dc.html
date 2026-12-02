@@ -101,7 +101,7 @@ body{margin:0}
 .ex.ph .hero{display:none}
 .ex.ph .item{grid-template-columns:56px 1fr;padding:12px}.ex.ph .item .av{width:56px;height:56px}
 .ex.ph .grid{right:10px;bottom:10px}
-@media (max-width:900px){
+@media (width < 900px){
 .ex .app{inset:0;border-radius:0;display:block}.ex .back{display:flex}
 .ex .side,.ex .main{position:absolute;inset:0;transition:transform .45s var(--ease)}
 .ex .side{border:0;background:var(--ex-surface)}
@@ -162,8 +162,9 @@ body{margin:0}
 .ex .g.an{text-decoration:line-through;color:var(--ex-warn);background:var(--ex-warn-bg)}
 .ex .g.cur{box-shadow:inset 0 0 0 2px var(--ex-ink)}
 .ex .legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11.5px;color:var(--ex-text-2)}.ex .legend span{display:flex;align-items:center;gap:5px}.ex .legend .g{width:12px;height:12px;border-radius:4px;display:inline-block}
-.ex.ph .auto .lbl{display:none}.ex.ph .top .av{display:none}.ex.ph .top h1 small{display:none}.ex.ph .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (max-width:900px){.ex .auto .lbl{display:none}.ex .top .av{display:none}.ex .top h1 small{display:none}.ex .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ex .auto .lbl-short{display:none}
+.ex.ph .auto .lbl-full{display:none}.ex.ph .auto .lbl-short{display:inline}.ex.ph .top .av{display:none}.ex.ph .top h1 small{display:none}.ex.ph .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (width < 900px){.ex .auto .lbl-full{display:none}.ex .auto .lbl-short{display:inline}.ex .top .av{display:none}.ex .top h1 small{display:none}.ex .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.ex *{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </helmet>
@@ -189,7 +190,6 @@ body{margin:0}
           </button>
         </sc-for>
       </div>
-      <div class="foot">Protótipo · provas oficiais de referência</div>
     </aside>
     <section class="main">
       <sc-if value="{{showHero}}" hint-placeholder-val="{{ true }}">
@@ -213,7 +213,7 @@ body{margin:0}
           <svg class="av" data-p="{{cur.persona}}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="{{cur.color}}"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
           <h1>{{cur.name}}<small>{{cur.meta}}</small></h1>
           <span class="sp"></span>
-          <button class="auto" type="button" aria-label="Auto-check" role="switch" aria-checked="{{autoAria}}" onClick="{{toggleAuto}}"><span class="sw" style="{{swStyle}}"><i style="{{knobStyle}}"></i></span><span class="lbl">Auto-check</span></button>
+          <button class="auto" type="button" aria-label="Correção automática" role="switch" aria-checked="{{autoAria}}" onClick="{{toggleAuto}}"><span class="sw" style="{{swStyle}}"><i style="{{knobStyle}}"></i></span><span class="lbl-full">Correção automática</span><span class="lbl-short">Auto</span></button>
           <button class="pill" type="button" onClick="{{toggleGrid}}">Questões</button>
         </div>
         <div class="stage" id="exstage" onScroll="{{onScroll}}">
@@ -258,7 +258,7 @@ body{margin:0}
                     </sc-for>
                   </ol>
                   <div class="acts">
-                    <button class="statbtn" type="button" aria-expanded="{{c.statsAria}}" onClick="{{c.toggleStats}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Statistics</button>
+                    <button class="statbtn" type="button" aria-expanded="{{c.statsAria}}" onClick="{{c.toggleStats}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Estatísticas</button>
                     <span class="sp"></span>
                     <sc-if value="{{c.isDone}}" hint-placeholder-val="{{ false }}"><button type="button" class="redo" onClick="{{c.redo}}">Refazer</button></sc-if>
                     <sc-if value="{{c.canRespond}}" hint-placeholder-val="{{ true }}"><button type="button" class="respond" style="{{c.respStyle}}" disabled="{{c.respDisabled}}" onClick="{{c.respond}}">Responder</button></sc-if>
@@ -306,7 +306,7 @@ class Component extends DCLogic {
     this.setState(patch);
     try {
       const keep = {};
-      ['picks', 'elim', 'done', 'hist', 'auto', 'last'].forEach(k => { keep[k] = patch[k] !== undefined ? patch[k] : this.gv(k, undefined); });
+      ['picks', 'elim', 'done', 'hist', 'retrying', 'auto', 'last', 'theme'].forEach(k => { keep[k] = patch[k] !== undefined ? patch[k] : this.gv(k, undefined); });
       window.localStorage.setItem('exams-app-v1', JSON.stringify(keep));
     } catch (e) {}
   }
@@ -336,7 +336,7 @@ class Component extends DCLogic {
     const page0 = this.gv('page', Number(this.props.page) || 0);
     const gridOpen = this.gv('grid', false);
     const auto = this.gv('auto', false);
-    const picks = this.gv('picks', {}), elim = this.gv('elim', {}), done = this.gv('done', {}), hist = this.gv('hist', {}), last = this.gv('last', {});
+    const picks = this.gv('picks', {}), elim = this.gv('elim', {}), done = this.gv('done', {}), hist = this.gv('hist', {}), retrying = this.gv('retrying', {}), last = this.gv('last', {});
     const curN = this.gv('curN', 1);
     const goQ = (id, n) => {
       const ex = data.find(e => e.id === id); if (!ex) return;
@@ -355,7 +355,7 @@ class Component extends DCLogic {
       theme, isDark: theme === 'dark', isLight: theme !== 'dark', exams, reading, showHero: !reading,
       cls: (phone ? 'ph' : '') + ((reading && this.gv('mobileReading', true)) ? ' reading' : ''),
       w: Number(this.props.w) ? Number(this.props.w) + 'px' : '100%', h: Number(this.props.h) ? Number(this.props.h) + 'px' : '100vh',
-      toggleTheme: () => this.setState({ theme: theme === 'dark' ? 'light' : 'dark' }),
+      toggleTheme: () => this.upd({ theme: theme === 'dark' ? 'light' : 'dark' }),
       goBack: () => this.setState({ mobileReading: false }),
       toggleGrid: () => this.setState({ grid: !gridOpen }),
       toggleAuto: () => this.upd({ auto: !auto }),
@@ -398,7 +398,7 @@ class Component extends DCLogic {
     cur0.questions.forEach(q => { const d = done[key(q)]; if (d && d.ok !== null && !q.annulled) { const s = bySubject[q.disciplina || q.subject] = bySubject[q.disciplina || q.subject] || { t: 0, h: 0 }; s.t++; if (d.ok) s.h++; } });
     out.cards = cur0.questions.slice(a, b).map((q, k) => {
       const kq = key(q), dn = done[kq], sel = picks[kq], el = elim[kq] || {}, sp = q.supportId && cur0.supports && cur0.supports[q.supportId];
-      const hasKey = !!q.answer, isDone = !!dn && !q.annulled;
+      const hasKey = !!q.answer, isDone = !!dn && !retrying[kq] && !q.annulled;
       const choose = (letter) => {
         if (q.annulled || isDone || el[letter]) return;
         const np = Object.assign({}, picks, { [kq]: sel === letter ? undefined : letter });
@@ -408,9 +408,9 @@ class Component extends DCLogic {
       const confirm = (letter) => {
         const ok = q.answer ? letter === q.answer : null;
         const h = (hist[kq] || []).concat([{ c: letter, ok }]);
-        this.upd({ done: Object.assign({}, done, { [kq]: { choice: letter, ok } }), picks: Object.assign({}, picks, { [kq]: letter }), hist: Object.assign({}, hist, { [kq]: h }), curN: q.n, last: Object.assign({}, last, { [cur0.id]: q.n }) });
+        this.upd({ done: Object.assign({}, done, { [kq]: { choice: letter, ok } }), picks: Object.assign({}, picks, { [kq]: letter }), hist: Object.assign({}, hist, { [kq]: h }), retrying: Object.assign({}, retrying, { [kq]: undefined }), curN: q.n, last: Object.assign({}, last, { [cur0.id]: q.n }) });
       };
-      const redo = () => this.upd({ done: Object.assign({}, done, { [kq]: undefined }), picks: Object.assign({}, picks, { [kq]: undefined }) });
+      const redo = () => this.upd({ picks: Object.assign({}, picks, { [kq]: undefined }), elim: Object.assign({}, elim, { [kq]: undefined }), retrying: Object.assign({}, retrying, { [kq]: true }) });
       const toggleElim = (letter) => () => {
         if (q.annulled || isDone) return;
         const ne = Object.assign({}, el, { [letter]: !el[letter] });
