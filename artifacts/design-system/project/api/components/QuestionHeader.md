@@ -2,26 +2,15 @@
 
 `const { QuestionHeader } = window.ExamsUI;`
 
-~~~jsx
-<ExamsUI.QuestionHeader />
-~~~
+Ink pill with the original question number, optional status badge and position; with `trails` + `resolveEntity` it adds two rows of related-object links with previews (`EntityTrail`, `EntityPreview`).
 
-~~~html
-<x-import component-from-global-scope="ExamsUI.QuestionHeader"></x-import>
-~~~
+| Prop | Type | Description |
+|---|---|---|
+| `number` | `number \| string` | Official question number. |
+| `position?` | `string` | e.g. "14 / 70". |
+| `status?` | `{ tone, label, icon? }` | Correta, Incorreta, Respondida, Anulada. |
+| `trails?` | `{ label, items: EntityRef[] }[]` | Exam context row, classification row. |
+| `resolveEntity?` | `(id) => EntityPreviewModel \| null` | Returns null when an entity has no destination (renders static text). |
+| `subject?`, `accentColor?` | | Deprecated legacy pill, used only without `trails`. |
 
-## Props
-
-| Prop | Type | Default | Description |
-|---|---|---|---|
-| `number` | `number \| string` |  | Official question number as printed in the exam. |
-| `position?` | `string` |  | Optional position indicator (e.g. "14 / 70"). |
-| `subject?` | `string` |  | Optional subject/discipline pill label. |
-| `accentColor?` | `string` |  | Exam accent color for the subject pill. |
-| `status?` | `{ tone: BadgeTone; label: string; icon?: React.ReactNode }` |  | Optional status badge (Correta, Incorreta, Respondida, Anulada). |
-
-## Notes
-
-Ink pill with the original question number and an optional "n / total" position on the right. Always use the exam's own numbering.
-
-Preview: `components/QuestionHeader/preview.html`.
+Types: `components/QuestionHeader/QuestionHeader.d.ts`. Preview: `components/QuestionHeader/preview.html`.

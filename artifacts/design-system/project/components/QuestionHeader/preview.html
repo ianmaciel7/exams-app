@@ -1,2 +1,11 @@
-<!-- @dsCard group="Question" height=80 -->
-<div id="r" style="padding:16px;max-width:420px;font-family:var(--ex-font)"></div><script>var U=window.ExamsUI,h=React.createElement;ReactDOM.createRoot(r).render(h(U.QuestionHeader,{number:12,position:"12 / 70"}))</script>
+<!-- @dsCard group="Question" height=300 -->
+<div id="r" style="padding:16px;max-width:520px;font-family:var(--ex-font)"></div><script>
+var U=window.ExamsUI,h=React.createElement;
+var D={"banca:fgv":{id:"banca:fgv",type:"banca",name:"FGV",relations:[{label:"Concursos",items:[{id:"concurso:dataprev-2026",type:"concurso",label:"DATAPREV 2026"}]}],count:70},
+"orgao:dataprev":{id:"orgao:dataprev",type:"orgao",name:"DATAPREV",subtitle:"Empresa de Tecnologia e Informações da Previdência",relations:[{label:"Concursos",items:[{id:"concurso:dataprev-2026",type:"concurso",label:"DATAPREV 2026"}]}],count:70},
+"concurso:dataprev-2026":{id:"concurso:dataprev-2026",type:"concurso",name:"DATAPREV 2026",props:[{label:"Ano",value:"2026"},{label:"Aplicação",value:"11/10/2026"}],relations:[{label:"Banca",items:[{id:"banca:fgv",type:"banca",label:"FGV"}]},{label:"Órgão",items:[{id:"orgao:dataprev",type:"orgao",label:"DATAPREV"}]}],count:70},
+"disciplina:lp":{id:"disciplina:lp",type:"disciplina",name:"Língua Portuguesa",relations:[{label:"Assuntos",items:[{id:"assunto:it",type:"assunto",label:"Interpretação de texto",inferred:true}]}],count:22},
+"assunto:it":{id:"assunto:it",type:"assunto",name:"Interpretação de texto",inferred:true,relations:[{label:"Disciplina",items:[{id:"disciplina:lp",type:"disciplina",label:"Língua Portuguesa"}]}],count:5}};
+var res=function(id){return D[id]||null};
+var trails=[{label:"Concurso, banca e órgão",items:[{id:"concurso:dataprev-2026",type:"concurso",label:"DATAPREV 2026"},{id:"banca:fgv",type:"banca",label:"FGV",sep:"·"},{id:"orgao:dataprev",type:"orgao",label:"DATAPREV",sep:"·"}]},{label:"Disciplina e assunto",items:[{id:"disciplina:lp",type:"disciplina",label:"Língua Portuguesa"},{id:"assunto:it",type:"assunto",label:"Interpretação de texto",inferred:true,sep:"›"}]}];
+ReactDOM.createRoot(r).render(h(U.QuestionHeader,{number:12,position:"12 / 70",status:{tone:"correct",label:"Correta",icon:"✓"},trails:trails,resolveEntity:res}))</script>

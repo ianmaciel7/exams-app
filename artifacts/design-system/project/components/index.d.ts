@@ -34,37 +34,10 @@ export interface OptionProps { letter: string; state?: "idle" | "selected" | "co
 export interface AnswerFeedbackProps { status: FeedbackStatus; title?: string; description?: string; officialKey?: string }
 export interface QuestionNavigatorProps { total: number; current: number; statuses?: Record<number, QuestionCellStatus>; onSelect?: (num: number) => void; onClose?: () => void }
 export interface ProgressSummaryProps { total: number; correct: number; incorrect: number; recorded?: number; annulled?: number }
-export interface QuestionHeaderProps { number: number | string; position?: string; subject?: string; accentColor?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode } }
-export interface AnnulledNoticeProps { children?: React.ReactNode }
-export interface NavButtonsProps { hasPrev?: boolean; hasNext?: boolean; onPrev?: () => void; onNext?: () => void }
-export interface CharacterOptions { seed?: string | number; compact?: boolean; static?: boolean }
-export interface CharacterInstance { destroy(): void; setStatic(isStatic: boolean): void }
-
-export interface ExamsUIAPI {
-  AnimatedCharacter: React.FC<AnimatedCharacterProps>;
-  /** @deprecated Use AnimatedCharacter. */
-  Avatar: React.FC<AnimatedCharacterProps>;
-  ExamMark: React.FC<ExamMarkProps>;
-  Button: React.FC<ButtonProps>;
-  Switch: React.FC<SwitchProps>;
-  Badge: React.FC<BadgeProps>;
-  ExamRow: React.FC<ExamRowProps>;
-  Option: React.FC<OptionProps>;
-  QuestionHeader: React.FC<QuestionHeaderProps>;
-  AnnulledNotice: React.FC<AnnulledNoticeProps>;
-  AnswerFeedback: React.FC<AnswerFeedbackProps>;
-  QuestionNavigator: React.FC<QuestionNavigatorProps>;
-  ProgressSummary: React.FC<ProgressSummaryProps>;
-  NavButtons: React.FC<NavButtonsProps>;
-  ThemeToggle: React.FC;
-  lookAt(root?: ParentNode): () => void;
-  getTheme(): ThemeMode;
-  setTheme(mode: ThemeMode, anchor?: Element | null): void;
-  createCharacter(svg: SVGSVGElement, options?: CharacterOptions): CharacterInstance;
-}
-
-declare global {
-  interface Window {
-    ExamsUI?: ExamsUIAPI;
-  }
-}
+export type EntityType = "concurso" | "prova" | "banca" | "orgao" | "cargo" | "especialidade" | "disciplina" | "assunto" | "subassunto";
+export interface EntityRef { id: string; type: EntityType; label: string; inferred?: boolean; sep?: "›" | "·"; linked?: boolean }
+export interface EntityPreviewModel { id: string; type: EntityType; name: string; subtitle?: string; props?: { label: string; value: string }[]; relations?: { label: string; items: { id: string; type: string; label: string; inferred?: boolean }[] }[]; count?: number; countLabel?: string; inferred?: boolean; inferredNote?: string }
+export interface EntityLinkProps { onOpen?: (trigger: HTMLElement) => void; inferred?: boolean; expanded?: boolean; children: React.ReactNode }
+export interface EntityTrailProps { label: string; items: EntityRef[]; openId?: string; onOpen?: (item: EntityRef, trigger: HTMLElement) => void }
+export interface EntityPreviewProps { entity: EntityPreviewModel | null; anchor: HTMLElement | null; onOpen?: (id: string) => void; onBack?: () => void; backLabel?: string; onClose?: (why: string) => void }
+export interface QuestionHeaderProps { number: number | string; position?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode }; trails?: { label: string; items: EntityRef[] }[]; resolveEntity?: (id: string) => EntityPreviewModel | null; /** @deprecated */ subject?: string; /** @deprecated */ accentColor?: string }

@@ -72,6 +72,9 @@ const { AnimatedCharacter, ExamMark, ExamRow } = window.ExamsUI;
 - `api/components/Button.md` — Button
 - `api/components/Switch.md` — Switch
 - `api/components/QuestionHeader.md` — QuestionHeader
+- `api/components/EntityLink.md` — EntityLink
+- `api/components/EntityTrail.md` — EntityTrail
+- `api/components/EntityPreview.md` — EntityPreview
 - `api/components/Option.md` — Option
 - `api/components/AnnulledNotice.md` — AnnulledNotice
 - `api/components/Badge.md` — Badge
