@@ -65,12 +65,15 @@ body{font-family:var(--font-sans);background:var(--ex-surface);color:var(--ex-te
 .ex-opt[data-state=eliminated]:hover,.ex-opt[data-state=disabled]:hover{transform:none;background:var(--ex-bubble)}
 @keyframes ex-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}50%{transform:translateX(4px)}75%{transform:translateX(-2px)}}
 .ex-opt[data-state=correct]{animation:ex-pop var(--ex-dur-slow) var(--ex-ease-spring)}.ex-opt[data-state=incorrect]{animation:ex-shake 240ms var(--ex-ease-out)}
-.ex-opt-row{display:flex;align-items:stretch;gap:var(--ex-2);width:100%}
-.ex-opt-row .ex-opt{flex:1}
-.ex-opt-elim{width:44px;flex:none;border:0;border-radius:16px;background:var(--ex-bubble);color:var(--ex-text-2);display:grid;place-items:center;cursor:pointer;transition:background var(--ex-dur-base),transform var(--ex-dur-fast) var(--ex-ease-spring)}
-.ex-opt-elim:hover:not(:disabled){background:var(--ex-surface-3);color:var(--ex-text);transform:scale(1.05)}
-.ex-opt-elim:disabled{opacity:.3;cursor:default}
+.ex-opt-row{display:flex;align-items:stretch;gap:var(--ex-1);width:100%}
+.ex-opt-row .ex-opt{flex:1;min-width:0}
+.ex-opt-elim{width:32px;flex:none;padding:0;border:0;border-radius:10px;background:transparent;color:var(--ex-text-2);display:grid;place-items:center;cursor:pointer;opacity:0;transition:opacity 120ms linear,color 120ms linear}
+.ex-opt-row:hover .ex-opt-elim:not(:disabled),.ex-opt-elim:focus-visible{opacity:1}
+.ex-opt-elim:hover:not(:disabled){color:var(--ex-text)}
+.ex-opt-elim:disabled{cursor:default;pointer-events:none}
 .ex-opt-elim:focus-visible{outline:2px solid var(--ex-focus);outline-offset:2px}
+@media(hover:none){.ex-opt-elim:not(:disabled){opacity:.6}}
+@media(prefers-reduced-motion:reduce){.ex-opt-elim{transition:none}}
 .ex-fb{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:var(--ex-r-lg);background:var(--ex-info-bg);color:var(--ex-info);font-size:14px;line-height:20px}
 .ex-fb b{display:block;font-size:15px;line-height:20px;margin-bottom:2px}
 .ex-fb span{color:var(--ex-text)}

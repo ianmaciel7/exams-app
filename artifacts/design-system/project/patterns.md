@@ -18,7 +18,7 @@ Composition patterns and domain state rules for Exams App (Stage 2, aligned with
 | Layer | States | Rules |
 |---|---|---|
 | **UI Interaction** | `default`, `hover`, `pressed`, `focus-visible`, `selected`, `disabled`, `expanded`, `collapsed` | Keyboard focus ring `2px solid var(--ex-focus)`; mobile targets `>= 44px`, desktop `>= 36px`. |
-| **Option Domain** | `idle`, `selected`, `correct`, `incorrect`, `eliminated`, `disabled` | Eliminate/restore via explicit `X` button or right-click without selecting (`R4`); restoring never selects; eliminations persist across navigation. |
+| **Option Domain** | `idle`, `selected`, `correct`, `incorrect`, `eliminated`, `disabled` | Eliminate/restore via the ghost `Scissors` button (left of the letter, hover/focus/touch reveal) or right-click without selecting (`R4`); restoring never selects; eliminations persist across navigation. |
 | **Question Domain** | `unanswered`, `selected`, `confirmed` (`correct` \| `incorrect` \| `recorded`), `annulled`, `revisited`, `retried` | Default requires explicit `Responder` click; `Correção automática` (`Auto` on mobile) is `off` by default, persisted, and never alters already-confirmed answers. Official answer key is never revealed before confirmation. |
 
 ### `Refazer` & Attempt History (`Q9`)

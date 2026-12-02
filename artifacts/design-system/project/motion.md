@@ -84,7 +84,7 @@ function morph(el, from, to, ms = 480, ease = t => 1 - Math.pow(1 - t, 3)) {
 | --- | --- |
 | Question change | New card slides in 14px (from the right going forward, from the left going back) with fade, 220ms ease-out |
 | List load | Rows rise 8px and fade in, staggered 40ms, 380ms ease-out |
-| Answer feedback | Correct option pops (scale .9 → 1.06 → 1, 380ms spring); incorrect option shakes (±4px, 240ms ease-out); eliminated and disabled fade to 50–55% in 220ms | none under reduced motion |
+| Answer feedback | Correct option pops (scale .9 → 1.06 → 1, 380ms spring); incorrect option shakes (±4px, 240ms ease-out); eliminated and disabled fade to 50–55% in 220ms; the elimination scissors fades in on option hover in 120ms linear (opacity only, slot reserved, no layout shift) | none under reduced motion |
 | Theme switch | New theme revealed as a circle growing from the toggle button (View Transitions, 480ms ease-out); fallback is a 380ms color cross-fade; none under reduced motion |
 | Mobile sheet | Slides up from the bottom, 220ms ease-out; closing uses ease-in |
 
