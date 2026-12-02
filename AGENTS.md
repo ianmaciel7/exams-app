@@ -20,6 +20,11 @@ Personal exam-prep system (Exams App). Conversation with the owner is in Portugu
 
 - Project memory is mirrored in [.serena/memories](.serena/memories) for Serena and other agents; updates go through a PR into `dev`.
 
+## Subagent orchestration
+
+- Ian explicitly requests coordinated subagent work for tasks with independent workstreams when the environment supports it. Delegate suitable research, implementation, or verification in parallel, assigning clear scopes and avoiding overlapping edits. The primary agent integrates results and verifies the outcome.
+- Use judgment for small or inherently sequential tasks, and explain when delegation is unavailable or does not meaningfully help. Respect higher-priority session instructions and the user's task-specific preferences.
+
 ## Mandatory tooling
 
 Use these token-saving tools on every task before falling back to plain grep, find, or full-file reads:
