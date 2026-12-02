@@ -10,7 +10,7 @@ Personal exam-prep system (Exams App). Conversation with the owner is in Portugu
 ## Portable artifacts
 
 - Native Open Artifact folders (Open Artifact `0.17.0`+) under `artifacts/` are the single versioned source of truth (`intent`, `spec`, `brand-exploration/*`, `design-system`, `prototype/canvas`, `motion`). Do not commit duplicate Markdown exports; generate temporary exports on demand with `open-artifact export`.
-- Run the artifact `check` action/command for each changed native folder before committing. For Docs, export `--tab Intent` or `--tab Spec` when needed; the `Spec (historical)` tab in Intent is retained for reference and excluded from Intent exports.
+- Run the artifact `check` action/command for each changed native folder before committing. For Docs, export `--tab Intent` or `--tab Spec` when needed.
 - Use `open-artifact` on `PATH` or the connected Open Artifact MCP tools (`Artifact`, `ArtifactData`, `ArtifactComments`). If `open-artifact` is unavailable on `PATH`, fall back to `node ~/.agents/open-artifact/runtime/<version>/scripts/open-artifact.mjs`.
 - Keep native Doc tab files, `doc/.sessions.json`, and `doc/.people.json` together. Keep local runtime state (`.artifact.json`, `_agent/`, `history/`, `doc/history/`, `.sharing.json`, logs, scratch files), private comments, reference PDFs, and credentials out of Git (per each artifact's `.gitignore`).
 - Apply agreed changes from Claude Projects to the native source in one PR. After merge, align the Claude Docs/Artifacts to that commit and record the commit reference.

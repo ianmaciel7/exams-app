@@ -11,11 +11,6 @@
       "name": "Intent",
       "order": "V",
       "node": "81caf1f1-2558"
-    },
-    "b4632f76-31ca": {
-      "name": "Spec (historical)",
-      "order": "k",
-      "node": "20defe55-6a2f"
     }
   },
   "enums": {}
