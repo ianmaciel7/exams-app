@@ -1,0 +1,12 @@
+<!-- @dsCard group="Navigation" height=300 -->
+<style>body{margin:0}.w{padding:16px 20px;font-family:var(--ex-font)}</style>
+<div id="r" class="w"></div>
+<script>
+var U=window.ExamsUI,h=React.createElement;
+function Demo(){
+  var s=React.useState(6);
+  var st={1:"correct",2:"correct",3:"incorrect",4:"recorded",5:"correct",12:"annulled"};
+  return h(U.QuestionNavigator,{total:18,current:s[0],statuses:st,onSelect:s[1]});
+}
+ReactDOM.createRoot(r).render(h(Demo));
+</script>

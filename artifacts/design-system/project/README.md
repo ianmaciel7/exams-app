@@ -69,6 +69,9 @@ const { Avatar, Button, Switch } = window.ExamsUI;
 - `api/components/Option.md` — Option
 - `api/components/QuestionHeader.md` — QuestionHeader
 - `api/components/AnnulledNotice.md` — AnnulledNotice
+- `api/components/AnswerFeedback.md` — AnswerFeedback
+- `api/components/QuestionNavigator.md` — QuestionNavigator
+- `api/components/ProgressSummary.md` — ProgressSummary
 - `api/components/NavButtons.md` — NavButtons
 - `api/components/ThemeToggle.md` — ThemeToggle
 - `api/components/AnimatedBrand.md` — AnimatedBrand

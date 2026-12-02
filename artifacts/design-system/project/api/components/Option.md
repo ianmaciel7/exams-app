@@ -14,11 +14,12 @@
 
 | Prop | Type | Default | Description |
 |---|---|---|---|
-| `letter` | `string` |  |  |
-| `state?` | `"idle" \| "selected" \| "correct" \| "incorrect" \| "eliminated" \| "disabled"` |  |  |
-| `selected?` | `boolean` |  |  |
-| `disabled?` | `boolean` |  |  |
+| `letter` | `string` |  | Alternative letter (A–E). |
+| `state?` | `"idle" \| "selected" \| "correct" \| "incorrect" \| "eliminated" \| "disabled"` | `"idle"` | Visual/domain state. |
+| `selected?` | `boolean` |  | Shorthand for state="selected". |
+| `disabled?` | `boolean` |  | Locks selection and elimination after confirmation. |
 | `onClick?` | `() => void` |  |  |
+| `onEliminate?` | `() => void` |  | Enables explicit X button and right-click elimination/restoration (Spec R4). |
 | `children` | `React.ReactNode` |  |  |
 
 ## Notes
