@@ -25,7 +25,12 @@ export interface ButtonProps { variant?: ButtonVariant; size?: "md" | "sm"; disa
 export interface SwitchProps { checked: boolean; onChange: (next: boolean) => void; label?: string; compactLabel?: string; disabled?: boolean; className?: string }
 export interface BadgeProps { tone?: BadgeTone; accentColor?: string; icon?: React.ReactNode; className?: string; children?: React.ReactNode }
 export interface ExamRowProps { title: string; meta?: string; shape?: ExamShape; color?: string; selected?: boolean; onClick?: () => void }
-export interface OptionProps { letter: string; state?: "idle" | "selected" | "correct" | "incorrect" | "eliminated" | "disabled"; selected?: boolean; disabled?: boolean; onClick?: () => void; children: React.ReactNode }
+export type FeedbackStatus = "correct" | "incorrect" | "recorded" | "annulled";
+export type QuestionCellStatus = "unanswered" | "correct" | "incorrect" | "recorded" | "annulled";
+export interface OptionProps { letter: string; state?: "idle" | "selected" | "correct" | "incorrect" | "eliminated" | "disabled"; selected?: boolean; disabled?: boolean; onClick?: () => void; onEliminate?: () => void; children: React.ReactNode }
+export interface AnswerFeedbackProps { status: FeedbackStatus; title?: string; description?: string; officialKey?: string }
+export interface QuestionNavigatorProps { total: number; current: number; statuses?: Record<number, QuestionCellStatus>; onSelect?: (num: number) => void; onClose?: () => void }
+export interface ProgressSummaryProps { total: number; correct: number; incorrect: number; recorded?: number; annulled?: number }
 export interface QuestionHeaderProps { number: number | string; position?: string; subject?: string; accentColor?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode } }
 export interface AnnulledNoticeProps { children?: React.ReactNode }
 export interface NavButtonsProps { hasPrev?: boolean; hasNext?: boolean; onPrev?: () => void; onNext?: () => void }
@@ -41,6 +46,9 @@ export interface ExamsUIAPI {
   Option: React.FC<OptionProps>;
   QuestionHeader: React.FC<QuestionHeaderProps>;
   AnnulledNotice: React.FC<AnnulledNoticeProps>;
+  AnswerFeedback: React.FC<AnswerFeedbackProps>;
+  QuestionNavigator: React.FC<QuestionNavigatorProps>;
+  ProgressSummary: React.FC<ProgressSummaryProps>;
   NavButtons: React.FC<NavButtonsProps>;
   ThemeToggle: React.FC;
   lookAt(root?: ParentNode): () => void;

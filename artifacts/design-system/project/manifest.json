@@ -6,6 +6,8 @@
     "components/AnimatedBrand/README.md",
     "components/AnnulledNotice/AnnulledNotice.d.ts",
     "components/AnnulledNotice/README.md",
+    "components/AnswerFeedback/AnswerFeedback.d.ts",
+    "components/AnswerFeedback/README.md",
     "components/Avatar/Avatar.d.ts",
     "components/Avatar/README.md",
     "components/Badge/Badge.d.ts",
@@ -21,9 +23,14 @@
     "components/MotionTokens/README.md",
     "components/NavButtons/NavButtons.d.ts",
     "components/NavButtons/README.md",
+    "components/Option/Option.d.ts",
     "components/Option/README.md",
+    "components/ProgressSummary/ProgressSummary.d.ts",
+    "components/ProgressSummary/README.md",
     "components/QuestionHeader/QuestionHeader.d.ts",
     "components/QuestionHeader/README.md",
+    "components/QuestionNavigator/QuestionNavigator.d.ts",
+    "components/QuestionNavigator/README.md",
     "components/ReducedMotion/README.md",
     "components/ShapeMorph/README.md",
     "components/Switch/README.md",
@@ -88,6 +95,21 @@
       "name": "AnnulledNotice",
       "group": "Question",
       "summary": "Notice for annulled questions (DATAPREV Q58)."
+    },
+    {
+      "name": "AnswerFeedback",
+      "group": "Feedback",
+      "summary": "Post-confirmation feedback banner (ExamsUI.AnswerFeedback) with role=\"status\" and aria-live=\"polite\" for WCAG 2.2 AA announcements."
+    },
+    {
+      "name": "QuestionNavigator",
+      "group": "Navigation",
+      "summary": "Direct-jump question grid and numeric input (ExamsUI.QuestionNavigator) with status legend and Escape keyboard dismissal (Spec R4, Q9)."
+    },
+    {
+      "name": "ProgressSummary",
+      "group": "Data Visualization",
+      "summary": "Segmented exam progress bar and tabular metric tiles (ExamsUI.ProgressSummary)."
     },
     {
       "name": "NavButtons",
