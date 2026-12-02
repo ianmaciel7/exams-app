@@ -14,7 +14,7 @@
 
 | Prop | Type | Default | Description |
 |---|---|---|---|
-| `children?` | `React.ReactNode` |  |  |
+| `children?` | `React.ReactNode` | `"Questão anulada — exibida como na prova original, sem gabarito."` | Custom notice text. |
 
 ## Notes
 
