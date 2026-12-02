@@ -43,6 +43,7 @@
     "fonts/Inter-Variable.woff2",
     "fonts/JetBrainsMono-Variable.woff2",
     "motion.md",
+    "patterns.md",
     "tokens.css"
   ],
   "libraries": [

@@ -54,6 +54,7 @@
     if (a === 'hop') { this.hop.v = -40 - r() * 20; this.sq.v = 5; return; }
   };
   Char.prototype.squash = function () { this.sq.v = 14; this.hop.v = -70; };
+  Char.prototype.react = function (kind) { if (this.static || mq.matches || kind !== 'correct') return; this.ex.t = EXPR.happy; this.exHold = 1.2; this.squash(); };
   Char.prototype.setExpression = function (n) { this.ex.t = EXPR[n] || 1; };
   Char.prototype.setStatic = function (b) { this.static = !!b; if (b) this.rest(); };
   Char.prototype.rest = function () { [this.gx, this.gy, this.sq, this.tilt, this.hop].forEach(function (s) { s.x = s.t = 0; s.v = 0; }); this.ex.x = this.ex.t = 1; this.blinkT = -1; this.draw(); };
