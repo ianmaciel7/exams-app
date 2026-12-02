@@ -32,4 +32,4 @@
 - [Historical global agent configuration reference](serena-global-agents-cli-global-scope.md)
 - [Historical Antigravity conversation export reference](serena-global-agy-conversation-export.md)
 - [Paginated question list (10 per page), shared Question component](question-list-pagination.md)
-- Question relations (Ian, 02/12): question metadata are related objects (nine entities, stable ids) shown as two trails of links with a preview, no new screens; Assunto/Subassunto marked inferred. See [[question-relations]].
+- [Question metadata as related objects with previews](question-relations.md)
