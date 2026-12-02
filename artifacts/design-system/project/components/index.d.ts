@@ -41,3 +41,40 @@ export interface EntityLinkProps { onOpen?: (trigger: HTMLElement) => void; infe
 export interface EntityTrailProps { label: string; items: EntityRef[]; openId?: string; onOpen?: (item: EntityRef, trigger: HTMLElement) => void }
 export interface EntityPreviewProps { entity: EntityPreviewModel | null; anchor: HTMLElement | null; onOpen?: (id: string) => void; onBack?: () => void; backLabel?: string; onClose?: (why: string) => void }
 export interface QuestionHeaderProps { number: number | string; position?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode }; trails?: { label: string; items: EntityRef[] }[]; resolveEntity?: (id: string) => EntityPreviewModel | null; /** @deprecated */ subject?: string; /** @deprecated */ accentColor?: string }
+export interface AnnulledNoticeProps { children?: React.ReactNode }
+export interface QuestionProps { trails?: { label: string; items: EntityRef[] }[]; resolveEntity?: (id: string) => EntityPreviewModel | null; id?: string; number: number | string; position?: string; subject?: string; accentColor?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode }; topic?: string; meta?: string; uid?: string; support?: { text: string; images?: string[] } | null; text: string; images?: string[]; tables?: { caption?: string; rows: string[][] }[]; annulled?: boolean; options: { key: string; text: string; image?: string; state?: "idle" | "selected" | "correct" | "incorrect" | "eliminated" | "disabled"; disabled?: boolean }[]; onPick?: (key: string) => void; onEliminate?: (key: string) => void; canRespond?: boolean; respondDisabled?: boolean; onRespond?: () => void; canRedo?: boolean; onRedo?: () => void; statsOpen?: boolean; onToggleStats?: () => void; stats?: { k: string; v: string }[]; feedback?: { status: FeedbackStatus; description?: string } | null; focused?: boolean; onFocusQuestion?: () => void }
+export interface PaginationProps { page: number; pageCount: number; onChange?: (page: number) => void; summary?: string; label?: string }
+export interface NavButtonsProps { hasPrev?: boolean; hasNext?: boolean; onPrev?: () => void; onNext?: () => void }
+export interface CharacterOptions { seed?: string | number; compact?: boolean; static?: boolean }
+export interface CharacterInstance { destroy(): void; setStatic(isStatic: boolean): void }
+
+export interface ExamsUIAPI {
+  AnimatedCharacter: React.FC<AnimatedCharacterProps>;
+  /** @deprecated Use AnimatedCharacter. */
+  Avatar: React.FC<AnimatedCharacterProps>;
+  ExamMark: React.FC<ExamMarkProps>;
+  Button: React.FC<ButtonProps>;
+  Switch: React.FC<SwitchProps>;
+  Badge: React.FC<BadgeProps>;
+  ExamRow: React.FC<ExamRowProps>;
+  Option: React.FC<OptionProps>;
+  QuestionHeader: React.FC<QuestionHeaderProps>;
+  AnnulledNotice: React.FC<AnnulledNoticeProps>;
+  AnswerFeedback: React.FC<AnswerFeedbackProps>;
+  QuestionNavigator: React.FC<QuestionNavigatorProps>;
+  ProgressSummary: React.FC<ProgressSummaryProps>;
+  NavButtons: React.FC<NavButtonsProps>;
+  Question: React.FC<QuestionProps>;
+  Pagination: React.FC<PaginationProps>;
+  ThemeToggle: React.FC;
+  lookAt(root?: ParentNode): () => void;
+  getTheme(): ThemeMode;
+  setTheme(mode: ThemeMode, anchor?: Element | null): void;
+  createCharacter(svg: SVGSVGElement, options?: CharacterOptions): CharacterInstance;
+}
+
+declare global {
+  interface Window {
+    ExamsUI?: ExamsUIAPI;
+  }
+}

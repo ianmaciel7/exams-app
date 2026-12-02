@@ -24,7 +24,7 @@
         },
         {
           "id": "m0f8g0ettgs.102",
-          "text": " Author: Claude. Approver: Ian. Date: 2026-12-01. Version: v0.2.0 (updated with question-flow decisions 1B–8A). Status: approved by Ian on 2026-12-01. Stage 2 (Design) of Anthropic's AI-native SDLC playbook. "
+          "text": " Author: Claude. Approver: Ian. Date: 2026-12-01. Version: v0.3.0 (R4 revised on 2026-12-02: paginated question list; earlier question-flow decisions 1B–8A otherwise kept). Status: approved by Ian on 2026-12-01. Stage 2 (Design) of Anthropic's AI-native SDLC playbook. "
         },
         {
           "id": "m0f8g0ettgs.8075",
@@ -120,7 +120,7 @@
               "inline": [
                 {
                   "id": "m0f8g0ettgs.1046",
-                  "text": "R4. The reading area shows one question at a time, resuming the last visited question per exam (defaulting to #1 on first visit or invalid stored position, distinct from last answered), with non-circular Anterior/Próxima navigation (disabled at #1 and last question, including keyboard arrows; no extra end-summary screen), direct jump by question number (grid + numeric input), and keyboard shortcuts (A–E for available non-eliminated options, Enter to confirm, Left/Right arrows to navigate, ignored inside text inputs or focused interactive controls). Answering defaults to explicit select + Responder confirmation, with a Correção automática toggle (off by default, persisted, changing it never alters already-confirmed answers). Never reveal the official answer key before confirmation; lock answer changes after confirmation. Allow Refazer per question to clear the current response and eliminated options while preserving personal attempt history and keeping the last confirmed result in progress, navigator and statistics until the new attempt is confirmed (without counting multiple attempts as multiple answered questions). Allow eliminating and restoring options via an explicit X button and right-click without registering an answer; clicks and shortcuts on eliminated options are ignored, restoring does not select the option, and eliminations persist across navigation. Question-level Estatísticas start collapsed, open only on user click, and collapse automatically when changing questions."
+                  "text": "R4. The reading area lists the exam's questions as a vertical, paginated list of 10 questions per page, in the style of ExamTopics (numbered pagination at the top and bottom of the list with Anterior/Próxima of page; never a page or screen for a single question). Every question is an instance of one shared Question component fed by the real exam data, with its own selection, elimination, confirmation and attempt state. The reading position (page and scroll) and all question states are kept per exam when switching exams or tabs, and restored on first open after a reload (defaulting to page 1 on first visit or an invalid stored position). Direct jump by question number (grid + numeric input) opens the right page and scrolls to the exact question. Keyboard shortcuts: A–E for available non-eliminated options and Enter to confirm act on the question in focus (clicked or reached with Tab); Left/Right arrows change page; Escape closes the navigator; all ignored inside text inputs or focused interactive controls. Answering defaults to explicit select + Responder confirmation, with a Correção automática toggle (off by default, persisted, changing it never alters already-confirmed answers). Never reveal the official answer key before confirmation; lock answer changes after confirmation. Allow Refazer per question to clear the current response and eliminated options while preserving personal attempt history and keeping the last confirmed result in progress, navigator and statistics until the new attempt is confirmed (without counting multiple attempts as multiple answered questions). Allow eliminating and restoring options via a scissors button at the left of the option (visible on hover and keyboard focus, always visible on touch) and right-click without registering an answer; clicks and shortcuts on eliminated options are ignored, restoring does not select the option, and eliminations persist across pages. Question-level Estatísticas start collapsed, open only on user click and stay as the user left them. All state changes animate with the Design System motion tokens. Revised in v0.3.0 (Ian, 2026-12-02): replaces the one-question-at-a-time reading flow of v0.2.0."
                 }
               ]
             }
@@ -421,7 +421,7 @@
         },
         {
           "id": "m0f8g0ettgs.3087",
-          "text": " Two regions: a sidebar with the two exams, and a reading area for one question at a time. On a phone the sidebar collapses into a navigation that does not cover the question while reading. Brand, type, color, themes, motion and the exact navigation controls are decided at their own approval points, not here."
+          "text": " Two regions: a sidebar with the two exams, and a reading area with a paginated list of questions (10 per page). On a phone the sidebar collapses into a navigation that does not cover the questions while reading. Brand, type, color, themes, motion and the exact navigation controls are decided at their own approval points, not here."
         }
       ]
     },
