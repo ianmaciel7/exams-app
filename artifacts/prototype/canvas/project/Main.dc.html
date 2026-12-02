@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="./ds/exams-app/tokens.css">
 <link rel="stylesheet" href="./ds/exams-app/components/bundle.css">
 <script src="./ds/exams-app/components/bundle.js"></script>
+<script src="./entities.js"></script>
 </head>
 <body>
 <x-dc>
@@ -109,7 +110,7 @@ body{margin:0}
           <x-import component-from-global-scope="ExamsUI.Pagination" page="{{pageNum}}" page-count="{{pageCount}}" on-change="{{goPage}}" label="Paginação de questões (topo)"></x-import>
           <div class="ql" id="exlist">
             <sc-for list="{{cards}}" as="c" hint-placeholder-count="1">
-              <x-import component-from-global-scope="ExamsUI.Question" id="{{c.dom}}" number="{{c.n}}" position="{{c.position}}" subject="{{c.subject}}" accent-color="{{cur.color}}" status="{{c.status}}" topic="{{c.topic}}" meta="{{c.meta}}" uid="{{c.uid}}" support="{{c.support}}" text="{{c.text}}" images="{{c.images}}" tables="{{c.tables}}" annulled="{{c.annulled}}" options="{{c.options}}" on-pick="{{c.pick}}" on-eliminate="{{c.elim}}" can-respond="{{c.canRespond}}" respond-disabled="{{c.respDisabled}}" on-respond="{{c.respond}}" can-redo="{{c.canRedo}}" on-redo="{{c.redo}}" stats-open="{{c.statsOpen}}" on-toggle-stats="{{c.toggleStats}}" stats="{{c.stats}}" feedback="{{c.feedback}}" focused="{{c.focused}}" on-focus-question="{{c.focus}}"></x-import>
+              <x-import component-from-global-scope="ExamsUI.Question" id="{{c.dom}}" number="{{c.n}}" position="{{c.position}}" accent-color="{{cur.color}}" status="{{c.status}}" trails="{{c.trails}}" resolve-entity="{{resolveEntity}}" support="{{c.support}}" text="{{c.text}}" images="{{c.images}}" tables="{{c.tables}}" annulled="{{c.annulled}}" options="{{c.options}}" on-pick="{{c.pick}}" on-eliminate="{{c.elim}}" can-respond="{{c.canRespond}}" respond-disabled="{{c.respDisabled}}" on-respond="{{c.respond}}" can-redo="{{c.canRedo}}" on-redo="{{c.redo}}" stats-open="{{c.statsOpen}}" on-toggle-stats="{{c.toggleStats}}" stats="{{c.stats}}" feedback="{{c.feedback}}" focused="{{c.focused}}" on-focus-question="{{c.focus}}"></x-import>
             </sc-for>
           </div>
           <div class="foot"><x-import component-from-global-scope="ExamsUI.Pagination" page="{{pageNum}}" page-count="{{pageCount}}" on-change="{{goPage}}" summary="{{pageSummary}}" label="Paginação de questões (fim)"></x-import></div>
@@ -195,6 +196,8 @@ class Component extends DCLogic {
     const phone = (this.props.device || 'desktop') === 'phone';
     const rawData = this.gv('data', []);
     const data = Array.isArray(rawData) ? rawData : [];
+    const EN = window.ExamsEntities;
+    if (EN && data.length && this._entData !== data) { EN.init(EN.derive(data), data); this._entData = data; }
     const examId = this.gv('examId', this.props.exam || '');
     const reading = !!examId && data.some(e => e.id === examId);
     const cur0 = data.find(e => e.id === examId);
@@ -306,9 +309,8 @@ class Component extends DCLogic {
       const statsOpen = !!statsOpenMap[kq];
       ctl[q.n] = { choose, confirm, canConfirm: !!sel && !isDone && !auto && !q.annulled && !el[sel], el };
       return {
-        n: q.n, dom: 'qc-' + q.n, uid: q.id || (cur0.id + '-q' + q.n), position: q.n + ' / ' + N, status, focused: q.n === focusN,
-        subject: q.disciplina || q.subject || '', topic: q.assunto ? (q.subassunto ? q.assunto + ' › ' + q.subassunto : q.assunto) : '', annulled: !!q.annulled,
-        meta: [['year', year], ['banca', cur0.banca], ['orgao', cur0.orgao], ['cargo', cur0.cargo], ['prova', cur0.prova]].filter(([f, v]) => q[f] && String(q[f]) !== String(v)).map(([f]) => q[f]).join(' · '),
+        n: q.n, dom: 'qc-' + q.n, position: q.n + ' / ' + N, status, focused: q.n === focusN,
+        trails: EN ? EN.trails(q.id) : [], annulled: !!q.annulled,
         support: sp ? { text: sp.text, images: sp.images || [] } : null,
         text: q.text, images: q.images || [],
         tables: q.tables || [],
@@ -320,6 +322,7 @@ class Component extends DCLogic {
       };
     };
     out.cards = slice.map(build);
+    out.resolveEntity = EN ? EN.resolve : null;
     out.pageNum = pageNum; out.pageCount = pageCount;
     const first = slice[0].n, lastN = slice[slice.length - 1].n;
     out.rangeLabel = 'Questões ' + first + '–' + lastN + ' de ' + N + ' · ' + [year, cur0.banca, cur0.orgao, cur0.prova].filter(Boolean).join(' · ');

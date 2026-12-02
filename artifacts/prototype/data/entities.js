@@ -6,6 +6,41 @@
   var ORDER = { concurso: ['banca', 'orgao', 'provas', 'cargos'], prova: ['concurso', 'cargo', 'especialidade'], banca: ['concursos'], orgao: ['concursos'], cargo: ['especialidades', 'concursos'], especialidade: ['cargo', 'provas'], disciplina: ['assuntos'], assunto: ['disciplina', 'subassuntos'], subassunto: ['assunto', 'disciplina'] };
   var doc = null, counts = {};
   function fmtDate(d) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d || ''); return m ? m[3] + '/' + m[2] + '/' + m[1] : d; }
+  var slug = function (s) { return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); };
+  // Builds the registry (stable ids + explicit relations) from the exam data. Pure and deterministic.
+  function derive(exams) {
+    var items = {}, questions = {};
+    var link = function (id, rel, to) { var a = (items[id].rel[rel] = items[id].rel[rel] || []); if (a.indexOf(to) < 0) a.push(to); };
+    var put = function (id, type, name, props) { if (!items[id]) items[id] = Object.assign({ type: type, name: name }, props || {}, { rel: {} }); return id; };
+    exams.forEach(function (e) {
+      var om = e.orgao.match(/^(.*?)\s*\((\w+)\)\s*$/);
+      var op = om ? [om[2], om[1]] : e.orgao.split(' — ').map(function (x) { return x.trim(); });
+      var cp = e.cargo.split(' — ').map(function (x) { return x.trim(); });
+      var con = put('concurso:' + e.id, 'concurso', e.name, { year: e.year, date: e.date });
+      var ban = put('banca:' + slug(e.banca), 'banca', e.banca);
+      var org = put('orgao:' + slug(op[0]), 'orgao', op[0], op[1] ? { fullName: op[1] } : {});
+      var car = put('cargo:' + slug(cp[0]), 'cargo', cp[0]);
+      var esp = put('especialidade:' + slug(cp[0]) + ':' + slug(cp[1]), 'especialidade', cp[1]);
+      var pro = put('prova:' + e.id + ':' + slug(e.prova), 'prova', e.prova);
+      link(con, 'banca', ban); link(ban, 'concursos', con);
+      link(con, 'orgao', org); link(org, 'concursos', con);
+      link(con, 'provas', pro); link(pro, 'concurso', con);
+      link(pro, 'cargo', car); link(car, 'provas', pro);
+      link(pro, 'especialidade', esp); link(esp, 'provas', pro);
+      link(esp, 'cargo', car); link(car, 'especialidades', esp);
+      link(car, 'concursos', con); link(con, 'cargos', car);
+      e.questions.forEach(function (q) {
+        var inferred = q.classificacaoFonte === 'inferida';
+        var dis = put('disciplina:' + slug(q.disciplina), 'disciplina', q.disciplina);
+        var ass = put('assunto:' + slug(q.disciplina) + ':' + slug(q.assunto), 'assunto', q.assunto, { inferred: inferred });
+        var sub = put('subassunto:' + slug(q.disciplina) + ':' + slug(q.assunto) + ':' + slug(q.subassunto), 'subassunto', q.subassunto, { inferred: inferred });
+        link(dis, 'assuntos', ass); link(ass, 'disciplina', dis);
+        link(ass, 'subassuntos', sub); link(sub, 'assunto', ass); link(sub, 'disciplina', dis);
+        questions[q.id] = { concurso: con, prova: pro, banca: ban, orgao: org, cargo: car, especialidade: esp, disciplina: dis, assunto: ass, subassunto: sub };
+      });
+    });
+    return { version: 1, generatedFrom: 'artifacts/prototype/data/*.js', items: items, questions: questions };
+  }
   function init(entities, exams) {
     doc = entities; counts = {};
     (exams || []).forEach(function (e) { (e.questions || []).forEach(function (q) { var r = doc.questions[q.id]; if (!r) return; Object.keys(r).forEach(function (k) { counts[r[k]] = (counts[r[k]] || 0) + 1; }); }); });
@@ -28,6 +63,6 @@
       { label: 'Disciplina, assunto e subassunto', items: [item(r.disciplina), item(r.assunto, '›'), item(r.subassunto, '›')].filter(Boolean) }
     ];
   }
-  root.ExamsEntities = { init: init, resolve: resolve, trails: trails, get: get };
+  root.ExamsEntities = { derive: derive, init: init, resolve: resolve, trails: trails, get: get };
   if (typeof module !== 'undefined') module.exports = root.ExamsEntities;
 })(typeof window !== 'undefined' ? window : globalThis);
