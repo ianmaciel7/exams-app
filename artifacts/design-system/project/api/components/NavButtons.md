@@ -14,8 +14,8 @@
 
 | Prop | Type | Default | Description |
 |---|---|---|---|
-| `hasPrev?` | `boolean` |  |  |
-| `hasNext?` | `boolean` |  |  |
+| `hasPrev?` | `boolean` | `true` | Whether a previous question exists (false disables Anterior at #1). |
+| `hasNext?` | `boolean` | `true` | Whether a next question exists (false disables Próxima at last question). |
 | `onPrev?` | `() => void` |  |  |
 | `onNext?` | `() => void` |  |  |
 

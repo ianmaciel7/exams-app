@@ -14,11 +14,11 @@
 
 | Prop | Type | Default | Description |
 |---|---|---|---|
-| `title` | `string` |  |  |
-| `meta?` | `string` |  |  |
-| `shape?` | `ExamShape` |  |  |
-| `color?` | `string` |  |  |
-| `selected?` | `boolean` |  |  |
+| `title` | `string` |  | Exam title (also used as Avatar seed). |
+| `meta?` | `string` |  | One-line metadata (position · board · question count). |
+| `shape?` | `ExamShape` | `"dot"` | Avatar silhouette shape. |
+| `color?` | `string` | `"#8b5cf6"` | Avatar solid token color. |
+| `selected?` | `boolean` |  | Active/selected row state. |
 | `onClick?` | `() => void` |  |  |
 
 ## Notes

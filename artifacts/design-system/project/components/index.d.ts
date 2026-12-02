@@ -19,9 +19,14 @@ export interface AvatarProps {
   className?: string;
   onClick?: () => void;
 }
+export type ButtonVariant = "primary" | "secondary" | "ghost" | "icon";
+export type BadgeTone = "neutral" | "correct" | "incorrect" | "info" | "warning" | "accent";
+export interface ButtonProps { variant?: ButtonVariant; size?: "md" | "sm"; disabled?: boolean; ariaLabel?: string; pressed?: boolean; expanded?: boolean; className?: string; onClick?: () => void; children?: React.ReactNode }
+export interface SwitchProps { checked: boolean; onChange: (next: boolean) => void; label?: string; compactLabel?: string; disabled?: boolean; className?: string }
+export interface BadgeProps { tone?: BadgeTone; accentColor?: string; icon?: React.ReactNode; className?: string; children?: React.ReactNode }
 export interface ExamRowProps { title: string; meta?: string; shape?: ExamShape; color?: string; selected?: boolean; onClick?: () => void }
 export interface OptionProps { letter: string; state?: "idle" | "selected" | "correct" | "incorrect" | "eliminated" | "disabled"; selected?: boolean; disabled?: boolean; onClick?: () => void; children: React.ReactNode }
-export interface QuestionHeaderProps { number: number | string; position?: string }
+export interface QuestionHeaderProps { number: number | string; position?: string; subject?: string; accentColor?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode } }
 export interface AnnulledNoticeProps { children?: React.ReactNode }
 export interface NavButtonsProps { hasPrev?: boolean; hasNext?: boolean; onPrev?: () => void; onNext?: () => void }
 export interface CharacterOptions { seed?: string | number; compact?: boolean; static?: boolean }
@@ -29,6 +34,9 @@ export interface CharacterInstance { destroy(): void; setStatic(isStatic: boolea
 
 export interface ExamsUIAPI {
   Avatar: React.FC<AvatarProps>;
+  Button: React.FC<ButtonProps>;
+  Switch: React.FC<SwitchProps>;
+  Badge: React.FC<BadgeProps>;
   ExamRow: React.FC<ExamRowProps>;
   Option: React.FC<OptionProps>;
   QuestionHeader: React.FC<QuestionHeaderProps>;

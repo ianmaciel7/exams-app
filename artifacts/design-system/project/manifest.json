@@ -4,21 +4,32 @@
   "namespace": "ExamsUI",
   "files": [
     "components/AnimatedBrand/README.md",
+    "components/AnnulledNotice/AnnulledNotice.d.ts",
     "components/AnnulledNotice/README.md",
     "components/Avatar/Avatar.d.ts",
     "components/Avatar/README.md",
+    "components/Badge/Badge.d.ts",
+    "components/Badge/README.md",
+    "components/Button/Button.d.ts",
+    "components/Button/README.md",
     "components/ComponentTransitions/README.md",
     "components/EasingSpring/README.md",
+    "components/ExamRow/ExamRow.d.ts",
     "components/ExamRow/README.md",
     "components/Microinteractions/README.md",
     "components/MotionPrinciples/README.md",
     "components/MotionTokens/README.md",
+    "components/NavButtons/NavButtons.d.ts",
     "components/NavButtons/README.md",
     "components/Option/README.md",
+    "components/QuestionHeader/QuestionHeader.d.ts",
     "components/QuestionHeader/README.md",
     "components/ReducedMotion/README.md",
     "components/ShapeMorph/README.md",
+    "components/Switch/README.md",
+    "components/Switch/Switch.d.ts",
     "components/ThemeToggle/README.md",
+    "components/ThemeToggle/ThemeToggle.d.ts",
     "components/bundle.css",
     "components/bundle.js",
     "components/index.d.ts",
@@ -42,6 +53,21 @@
       "name": "Avatar",
       "group": "Identity",
       "summary": "Flat procedural brand character (ExamsUI.Avatar)."
+    },
+    {
+      "name": "Button",
+      "group": "Actions",
+      "summary": "Primary, secondary, ghost, and icon actions (ExamsUI.Button) with WCAG 2.2 AA focus-visible rings and 44px mobile touch targets."
+    },
+    {
+      "name": "Switch",
+      "group": "Inputs",
+      "summary": "Accessible role=\"switch\" toggle (ExamsUI.Switch) used for Correção automática (Spec R4/R9)."
+    },
+    {
+      "name": "Badge",
+      "group": "Feedback",
+      "summary": "Compact status and metadata pill (ExamsUI.Badge) in six semantic tones (neutral, correct, incorrect, info, warning, accent)."
     },
     {
       "name": "ExamRow",

@@ -1,0 +1,16 @@
+<!-- @dsCard group="Inputs" height=110 -->
+<style>body{margin:0}.w{padding:20px 24px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-family:var(--ex-font);color:var(--ex-text)}</style>
+<div id="r" class="w"></div>
+<script>
+var U=window.ExamsUI,h=React.createElement;
+function Demo(){
+  var s=React.useState(false);
+  return h(React.Fragment,null,
+    h(U.Switch,{checked:s[0],onChange:s[1],label:"Correção automática",compactLabel:"Auto"}),
+    h(U.Switch,{checked:true,onChange:function(){},label:"Ativo",compactLabel:"On"}),
+    h(U.Switch,{checked:false,onChange:function(){},label:"Desabilitado",disabled:true}),
+    h("span",{style:{fontSize:13,color:"var(--ex-text-2)"}},s[0]?"Ativada":"Desativada (padrão)")
+  );
+}
+ReactDOM.createRoot(r).render(h(Demo));
+</script>
