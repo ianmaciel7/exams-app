@@ -3,484 +3,331 @@
 <head>
 <meta charset="utf-8">
 <title>Exams App</title>
-<link rel="stylesheet" href="./ds/exams-app/tokens.css">
 <script src="./support.js"></script>
-<script src="/_blob/d7d6838de729d53a12cbb1563a56b91d"></script>
+<link rel="stylesheet" href="./ds/exams-app/tokens.css">
+<link rel="stylesheet" href="./ds/exams-app/components/bundle.css">
+<script src="./ds/exams-app/components/bundle.js"></script>
 </head>
 <body>
 <x-dc>
 <helmet>
 <style>
 body{margin:0}
-.ex{--bg1:#eaf2ff;--bg2:#a9cdfb;--bg3:#6aa6f5;--soft:#e6f0ff;--ease:var(--ex-ease-out,cubic-bezier(.22,1,.36,1));--spring:var(--ex-ease-spring,cubic-bezier(.34,1.56,.64,1));font-family:var(--font-sans,-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Segoe UI",Roboto,system-ui,sans-serif);color:var(--ex-text);position:relative;overflow:hidden;box-sizing:border-box;background:radial-gradient(120% 90% at 85% 0,var(--bg3),transparent 60%),linear-gradient(160deg,var(--bg1),var(--bg2));transition:background .4s}
-.ex[data-theme=dark]{--bg1:#0f1b2e;--bg2:#17335c;--bg3:#1f4f94;--soft:#1c2c47}
-.ex *{box-sizing:border-box;margin:0}
-.ex button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.ex .app{position:absolute;inset:24px;background:var(--ex-surface);border-radius:22px;display:grid;grid-template-columns:320px 1fr;overflow:hidden;box-shadow:0 30px 80px -20px rgba(20,60,130,.35),0 0 0 1px rgba(0,0,0,.04);transition:background .4s}
-.ex.ph .app{inset:0;border-radius:0;display:block}
-.ex .side{background:var(--ex-surface-2);display:flex;flex-direction:column;border-right:1px solid var(--ex-line);min-height:0;transition:background .4s}
-.ex .brand{display:flex;align-items:center;gap:10px;padding:18px 18px 10px;font-weight:600;font-size:15px}
-.ex .brand .av{width:28px;height:28px}
-.ex h2.cap{font-size:12px;font-weight:600;color:var(--ex-text-2);text-transform:uppercase;letter-spacing:.06em;padding:10px 20px 6px}
-.ex .list{padding:0 10px;display:flex;flex-direction:column;gap:2px;overflow:auto;flex:1}
-.ex .item{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:8px 12px;border-radius:12px;text-align:left;transition:background .2s,transform .25s var(--spring)}
-.ex .item:hover{background:var(--ex-surface-3)}.ex .item:active{transform:scale(.975)}.ex .item.sel{background:color-mix(in srgb,var(--c) 16%,var(--ex-surface));box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 45%,transparent)}.ex .item.sel b{font-weight:650}
-.ex .item>span{min-width:0}.ex .item b{display:block;font-size:15px;font-weight:500;line-height:20px}
-.ex .item small{display:block;color:var(--ex-text-2);font-size:13px;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ex .av{width:44px;height:44px;display:block;flex:none;overflow:visible;cursor:pointer}
-.ex .av .b{transform-box:fill-box;transform-origin:center}
-.ex .av .ex-eye{transform-box:fill-box;transform-origin:center}
-.ex .av.ex-live .b,.ex .av.ex-live .ex-eye{transform-box:view-box;transform-origin:0 0}
-.ex .foot{padding:14px 20px;font-size:12.5px;color:var(--ex-text-2);border-top:1px solid var(--ex-line)}
-.ex .main{display:flex;flex-direction:column;min-width:0;min-height:0;position:relative;height:100%;background:var(--ex-surface);transition:background .4s}
-.ex .top{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--ex-line);min-height:72px;background:color-mix(in srgb,var(--c) 12%,var(--ex-surface))}
-.ex .top .av{width:44px;height:44px}
-.ex .top h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;font-size:17px;font-weight:650;line-height:1.2;min-width:0}
-.ex .top h1 small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px;font-weight:450;color:var(--ex-text-2)}
-.ex .sp{flex:1;min-width:0}.ex .pill{flex:none;white-space:nowrap}.ex .stat:empty{display:none}
-.ex .pill{height:36px;padding:0 14px;border-radius:999px;background:var(--ex-bubble);font-size:13px;font-weight:550;display:inline-flex;align-items:center;gap:6px;transition:background .2s,transform .25s var(--spring)}
-.ex .pill:hover{background:var(--ex-surface-3)}.ex .pill:active{transform:scale(.95)}
-.ex .tbtn{width:36px;height:36px;margin-left:auto;border-radius:50%;background:var(--ex-bubble);display:grid;place-items:center;transition:transform .2s var(--ease),background .2s}
-.ex .tbtn:hover{background:var(--ex-surface-3)}.ex .tbtn:active{transform:scale(.9)}
-.ex .back{display:none;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;margin-left:-8px}
-.ex.ph .back{display:flex}
-.ex .bar{height:3px;background:var(--ex-line)}.ex .bar i{display:block;height:100%;background:var(--ex-blue);border-radius:3px;transition:width .5s var(--ease)}
-.ex .stage{flex:1;overflow:auto;min-height:0}
-.ex .q{max-width:var(--ex-content-max,760px);margin:0 auto;padding:28px 24px 40px}
-.ex.ph .q{padding:20px 18px 32px}
-.ex .titlebox{border:1px solid var(--ex-line);border-radius:18px;padding:16px 20px;text-align:center;margin-bottom:20px;display:grid;gap:2px}
-.ex .titlebox b{font-size:17px;font-weight:650}.ex .titlebox span{color:var(--ex-text-2);font-size:13px}.ex .titlebox strong{font-size:14px;margin-top:4px}
-.ex .qcard{background:var(--ex-surface);border:1px solid var(--ex-line);border-radius:18px;margin-bottom:18px;overflow:hidden;animation:exrise .5s var(--ease) both;animation-delay:calc(var(--i,0)*45ms)}
-@keyframes exrise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.ex .qhead{display:flex;align-items:center;gap:8px;padding:16px 20px 0;font-size:13px;flex-wrap:wrap}
-.ex .qhead b{background:var(--ex-ink);color:var(--ex-on-ink);font-weight:600;padding:3px 12px;border-radius:999px}.ex .qhead i{font-style:normal;font-weight:550;padding:5px 12px;border-radius:999px;background:color-mix(in srgb,var(--c) 16%,var(--ex-surface));color:var(--ex-text)}.ex .qhead .an{background:var(--ex-warn-bg);color:var(--ex-warn);padding:5px 12px;border-radius:999px;font-weight:550}
-.ex .qbody{padding:14px 20px 20px}.ex .qcard:hover{box-shadow:0 10px 30px -14px rgba(20,60,130,.35)}
-.ex .text{font-size:16px;line-height:1.6;white-space:pre-line}
-.ex .sup{background:var(--ex-bubble);border-radius:18px;padding:4px 16px;margin-bottom:20px}
-.ex .sup summary{cursor:pointer;font-weight:600;font-size:13px;color:var(--ex-text-2);padding:10px 0}
-.ex .sup .text{font-size:15.5px;margin-bottom:12px;max-height:240px;overflow:auto}
-.ex figure{margin:16px 0;background:var(--ex-bubble);border-radius:18px;padding:10px;overflow:hidden}
-.ex figure img{max-width:100%;display:block;margin:0 auto;border-radius:10px}
-.ex .tbl{margin:16px 0;border:1px solid var(--ex-line);border-radius:14px;overflow:auto}
-.ex .tbl table{border-collapse:collapse;width:100%;font-size:14.5px}
-.ex .tbl td{padding:9px 14px;text-align:left;border-bottom:1px solid var(--ex-line)}
-.ex .tbl .cap2{padding:8px 14px;font-size:13px;color:var(--ex-text-2)}
-.ex .opts{display:flex;flex-direction:column;gap:10px;margin-top:18px;padding:0;list-style:none}
-.ex .opt{display:grid;grid-template-columns:1.4em 1fr;gap:12px;align-items:start;padding:12px 16px;border-radius:18px;background:var(--ex-bubble);line-height:22px;font-size:15px;transition:background .2s,transform .3s var(--spring)}
-.ex .opt{cursor:pointer;text-align:left;width:100%;border:0;font:inherit;color:inherit}.ex .opt:hover{background:var(--ex-surface-3);transform:translateX(3px)}.ex .opt:active{transform:scale(.985)}
-.ex .opt .k{font-weight:600;color:var(--ex-text-2)}
-.ex .opt img{max-width:100%;display:block;margin-top:8px;border-radius:8px}
-.ex .note{margin-top:18px;font-size:14px;background:var(--ex-warn-bg);color:var(--ex-warn);padding:12px 16px;border-radius:14px}
-.ex .foot2{display:grid;gap:12px;padding:6px 0 10px}
-.ex .vp{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--ex-text-2)}
-.ex .vbar{height:4px;background:var(--ex-line);border-radius:4px;overflow:hidden}.ex .vbar i{display:block;height:100%;background:var(--ex-green);border-radius:4px;transition:width .5s var(--ease)}
-.ex .pager{display:flex;align-items:center;gap:6px;justify-content:center;flex-wrap:wrap}
-.ex .pager button{min-width:38px;height:38px;border-radius:999px;font-size:13px;font-weight:550;background:var(--ex-bubble);padding:0 12px;transition:transform .25s var(--spring),background .2s}
-.ex .pager button:hover{background:var(--ex-surface-3);transform:translateY(-2px)}
-.ex .fb{display:flex;justify-content:space-between;gap:12px}
-.ex .fb .pill{height:44px;padding:0 20px}
-.ex .next2{height:44px;padding:0 22px;border-radius:999px;background:var(--ex-bubble);color:var(--ex-text);font-weight:600;font-size:14px;transition:transform .25s var(--spring),background .2s}
-.ex .next2:hover{transform:translateY(-2px);background:var(--ex-surface-3)}.ex .next2:active{transform:scale(.96)}
-.ex .grid{position:absolute;right:16px;bottom:16px;width:min(480px,calc(100% - 32px));background:var(--ex-surface);border-radius:20px;padding:14px;box-shadow:0 20px 50px -10px rgba(0,0,0,.28),0 0 0 1px var(--ex-line);display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px;max-height:55%;overflow:auto;z-index:5}
-.ex .grid button{height:40px;border-radius:12px;background:var(--ex-bubble);font-size:13px;font-weight:550;transition:transform .2s var(--spring),background .2s}
-.ex .grid button:hover{background:var(--ex-surface-3);transform:scale(1.08)}
-.ex .hero{flex:1;display:grid;place-content:center;justify-items:center;text-align:center;padding:30px;gap:10px;animation:exrise .7s var(--ease) both}
-.ex .hero>.av{width:112px;height:112px;margin-bottom:10px}
-.ex .hero h1{font-size:26px;letter-spacing:-.02em}
-.ex .hero p{color:var(--ex-text-2);max-width:360px;line-height:1.5}
-.ex .cards{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap;justify-content:center}
-.ex .card{display:flex;gap:12px;align-items:center;background:var(--ex-bubble);padding:12px 18px 12px 12px;border-radius:18px;text-align:left;transition:transform .3s var(--spring),background .2s}
-.ex .card:hover{background:var(--ex-surface-3);transform:translateY(-3px)}
-.ex .card b{display:block;font-size:14.5px}.ex .card small{color:var(--ex-text-2);font-size:12.5px}
-.ex.ph .side,.ex.ph .main{position:absolute;inset:0;transition:transform .45s var(--ease)}
-.ex.ph .side{border:0;background:var(--ex-surface)}
-.ex.ph .main{transform:translateX(100%)}
-.ex.ph.reading .main{transform:none}
-.ex.ph.reading .side{transform:translateX(-24%)}
-.ex.ph:not(.reading) .main{pointer-events:none}
-.ex.ph .hero{display:none}
-.ex.ph .item{grid-template-columns:56px 1fr;padding:12px}.ex.ph .item .av{width:56px;height:56px}
-.ex.ph .grid{right:10px;bottom:10px}
+.xa{--bg1:#eaf2ff;--bg2:#a9cdfb;--bg3:#6aa6f5;font-family:var(--ex-font);color:var(--ex-text);position:relative;overflow:hidden;box-sizing:border-box;background:radial-gradient(120% 90% at 85% 0,var(--bg3),transparent 60%),linear-gradient(160deg,var(--bg1),var(--bg2));transition:background .4s}
+:root[data-theme=dark] .xa{--bg1:#0f1b2e;--bg2:#17335c;--bg3:#1f4f94}
+.xa *{box-sizing:border-box}.xa h1,.xa h2,.xa p{margin:0}
+.xa .app{position:absolute;inset:24px;background:var(--ex-surface);border-radius:22px;display:grid;grid-template-columns:var(--ex-sidebar-w,320px) 1fr;overflow:hidden;box-shadow:0 30px 80px -20px rgba(20,60,130,.35),0 0 0 1px rgba(0,0,0,.04)}
+.xa.ph .app{inset:0;border-radius:0;display:block}
+.xa .side{background:var(--ex-surface-2);display:flex;flex-direction:column;border-right:1px solid var(--ex-line);min-height:0}
+.xa .brand{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 6px 20px;font-weight:650;font-size:16px}
+.xa .cap{font-size:12px;font-weight:600;color:var(--ex-text-2);text-transform:uppercase;letter-spacing:.06em;padding:10px 20px 6px}
+.xa .list>div{min-width:0}.xa .cards>*{min-width:0}
+.xa .list{padding:0 10px;display:grid;grid-template-columns:minmax(0,1fr);gap:2px;align-content:start;overflow:auto;flex:1}
+.xa .rowmeta{display:block;font-size:12.5px;color:var(--ex-text-2);padding:0 12px 6px 64px;margin-top:-4px}
+.xa .main:focus{outline:none}
+.xa .main{display:flex;flex-direction:column;min-width:0;min-height:0;position:relative;height:100%;background:var(--ex-surface)}
+.xa .top{display:flex;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid var(--ex-line);min-height:68px}
+.xa .top h1{font-size:17px;font-weight:650;line-height:1.2;min-width:0;flex:1}
+.xa .top h1 span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.xa .top h1 small{display:block;font-size:12.5px;font-weight:450;color:var(--ex-text-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.xa .back{display:none}
+.xa.ph .back{display:block}
+.xa .stage{flex:1;overflow:auto;min-height:0}
+.xa .q{max-width:var(--ex-content-max,760px);margin:0 auto;padding:20px 24px 40px;display:grid;gap:16px}
+.xa.ph .q{padding:16px 16px 32px}
+.xa .qcard{background:var(--ex-surface);border:1px solid var(--ex-line);border-radius:18px;padding:16px 20px 20px;display:grid;gap:12px}
+.xa .meta{font-size:12.5px;color:var(--ex-text-2);line-height:1.5}
+.xa .uid{font-family:var(--ex-mono,ui-monospace,Menlo,monospace);font-size:11.5px}
+.xa .text{font-size:16px;line-height:1.6;white-space:pre-wrap}
+.xa .sup{background:var(--ex-bubble);border-radius:18px;padding:4px 16px}
+.xa .sup summary{cursor:pointer;font-weight:600;font-size:13px;color:var(--ex-text-2);padding:10px 0}
+.xa .sup .text{font-size:15.5px;margin-bottom:12px;max-height:260px;overflow:auto}
+.xa figure{margin:4px 0;background:var(--ex-bubble);border-radius:18px;padding:10px;overflow:hidden}
+.xa figure img{max-width:100%;display:block;margin:0 auto;border-radius:10px}
+.xa .tbl{border:1px solid var(--ex-line);border-radius:14px;overflow:auto}
+.xa .tbl .cap2{padding:8px 12px;font-size:12.5px;font-weight:600;color:var(--ex-text-2)}
+.xa table{border-collapse:collapse;width:100%;font-size:14px}.xa td{padding:8px 12px;border-top:1px solid var(--ex-line);vertical-align:top}
+.xa .opts{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.xa .opts img{max-width:100%;display:block;border-radius:8px;margin-top:6px}
+.xa .acts{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.xa .sp{flex:1}
+.xa .stats{padding:12px 16px;background:var(--ex-bubble);border-radius:16px}
+.xa .stats ul{list-style:none;padding:0;margin:0;display:grid;gap:6px;font-size:13.5px}.xa .stats li{display:flex;justify-content:space-between;gap:12px}.xa .stats li span{color:var(--ex-text-2)}
+.xa .foot2{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--ex-text-2)}
+.xa .navp{position:absolute;inset:0;z-index:5;display:grid;place-items:start center;padding:76px 16px 16px;background:rgba(0,0,0,.28);overflow:auto}
+.xa .navp .box{width:min(100%,460px);display:grid;gap:12px}
+.xa .hero{flex:1;display:grid;place-content:center;justify-items:center;text-align:center;gap:10px;padding:24px}
+.xa .hero p{color:var(--ex-text-2);max-width:360px;line-height:1.5}
+.xa .cards{grid-template-columns:minmax(0,1fr);display:grid;gap:8px;margin-top:14px;width:min(100%,420px);text-align:left}
+.xa.ph .side,.xa.ph .main{position:absolute;inset:0;transition:transform .45s var(--ex-ease-out,cubic-bezier(.22,1,.36,1))}
+.xa.ph .side{border:0;background:var(--ex-surface)}
+.xa.ph .main{transform:translateX(100%)}
+.xa.ph.reading .main{transform:none}
+.xa.ph.reading .side{transform:translateX(-24%)}
+.xa.ph:not(.reading) .main{pointer-events:none}
+.xa.ph .hero{display:none}
 @media (max-width:900px){
-.ex .app{inset:0;border-radius:0;display:block}.ex .back{display:flex}
-.ex .side,.ex .main{position:absolute;inset:0;transition:transform .45s var(--ease)}
-.ex .side{border:0;background:var(--ex-surface)}
-.ex .main{transform:translateX(100%)}
-.ex.reading .main{transform:none}
-.ex.reading .side{transform:translateX(-24%)}
-.ex:not(.reading) .main{pointer-events:none}
-.ex .hero{display:none}
-.ex .item{grid-template-columns:56px 1fr;padding:12px}.ex .item .av{width:56px;height:56px}
-.ex .grid{right:10px;bottom:10px}
+.xa .app{inset:0;border-radius:0;display:block}.xa .back{display:block}
+.xa .side,.xa .main{position:absolute;inset:0;transition:transform .45s var(--ex-ease-out,cubic-bezier(.22,1,.36,1))}
+.xa .side{border:0;background:var(--ex-surface)}
+.xa .main:focus{outline:none}
+.xa .main{transform:translateX(100%)}
+.xa.reading .main{transform:none}
+.xa.reading .side{transform:translateX(-24%)}
+.xa:not(.reading) .main{pointer-events:none}
+.xa .hero{display:none}
+.xa .top{padding:10px 12px}
 }
-.ex .ui-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.ex .auto{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 12px;border-radius:999px;background:var(--ex-bubble);font-size:13px;font-weight:550}
-.ex .auto:hover{background:var(--ex-surface-3)}
-.ex .sw{width:32px;height:18px;border-radius:999px;display:block;position:relative;transition:background .25s}
-.ex .sw i{position:absolute;top:2px;width:14px;height:14px;border-radius:50%;background:#fff;transition:left .3s var(--spring)}
-.ex .meta{padding:6px 20px 0;font-size:12.5px;color:var(--ex-text-2)}
-.ex .uid{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:11.5px}
-.ex .stat{margin-left:auto;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--ex-bubble);color:var(--ex-text-2)}
-.ex .stat.ok{background:var(--ex-ok-bg);color:var(--ex-ok)}.ex .stat.bad{background:var(--ex-bad-bg);color:var(--ex-bad)}.ex .stat.ans{background:var(--ex-info-bg);color:var(--ex-link)}
-.ex .orow{display:flex;align-items:stretch;gap:8px;list-style:none}
-.ex .orow .opt{flex:1;grid-template-columns:1.4em 1fr auto;align-items:center}
-.ex .opt .ot{min-width:0}
-.ex .opt.sel{background:var(--ex-ink);color:var(--ex-on-ink)}.ex .opt.sel .k{color:var(--ex-on-ink)}
-.ex .opt.ok{background:var(--ex-ok-bg);color:var(--ex-text);box-shadow:inset 0 0 0 2px var(--ex-ok)}.ex .opt.ok .oi,.ex .opt.ok .k{color:var(--ex-ok)}
-.ex .opt.bad{background:var(--ex-bad-bg);color:var(--ex-text);box-shadow:inset 0 0 0 2px var(--ex-bad)}.ex .opt.bad .oi,.ex .opt.bad .k{color:var(--ex-bad)}
-.ex .opt.el{opacity:.5}.ex .opt.el .ot{text-decoration:line-through}
-.ex .opt.dis{opacity:.55;cursor:default}.ex .opt.dis:not(.ok):not(.bad):not(.sel):hover{transform:none;background:var(--ex-bubble)}.ex .opt.dis:hover{transform:none}
-.ex .opt.ok.dis,.ex .opt.bad.dis{opacity:1}
-.ex .opt:disabled{cursor:default}
-.ex .elim{width:44px;flex:none;border-radius:16px;background:var(--ex-bubble);color:var(--ex-text-2);display:grid;place-items:center;transition:background .2s,transform .25s var(--spring)}
-.ex .elim:hover:not(:disabled){background:var(--ex-surface-3);transform:scale(1.06)}.ex .elim:disabled{opacity:.3;cursor:default}
-.ex .acts{display:flex;gap:10px;margin-top:14px;align-items:center;flex-wrap:wrap}.ex .statbtn{height:36px;padding:0 14px;border-radius:999px;background:var(--ex-bubble);font-size:13px;font-weight:550;display:inline-flex;align-items:center;gap:6px}.ex .statbtn:hover{background:var(--ex-surface-3)}.ex .statbtn[aria-expanded=true]{background:var(--ex-ink);color:var(--ex-on-ink)}
-.ex .respond{height:44px;padding:0 24px;border-radius:999px;background:var(--ex-ink);color:var(--ex-on-ink);font-weight:600;font-size:14px;transition:transform .25s var(--spring),opacity .2s}
-.ex .respond:hover:not(:disabled){transform:translateY(-2px)}.ex .respond:active:not(:disabled){transform:scale(.96)}.ex .respond:disabled{opacity:.3;cursor:default}
-.ex .redo{height:44px;padding:0 18px;border-radius:999px;background:var(--ex-bubble);font-weight:550;font-size:14px}.ex .redo:hover{background:var(--ex-surface-3)}
-.ex .fb2{display:flex;gap:12px;align-items:flex-start;margin-top:14px;padding:14px 16px;border-radius:18px;animation:exrise .4s var(--ease) both}
-.ex .fb2 b{display:block;font-size:15px}.ex .fb2 span{font-size:14px}.ex .fb2 svg{flex:none;margin-top:1px}
-.ex .fb2.ok{background:var(--ex-ok-bg);color:var(--ex-ok)}.ex .fb2.ok span{color:var(--ex-text)}
-.ex .fb2.bad{background:var(--ex-bad-bg);color:var(--ex-bad)}.ex .fb2.bad span{color:var(--ex-text)}
-.ex .fb2.info{background:var(--ex-info-bg);color:var(--ex-link)}.ex .fb2.info span{color:var(--ex-text)}
-.ex .fb2.an{background:var(--ex-warn-bg);color:var(--ex-warn)}.ex .fb2.an span{color:var(--ex-text)}
-.ex .stats{margin-top:12px;padding:12px 16px;background:var(--ex-bubble);border-radius:16px;animation:exrise .3s var(--ease) both}
-.ex .stats summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ex-text-2);padding:8px 0}
-.ex .stats ul{list-style:none;padding:0;display:grid;gap:6px;font-size:13.5px}.ex .stats li{display:flex;justify-content:space-between;gap:12px}.ex .stats li span{color:var(--ex-text-2)}
-.ex .prog{border:1px solid var(--ex-line);border-radius:18px;padding:16px 20px;margin-bottom:20px;display:grid;gap:12px}
-.ex .prog summary{cursor:pointer;list-style:none}.ex .prog summary::-webkit-details-marker{display:none}
-.ex .pg-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--ex-text-2)}.ex .pg-top .big{font-size:26px;font-weight:700;color:var(--ex-text);letter-spacing:-.02em}
-.ex .stack{display:flex;height:8px;border-radius:8px;overflow:hidden;background:var(--ex-line)}.ex .stack i{display:block;transition:width .5s var(--ease)}
-.ex .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.ex .tile{background:var(--ex-bubble);border-radius:14px;padding:10px 12px;display:grid;gap:2px}.ex .tile b{font-size:18px;font-weight:650}.ex .tile span{font-size:12px;color:var(--ex-text-2)}
-.ex .pgnote{font-size:12px;color:var(--ex-text-2)}
-.ex .grid{display:flex;flex-direction:column;gap:12px}
-.ex .jump{display:flex;gap:8px;align-items:center}.ex .jump label{font-size:13px;font-weight:600;flex:1}
-.ex .jump input{width:84px;height:36px;border-radius:999px;border:1px solid var(--ex-line);background:var(--ex-surface);color:inherit;font:inherit;padding:0 12px}
-.ex .gnums{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px;overflow:auto;max-height:260px}
-.ex .grid button.g,.ex .g{height:40px;border-radius:12px;background:var(--ex-bubble);font-size:13px;font-weight:550;display:block}
-.ex .g.ok{background:var(--ex-ok-bg);color:var(--ex-ok)}.ex .g.bad{background:var(--ex-bad-bg);color:var(--ex-bad)}.ex .g.ans{background:var(--ex-info-bg);color:var(--ex-link)}
-.ex .g.an{text-decoration:line-through;color:var(--ex-warn);background:var(--ex-warn-bg)}
-.ex .g.cur{box-shadow:inset 0 0 0 2px var(--ex-ink)}
-.ex .legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11.5px;color:var(--ex-text-2)}.ex .legend span{display:flex;align-items:center;gap:5px}.ex .legend .g{width:12px;height:12px;border-radius:4px;display:inline-block}
-.ex .lbls{display:none}.ex.ph .auto .lbl{display:none}.ex.ph .auto .lbls{display:inline}.ex.ph .top .av{display:none}.ex.ph .top h1 small{display:none}.ex.ph .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (max-width:900px){.ex .auto .lbl{display:none}.ex .auto .lbls{display:inline}.ex .top .av{display:none}.ex .top h1 small{display:none}.ex .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (prefers-reduced-motion:reduce){.ex *{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media (prefers-reduced-motion:reduce){.xa *{transition-duration:.01ms!important}}
 </style>
 </helmet>
-<div class="ex {{cls}}" data-theme="{{theme}}" style="width:{{w}};height:{{h}}">
+<div class="xa {{cls}}" style="width:{{w}};height:{{h}}">
   <div class="app">
     <aside class="side">
-      <div class="brand">
-        <svg class="av" data-p="playful" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="#f97316"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
-        Exams
-        <button class="tbtn" type="button" aria-label="Alternar modo claro e escuro" onClick="{{toggleTheme}}">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <sc-if value="{{isDark}}" hint-placeholder-val="{{ false }}"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="currentColor"/></sc-if>
-            <sc-if value="{{isLight}}" hint-placeholder-val="{{ true }}"><g><circle cx="12" cy="12" r="4.5"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.9" y1="4.9" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.1" y2="19.1"/><line x1="4.9" y1="19.1" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.1" y2="4.9"/></g></sc-if>
-          </svg>
-        </button>
+      <div class="brand">Exams
+        <x-import component-from-global-scope="ExamsUI.ThemeToggle"></x-import>
       </div>
-      <h2 class="cap">Concursos</h2>
-      <div class="list">
+      <h2 class="cap" id="xa-cap">Concursos</h2>
+      <nav class="list" aria-labelledby="xa-cap">
         <sc-for list="{{exams}}" as="e" hint-placeholder-count="2">
-          <button class="item {{e.selClass}}" style="--c:{{e.color}}" type="button" onClick="{{e.open}}">
-            <svg class="av" data-p="{{e.persona}}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="{{e.color}}"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
-            <span><b>{{e.name}}</b><small>{{e.sub}}</small><small>{{e.prog}}</small></span>
-          </button>
+          <div>
+            <x-import component-from-global-scope="ExamsUI.ExamRow" title="{{e.name}}" meta="{{e.sub}}" color="{{e.color}}" selected="{{e.sel}}" on-click="{{e.open}}"></x-import>
+            <span class="rowmeta">{{e.prog}}</span>
+          </div>
         </sc-for>
-      </div>
+      </nav>
     </aside>
-    <section class="main">
+    <section class="main" tabindex="-1" onKeyDown="{{onKey}}">
       <sc-if value="{{showHero}}" hint-placeholder-val="{{ true }}">
         <div class="hero">
-          <svg class="av" data-p="curious" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="#8b5cf6"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
+          <x-import component-from-global-scope="ExamsUI.ExamMark" color="var(--ex-violet)" size="{{heroSize}}"></x-import>
           <h1>Escolha um concurso</h1>
-          <p>Selecione uma prova na barra lateral para ler as questões originais.</p>
+          <p>Selecione uma prova para resolver as questões originais.</p>
           <div class="cards">
             <sc-for list="{{exams}}" as="e" hint-placeholder-count="2">
-              <button class="card" type="button" onClick="{{e.open}}">
-                <svg class="av" data-p="{{e.persona}}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="{{e.color}}"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
-                <span><b>{{e.name}}</b><small>{{e.cargo}}</small></span>
-              </button>
+              <x-import component-from-global-scope="ExamsUI.ExamRow" title="{{e.name}}" meta="{{e.cargo}}" color="{{e.color}}" on-click="{{e.open}}"></x-import>
             </sc-for>
           </div>
         </div>
       </sc-if>
       <sc-if value="{{reading}}" hint-placeholder-val="{{ false }}">
-        <div class="top" style="--c:{{cur.color}}">
-          <button class="back" type="button" aria-label="Concursos" onClick="{{goBack}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
-          <svg class="av" data-p="{{cur.persona}}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="{{cur.color}}"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
-          <h1>{{cur.name}}<small>{{cur.meta}}</small></h1>
-          <span class="sp"></span>
-          <button class="auto" type="button" aria-label="Correção automática" role="switch" aria-checked="{{autoAria}}" onClick="{{toggleAuto}}"><span class="sw" style="{{swStyle}}"><i style="{{knobStyle}}"></i></span><span class="lbl">Correção automática</span><span class="lbls">Auto</span></button>
-          <button class="pill" type="button" onClick="{{toggleGrid}}">Questões</button>
+        <div class="top">
+          <div class="back"><x-import component-from-global-scope="ExamsUI.Button" variant="icon" aria-label="Voltar aos concursos" on-click="{{goBack}}">←</x-import></div>
+          <x-import component-from-global-scope="ExamsUI.ExamMark" color="{{cur.color}}" size="{{markSize}}"></x-import>
+          <h1><span>{{cur.name}}</span><small>{{cur.meta}}</small></h1>
+          <x-import component-from-global-scope="ExamsUI.Switch" checked="{{auto}}" on-change="{{setAuto}}"></x-import>
+          <div id="xa-qbtn"><x-import component-from-global-scope="ExamsUI.Button" variant="secondary" expanded="{{gridOpen}}" on-click="{{toggleGrid}}">Questões</x-import></div>
         </div>
-        <div class="stage" id="exstage" onScroll="{{onScroll}}">
+        <div class="stage" id="exstage">
           <div class="q">
-            <details class="prog" aria-label="Progresso">
-              <summary class="pg-top"><span class="big">{{st.pct}}%</span><span>concluído · {{st.answered}} de {{st.eligible}} respondíveis · toque para ver o progresso</span></summary>
-              <div class="stack" role="img" aria-label="{{st.line}}"><sc-for list="{{st.segs}}" as="sg" hint-placeholder-count="3"><i style="{{sg.style}}"></i></sc-for></div>
-              <div class="tiles"><sc-for list="{{st.tiles}}" as="t" hint-placeholder-count="8"><div class="tile"><b style="{{t.style}}">{{t.value}}</b><span>{{t.label}}</span></div></sc-for></div>
-              <div class="pgnote">{{st.note}}</div>
-            </details>
-            <sc-for list="{{cards}}" as="c" hint-placeholder-count="2">
-              <article class="qcard" id="{{c.dom}}" data-qn="{{c.n}}" style="--i:{{c.i}}">
-                <header class="qhead" style="--c:{{cur.color}}">
-                  <b>Questão #{{c.n}}</b>
-                  <i>{{c.subject}}</i>
-                  <sc-if value="{{c.hasTopic}}" hint-placeholder-val="{{ false }}"><i>{{c.topic}}</i></sc-if>
-                  <sc-if value="{{c.annulled}}" hint-placeholder-val="{{ false }}"><span class="an">Anulada</span></sc-if>
-                  <span class="stat {{c.statCls}}">{{c.statText}}</span>
-                </header>
+            <sc-for list="{{cards}}" as="c" hint-placeholder-count="1">
+              <article class="qcard" id="{{c.dom}}">
+                <x-import component-from-global-scope="ExamsUI.QuestionHeader" number="{{c.n}}" position="{{c.position}}" subject="{{c.subject}}" accent-color="{{cur.color}}" status="{{c.status}}"></x-import>
+                <sc-if value="{{c.hasTopic}}" hint-placeholder-val="{{ false }}"><div><x-import component-from-global-scope="ExamsUI.Badge" tone="neutral">{{c.topic}}</x-import></div></sc-if>
                 <div class="meta">{{c.meta}} · <span class="uid">{{c.uid}}</span></div>
-                <div class="qbody">
-                  <sc-if value="{{c.hasSup}}" hint-placeholder-val="{{ false }}">
-                    <details class="sup" open><summary>Texto de apoio</summary><div class="text">{{c.supText}}</div>
-                      <sc-for list="{{c.supImages}}" as="im" hint-placeholder-count="1"><figure><img src="{{im.src}}" alt="Figura de apoio"></figure></sc-for>
-                    </details>
-                  </sc-if>
-                  <div class="text">{{c.text}}</div>
-                  <sc-for list="{{c.images}}" as="im" hint-placeholder-count="1"><figure><img src="{{im.src}}" alt="Figura da questão"></figure></sc-for>
-                  <sc-for list="{{c.tables}}" as="t" hint-placeholder-count="1">
-                    <div class="tbl"><div class="cap2">{{t.caption}}</div><table><tbody>
-                      <sc-for list="{{t.rows}}" as="r" hint-placeholder-count="2"><tr><sc-for list="{{r.cells}}" as="cell" hint-placeholder-count="2"><td style="{{r.style}}">{{cell.t}}</td></sc-for></tr></sc-for>
-                    </tbody></table></div>
+                <sc-if value="{{c.hasSup}}" hint-placeholder-val="{{ false }}">
+                  <details class="sup" open><summary>Texto de apoio</summary><div class="text">{{c.supText}}</div>
+                    <sc-for list="{{c.supImages}}" as="im" hint-placeholder-count="1"><figure><img src="{{im.src}}" alt="Figura de apoio"></figure></sc-for>
+                  </details>
+                </sc-if>
+                <div class="text">{{c.text}}</div>
+                <sc-for list="{{c.images}}" as="im" hint-placeholder-count="1"><figure><img src="{{im.src}}" alt="Figura da questão"></figure></sc-for>
+                <sc-for list="{{c.tables}}" as="t" hint-placeholder-count="1">
+                  <div class="tbl"><div class="cap2">{{t.caption}}</div><table><tbody>
+                    <sc-for list="{{t.rows}}" as="r" hint-placeholder-count="2"><tr><sc-for list="{{r.cells}}" as="cell" hint-placeholder-count="2"><td style="{{r.style}}">{{cell.t}}</td></sc-for></tr></sc-for>
+                  </tbody></table></div>
+                </sc-for>
+                <sc-if value="{{c.annulled}}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="ExamsUI.AnnulledNotice"></x-import></sc-if>
+                <ol class="opts">
+                  <sc-for list="{{c.options}}" as="o" hint-placeholder-count="4">
+                    <li><x-import component-from-global-scope="ExamsUI.Option" letter="{{o.key}}" state="{{o.state}}" disabled="{{o.disabled}}" on-click="{{o.pick}}" on-eliminate="{{o.elim}}"><span>{{o.text}}</span><sc-if value="{{o.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{o.img}}" alt="Imagem da alternativa {{o.key}}"></sc-if></x-import></li>
                   </sc-for>
-                  <ol class="opts">
-                    <sc-for list="{{c.options}}" as="o" hint-placeholder-count="4">
-                      <li class="orow">
-                        <button type="button" class="opt {{o.cls}}" disabled="{{o.disabled}}" aria-pressed="{{o.aria}}" onClick="{{o.pick}}">
-                          <span class="k">{{o.key}}</span>
-                          <div class="ot">{{o.text}}<sc-for list="{{o.images}}" as="im" hint-placeholder-count="1"><img src="{{im.src}}" alt=""></sc-for></div>
-                          <sc-if value="{{o.isOk}}" hint-placeholder-val="{{ false }}"><svg class="oi" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Correta"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg></sc-if>
-                          <sc-if value="{{o.isBad}}" hint-placeholder-val="{{ false }}"><svg class="oi" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Incorreta"><circle cx="12" cy="12" r="10"/><path d="m9 9 6 6M15 9l-6 6"/></svg></sc-if>
-                        </button>
-                        <button type="button" class="elim" aria-label="{{o.elimLabel}}" disabled="{{o.elimDisabled}}" onClick="{{o.toggleElim}}">
-                          <sc-if value="{{o.isEl}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></sc-if>
-                          <sc-if value="{{o.notEl}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></sc-if>
-                        </button>
-                      </li>
-                    </sc-for>
-                  </ol>
-                  <div class="acts">
-                    <button class="statbtn" type="button" aria-expanded="{{c.statsAria}}" onClick="{{c.toggleStats}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Estatísticas</button>
-                    <span class="sp"></span>
-                    <sc-if value="{{c.isDone}}" hint-placeholder-val="{{ false }}"><button type="button" class="redo" onClick="{{c.redo}}">Refazer</button></sc-if>
-                    <sc-if value="{{c.canRespond}}" hint-placeholder-val="{{ true }}"><button type="button" class="respond" style="{{c.respStyle}}" disabled="{{c.respDisabled}}" onClick="{{c.respond}}">Responder</button></sc-if>
-                  </div>
-                  <sc-if value="{{c.hasFb}}" hint-placeholder-val="{{ false }}">
-                    <div class="fb2 {{c.fbCls}}" role="status" aria-live="polite">
-                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><sc-if value="{{c.fbIsOk}}" hint-placeholder-val="{{ false }}"><path d="m8 12.5 3 3 5-6"/></sc-if><sc-if value="{{c.fbIsBad}}" hint-placeholder-val="{{ false }}"><path d="m9 9 6 6M15 9l-6 6"/></sc-if><sc-if value="{{c.fbIsInfo}}" hint-placeholder-val="{{ false }}"><path d="M12 8v5M12 16.5v.01"/></sc-if></svg>
-                      <div><b>{{c.fbTitle}}</b><span>{{c.fbText}}</span></div>
-                    </div>
-                  </sc-if>
-                  <sc-if value="{{c.statsOpen}}" hint-placeholder-val="{{ false }}"><div class="stats"><ul><sc-for list="{{c.stats}}" as="s" hint-placeholder-count="3"><li><span>{{s.k}}</span><b>{{s.v}}</b></li></sc-for></ul></div></sc-if>
+                </ol>
+                <div class="acts">
+                  <x-import component-from-global-scope="ExamsUI.Button" variant="secondary" expanded="{{c.statsOpen}}" on-click="{{c.toggleStats}}">Estatísticas</x-import>
+                  <span class="sp"></span>
+                  <sc-if value="{{c.canRedo}}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="ExamsUI.Button" variant="secondary" on-click="{{c.redo}}">Refazer</x-import></sc-if>
+                  <sc-if value="{{c.canRespond}}" hint-placeholder-val="{{ true }}"><x-import component-from-global-scope="ExamsUI.Button" variant="primary" disabled="{{c.respDisabled}}" on-click="{{c.respond}}">Responder</x-import></sc-if>
                 </div>
+                <sc-if value="{{c.hasFb}}" hint-placeholder-val="{{ false }}">
+                  <x-import component-from-global-scope="ExamsUI.AnswerFeedback" status="{{c.fbStatus}}" description="{{c.fbText}}"></x-import>
+                </sc-if>
+                <sc-if value="{{c.statsOpen}}" hint-placeholder-val="{{ false }}"><div class="stats"><ul><sc-for list="{{c.stats}}" as="s" hint-placeholder-count="3"><li><span>{{s.k}}</span><b>{{s.v}}</b></li></sc-for></ul></div></sc-if>
               </article>
             </sc-for>
             <footer class="foot2">
-              <div class="vp"><span>Questão {{pageNum}} de {{pageCount}}</span></div>
-              <div class="vp"><span>{{st.line}}</span></div>
-              <div class="vbar"><i style="width:{{st.pctW}}"></i></div>
-              <div class="fb"><button class="pill" type="button" style="opacity:{{prevOp}}" disabled="{{prevDis}}" onClick="{{prev}}">← Anterior</button><button class="next2" type="button" style="opacity:{{nextOp}}" disabled="{{nextDis}}" onClick="{{next}}">Próxima →</button></div>
+              <span>Questão {{pageNum}} de {{pageCount}}</span>
+              <x-import component-from-global-scope="ExamsUI.NavButtons" has-prev="{{hasPrev}}" has-next="{{hasNext}}" on-prev="{{prev}}" on-next="{{next}}"></x-import>
             </footer>
           </div>
         </div>
         <sc-if value="{{gridOpen}}" hint-placeholder-val="{{ false }}">
-          <div class="grid">
-            <form class="jump" onSubmit="{{jumpSubmit}}"><label for="exjump">Ir para a questão</label><input id="exjump" type="number" min="1" max="{{cur.count}}" value="{{jumpVal}}" onChange="{{jumpChange}}"><button class="pill" type="submit">Ir</button></form>
-            <div class="gnums"><sc-for list="{{gridItems}}" as="g" hint-placeholder-count="10"><button type="button" class="g {{g.cls}}" aria-label="{{g.label}}" onClick="{{g.go}}">{{g.n}}</button></sc-for></div>
-            <div class="legend"><span><i class="g cur"></i>Atual</span><span><i class="g ok"></i>Correta</span><span><i class="g bad"></i>Incorreta</span><span><i class="g ans"></i>Respondida</span><span><i class="g an"></i>Anulada</span><span><i class="g none"></i>Não respondida</span></div>
-          </div>
+          <div class="navp"><div class="box">
+            <x-import component-from-global-scope="ExamsUI.ProgressSummary" total="{{st.total}}" correct="{{st.hits}}" incorrect="{{st.miss}}" recorded="{{st.noKey}}" annulled="{{st.annulled}}"></x-import>
+            <x-import component-from-global-scope="ExamsUI.QuestionNavigator" total="{{st.total}}" current="{{curN}}" statuses="{{statuses}}" on-select="{{jumpTo}}" on-close="{{closeGrid}}"></x-import>
+          </div></div>
         </sc-if>
       </sc-if>
     </section>
   </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"device":{"editor":"enum","options":["desktop","phone"],"default":"desktop"},"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"exam":{"editor":"enum","options":["","dataprev-2026","ppsa-2025"],"default":""},"page":{"editor":"int","default":0,"min":0,"max":6},"$preview":{"width":1180,"height":780}}'>
+<script type="text/x-dc" data-dc-script data-props='{"device":{"editor":"enum","options":["desktop","phone"],"default":"desktop"},"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"exam":{"editor":"enum","options":["","dataprev-2026","ppsa-2025"],"default":""},"page":{"editor":"int","default":0,"min":0,"max":69},"snap":{"editor":"enum","options":["","1"],"default":""},"$preview":{"width":1180,"height":780}}'>
 class Component extends DCLogic {
   componentDidMount() {
-    fetch('/_blob/605981b0e142e7233746fe708e6a5041').then(r => r.ok ? r.json() : []).then(d => { if (Array.isArray(d)) this.setState({ data: d }); }).catch(() => {});
-    try { const raw = window.localStorage.getItem('exams-app-v1'); if (raw) this.setState(JSON.parse(raw)); } catch (e) {}
-    this.wireLife();
+    const snap = !!this.props.snap;
+    fetch('/_blob/b22d79d5ca474077ea122d5777cbd73c').then(r => r.ok ? r.json() : []).then(d => { if (Array.isArray(d)) this.setState({ data: d }); }).catch(() => {});
+    if (!snap) { try { const raw = window.localStorage.getItem('exams-app-v1'); if (raw) this.setState(JSON.parse(raw)); } catch (e) {} }
+    try {
+      const root = document.documentElement;
+      let t = this.props.theme === 'dark' ? 'dark' : 'light';
+      if (!snap && this.props.theme !== 'dark') { const s = window.localStorage.getItem('ex-theme'); if (s === 'dark' || s === 'light') t = s; else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark'; }
+      root.setAttribute('data-theme', t);
+    } catch (e) {}
   }
   gv(k, dflt) { const s = this.state || {}; return s[k] !== undefined ? s[k] : dflt; }
   upd(patch) {
     this.setState(patch);
+    if (this.props.snap) return;
     try {
       const keep = {};
       ['picks', 'elim', 'done', 'hist', 'auto', 'last'].forEach(k => { keep[k] = patch[k] !== undefined ? patch[k] : this.gv(k, undefined); });
       window.localStorage.setItem('exams-app-v1', JSON.stringify(keep));
     } catch (e) {}
   }
-  wireLife() {
-    const seen = new WeakSet();
-    let n = 0;
-    const wake = () => document.querySelectorAll('.ex .av').forEach(v => {
-      if (!seen.has(v)) { seen.add(v); if (window.ExamsCharacter) v.__exc = window.ExamsCharacter.create(v, { seed: (v.dataset.p || 'x') + ':' + (n++) + ':' + Math.random(), compact: false }); }
-    });
-    new MutationObserver(wake).observe(document.body, { childList: true, subtree: true });
-    wake();
-  }
-  scrollToQ(n) {
-    setTimeout(() => { const el = document.getElementById('qc-' + n); if (el) el.scrollIntoView({ block: 'start' }); }, 90);
-  }
+  toTop() { setTimeout(() => { const el = document.getElementById('exstage'); if (el) el.scrollTop = 0; }, 60); }
   renderVals() {
-    const PER = 1;
     const COLOR = { 'dataprev-2026': '#8b5cf6', 'ppsa-2025': '#22c55e' };
-    const PERSONA = { 'dataprev-2026': 'curious', 'ppsa-2025': 'shy' };
+    const phone = (this.props.device || 'desktop') === 'phone';
     const rawData = this.gv('data', []);
     const data = Array.isArray(rawData) ? rawData : [];
-    const theme = this.gv('theme', this.props.theme || 'light');
-    const phone = (this.props.device || 'desktop') === 'phone';
     const examId = this.gv('examId', this.props.exam || '');
     const reading = !!examId && data.some(e => e.id === examId);
     const cur0 = data.find(e => e.id === examId);
-    const page0 = this.gv('page', Number(this.props.page) || 0);
     const gridOpen = this.gv('grid', false);
     const auto = this.gv('auto', false);
     const picks = this.gv('picks', {}), elim = this.gv('elim', {}), done = this.gv('done', {}), hist = this.gv('hist', {}), last = this.gv('last', {});
-    const curN = this.gv('curN', 1);
+    const key = (q) => (cur0 ? cur0.id : '') + ':' + q.n;
+    const lastOf = (id, q) => { const h = hist[id + ':' + q.n]; return h && h.length ? h[h.length - 1] : null; };
+    const closeGrid = () => { this.setState({ grid: false }); setTimeout(() => { const b = document.querySelector('#xa-qbtn button'); if (b) b.focus(); }, 60); };
     const goQ = (id, n) => {
       const ex = data.find(e => e.id === id); if (!ex) return;
-      const pg = Math.floor((n - 1) / PER);
-      this.upd({ examId: id, page: pg, statsOpen: {}, grid: false, mobileReading: true, curN: n, last: Object.assign({}, last, { [id]: n }) });
-      this.scrollToQ(n);
+      const nn = Math.min(Math.max(n, 1), ex.questions.length);
+      this.upd({ examId: id, page: nn - 1, statsOpen: {}, grid: false, mobileReading: true, curN: nn, last: Object.assign({}, last, { [id]: nn }) });
+      this.toTop();
     };
-    const open = (id) => (ev) => { try { const v = ev.currentTarget.querySelector('.av'); if (v && v.__ex) v.__ex.squash(); } catch (e) {} goQ(id, last[id] || 1); };
+    const validLast = (e) => { const l = last[e.id]; return Number.isInteger(l) && l >= 1 && l <= e.questions.length ? l : 1; };
     const exams = data.map(e => {
-      const ans = e.questions.filter(q => done[e.id + ':' + q.n]).length;
-      return { name: e.name, cargo: e.cargo, sub: e.cargo + ' · ' + e.banca, count: e.questions.length,
-        prog: ans ? ans + ' de ' + e.questions.length + ' respondidas' + (last[e.id] ? ' · continuar na #' + last[e.id] : '') : e.questions.length + ' questões',
-        color: COLOR[e.id] || '#3b8cf5', persona: PERSONA[e.id] || 'curious', selClass: e.id === examId ? 'sel' : '', open: open(e.id) };
+      const ans = e.questions.filter(q => !q.annulled && lastOf(e.id, q)).length;
+      return { name: e.name, cargo: e.cargo, sub: e.cargo + ' · ' + e.banca + ' · ' + e.questions.length + ' questões',
+        prog: ans ? ans + ' de ' + e.questions.length + ' respondidas' + (validLast(e) > 1 ? ' · continuar na #' + validLast(e) : '') : '',
+        color: COLOR[e.id] || 'var(--ex-blue)', sel: e.id === examId, open: () => goQ(e.id, validLast(e)) };
     });
     const out = {
-      theme, isDark: theme === 'dark', isLight: theme !== 'dark', exams, reading, showHero: !reading,
+      exams, reading, showHero: !reading, heroSize: 88, markSize: 40,
       cls: (phone ? 'ph' : '') + ((reading && this.gv('mobileReading', true)) ? ' reading' : ''),
       w: Number(this.props.w) ? Number(this.props.w) + 'px' : '100%', h: Number(this.props.h) ? Number(this.props.h) + 'px' : '100vh',
-      toggleTheme: () => this.setState({ theme: theme === 'dark' ? 'light' : 'dark' }),
       goBack: () => this.setState({ mobileReading: false }),
-      toggleGrid: () => this.setState({ grid: !gridOpen }),
-      toggleAuto: () => this.upd({ auto: !auto }),
-      autoAria: auto ? 'true' : 'false',
-      swStyle: 'background:' + (auto ? 'var(--ex-ok)' : 'var(--ex-surface-3)'),
-      knobStyle: 'left:' + (auto ? '16px' : '2px'),
-      cur: { name: '', cargo: '', banca: '', meta: '', count: 0, color: '#8b5cf6', persona: 'curious' },
-      cards: [], pager: [], gridItems: [], pageNum: 1, pageCount: 1, rangeA: 0, rangeB: 0, prevOp: 1, nextOp: 1, prevDis: false, nextDis: false, prev: () => {}, next: () => {}, gridOpen,
-      st: { line: '', pct: 0, pctW: '0%', answered: 0, eligible: 0, segs: [], tiles: [], note: '' },
-      jumpVal: this.gv('jumpVal', ''), jumpChange: (ev) => this.setState({ jumpVal: ev.target.value }), jumpSubmit: (ev) => { ev.preventDefault(); },
-      onScroll: () => {}
+      toggleGrid: () => { if (gridOpen) closeGrid(); else { this.setState({ grid: true }); setTimeout(() => { const i = document.querySelector('.navp input, .navp button'); if (i) i.focus(); }, 80); } }, closeGrid,
+      setAuto: (v) => this.upd({ auto: !!v }), auto, gridOpen,
+      cards: [], statuses: {}, curN: 1, pageNum: 1, pageCount: 1, hasPrev: false, hasNext: false, prev: () => {}, next: () => {}, jumpTo: () => {}, onKey: () => {},
+      st: { pct: 0, line: '', total: 0, hits: 0, miss: 0, noKey: 0, annulled: 0 },
+      cur: { name: '', meta: '', color: '#8b5cf6' }
     };
-    if (!cur0) return out;
-    const N = cur0.questions.length, pages = Math.ceil(N / PER), pg = Math.min(Math.max(page0, 0), pages - 1);
-    const a = pg * PER, b = Math.min(a + PER, N);
-    const key = (q) => cur0.id + ':' + q.n;
-    // real progress, from recorded answers only
-    let answered = 0, hits = 0, miss = 0, noKey = 0, annulled = 0;
-    cur0.questions.forEach(q => { if (q.annulled) { annulled++; return; } const d = done[key(q)]; if (d) { answered++; if (d.ok === true) hits++; else if (d.ok === false) miss++; else noKey++; } });
-    const eligible = N - annulled, unanswered = eligible - answered, corrected = hits + miss;
+    this._k = null;
+    if (!reading) return out;
+    const N = cur0.questions.length;
+    const curN = Math.min(Math.max(this.gv('curN', (Number(this.props.page) || 0) + 1), 1), N);
+    const q = cur0.questions[curN - 1];
+    // progress: last confirmed attempt per question; retried questions never counted twice
+    let hits = 0, miss = 0, noKey = 0, annulled = 0;
+    const statuses = {};
+    cur0.questions.forEach(x => {
+      if (x.annulled) { annulled++; statuses[x.n] = 'annulled'; return; }
+      const l = lastOf(cur0.id, x); if (!l) return;
+      if (l.ok === true) { hits++; statuses[x.n] = 'correct'; } else if (l.ok === false) { miss++; statuses[x.n] = 'incorrect'; } else { noKey++; statuses[x.n] = 'recorded'; }
+    });
+    const eligible = N - annulled, answered = hits + miss + noKey, corrected = hits + miss;
     const pct = eligible ? Math.round(answered / eligible * 100) : 0;
-    const w = (x) => (eligible ? (x / eligible * 100) : 0).toFixed(2) + '%';
-    out.st = {
-      pct, pctW: pct + '%', answered, eligible,
-      segs: [{ style: 'width:' + w(hits) + ';background:var(--ex-ok)' }, { style: 'width:' + w(miss) + ';background:var(--ex-bad)' }, { style: 'width:' + w(noKey) + ';background:var(--ex-blue)' }],
-      tiles: [
-        { label: 'Total de questões', value: N, style: '' }, { label: 'Respondidas', value: answered, style: '' },
-        { label: 'Não respondidas', value: unanswered, style: '' }, { label: 'Anuladas', value: annulled, style: 'color:var(--ex-warn)' },
-        { label: 'Acertos', value: hits, style: 'color:var(--ex-ok)' }, { label: 'Erros', value: miss, style: 'color:var(--ex-bad)' },
-        { label: 'Conclusão', value: pct + '%', style: '' }, { label: 'Aproveitamento', value: corrected ? Math.round(hits / corrected * 100) + '%' : '—', style: '' }
-      ],
-      line: answered + ' respondidas · ' + hits + ' acertos · ' + miss + ' erros · ' + annulled + ' anuladas · ' + pct + '% concluído' + (corrected ? ' · ' + Math.round(hits / corrected * 100) + '% de acerto' : ''),
-      note: 'Conclusão = respondidas ÷ respondíveis (sem anuladas). Aproveitamento só conta questões corrigidas com o gabarito oficial' + (noKey ? '; ' + noKey + ' resposta(s) aguardam gabarito.' : '.')
-    };
-    const goPage = (p) => () => { this.upd({ page: p, statsOpen: {}, grid: false, curN: p * PER + 1, last: Object.assign({}, last, { [cur0.id]: p * PER + 1 }) }); const st = document.getElementById('exstage'); if (st) st.scrollTop = 0; };
+    out.st = { pct, total: N, hits, miss, noKey, annulled,
+      line: answered + ' de ' + eligible + ' respondidas' + (corrected ? ' · ' + Math.round(hits / corrected * 100) + '% de acerto' : '') + (annulled ? ' · ' + annulled + ' anulada(s) fora do cálculo' : '') + ' · toque para ver o progresso' };
+    out.statuses = statuses; out.curN = curN;
     const dt = cur0.date ? cur0.date.split('-') : [];
-    const year = dt[0] || '';
-    out.cur = { name: cur0.name, cargo: cur0.cargo, banca: cur0.banca, meta: cur0.cargo + ' · ' + cur0.banca + (dt.length ? ' · ' + dt.reverse().join('/') : ''), count: N, color: COLOR[cur0.id] || '#3b8cf5', persona: PERSONA[cur0.id] || 'curious' };
+    out.cur = { name: cur0.name, color: COLOR[cur0.id] || 'var(--ex-blue)', meta: cur0.cargo + ' · ' + cur0.banca + (dt.length ? ' · ' + dt.slice().reverse().join('/') : '') };
     const bySubject = {};
-    cur0.questions.forEach(q => { const d = done[key(q)]; if (d && d.ok !== null && !q.annulled) { const s = bySubject[q.disciplina || q.subject] = bySubject[q.disciplina || q.subject] || { t: 0, h: 0 }; s.t++; if (d.ok) s.h++; } });
-    out.cards = cur0.questions.slice(a, b).map((q, k) => {
-      const kq = key(q), dn = done[kq], sel = picks[kq], el = elim[kq] || {}, sp = q.supportId && cur0.supports && cur0.supports[q.supportId];
-      const hasKey = !!q.answer, isDone = !!dn && !q.annulled;
-      const choose = (letter) => {
-        if (q.annulled || isDone || el[letter]) return;
-        const np = Object.assign({}, picks, { [kq]: sel === letter ? undefined : letter });
-        if (auto && np[kq]) return confirm(letter);
-        this.upd({ picks: np, curN: q.n });
-      };
-      const confirm = (letter) => {
-        const ok = q.answer ? letter === q.answer : null;
-        if (ok === true) setTimeout(() => { const av = document.querySelector('.ex .top .av') || document.querySelector('.ex .av'); if (av && av.__exc && av.__exc.react) av.__exc.react('correct'); }, 60);
-        const h = (hist[kq] || []).concat([{ c: letter, ok }]);
-        this.upd({ done: Object.assign({}, done, { [kq]: { choice: letter, ok } }), picks: Object.assign({}, picks, { [kq]: letter }), hist: Object.assign({}, hist, { [kq]: h }), curN: q.n, last: Object.assign({}, last, { [cur0.id]: q.n }) });
-      };
-      const redo = () => this.upd({ done: Object.assign({}, done, { [kq]: undefined }), picks: Object.assign({}, picks, { [kq]: undefined }) });
-      const toggleElim = (letter) => () => {
-        if (q.annulled || isDone) return;
-        const ne = Object.assign({}, el, { [letter]: !el[letter] });
-        const np = (ne[letter] && sel === letter) ? Object.assign({}, picks, { [kq]: undefined }) : picks;
-        this.upd({ elim: Object.assign({}, elim, { [kq]: ne }), picks: np });
-      };
-      const options = (q.options || []).map(o => {
-        const isSel = !isDone && sel === o.key, isEl = !!el[o.key];
-        const isOk = isDone && hasKey && o.key === q.answer, isBad = isDone && dn.ok === false && o.key === dn.choice;
-        const chosenNoKey = isDone && !hasKey && o.key === dn.choice;
-        const disabled = q.annulled || isDone || isEl;
-        let cls = '';
-        if (isOk) cls = 'ok dis'; else if (isBad) cls = 'bad dis'; else if (chosenNoKey) cls = 'sel dis'; else if (isSel) cls = 'sel'; else if (isEl) cls = 'el'; else if (isDone || q.annulled) cls = 'dis';
-        return { key: o.key, text: o.text, images: (o.images || []).map(s => ({ src: s })), cls, disabled, aria: (isSel || chosenNoKey) ? 'true' : 'false',
-          isOk, isBad, isEl, notEl: !isEl, elimLabel: (isEl ? 'Restaurar alternativa ' : 'Eliminar alternativa ') + o.key, elimDisabled: q.annulled || isDone,
-          pick: () => choose(o.key), toggleElim: toggleElim(o.key) };
-      });
-      let fbCls = '', fbTitle = '', fbText = '', fbIcon = '';
-      if (q.annulled) { fbCls = 'an'; fbTitle = 'Questão anulada'; fbText = 'A banca anulou esta questão. Não há gabarito e ela não conta no seu desempenho.'; fbIcon = 'M12 8v5M12 16.5v.01'; }
-      else if (isDone && dn.ok === true) { fbCls = 'ok'; fbTitle = 'Resposta correta!'; fbText = 'Você marcou ' + dn.choice + ', conforme o gabarito oficial.'; fbIcon = 'm8 12.5 3 3 5-6'; }
-      else if (isDone && dn.ok === false) { fbCls = 'bad'; fbTitle = 'Resposta incorreta'; fbText = 'Você marcou ' + dn.choice + '. A alternativa correta é ' + q.answer + ' (gabarito oficial).'; fbIcon = 'm9 9 6 6M15 9l-6 6'; }
-      else if (isDone) { fbCls = 'info'; fbTitle = 'Resposta registrada'; fbText = 'Você marcou ' + dn.choice + '. O gabarito oficial desta questão ainda não está disponível, então não há correção.'; fbIcon = 'M12 8v5M12 16.5v.01'; }
-      const tries = hist[kq] || [], th = tries.filter(t => t.ok === true).length, tm = tries.filter(t => t.ok === false).length;
-      const sb = bySubject[q.disciplina || q.subject];
-      const stats = [
-        { k: 'Suas tentativas nesta questão', v: tries.length ? tries.length + ' (' + th + ' certa(s), ' + tm + ' errada(s))' : 'nenhuma' },
-        { k: 'Seu aproveitamento em ' + (q.disciplina || q.subject || 'disciplina'), v: sb ? sb.h + ' de ' + sb.t + ' (' + Math.round(sb.h / sb.t * 100) + '%)' : 'sem questões corrigidas' },
-        { k: 'Desempenho da comunidade', v: 'sem dados oficiais' }
-      ];
-      if (q.annulled) stats.push({ k: 'Gabarito', v: 'anulada (' + (q.answerSource || 'oficial') + ')' });
-      else if (isDone && q.answerSource) stats.push({ k: 'Fonte do gabarito', v: q.answerSource });
-      if (isDone && q.answerHistory) stats.push({ k: 'Histórico do gabarito', v: q.answerHistory.map(h => h.stage.replace('gabarito ', '') + ': ' + (h.answer || 'anulada')).join(' → ') });
-      const statText = q.annulled ? '' : isDone ? (dn.ok === true ? 'Correta' : dn.ok === false ? 'Incorreta' : 'Respondida') : 'Não respondida';
-      const statCls = q.annulled ? '' : isDone ? (dn.ok === true ? 'ok' : dn.ok === false ? 'bad' : 'ans') : '';
-      return {
-        i: k, n: q.n, dom: 'qc-' + q.n, uid: q.id || (cur0.id + '-q' + q.n),
-        subject: q.disciplina || q.subject || '', hasTopic: !!q.assunto, topic: q.assunto ? (q.subassunto ? q.assunto + ' › ' + q.subassunto : q.assunto) : '', annulled: !!q.annulled, statText, statCls,
-        meta: [q.year || year, q.banca || cur0.banca, q.orgao || cur0.orgao, q.cargo || cur0.cargo, q.prova || cur0.prova].filter(Boolean).join(' · '),
-        hasSup: !!sp, supText: sp ? sp.text : '', supImages: sp ? (sp.images || []).map(s => ({ src: s })) : [],
-        text: q.text, images: (q.images || []).map(s => ({ src: s })),
-        tables: (q.tables || []).map(t => ({ caption: t.caption || '', rows: t.rows.map((r, ri) => ({ style: ri === 0 ? 'font-weight:600;background:var(--ex-bubble)' : '', cells: r.map(c => ({ t: c })) })) })),
-        options,
-        canRespond: !auto && !isDone && !q.annulled, respDisabled: !sel || !!el[sel], respStyle: '', respond: () => { if (sel && !el[sel]) confirm(sel); },
-        statsOpen: !!(this.gv('statsOpen', {}))[kq], statsAria: (this.gv('statsOpen', {}))[kq] ? 'true' : 'false', toggleStats: () => this.setState({ statsOpen: Object.assign({}, this.gv('statsOpen', {}), { [kq]: !(this.gv('statsOpen', {}))[kq] }) }), isDone, redo, hasFb: !!fbCls, fbCls, fbTitle, fbText, fbIsOk: fbCls === 'ok', fbIsBad: fbCls === 'bad', fbIsInfo: fbCls === 'info' || fbCls === 'an', stats
-      };
-    });
-    out.pager = Array.from({ length: pages }, (_, p) => ({ n: p + 1, style: p === pg ? 'background:var(--ex-ink);color:var(--ex-on-ink)' : '', go: goPage(p) }));
-    out.gridItems = cur0.questions.map((q) => {
-      const d = done[key(q)];
-      const cls = (q.annulled ? 'an' : d ? (d.ok === true ? 'ok' : d.ok === false ? 'bad' : 'ans') : 'none') + (q.n === curN ? ' cur' : '');
-      const label = 'Questão ' + q.n + ': ' + (q.annulled ? 'anulada' : d ? (d.ok === true ? 'correta' : d.ok === false ? 'incorreta' : 'respondida') : 'não respondida') + (q.n === curN ? ', atual' : '');
-      return { n: q.n, cls, label, go: () => goQ(cur0.id, q.n) };
-    });
-    out.jumpSubmit = (ev) => { ev.preventDefault(); const n = parseInt(this.gv('jumpVal', ''), 10); if (n >= 1 && n <= N) goQ(cur0.id, n); };
-    out.onScroll = (ev) => {
-      const stg = ev.currentTarget, top = stg.getBoundingClientRect().top;
-      const cards = stg.querySelectorAll('[data-qn]'); let found = null;
-      for (let i = 0; i < cards.length; i++) { if (cards[i].getBoundingClientRect().bottom > top + 80) { found = +cards[i].getAttribute('data-qn'); break; } }
-      if (found && found !== this.gv('curN', 1)) this.upd({ curN: found, last: Object.assign({}, last, { [cur0.id]: found }) });
+    cur0.questions.forEach(x => { const l = lastOf(cur0.id, x); if (l && l.ok !== null && !x.annulled) { const s = bySubject[x.disciplina || x.subject] = bySubject[x.disciplina || x.subject] || { t: 0, h: 0 }; s.t++; if (l.ok) s.h++; } });
+    const kq = key(q), dn = done[kq], sel = picks[kq], el = elim[kq] || {}, sp = q.supportId && cur0.supports && cur0.supports[q.supportId];
+    const hasKey = !!q.answer, isDone = !!dn && !q.annulled;
+    const confirm = (letter) => {
+      const ok = q.answer ? letter === q.answer : null;
+      const h = (hist[kq] || []).concat([{ c: letter, ok }]);
+      this.upd({ done: Object.assign({}, done, { [kq]: { choice: letter, ok } }), picks: Object.assign({}, picks, { [kq]: letter }), hist: Object.assign({}, hist, { [kq]: h }), curN: q.n, last: Object.assign({}, last, { [cur0.id]: q.n }) });
     };
-    out.pageNum = pg + 1; out.pageCount = pages; out.rangeA = a + 1; out.rangeB = b;
-    out.prevOp = pg === 0 ? 0.35 : 1; out.nextOp = pg === pages - 1 ? 0.35 : 1; out.prevDis = pg === 0; out.nextDis = pg === pages - 1;
-    out.prev = pg === 0 ? () => {} : goPage(pg - 1);
-    out.next = pg === pages - 1 ? () => {} : goPage(pg + 1);
+    const choose = (letter) => {
+      if (q.annulled || isDone || el[letter]) return;
+      const np = Object.assign({}, picks, { [kq]: sel === letter ? undefined : letter });
+      if (auto && np[kq]) return confirm(letter);
+      this.upd({ picks: np, curN: q.n });
+    };
+    const redo = () => this.upd({ done: Object.assign({}, done, { [kq]: undefined }), picks: Object.assign({}, picks, { [kq]: undefined }), elim: Object.assign({}, elim, { [kq]: undefined }) });
+    const toggleElim = (letter) => () => {
+      if (q.annulled || isDone) return;
+      const ne = Object.assign({}, el, { [letter]: !el[letter] });
+      const np = (ne[letter] && sel === letter) ? Object.assign({}, picks, { [kq]: undefined }) : picks;
+      this.upd({ elim: Object.assign({}, elim, { [kq]: ne }), picks: np });
+    };
+    const options = (q.options || []).map(o => {
+      const isEl = !!el[o.key], isOk = isDone && hasKey && o.key === q.answer, isBad = isDone && dn.ok === false && o.key === dn.choice;
+      const chosenNoKey = isDone && !hasKey && o.key === dn.choice;
+      let state = 'idle';
+      if (isOk) state = 'correct'; else if (isBad) state = 'incorrect'; else if (chosenNoKey) state = 'selected'; else if (!isDone && sel === o.key) state = 'selected'; else if (isEl) state = 'eliminated'; else if (isDone || q.annulled) state = 'disabled';
+      const img = (o.images || [])[0];
+      return { key: o.key, text: o.text || '', hasImg: !!img, img: img || '', state, disabled: q.annulled || isDone, pick: () => choose(o.key), elim: toggleElim(o.key) };
+    });
+    let fbStatus = '', fbText = '';
+    if (isDone && dn.ok === true) { fbStatus = 'correct'; fbText = 'Você marcou ' + dn.choice + ', conforme o gabarito oficial.'; }
+    else if (isDone && dn.ok === false) { fbStatus = 'incorrect'; fbText = 'Você marcou ' + dn.choice + '. A alternativa correta é ' + q.answer + ' (gabarito oficial).'; }
+    else if (isDone) { fbStatus = 'recorded'; fbText = 'Você marcou ' + dn.choice + '. O gabarito oficial desta questão não está disponível, então a resposta foi registrada sem correção.'; }
+    const tries = hist[kq] || [], th = tries.filter(t => t.ok === true).length, tm = tries.filter(t => t.ok === false).length;
+    const sb = bySubject[q.disciplina || q.subject];
+    const stats = [
+      { k: 'Suas tentativas nesta questão', v: tries.length ? tries.length + ' (' + th + ' certa(s), ' + tm + ' errada(s))' : 'nenhuma' },
+      { k: 'Seu aproveitamento em ' + (q.disciplina || q.subject || 'disciplina'), v: sb ? sb.h + ' de ' + sb.t + ' (' + Math.round(sb.h / sb.t * 100) + '%)' : 'sem questões corrigidas' },
+    ];
+    if (q.annulled) stats.push({ k: 'Gabarito', v: 'anulada (' + (q.answerSource || 'oficial') + ')' });
+    else if (isDone && q.answerSource) stats.push({ k: 'Fonte do gabarito', v: q.answerSource });
+    if (isDone && q.answerHistory) stats.push({ k: 'Histórico do gabarito', v: q.answerHistory.map(h => h.stage.replace('gabarito ', '') + ': ' + (h.answer || 'anulada')).join(' → ') });
+    const lc = lastOf(cur0.id, q);
+    const status = q.annulled ? { tone: 'warning', label: 'Anulada' } : lc ? (lc.ok === true ? { tone: 'correct', label: 'Correta', icon: '✓' } : lc.ok === false ? { tone: 'incorrect', label: 'Incorreta', icon: '✕' } : { tone: 'info', label: 'Respondida' }) : null;
+    const statsOpen = !!(this.gv('statsOpen', {}))[kq];
+    const year = dt[0] || '';
+    out.cards = [{
+      n: q.n, dom: 'qc-' + q.n, uid: q.id || (cur0.id + '-q' + q.n), position: q.n + ' / ' + N, status,
+      subject: q.disciplina || q.subject || '', hasTopic: !!q.assunto, topic: q.assunto ? (q.subassunto ? q.assunto + ' › ' + q.subassunto : q.assunto) : '', annulled: !!q.annulled,
+      meta: [q.year || year, q.banca || cur0.banca, q.orgao || cur0.orgao, q.cargo || cur0.cargo, q.prova || cur0.prova].filter(Boolean).join(' · '),
+      hasSup: !!sp, supText: sp ? sp.text : '', supImages: sp ? (sp.images || []).map(s => ({ src: s })) : [],
+      text: q.text, images: (q.images || []).map(s => ({ src: s })),
+      tables: (q.tables || []).map(t => ({ caption: t.caption || '', rows: t.rows.map((r, ri) => ({ style: ri === 0 ? 'font-weight:600;background:var(--ex-bubble)' : '', cells: r.map(c => ({ t: c })) })) })),
+      options, canRespond: !auto && !isDone && !q.annulled, respDisabled: !sel || !!el[sel], respond: () => { if (sel && !el[sel]) confirm(sel); },
+      canRedo: isDone, redo, statsOpen, toggleStats: () => this.setState({ statsOpen: Object.assign({}, this.gv('statsOpen', {}), { [kq]: !statsOpen }) }),
+      hasFb: !!fbStatus, fbStatus, fbText, stats
+    }];
+    out.pageNum = curN; out.pageCount = N; out.hasPrev = curN > 1; out.hasNext = curN < N;
+    out.prev = () => { if (curN > 1) goQ(cur0.id, curN - 1); };
+    out.next = () => { if (curN < N) goQ(cur0.id, curN + 1); };
+    out.jumpTo = (n) => { goQ(cur0.id, Number(n)); setTimeout(() => { const b = document.querySelector('#xa-qbtn button'); if (b) b.focus(); }, 80); };
+    out.onKey = (ev) => {
+      const t = ev.target, tag = t && t.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+      const k = ev.key;
+      if (k === 'ArrowLeft') { out.prev(); ev.preventDefault(); return; }
+      if (k === 'ArrowRight') { out.next(); ev.preventDefault(); return; }
+      if (k === 'Escape' && gridOpen) { closeGrid(); ev.preventDefault(); return; }
+      if (gridOpen) return;
+      if (/^[a-eA-E]$/.test(k)) { const L = k.toUpperCase(); if ((q.options || []).some(o => o.key === L)) { choose(L); ev.preventDefault(); } return; }
+      if (k === 'Enter' && tag !== 'BUTTON' && sel && !isDone && !auto && !q.annulled && !el[sel]) { confirm(sel); ev.preventDefault(); }
+    };
     return out;
   }
 }
