@@ -28,8 +28,12 @@
     "components/NavButtons/README.md",
     "components/Option/Option.d.ts",
     "components/Option/README.md",
+    "components/Pagination/Pagination.d.ts",
+    "components/Pagination/README.md",
     "components/ProgressSummary/ProgressSummary.d.ts",
     "components/ProgressSummary/README.md",
+    "components/Question/Question.d.ts",
+    "components/Question/README.md",
     "components/QuestionHeader/QuestionHeader.d.ts",
     "components/QuestionHeader/README.md",
     "components/QuestionNavigator/QuestionNavigator.d.ts",
@@ -92,6 +96,16 @@
       "name": "QuestionNavigator",
       "group": "Navigation",
       "summary": "Direct-jump question grid and numeric input (ExamsUI.QuestionNavigator) with status legend and Escape keyboard dismissal (Spec R4, Q9)."
+    },
+    {
+      "name": "Question",
+      "group": "Question",
+      "summary": "One official question: header, metadata, base text, statement, images and tables, options with scissors, actions, feedback and statistics (ExamsUI.Question)."
+    },
+    {
+      "name": "Pagination",
+      "group": "Navigation",
+      "summary": "Numbered ExamTopics-style pagination for the question list (ExamsUI.Pagination)."
     },
     {
       "name": "NavButtons",

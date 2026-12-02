@@ -4,9 +4,18 @@ Composition patterns and domain state rules for Exams App (Stage 2, aligned with
 
 ## 1. App Shell & Responsive Layout
 
-- **Desktop (`>= 900px`):** fixed `320px` sidebar (`--ex-sidebar-w`) + fluid reading stage centering a `max-width: 760px` (`--ex-content-max`) single-column reading area.
-- **Mobile & Tablet Portrait (`< 900px`, `--ex-bp-mobile`):** sidebar collapses into a full-width selection view / navigation sheet that never covers the active question while reading. Validate under continuous resize (`360px` → `1440px`) so statements, options, images, tables, and SQL/Java code remain comfortable.
+- **Desktop (`>= 900px`):** fixed `320px` sidebar (`--ex-sidebar-w`) + fluid reading stage centering a `max-width: 760px` (`--ex-content-max`) single-column list of questions.
+- **Mobile & Tablet Portrait (`< 900px`, `--ex-bp-mobile`):** sidebar collapses into a full-width selection view / navigation sheet that never covers the questions while reading. Validate under continuous resize (`360px` → `1440px`) so statements, options, images, tables, and SQL/Java code remain comfortable.
 - **Empty Start State (`R1`):** opens with no exam selected, showing the flat brand avatar, short PT-BR prompt, and quick-entry exam cards.
+
+## 1b. Question List & Pagination (`Spec v0.3.0 R4`)
+
+- The exam opens as a **vertical, continuous list of questions paginated in groups of 10** (ExamTopics-style), never one question per page. Page size is a prototype constant; DATAPREV has 7 pages and PPSA 6.
+- Every question is an instance of the shared **`Question`** component, fed by the real exam data (official number, metadata, base text, statement, images and tables, options, `Responder`, feedback, statistics). No page, file or component exists for an individual question. Questions are separated by a hairline and consistent vertical spacing, not by rounded cards.
+- Metadata that is identical for the whole exam (year, banca, órgão, prova) is shown once above the list; a question repeats a field only when it differs from the exam.
+- **`Pagination`** (numbered pages, Anterior/Próxima of page) appears at the top and at the bottom of the list. Changing page scrolls to the top and plays `ex-page-in` (380ms, `--ex-ease-out`); it never delays input.
+- **State** is per question (`selected`, `eliminated`, `confirmed`, attempts) and per exam (page and scroll). Switching exams or tabs, changing pages and reloading restore the page, scroll and every question state.
+- **`QuestionNavigator`** jumps by number: it opens the right page and scrolls to the exact question. The question in focus (clicked or reached with Tab) shows a thin ink bar at its left and receives the keyboard shortcuts.
 
 ## 2. Question Reading & Long Content
 
@@ -18,7 +27,7 @@ Composition patterns and domain state rules for Exams App (Stage 2, aligned with
 | Layer | States | Rules |
 |---|---|---|
 | **UI Interaction** | `default`, `hover`, `pressed`, `focus-visible`, `selected`, `disabled`, `expanded`, `collapsed` | Keyboard focus ring `2px solid var(--ex-focus)`; mobile targets `>= 44px`, desktop `>= 36px`. |
-| **Option Domain** | `idle`, `selected`, `correct`, `incorrect`, `eliminated`, `disabled` | Eliminate/restore via the ghost `Scissors` button (left of the letter, hover/focus/touch reveal) or right-click without selecting (`R4`); restoring never selects; eliminations persist across navigation. |
+| **Option Domain** | `idle`, `selected`, `correct`, `incorrect`, `eliminated`, `disabled` | Eliminate/restore via the ghost `Scissors` button (left of the letter, hover/focus/touch reveal) or right-click without selecting (`R4`); restoring never selects; eliminations persist across pages. |
 | **Question Domain** | `unanswered`, `selected`, `confirmed` (`correct` \| `incorrect` \| `recorded`), `annulled`, `revisited`, `retried` | Default requires explicit `Responder` click; `Correção automática` (`Auto` on mobile) is `off` by default, persisted, and never alters already-confirmed answers. Official answer key is never revealed before confirmation. |
 
 ### `Refazer` & Attempt History (`Q9`)
@@ -27,11 +36,11 @@ When the user clicks **`Refazer`** on a confirmed question:
 2. Hide the official answer key and `AnswerFeedback` banner.
 3. Preserve personal attempt history (distinguishing the **current in-progress attempt** from the **last confirmed result**).
 4. Never double-count a retried question in overall progress or accuracy denominators.
-5. Keep **`QuestionNavigator`**, **`ProgressSummary`**, and **`StatisticsPanel`** synchronized: cells and totals reflect the last confirmed attempt until the new attempt is confirmed.
+5. Keep **`QuestionNavigator`**, **`ProgressSummary`**, and statistics synchronized: cells and totals reflect the last confirmed attempt until the new attempt is confirmed.
 
-## 4. Personal Statistics (`StatisticsPanel`)
+## 4. Personal Statistics (inside `Question`)
 
-- Starts **collapsed** on every question (`R4`), opens only on explicit click, and collapses automatically when navigating to another question.
+- Starts **collapsed** on every question (`R4`), opens only on explicit click (height and opacity animate, `--ex-dur-base`) and stays as the user left it; there is no automatic collapse.
 - Contains only real personal data (attempts, subject accuracy, official answer key source). There is no community statistic and no placeholder for one.
 - Uses `tabular-nums` (`Inter` / `JetBrains Mono` `uid`) and excludes annulled questions (`DATAPREV Q58`) from completion and accuracy denominators (`R8`).
 
@@ -39,7 +48,7 @@ When the user clicks **`Refazer`** on a confirmed question:
 
 - Theme: the first visit follows the system preference (`prefers-color-scheme`); once the user toggles, the choice is persisted and wins over the system.
 
-- Shortcuts (`A–E` for non-eliminated options, `Enter` to confirm, `←/→` non-circular navigation) are ignored when focus is inside `<input>`, `<textarea>`, or interactive form controls.
+- Shortcuts act on the question in focus: `A–E` for non-eliminated options and `Enter` to confirm; `←/→` change page (non-circular); `Escape` closes the navigator. They are ignored when focus is inside `<input>`, `<textarea>`, or interactive form controls.
 - `AnswerFeedback` uses `role="status"` + `aria-live="polite"`.
 - `QuestionNavigator` closes on `Escape` and returns focus to its trigger button.
 - Every color signal pairs with text and/or an icon (`✓`, `✕`). All motion respects `prefers-reduced-motion: reduce`.
