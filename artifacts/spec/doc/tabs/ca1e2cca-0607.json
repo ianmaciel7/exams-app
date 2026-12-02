@@ -120,7 +120,7 @@
               "inline": [
                 {
                   "id": "m0f8g0ettgs.1046",
-                  "text": "R4. The reading area shows one question at a time, resuming the last visited question per exam (defaulting to #1 on first visit or invalid stored position, distinct from last answered), with non-circular Anterior/Próxima navigation (disabled at #1 and last question, including keyboard arrows; no extra end-summary screen), direct jump by question number (grid + numeric input), and keyboard shortcuts (A–E for available non-eliminated options, Enter to confirm, Left/Right arrows to navigate, ignored inside text inputs or focused interactive controls). Answering defaults to explicit select + Responder confirmation, with a Correção automática toggle (off by default, persisted, changing it never alters already-confirmed answers). Never reveal the official answer key before confirmation; lock answer changes after confirmation. Allow Refazer per question to clear the current response and eliminated options while preserving personal attempt history (without counting multiple attempts as multiple answered questions). Allow eliminating and restoring options via an explicit X button and right-click without registering an answer; clicks and shortcuts on eliminated options are ignored, restoring does not select the option, and eliminations persist across navigation. Question-level Estatísticas start collapsed, open only on user click, and collapse automatically when changing questions."
+                  "text": "R4. The reading area shows one question at a time, resuming the last visited question per exam (defaulting to #1 on first visit or invalid stored position, distinct from last answered), with non-circular Anterior/Próxima navigation (disabled at #1 and last question, including keyboard arrows; no extra end-summary screen), direct jump by question number (grid + numeric input), and keyboard shortcuts (A–E for available non-eliminated options, Enter to confirm, Left/Right arrows to navigate, ignored inside text inputs or focused interactive controls). Answering defaults to explicit select + Responder confirmation, with a Correção automática toggle (off by default, persisted, changing it never alters already-confirmed answers). Never reveal the official answer key before confirmation; lock answer changes after confirmation. Allow Refazer per question to clear the current response and eliminated options while preserving personal attempt history and keeping the last confirmed result in progress, navigator and statistics until the new attempt is confirmed (without counting multiple attempts as multiple answered questions). Allow eliminating and restoring options via an explicit X button and right-click without registering an answer; clicks and shortcuts on eliminated options are ignored, restoring does not select the option, and eliminations persist across navigation. Question-level Estatísticas start collapsed, open only on user click, and collapse automatically when changing questions."
                 }
               ]
             }
@@ -216,7 +216,7 @@
               "inline": [
                 {
                   "id": "m0f8g0ettgs.1932",
-                  "text": "R10. Visual identity, Design System, layout and Motion are consistent across the prototype: 100% Portuguese UI (Correção automática, Estatísticas), DATAPREV #8B5CF6, PPSA #22C55E, 100% flat avatars, ex-pop on correct and ex-shake on incorrect options, prefers-reduced-motion support, and persisted light/dark theme with circular View Transition (fallback cross-fade)."
+                  "text": "R10. Visual identity, Design System, layout and Motion are consistent across the prototype: 100% Portuguese UI (Correção automática, Estatísticas), DATAPREV #8B5CF6, PPSA #22C55E, 100% flat avatars, ex-pop on correct and ex-shake on incorrect options, prefers-reduced-motion support, and light/dark theme that follows the system preference on first visit, persists the user's choice afterwards, and switches with a circular View Transition (fallback cross-fade)."
                 }
               ]
             }
@@ -232,7 +232,7 @@
               "inline": [
                 {
                   "id": "m0f8g0ettgs.2116",
-                  "text": "R11. Out of this release: filters, search, mock exams, timer, notes, global exam reset (\"Reiniciar prova\") or global history deletion, invented community statistics, knowledge graphs, flashcards, spaced repetition, advanced PDF reading, AI, authentication, backend and database. Personal attempt statistics and local browser persistence (answers, attempts, eliminations, Correção automática preference, last visited question per exam, theme) are in scope."
+                  "text": "R11. Out of this release: filters, search, mock exams, timer, notes, global exam reset (\"Reiniciar prova\") or global history deletion, invented community statistics (Estatísticas has no community field), knowledge graphs, flashcards, spaced repetition, advanced PDF reading, AI, authentication, backend and database. Personal attempt statistics and local browser persistence (answers, attempts, eliminations, Correção automática preference, last visited question per exam, theme) are in scope."
                 }
               ]
             }
