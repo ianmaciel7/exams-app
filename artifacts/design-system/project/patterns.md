@@ -1,0 +1,42 @@
+# Patterns & States
+
+Composition patterns and domain state rules for Exams App (Stage 2, aligned with `Spec v0.2.0` `R1–R11` and `/grill-me` decisions `Q1–Q14`).
+
+## 1. App Shell & Responsive Layout
+
+- **Desktop (`>= 900px`):** fixed `320px` sidebar (`--ex-sidebar-w`) + fluid reading stage centering a `max-width: 760px` (`--ex-content-max`) single-column reading area.
+- **Mobile & Tablet Portrait (`< 900px`, `--ex-bp-mobile`):** sidebar collapses into a full-width selection view / navigation sheet that never covers the active question while reading. Validate under continuous resize (`360px` → `1440px`) so statements, options, images, tables, and SQL/Java code remain comfortable.
+- **Empty Start State (`R1`):** opens with no exam selected, showing the flat brand avatar, short PT-BR prompt, and quick-entry exam cards.
+
+## 2. Question Reading & Long Content
+
+- **Base text (`Texto de apoio`, `R3`):** always expanded by default on every dependent question, manually collapsible/expandable via `<details>`.
+- **Official fidelity (`R6`):** statements, alternatives, captions, images, tables, and SQL/Java blocks reproduce official exam files word for word. Tables scroll horizontally inside a bordered container (`14px` radius exception); code uses `JetBrains Mono` (`code` style).
+
+## 3. Question Solving, Elimination & Retry (`Refazer`)
+
+| Layer | States | Rules |
+|---|---|---|
+| **UI Interaction** | `default`, `hover`, `pressed`, `focus-visible`, `selected`, `disabled`, `expanded`, `collapsed` | Keyboard focus ring `2px solid var(--ex-focus)`; mobile targets `>= 44px`, desktop `>= 36px`. |
+| **Option Domain** | `idle`, `selected`, `correct`, `incorrect`, `eliminated`, `disabled` | Eliminate/restore via explicit `X` button or right-click without selecting (`R4`); restoring never selects; eliminations persist across navigation. |
+| **Question Domain** | `unanswered`, `selected`, `confirmed` (`correct` \| `incorrect` \| `recorded`), `annulled`, `revisited`, `retried` | Default requires explicit `Responder` click; `Correção automática` (`Auto` on mobile) is `off` by default, persisted, and never alters already-confirmed answers. Official answer key is never revealed before confirmation. |
+
+### `Refazer` & Attempt History (`Q9`)
+When the user clicks **`Refazer`** on a confirmed question:
+1. Clear the current selection and eliminated options.
+2. Hide the official answer key and `AnswerFeedback` banner.
+3. Preserve personal attempt history (distinguishing the **current in-progress attempt** from the **last confirmed result**).
+4. Never double-count a retried question in overall progress or accuracy denominators.
+5. Keep **`QuestionNavigator`**, **`ProgressSummary`**, and **`StatisticsPanel`** synchronized: cells and totals reflect the last confirmed attempt until the new attempt is confirmed.
+
+## 4. Personal Statistics (`StatisticsPanel`)
+
+- Starts **collapsed** on every question (`R4`), opens only on explicit click, and collapses automatically when navigating to another question.
+- Uses `tabular-nums` (`Inter` / `JetBrains Mono` `uid`) and excludes annulled questions (`DATAPREV Q58`) from completion and accuracy denominators (`R8`).
+
+## 5. Keyboard & Accessibility (WCAG 2.2 AA)
+
+- Shortcuts (`A–E` for non-eliminated options, `Enter` to confirm, `←/→` non-circular navigation) are ignored when focus is inside `<input>`, `<textarea>`, or interactive form controls.
+- `AnswerFeedback` uses `role="status"` + `aria-live="polite"`.
+- `QuestionNavigator` closes on `Escape` and returns focus to its trigger button.
+- Every color signal pairs with text and/or an icon (`✓`, `✕`). All motion respects `prefers-reduced-motion: reduce`.
