@@ -189,7 +189,6 @@ body{margin:0}
           </button>
         </sc-for>
       </div>
-      <div class="foot">Protótipo · provas oficiais de referência</div>
     </aside>
     <section class="main">
       <sc-if value="{{showHero}}" hint-placeholder-val="{{ true }}">
@@ -218,6 +217,12 @@ body{margin:0}
         </div>
         <div class="stage" id="exstage" onScroll="{{onScroll}}">
           <div class="q">
+            <section class="prog" aria-label="Progresso">
+              <div class="pg-top"><span class="big">{{st.pct}}%</span><span>concluído · {{st.answered}} de {{st.eligible}} questões respondíveis</span></div>
+              <div class="stack" role="img" aria-label="{{st.line}}"><sc-for list="{{st.segs}}" as="sg" hint-placeholder-count="3"><i style="{{sg.style}}"></i></sc-for></div>
+              <div class="tiles"><sc-for list="{{st.tiles}}" as="t" hint-placeholder-count="8"><div class="tile"><b style="{{t.style}}">{{t.value}}</b><span>{{t.label}}</span></div></sc-for></div>
+              <div class="pgnote">{{st.note}}</div>
+            </section>
             <sc-for list="{{cards}}" as="c" hint-placeholder-count="2">
               <article class="qcard" id="{{c.dom}}" data-qn="{{c.n}}" style="--i:{{c.i}}">
                 <header class="qhead" style="--c:{{cur.color}}">
