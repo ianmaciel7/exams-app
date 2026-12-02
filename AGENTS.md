@@ -4,12 +4,12 @@ Personal exam-prep system (Exams App). Conversation with the owner is in Portugu
 
 ## Scope and current stage
 
-- Current stage: **Stage 2 (Design)** prototyping on `dev` (Intent, Spec, Brand Exploration, Design System, and Interactive Prototype). **Stage 3 (Build)** — backend, auth, database, and production app code — remains blocked until Ian gives explicit approval.
+- Current stage: **Stage 2 (Design)** prototyping on `dev` (Intent, Spec, Brand Exploration, Design System, Interactive Prototype, and Motion System). **Stage 3 (Build)** — backend, auth, database, and production app code — remains blocked until Ian gives explicit approval.
 - See [.serena/memories/repo-state.md](.serena/memories/repo-state.md) for the single inventory of artifacts and folders, and [.serena/memories/ai-native-sdlc.md](.serena/memories/ai-native-sdlc.md) for the SDLC process and gates.
 
 ## Portable artifacts
 
-- Native Open Artifact folders (Open Artifact `0.17.0`+) under `artifacts/` are the single versioned source of truth (`intent`, `spec`, `brand-exploration/*`, `design-system`, `prototype/canvas`). Do not commit duplicate Markdown exports; generate temporary exports on demand with `open-artifact export`.
+- Native Open Artifact folders (Open Artifact `0.17.0`+) under `artifacts/` are the single versioned source of truth (`intent`, `spec`, `brand-exploration/*`, `design-system`, `prototype/canvas`, `motion`). Do not commit duplicate Markdown exports; generate temporary exports on demand with `open-artifact export`.
 - Run the artifact `check` action/command for each changed native folder before committing. For Docs, export `--tab Intent` or `--tab Spec` when needed; the `Spec (historical)` tab in Intent is retained for reference and excluded from Intent exports.
 - Use `open-artifact` on `PATH` or the connected Open Artifact MCP tools (`Artifact`, `ArtifactData`, `ArtifactComments`). If `open-artifact` is unavailable on `PATH`, fall back to `node ~/.agents/open-artifact/runtime/<version>/scripts/open-artifact.mjs`.
 - Keep native Doc tab files, `doc/.sessions.json`, and `doc/.people.json` together. Keep local runtime state (`.artifact.json`, `_agent/`, `history/`, `doc/history/`, `.sharing.json`, logs, scratch files), private comments, reference PDFs, and credentials out of Git (per each artifact's `.gitignore`).

@@ -15,9 +15,10 @@ Official source: https://claude.com/resources/articles/the-ai-native-sdlc-playbo
 - **Stage 2 (Design) — Brand Exploration**:
   - Block A (`research-strategy/`, `visual-benchmark/`): approved by Ian on 2026-12-01 (commit `7c8cffdd`).
   - Block B (`creative-directions/`): 4 pages, **12 artboards** (including `Color-Foundation.dc.html` across *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*).
-- **Stage 2 (Design) — Design System & Interactive Prototype** (active iteration on `dev`, PRs `#93`–`#101`):
+- **Stage 2 (Design) — Design System, Interactive Prototype & Motion System** (active iteration on `dev`, PRs `#93`–`#102`):
   - `artifacts/design-system/` (tokens, motion, 15 components)
   - `artifacts/prototype/canvas/` (desktop/mobile interactive prototype with real answering flow)
+  - `artifacts/motion/` (20s Motion System showcase film aligned with Design System tokens and flat avatar rules)
 - **Blocked:** **Stage 3 (Build)** — production app code, backend, database, auth, and infra — must not start without Ian's explicit approval after Design Review.
 
 **Why:** Ian wants a traceable process and explicit gates before moving from Design prototyping into Stage 3 Build.

@@ -3,11 +3,20 @@
   "layout": "files",
   "createdOnFiles": {
     "v": 1,
-    "at": "2026-12-01T23:26:09Z"
+    "at": "2026-12-01T22:06:00Z"
   },
-  "title": "design-system",
-  "namespace": "designsystem",
-  "libraries": [],
+  "title": "Design System",
+  "namespace": "ExamsUI",
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
   "sections": {},
   "groups": [],
   "assetGroups": {},
@@ -15,5 +24,11 @@
   "docs": {
     "readme": "project/README.md",
     "sections": []
+  },
+  "lastChange": {
+    "by": "Antigravity",
+    "at": "2026-12-01T23:53:00Z",
+    "via": "Antigravity",
+    "note": "Move Design System content into project/ for Open Artifact 0.17.0"
   }
 }

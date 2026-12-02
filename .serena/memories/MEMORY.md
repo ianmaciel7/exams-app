@@ -3,7 +3,7 @@
 - Repo: https://github.com/ianmaciel7/exams-app (branches `main`, `dev`, `stag`). Work branches from `dev`, opens PRs into `dev`, and deletes merged feature branches (`gh pr merge --delete-branch`).
 - Language: conversation in Portuguese; project documents and memories in English.
 - Shared instructions & memory: `AGENTS.md` at root (`CLAUDE.md` imports `@AGENTS.md`); project memory mirrored in `.serena/memories/` via PRs to `dev`.
-- Process & current inventory: see [[ai-native-sdlc]] for SDLC gates and [[repo-state]] for the 7 native Open Artifact folders on `dev`. Stage 3 (Build) remains blocked until explicit approval.
+- Process & current inventory: see [[ai-native-sdlc]] for SDLC gates and [[repo-state]] for the 8 native Open Artifact folders on `dev`. Stage 3 (Build) remains blocked until explicit approval.
 - Standalone Claude Design shuts down on 2026-12-14: Design System and prototypes use Open Artifact / Claude-integrated Artifacts.
 - Standing rule (Ian, 2026-12-01): Claude artifacts must stay synchronized with `artifacts/` on `dev`. After every merge changing `artifacts/`, update the matching Claude artifact to the merged commit (never duplicate; create missing counterparts; never delete without Ian's OK; `dev` wins on divergence).
 - Reference PDFs live locally under `docs/references/exams/<organization>/<year>/` (gitignored; only `mapa-renomeacao.csv` is tracked).

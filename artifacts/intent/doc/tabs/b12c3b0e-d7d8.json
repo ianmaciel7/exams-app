@@ -30,7 +30,7 @@
       "inline": [
         {
           "id": "zvr2qsf92de.34",
-          "text": "Exams App, first-release prototype. Version: v0.1.0. Status: approved by Ian on 2026-12-01. Stage: Stage 1 (Plan) of Anthropic's AI-native SDLC playbook. "
+          "text": "Exams App, first-release prototype. Version: v0.2.0. Status: approved by Ian on 2026-12-01 (updated with question-answering flow decisions 1B–8A). Stage: Stage 1 (Plan) of Anthropic's AI-native SDLC playbook. "
         },
         {
           "id": "zvr2qsf92de.12665",
@@ -124,7 +124,7 @@
         },
         {
           "id": "zvr2qsf92de.1230",
-          "text": " an interactive prototype that validates visual identity, Design System, Motion, layout, responsiveness and basic navigation, using real questions. The flow is minimal:"
+          "text": " an interactive prototype that validates visual identity, Design System, Motion, layout, responsiveness, navigation and the core question-answering flow using real official questions. The flow is:"
         }
       ]
     },
@@ -209,7 +209,7 @@
               "inline": [
                 {
                   "id": "zvr2qsf92de.1585",
-                  "text": "Navigate between questions."
+                  "text": "Navigate one question at a time (plus direct jump by number), answer questions with official answer-key feedback, eliminate options, retry without losing attempt history, and view personal attempt statistics."
                 }
               ]
             }
@@ -787,7 +787,7 @@
         },
         {
           "id": "zvr2qsf92de.2858",
-          "text": " none yet. The ianmaciel7/exams-app repository is empty."
+          "text": " Stage 2 (Design) artifacts live in ianmaciel7/exams-app under artifacts/ (Stage 3 production Build remains blocked until approval)."
         }
       ]
     },
@@ -828,7 +828,7 @@
                 },
                 {
                   "id": "zvr2qsf92de.2961",
-                  "text": " Out of this release: filters, search, answering questions, answer checking, mock exams, timer, reports and notes. Also out: knowledge graphs, flashcards, spaced repetition, advanced PDF reading and AI."
+                  "text": " Out of this release: filters, search, mock exams, timer, notes, community stats, knowledge graphs, flashcards, spaced repetition, advanced PDF reading and AI."
                 }
               ]
             }
