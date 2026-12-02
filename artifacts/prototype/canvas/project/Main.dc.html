@@ -5,7 +5,7 @@
 <title>Exams App</title>
 <link rel="stylesheet" href="./ds/exams-app/tokens.css">
 <script src="./support.js"></script>
-<script src="/_blob/4af5f7f67d16498cb3dddf772a9d0caa"></script>
+<script src="/_blob/d7d6838de729d53a12cbb1563a56b91d"></script>
 </head>
 <body>
 <x-dc>
@@ -314,7 +314,7 @@ class Component extends DCLogic {
     const seen = new WeakSet();
     let n = 0;
     const wake = () => document.querySelectorAll('.ex .av').forEach(v => {
-      if (!seen.has(v)) { seen.add(v); if (window.ExamsCharacter) window.ExamsCharacter.create(v, { seed: (v.dataset.p || 'x') + ':' + (n++) + ':' + Math.random(), compact: false }); }
+      if (!seen.has(v)) { seen.add(v); if (window.ExamsCharacter) v.__exc = window.ExamsCharacter.create(v, { seed: (v.dataset.p || 'x') + ':' + (n++) + ':' + Math.random(), compact: false }); }
     });
     new MutationObserver(wake).observe(document.body, { childList: true, subtree: true });
     wake();
@@ -407,6 +407,7 @@ class Component extends DCLogic {
       };
       const confirm = (letter) => {
         const ok = q.answer ? letter === q.answer : null;
+        if (ok === true) setTimeout(() => { const av = document.querySelector('.ex .top .av') || document.querySelector('.ex .av'); if (av && av.__exc && av.__exc.react) av.__exc.react('correct'); }, 60);
         const h = (hist[kq] || []).concat([{ c: letter, ok }]);
         this.upd({ done: Object.assign({}, done, { [kq]: { choice: letter, ok } }), picks: Object.assign({}, picks, { [kq]: letter }), hist: Object.assign({}, hist, { [kq]: h }), curN: q.n, last: Object.assign({}, last, { [cur0.id]: q.n }) });
       };
