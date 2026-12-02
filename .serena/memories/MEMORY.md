@@ -32,3 +32,4 @@
 - [Historical global agent configuration reference](serena-global-agents-cli-global-scope.md)
 - [Historical Antigravity conversation export reference](serena-global-agy-conversation-export.md)
 - [Paginated question list (10 per page), shared Question component](question-list-pagination.md)
+- [Question metadata as related objects with previews](question-relations.md)
