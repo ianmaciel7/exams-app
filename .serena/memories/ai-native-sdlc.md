@@ -15,9 +15,9 @@ Official source: https://claude.com/resources/articles/the-ai-native-sdlc-playbo
 - **Stage 2 (Design) — Brand Exploration**:
   - Block A (`research-strategy/`, `visual-benchmark/`): approved by Ian on 2026-12-01 (commit `7c8cffdd`).
   - Block B (`creative-directions/`): 4 pages, **12 artboards** (including `Color-Foundation.dc.html` across *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*).
-- **Stage 2 (Design) — Design System, Interactive Prototype & Motion System** (active iteration on `dev`, PRs `#93`–`#102`):
-  - `artifacts/design-system/` (tokens, motion, 15 components)
-  - `artifacts/prototype/canvas/` (desktop/mobile interactive prototype with real answering flow)
+- **Stage 2 (Design) — Design System, Interactive Prototype & Motion System** (active iteration on `dev`, PRs `#93`–`#108`, pending Ian's final visual approval):
+  - `artifacts/design-system/` (13 reusable product components + 8 interactive Motion demos, local Inter/JetBrains Mono, `patterns.md`, `motion.md` 260ms canonical blink, WCAG 2.2 AA rules)
+  - `artifacts/prototype/canvas/` (desktop/mobile interactive prototype consuming `./ds/exams-app/tokens.css`, `900px` breakpoint, `aria-live="polite"`, neutral `Próxima` button, synced `character.js`)
   - `artifacts/motion/` (20s Motion System showcase film aligned with Design System tokens and flat avatar rules)
 - **Blocked:** **Stage 3 (Build)** — production app code, backend, database, auth, and infra — must not start without Ian's explicit approval after Design Review.
 

@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Exams App</title>
+<link rel="stylesheet" href="./ds/exams-app/tokens.css">
 <script src="./support.js"></script>
 <script src="/_blob/4af5f7f67d16498cb3dddf772a9d0caa"></script>
 </head>
@@ -11,8 +12,8 @@
 <helmet>
 <style>
 body{margin:0}
-.ex{--ex-violet:#8b5cf6;--ex-blue:#3b8cf5;--ex-link:#1d6fe0;--ex-green:#22c55e;--ex-ink:#0b0b0c;--ex-on-ink:#fff;--ex-text:#111113;--ex-text-2:#6e6e73;--ex-line:#e6e6ea;--ex-surface:#fff;--ex-surface-2:#f7f7f8;--ex-surface-3:#e9e9ec;--ex-bubble:#efeff1;--ex-focus:#2563eb;--ex-warn-bg:#fff4ed;--ex-warn:#b45309;--bg1:#eaf2ff;--bg2:#a9cdfb;--bg3:#6aa6f5;--ink3:#9a9aa6;--soft:#e6f0ff;--ease:cubic-bezier(.22,1,.36,1);--spring:cubic-bezier(.34,1.56,.64,1);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Segoe UI",Roboto,system-ui,sans-serif;color:var(--ex-text);position:relative;overflow:hidden;box-sizing:border-box;background:radial-gradient(120% 90% at 85% 0,var(--bg3),transparent 60%),linear-gradient(160deg,var(--bg1),var(--bg2));transition:background .4s}
-.ex[data-theme=dark]{--ex-link:#6aa8ff;--ex-ink:#f2f2f3;--ex-on-ink:#111113;--ex-text:#ececec;--ex-text-2:#a0a0a6;--ex-line:#2c2c2e;--ex-surface:#1c1c1c;--ex-surface-2:#161616;--ex-surface-3:#2a2a2c;--ex-bubble:#2a2a2c;--ex-focus:#6aa8ff;--ex-warn-bg:#3a2414;--ex-warn:#fdba74;--bg1:#0f1b2e;--bg2:#17335c;--bg3:#1f4f94;--ink3:#74747f;--soft:#1c2c47}
+.ex{--bg1:#eaf2ff;--bg2:#a9cdfb;--bg3:#6aa6f5;--soft:#e6f0ff;--ease:var(--ex-ease-out,cubic-bezier(.22,1,.36,1));--spring:var(--ex-ease-spring,cubic-bezier(.34,1.56,.64,1));font-family:var(--font-sans,-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Segoe UI",Roboto,system-ui,sans-serif);color:var(--ex-text);position:relative;overflow:hidden;box-sizing:border-box;background:radial-gradient(120% 90% at 85% 0,var(--bg3),transparent 60%),linear-gradient(160deg,var(--bg1),var(--bg2));transition:background .4s}
+.ex[data-theme=dark]{--bg1:#0f1b2e;--bg2:#17335c;--bg3:#1f4f94;--soft:#1c2c47}
 .ex *{box-sizing:border-box;margin:0}
 .ex button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .ex .app{position:absolute;inset:24px;background:var(--ex-surface);border-radius:22px;display:grid;grid-template-columns:320px 1fr;overflow:hidden;box-shadow:0 30px 80px -20px rgba(20,60,130,.35),0 0 0 1px rgba(0,0,0,.04);transition:background .4s}
@@ -20,7 +21,7 @@ body{margin:0}
 .ex .side{background:var(--ex-surface-2);display:flex;flex-direction:column;border-right:1px solid var(--ex-line);min-height:0;transition:background .4s}
 .ex .brand{display:flex;align-items:center;gap:10px;padding:18px 18px 10px;font-weight:600;font-size:15px}
 .ex .brand .av{width:28px;height:28px}
-.ex h2.cap{font-size:12px;font-weight:600;color:var(--ink3);text-transform:uppercase;letter-spacing:.06em;padding:10px 20px 6px}
+.ex h2.cap{font-size:12px;font-weight:600;color:var(--ex-text-2);text-transform:uppercase;letter-spacing:.06em;padding:10px 20px 6px}
 .ex .list{padding:0 10px;display:flex;flex-direction:column;gap:2px;overflow:auto;flex:1}
 .ex .item{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:8px 12px;border-radius:12px;text-align:left;transition:background .2s,transform .25s var(--spring)}
 .ex .item:hover{background:var(--ex-surface-3)}.ex .item:active{transform:scale(.975)}.ex .item.sel{background:color-mix(in srgb,var(--c) 16%,var(--ex-surface));box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 45%,transparent)}.ex .item.sel b{font-weight:650}
@@ -29,7 +30,8 @@ body{margin:0}
 .ex .av{width:44px;height:44px;display:block;flex:none;overflow:visible;cursor:pointer}
 .ex .av .b{transform-box:fill-box;transform-origin:center}
 .ex .av .ex-eye{transform-box:fill-box;transform-origin:center}
-.ex .foot{padding:14px 20px;font-size:12.5px;color:var(--ink3);border-top:1px solid var(--ex-line)}
+.ex .av.ex-live .b,.ex .av.ex-live .ex-eye{transform-box:view-box;transform-origin:0 0}
+.ex .foot{padding:14px 20px;font-size:12.5px;color:var(--ex-text-2);border-top:1px solid var(--ex-line)}
 .ex .main{display:flex;flex-direction:column;min-width:0;min-height:0;position:relative;height:100%;background:var(--ex-surface);transition:background .4s}
 .ex .top{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--ex-line);min-height:72px;background:color-mix(in srgb,var(--c) 12%,var(--ex-surface))}
 .ex .top .av{width:44px;height:44px}
@@ -44,7 +46,7 @@ body{margin:0}
 .ex.ph .back{display:flex}
 .ex .bar{height:3px;background:var(--ex-line)}.ex .bar i{display:block;height:100%;background:var(--ex-blue);border-radius:3px;transition:width .5s var(--ease)}
 .ex .stage{flex:1;overflow:auto;min-height:0}
-.ex .q{max-width:780px;margin:0 auto;padding:28px 24px 40px}
+.ex .q{max-width:var(--ex-content-max,760px);margin:0 auto;padding:28px 24px 40px}
 .ex.ph .q{padding:20px 18px 32px}
 .ex .titlebox{border:1px solid var(--ex-line);border-radius:18px;padding:16px 20px;text-align:center;margin-bottom:20px;display:grid;gap:2px}
 .ex .titlebox b{font-size:17px;font-weight:650}.ex .titlebox span{color:var(--ex-text-2);font-size:13px}.ex .titlebox strong{font-size:14px;margin-top:4px}
@@ -77,8 +79,8 @@ body{margin:0}
 .ex .pager button:hover{background:var(--ex-surface-3);transform:translateY(-2px)}
 .ex .fb{display:flex;justify-content:space-between;gap:12px}
 .ex .fb .pill{height:44px;padding:0 20px}
-.ex .next2{height:44px;padding:0 22px;border-radius:999px;background:var(--ex-green);color:#fff;font-weight:600;font-size:14px;transition:transform .25s var(--spring),filter .2s}
-.ex .next2:hover{transform:translateY(-2px);filter:brightness(1.05)}.ex .next2:active{transform:scale(.96)}
+.ex .next2{height:44px;padding:0 22px;border-radius:999px;background:var(--ex-bubble);color:var(--ex-text);font-weight:600;font-size:14px;transition:transform .25s var(--spring),background .2s}
+.ex .next2:hover{transform:translateY(-2px);background:var(--ex-surface-3)}.ex .next2:active{transform:scale(.96)}
 .ex .grid{position:absolute;right:16px;bottom:16px;width:min(480px,calc(100% - 32px));background:var(--ex-surface);border-radius:20px;padding:14px;box-shadow:0 20px 50px -10px rgba(0,0,0,.28),0 0 0 1px var(--ex-line);display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px;max-height:55%;overflow:auto;z-index:5}
 .ex .grid button{height:40px;border-radius:12px;background:var(--ex-bubble);font-size:13px;font-weight:550;transition:transform .2s var(--spring),background .2s}
 .ex .grid button:hover{background:var(--ex-surface-3);transform:scale(1.08)}
@@ -99,7 +101,7 @@ body{margin:0}
 .ex.ph .hero{display:none}
 .ex.ph .item{grid-template-columns:56px 1fr;padding:12px}.ex.ph .item .av{width:56px;height:56px}
 .ex.ph .grid{right:10px;bottom:10px}
-@media (max-width:760px){
+@media (max-width:900px){
 .ex .app{inset:0;border-radius:0;display:block}.ex .back{display:flex}
 .ex .side,.ex .main{position:absolute;inset:0;transition:transform .45s var(--ease)}
 .ex .side{border:0;background:var(--ex-surface)}
@@ -112,8 +114,6 @@ body{margin:0}
 .ex .grid{right:10px;bottom:10px}
 }
 .ex .ui-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.ex{--ex-ok:#15803d;--ex-ok-bg:#e6f7ec;--ex-bad:#c62828;--ex-bad-bg:#fdeaea;--info-bg:#eaf1ff}
-.ex[data-theme=dark]{--ex-ok:#4ade80;--ex-ok-bg:#12301d;--ex-bad:#f87171;--ex-bad-bg:#3a1717;--info-bg:#17283f}
 .ex .auto{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 12px;border-radius:999px;background:var(--ex-bubble);font-size:13px;font-weight:550}
 .ex .auto:hover{background:var(--ex-surface-3)}
 .ex .sw{width:32px;height:18px;border-radius:999px;display:block;position:relative;transition:background .25s}
@@ -121,7 +121,7 @@ body{margin:0}
 .ex .meta{padding:6px 20px 0;font-size:12.5px;color:var(--ex-text-2)}
 .ex .uid{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:11.5px}
 .ex .stat{margin-left:auto;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--ex-bubble);color:var(--ex-text-2)}
-.ex .stat.ok{background:var(--ex-ok-bg);color:var(--ex-ok)}.ex .stat.bad{background:var(--ex-bad-bg);color:var(--ex-bad)}.ex .stat.ans{background:var(--info-bg);color:var(--ex-link)}
+.ex .stat.ok{background:var(--ex-ok-bg);color:var(--ex-ok)}.ex .stat.bad{background:var(--ex-bad-bg);color:var(--ex-bad)}.ex .stat.ans{background:var(--ex-info-bg);color:var(--ex-link)}
 .ex .orow{display:flex;align-items:stretch;gap:8px;list-style:none}
 .ex .orow .opt{flex:1;grid-template-columns:1.4em 1fr auto;align-items:center}
 .ex .opt .ot{min-width:0}
@@ -142,7 +142,7 @@ body{margin:0}
 .ex .fb2 b{display:block;font-size:15px}.ex .fb2 span{font-size:14px}.ex .fb2 svg{flex:none;margin-top:1px}
 .ex .fb2.ok{background:var(--ex-ok-bg);color:var(--ex-ok)}.ex .fb2.ok span{color:var(--ex-text)}
 .ex .fb2.bad{background:var(--ex-bad-bg);color:var(--ex-bad)}.ex .fb2.bad span{color:var(--ex-text)}
-.ex .fb2.info{background:var(--info-bg);color:var(--ex-link)}.ex .fb2.info span{color:var(--ex-text)}
+.ex .fb2.info{background:var(--ex-info-bg);color:var(--ex-link)}.ex .fb2.info span{color:var(--ex-text)}
 .ex .fb2.an{background:var(--ex-warn-bg);color:var(--ex-warn)}.ex .fb2.an span{color:var(--ex-text)}
 .ex .stats{margin-top:12px;padding:12px 16px;background:var(--ex-bubble);border-radius:16px;animation:exrise .3s var(--ease) both}
 .ex .stats summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ex-text-2);padding:8px 0}
@@ -158,12 +158,12 @@ body{margin:0}
 .ex .jump input{width:84px;height:36px;border-radius:999px;border:1px solid var(--ex-line);background:var(--ex-surface);color:inherit;font:inherit;padding:0 12px}
 .ex .gnums{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px;overflow:auto;max-height:260px}
 .ex .grid button.g,.ex .g{height:40px;border-radius:12px;background:var(--ex-bubble);font-size:13px;font-weight:550;display:block}
-.ex .g.ok{background:var(--ex-ok-bg);color:var(--ex-ok)}.ex .g.bad{background:var(--ex-bad-bg);color:var(--ex-bad)}.ex .g.ans{background:var(--info-bg);color:var(--ex-link)}
+.ex .g.ok{background:var(--ex-ok-bg);color:var(--ex-ok)}.ex .g.bad{background:var(--ex-bad-bg);color:var(--ex-bad)}.ex .g.ans{background:var(--ex-info-bg);color:var(--ex-link)}
 .ex .g.an{text-decoration:line-through;color:var(--ex-warn);background:var(--ex-warn-bg)}
 .ex .g.cur{box-shadow:inset 0 0 0 2px var(--ex-ink)}
 .ex .legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11.5px;color:var(--ex-text-2)}.ex .legend span{display:flex;align-items:center;gap:5px}.ex .legend .g{width:12px;height:12px;border-radius:4px;display:inline-block}
 .ex.ph .auto .lbl{display:none}.ex.ph .top .av{display:none}.ex.ph .top h1 small{display:none}.ex.ph .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (max-width:760px){.ex .auto .lbl{display:none}.ex .top .av{display:none}.ex .top h1 small{display:none}.ex .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.ex .auto .lbl{display:none}.ex .top .av{display:none}.ex .top h1 small{display:none}.ex .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.ex *{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </helmet>
@@ -264,7 +264,7 @@ body{margin:0}
                     <sc-if value="{{c.canRespond}}" hint-placeholder-val="{{ true }}"><button type="button" class="respond" style="{{c.respStyle}}" disabled="{{c.respDisabled}}" onClick="{{c.respond}}">Responder</button></sc-if>
                   </div>
                   <sc-if value="{{c.hasFb}}" hint-placeholder-val="{{ false }}">
-                    <div class="fb2 {{c.fbCls}}" role="status">
+                    <div class="fb2 {{c.fbCls}}" role="status" aria-live="polite">
                       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><sc-if value="{{c.fbIsOk}}" hint-placeholder-val="{{ false }}"><path d="m8 12.5 3 3 5-6"/></sc-if><sc-if value="{{c.fbIsBad}}" hint-placeholder-val="{{ false }}"><path d="m9 9 6 6M15 9l-6 6"/></sc-if><sc-if value="{{c.fbIsInfo}}" hint-placeholder-val="{{ false }}"><path d="M12 8v5M12 16.5v.01"/></sc-if></svg>
                       <div><b>{{c.fbTitle}}</b><span>{{c.fbText}}</span></div>
                     </div>
