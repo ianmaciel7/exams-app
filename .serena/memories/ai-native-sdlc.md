@@ -3,7 +3,7 @@ name: ai-native-sdlc
 description: Ian follows Anthropic's AI-native SDLC playbook; currently in Stage 2 (Design) prototyping (Design System & Interactive Prototype active on dev; Stage 3 Build blocked pending explicit approval)
 metadata:
   type: project
-  modified: 2026-12-01T20:25:00Z
+  modified: 2026-12-02T23:10:00Z
 ---
 
 Official source: https://claude.com/resources/articles/the-ai-native-sdlc-playbook (Anthropic). Stage 1 "Plan" produces an intent document (problem, proposed outcome, affected users/systems, constraints, open questions). Terms like "Product Intent" and Open Artifact sub-stages are project adaptations, not official playbook terminology.
@@ -15,8 +15,8 @@ Official source: https://claude.com/resources/articles/the-ai-native-sdlc-playbo
 - **Stage 2 (Design) — Brand Exploration**:
   - Block A (`research-strategy/`, `visual-benchmark/`): approved by Ian on 2026-12-01 (commit `7c8cffdd`).
   - Block B (`creative-directions/`): 4 pages, **12 artboards** (including `Color-Foundation.dc.html` across *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*).
-- **Stage 2 (Design) — Design System, Interactive Prototype & Motion System** (active iteration on `dev`, PRs `#93`–`#108`, pending Ian's final visual approval):
-  - `artifacts/design-system/` (13 reusable product components + 8 interactive Motion demos, local Inter/JetBrains Mono, `patterns.md`, `motion.md` 260ms canonical blink, WCAG 2.2 AA rules)
+- **Stage 2 (Design) — Design System, Interactive Prototype & Motion System** (active iteration on `dev`, PRs `#93`–`#113`, pending Ian's final visual approval):
+  - `artifacts/design-system/` (16 reusable product components + 8 interactive Motion demos, local Inter/JetBrains Mono, `patterns.md`, `motion.md` 260ms canonical blink, WCAG 2.2 AA rules)
   - `artifacts/prototype/canvas/` (desktop/mobile interactive prototype consuming `./ds/exams-app/tokens.css`, `900px` breakpoint, `aria-live="polite"`, neutral `Próxima` button, synced `character.js`)
   - `artifacts/motion/` (20s Motion System showcase film aligned with Design System tokens and flat avatar rules)
 - **Blocked:** **Stage 3 (Build)** — production app code, backend, database, auth, and infra — must not start without Ian's explicit approval after Design Review.

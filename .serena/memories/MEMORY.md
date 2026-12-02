@@ -10,7 +10,7 @@
 - Reference exams (official documents only):
   - **DATAPREV 2026**: IT Analyst, Software Development, FGV, Type 1 booklet, 70 questions (A–E), held 2026-10-11 (Q58 annulled).
   - **PPSA 2025**: IT Analyst, Systems Development, position 303, IDCAP, 60 questions (A–D), held 2025-06-29.
-- Current prototype scope (Stage 2, updated through PRs `#93`–`#101`):
+- Current prototype scope (Stage 2, updated through PRs `#93`–`#113`):
   - **In scope:** empty start state -> sidebar with exams (DATAPREV 2026, PPSA 2025) -> real questions (statement, alternatives, images, tables) -> answering flow (`Responder`, global `Auto-check` in reading header, official answer keys, semantic feedback, annulled notice without answer key, personal stats, exact-question navigator, progress summary, local persistence) on desktop and mobile.
   - **Out of scope (Stage 2):** auth, users, backend, database, payments, infra, filters, search, mock exams, timer, notes, knowledge graph, flashcards, spaced repetition, advanced PDF reading, AI.
 - Earlier attempts failed due to early scope growth, rework, and weak visual identity/UX.
