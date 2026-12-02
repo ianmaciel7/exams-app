@@ -20,7 +20,7 @@
 .ex-theme-btn:hover{background:var(--ex-surface-3)}.ex-theme-btn:active{transform:scale(.92)}.ex-theme-btn:focus-visible{outline:2px solid var(--ex-focus);outline-offset:2px}
 .ex-theme-btn .moon{transition:transform var(--ex-dur-slow) var(--ex-ease-spring)}.ex-theme-btn .rays{transform-origin:12px 12px;transition:transform var(--ex-dur-slow) var(--ex-ease-spring),opacity var(--ex-dur-base)}
 [data-theme="dark"] .ex-theme-btn .rays{transform:rotate(90deg) scale(.4);opacity:0}[data-theme="dark"] .ex-theme-btn .moon{transform:translate(-5px,-4px)}
-.ex-live .b,.ex-live .ex-eye{animation:none!important}.ex-live .ex-look{transition:none}
+.ex-live .b,.ex-live .ex-eye{animation:none!important;transform-box:view-box;transform-origin:0 0}.ex-live .ex-look{transition:none}
 @keyframes ex-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}50%{transform:translateX(4px)}75%{transform:translateX(-2px)}}
 .ex-opt[data-state=correct]{animation:ex-pop var(--ex-dur-slow) var(--ex-ease-spring)}.ex-opt[data-state=incorrect]{animation:ex-shake 240ms var(--ex-ease-out)}
 .ex-ok{color:var(--ex-ok)}.ex-bad{color:var(--ex-bad)}.ex-warn{color:var(--ex-warn)}

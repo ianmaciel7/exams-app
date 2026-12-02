@@ -48,7 +48,7 @@ Text styles are classes: `<h1 class="title">`.
 Components are React components on `window.ExamsUI` after loading `components/bundle.js` and `components/bundle.css`:
 
 ```js
-const { ExamRow, Option, QuestionHeader } = window.ExamsUI;
+const { Avatar, ExamRow, Option } = window.ExamsUI;
 ```
 
 - Inter (100 900, normal): `fonts/Inter-Variable.woff2`.
@@ -57,6 +57,7 @@ const { ExamRow, Option, QuestionHeader } = window.ExamsUI;
 ## Index (generated — do not edit)
 
 - `api/tokens.md` — Tokens
+- `api/components/Avatar.md` — Avatar
 - `api/components/ExamRow.md` — ExamRow
 - `api/components/Option.md` — Option
 - `api/components/QuestionHeader.md` — QuestionHeader

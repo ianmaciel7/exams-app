@@ -5,6 +5,8 @@
   "files": [
     "components/AnimatedBrand/README.md",
     "components/AnnulledNotice/README.md",
+    "components/Avatar/Avatar.d.ts",
+    "components/Avatar/README.md",
     "components/ComponentTransitions/README.md",
     "components/EasingSpring/README.md",
     "components/ExamRow/README.md",
@@ -36,6 +38,11 @@
     }
   ],
   "components": [
+    {
+      "name": "Avatar",
+      "group": "Identity",
+      "summary": "Flat procedural brand character (ExamsUI.Avatar)."
+    },
     {
       "name": "ExamRow",
       "group": "Navigation",

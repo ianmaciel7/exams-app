@@ -1,9 +1,9 @@
 :root{--ex-font:var(--font-sans);--ex-font-mono:var(--font-mono)}
-body{font-family:var(--font-sans);color:var(--ex-text)}
+body{font-family:var(--font-sans);background:var(--ex-surface);color:var(--ex-text)}
 .ex-row{display:flex;gap:var(--ex-3);align-items:center;width:100%;padding:8px var(--ex-3);border:0;border-radius:var(--ex-r-md);background:none;text-align:left;font:inherit;font-size:15px;cursor:pointer;color:var(--ex-text);transition:transform 120ms cubic-bezier(.22,1,.36,1),background 220ms}
 .ex-row:hover{background:var(--ex-surface-3)}.ex-row:active{transform:scale(.97)}.ex-row[aria-pressed=true]{background:var(--ex-surface-3)}
 .ex-row b{display:block;font-weight:500;line-height:20px}.ex-row span{min-width:0;flex:1}.ex-row small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ex-text-2);font-size:13px;line-height:18px}
-.ex-av{width:40px;height:40px;flex:none;transition:transform 220ms cubic-bezier(.34,1.56,.64,1)}.ex-row:hover .ex-av{transform:scale(1.08) rotate(-4deg)}
+.ex-av{width:40px;height:40px;flex:none;overflow:visible;transition:transform 220ms cubic-bezier(.34,1.56,.64,1)}.ex-row:hover .ex-av{transform:scale(1.08) rotate(-4deg)}
 .ex-eye{transform-box:fill-box;transform-origin:center;animation:ex-blink 5s infinite}.ex-av .b{animation:ex-bob 3.4s var(--ex-ease-in-out) infinite;transform-box:fill-box;transform-origin:center}.ex-look{transition:transform var(--ex-dur-fast) var(--ex-ease-out)}.ex-row[aria-pressed=true] .ex-av{animation:ex-pop var(--ex-dur-slow) var(--ex-ease-spring)}@keyframes ex-blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
 .ex-opt{display:flex;gap:var(--ex-3);width:100%;padding:var(--ex-3) var(--ex-4);border:0;border-radius:18px;background:var(--ex-bubble);font:inherit;font-size:15px;line-height:22px;text-align:left;color:var(--ex-text);cursor:pointer;transition:background 220ms,color 220ms,transform 120ms}
 .ex-opt:hover{transform:translateX(2px);background:var(--ex-surface-3)}.ex-opt[aria-pressed=true]{background:var(--ex-ink);color:var(--ex-on-ink)}.ex-opt i{font-style:normal;font-weight:600;color:var(--ex-text-2);width:1.2em}.ex-opt[aria-pressed=true] i{color:var(--ex-on-ink)}
@@ -34,7 +34,7 @@ body{font-family:var(--font-sans);color:var(--ex-text)}
 .ex-theme-btn:hover{background:var(--ex-surface-3)}.ex-theme-btn:active{transform:scale(.92)}.ex-theme-btn:focus-visible{outline:2px solid var(--ex-focus);outline-offset:2px}
 .ex-theme-btn .moon{transition:transform var(--ex-dur-slow) var(--ex-ease-spring)}.ex-theme-btn .rays{transform-origin:12px 12px;transition:transform var(--ex-dur-slow) var(--ex-ease-spring),opacity var(--ex-dur-base)}
 [data-theme="dark"] .ex-theme-btn .rays{transform:rotate(90deg) scale(.4);opacity:0}[data-theme="dark"] .ex-theme-btn .moon{transform:translate(-5px,-4px)}
-.ex-live .b,.ex-live .ex-eye{animation:none!important}.ex-live .ex-look{transition:none}
+.ex-live .b,.ex-live .ex-eye{animation:none!important;transform-box:view-box;transform-origin:0 0}.ex-live .ex-look{transition:none}
 /* Option states: idle (default), selected, correct, incorrect, eliminated, disabled. State is never color-only: correct and incorrect add a mark, eliminated strikes the text. */
 .ex-opt .ex-ot{flex:1}.ex-opt .ex-flag{font-weight:700;margin-left:auto}
 .ex-opt[data-state=correct]{background:var(--ex-ok-bg);color:var(--ex-text);box-shadow:inset 0 0 0 2px var(--ex-ok)}.ex-opt[data-state=correct] i,.ex-opt[data-state=correct] .ex-flag{color:var(--ex-ok)}
