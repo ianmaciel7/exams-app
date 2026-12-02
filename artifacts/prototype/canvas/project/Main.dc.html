@@ -148,6 +148,7 @@ body{margin:0}
 .ex .stats summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ex-text-2);padding:8px 0}
 .ex .stats ul{list-style:none;padding:0;display:grid;gap:6px;font-size:13.5px}.ex .stats li{display:flex;justify-content:space-between;gap:12px}.ex .stats li span{color:var(--ex-text-2)}
 .ex .prog{border:1px solid var(--ex-line);border-radius:18px;padding:16px 20px;margin-bottom:20px;display:grid;gap:12px}
+.ex .prog summary{cursor:pointer;list-style:none}.ex .prog summary::-webkit-details-marker{display:none}
 .ex .pg-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--ex-text-2)}.ex .pg-top .big{font-size:26px;font-weight:700;color:var(--ex-text);letter-spacing:-.02em}
 .ex .stack{display:flex;height:8px;border-radius:8px;overflow:hidden;background:var(--ex-line)}.ex .stack i{display:block;transition:width .5s var(--ease)}
 .ex .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
@@ -162,8 +163,8 @@ body{margin:0}
 .ex .g.an{text-decoration:line-through;color:var(--ex-warn);background:var(--ex-warn-bg)}
 .ex .g.cur{box-shadow:inset 0 0 0 2px var(--ex-ink)}
 .ex .legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11.5px;color:var(--ex-text-2)}.ex .legend span{display:flex;align-items:center;gap:5px}.ex .legend .g{width:12px;height:12px;border-radius:4px;display:inline-block}
-.ex.ph .auto .lbl{display:none}.ex.ph .top .av{display:none}.ex.ph .top h1 small{display:none}.ex.ph .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (max-width:900px){.ex .auto .lbl{display:none}.ex .top .av{display:none}.ex .top h1 small{display:none}.ex .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ex .lbls{display:none}.ex.ph .auto .lbl{display:none}.ex.ph .auto .lbls{display:inline}.ex.ph .top .av{display:none}.ex.ph .top h1 small{display:none}.ex.ph .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:900px){.ex .auto .lbl{display:none}.ex .auto .lbls{display:inline}.ex .top .av{display:none}.ex .top h1 small{display:none}.ex .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.ex *{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </helmet>
@@ -212,17 +213,17 @@ body{margin:0}
           <svg class="av" data-p="{{cur.persona}}" viewBox="0 0 48 48" aria-hidden="true"><g class="b"><circle cx="24" cy="24" r="21" fill="{{cur.color}}"/><g class="ex-look"><ellipse class="ex-eye" cx="18" cy="22" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 18 22)"/><ellipse class="ex-eye" cx="30" cy="21" rx="2.8" ry="4" fill="#fff" transform="rotate(-12 30 21)"/></g></g></svg>
           <h1>{{cur.name}}<small>{{cur.meta}}</small></h1>
           <span class="sp"></span>
-          <button class="auto" type="button" aria-label="Auto-check" role="switch" aria-checked="{{autoAria}}" onClick="{{toggleAuto}}"><span class="sw" style="{{swStyle}}"><i style="{{knobStyle}}"></i></span><span class="lbl">Auto-check</span></button>
+          <button class="auto" type="button" aria-label="Correção automática" role="switch" aria-checked="{{autoAria}}" onClick="{{toggleAuto}}"><span class="sw" style="{{swStyle}}"><i style="{{knobStyle}}"></i></span><span class="lbl">Correção automática</span><span class="lbls">Auto</span></button>
           <button class="pill" type="button" onClick="{{toggleGrid}}">Questões</button>
         </div>
         <div class="stage" id="exstage" onScroll="{{onScroll}}">
           <div class="q">
-            <section class="prog" aria-label="Progresso">
-              <div class="pg-top"><span class="big">{{st.pct}}%</span><span>concluído · {{st.answered}} de {{st.eligible}} questões respondíveis</span></div>
+            <details class="prog" aria-label="Progresso">
+              <summary class="pg-top"><span class="big">{{st.pct}}%</span><span>concluído · {{st.answered}} de {{st.eligible}} respondíveis · toque para ver o progresso</span></summary>
               <div class="stack" role="img" aria-label="{{st.line}}"><sc-for list="{{st.segs}}" as="sg" hint-placeholder-count="3"><i style="{{sg.style}}"></i></sc-for></div>
               <div class="tiles"><sc-for list="{{st.tiles}}" as="t" hint-placeholder-count="8"><div class="tile"><b style="{{t.style}}">{{t.value}}</b><span>{{t.label}}</span></div></sc-for></div>
               <div class="pgnote">{{st.note}}</div>
-            </section>
+            </details>
             <sc-for list="{{cards}}" as="c" hint-placeholder-count="2">
               <article class="qcard" id="{{c.dom}}" data-qn="{{c.n}}" style="--i:{{c.i}}">
                 <header class="qhead" style="--c:{{cur.color}}">
@@ -263,7 +264,7 @@ body{margin:0}
                     </sc-for>
                   </ol>
                   <div class="acts">
-                    <button class="statbtn" type="button" aria-expanded="{{c.statsAria}}" onClick="{{c.toggleStats}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Statistics</button>
+                    <button class="statbtn" type="button" aria-expanded="{{c.statsAria}}" onClick="{{c.toggleStats}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Estatísticas</button>
                     <span class="sp"></span>
                     <sc-if value="{{c.isDone}}" hint-placeholder-val="{{ false }}"><button type="button" class="redo" onClick="{{c.redo}}">Refazer</button></sc-if>
                     <sc-if value="{{c.canRespond}}" hint-placeholder-val="{{ true }}"><button type="button" class="respond" style="{{c.respStyle}}" disabled="{{c.respDisabled}}" onClick="{{c.respond}}">Responder</button></sc-if>
@@ -279,11 +280,10 @@ body{margin:0}
               </article>
             </sc-for>
             <footer class="foot2">
-              <div class="vp"><span>Página {{pageNum}} de {{pageCount}}</span><span>Questões {{rangeA}}-{{rangeB}} de {{cur.count}}</span></div>
+              <div class="vp"><span>Questão {{pageNum}} de {{pageCount}}</span></div>
               <div class="vp"><span>{{st.line}}</span></div>
               <div class="vbar"><i style="width:{{st.pctW}}"></i></div>
-              <div class="pager"><sc-for list="{{pager}}" as="p" hint-placeholder-count="7"><button type="button" aria-label="Página {{p.n}}" style="{{p.style}}" onClick="{{p.go}}">{{p.n}}</button></sc-for></div>
-              <div class="fb"><button class="pill" type="button" style="opacity:{{prevOp}}" onClick="{{prev}}">← Anteriores</button><button class="next2" type="button" style="opacity:{{nextOp}}" onClick="{{next}}">Próximas questões →</button></div>
+              <div class="fb"><button class="pill" type="button" style="opacity:{{prevOp}}" disabled="{{prevDis}}" onClick="{{prev}}">← Anterior</button><button class="next2" type="button" style="opacity:{{nextOp}}" disabled="{{nextDis}}" onClick="{{next}}">Próxima →</button></div>
             </footer>
           </div>
         </div>
@@ -328,7 +328,7 @@ class Component extends DCLogic {
     setTimeout(() => { const el = document.getElementById('qc-' + n); if (el) el.scrollIntoView({ block: 'start' }); }, 90);
   }
   renderVals() {
-    const PER = 10;
+    const PER = 1;
     const COLOR = { 'dataprev-2026': '#8b5cf6', 'ppsa-2025': '#22c55e' };
     const PERSONA = { 'dataprev-2026': 'curious', 'ppsa-2025': 'shy' };
     const rawData = this.gv('data', []);
@@ -346,7 +346,7 @@ class Component extends DCLogic {
     const goQ = (id, n) => {
       const ex = data.find(e => e.id === id); if (!ex) return;
       const pg = Math.floor((n - 1) / PER);
-      this.upd({ examId: id, page: pg, grid: false, mobileReading: true, curN: n, last: Object.assign({}, last, { [id]: n }) });
+      this.upd({ examId: id, page: pg, statsOpen: {}, grid: false, mobileReading: true, curN: n, last: Object.assign({}, last, { [id]: n }) });
       this.scrollToQ(n);
     };
     const open = (id) => (ev) => { try { const v = ev.currentTarget.querySelector('.av'); if (v && v.__ex) v.__ex.squash(); } catch (e) {} goQ(id, last[id] || 1); };
@@ -368,7 +368,7 @@ class Component extends DCLogic {
       swStyle: 'background:' + (auto ? 'var(--ex-ok)' : 'var(--ex-surface-3)'),
       knobStyle: 'left:' + (auto ? '16px' : '2px'),
       cur: { name: '', cargo: '', banca: '', meta: '', count: 0, color: '#8b5cf6', persona: 'curious' },
-      cards: [], pager: [], gridItems: [], pageNum: 1, pageCount: 1, rangeA: 0, rangeB: 0, prevOp: 1, nextOp: 1, prev: () => {}, next: () => {}, gridOpen,
+      cards: [], pager: [], gridItems: [], pageNum: 1, pageCount: 1, rangeA: 0, rangeB: 0, prevOp: 1, nextOp: 1, prevDis: false, nextDis: false, prev: () => {}, next: () => {}, gridOpen,
       st: { line: '', pct: 0, pctW: '0%', answered: 0, eligible: 0, segs: [], tiles: [], note: '' },
       jumpVal: this.gv('jumpVal', ''), jumpChange: (ev) => this.setState({ jumpVal: ev.target.value }), jumpSubmit: (ev) => { ev.preventDefault(); },
       onScroll: () => {}
@@ -395,7 +395,7 @@ class Component extends DCLogic {
       line: answered + ' respondidas · ' + hits + ' acertos · ' + miss + ' erros · ' + annulled + ' anuladas · ' + pct + '% concluído' + (corrected ? ' · ' + Math.round(hits / corrected * 100) + '% de acerto' : ''),
       note: 'Conclusão = respondidas ÷ respondíveis (sem anuladas). Aproveitamento só conta questões corrigidas com o gabarito oficial' + (noKey ? '; ' + noKey + ' resposta(s) aguardam gabarito.' : '.')
     };
-    const goPage = (p) => () => { this.upd({ page: p, grid: false, curN: p * PER + 1, last: Object.assign({}, last, { [cur0.id]: p * PER + 1 }) }); const st = document.getElementById('exstage'); if (st) st.scrollTop = 0; };
+    const goPage = (p) => () => { this.upd({ page: p, statsOpen: {}, grid: false, curN: p * PER + 1, last: Object.assign({}, last, { [cur0.id]: p * PER + 1 }) }); const st = document.getElementById('exstage'); if (st) st.scrollTop = 0; };
     const dt = cur0.date ? cur0.date.split('-') : [];
     const year = dt[0] || '';
     out.cur = { name: cur0.name, cargo: cur0.cargo, banca: cur0.banca, meta: cur0.cargo + ' · ' + cur0.banca + (dt.length ? ' · ' + dt.reverse().join('/') : ''), count: N, color: COLOR[cur0.id] || '#3b8cf5', persona: PERSONA[cur0.id] || 'curious' };
@@ -478,7 +478,7 @@ class Component extends DCLogic {
       if (found && found !== this.gv('curN', 1)) this.upd({ curN: found, last: Object.assign({}, last, { [cur0.id]: found }) });
     };
     out.pageNum = pg + 1; out.pageCount = pages; out.rangeA = a + 1; out.rangeB = b;
-    out.prevOp = pg === 0 ? 0.35 : 1; out.nextOp = pg === pages - 1 ? 0.35 : 1;
+    out.prevOp = pg === 0 ? 0.35 : 1; out.nextOp = pg === pages - 1 ? 0.35 : 1; out.prevDis = pg === 0; out.nextDis = pg === pages - 1;
     out.prev = pg === 0 ? () => {} : goPage(pg - 1);
     out.next = pg === pages - 1 ? () => {} : goPage(pg + 1);
     return out;
