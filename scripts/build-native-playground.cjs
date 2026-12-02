@@ -27,12 +27,18 @@ const escapeHtml = (s) =>
     .replaceAll('"', '&quot;');
 
 function replace(file, target, replacement) {
-  const text = read(file);
+  const original = read(file);
+  const newline = original.includes('\r\n') ? '\r\n' : '\n';
+  const text = original.replaceAll('\r\n', '\n');
   if (!text.includes(target)) throw Error(`Patch target not found in ${path.relative(upstream, file)}: ${target.slice(0, 80)}`);
-  write(file, text.replace(target, replacement));
+  write(file, text.replace(target, replacement).replaceAll('\n', newline));
 }
 
 function run(cmd, args, cwd) {
+  if (process.platform === 'win32' && cmd === 'npm') {
+    execFileSync(process.env.ComSpec || 'cmd.exe', ['/d', '/s', '/c', 'npm.cmd', ...args], { cwd, stdio: 'inherit', env: { ...process.env } });
+    return;
+  }
   execFileSync(cmd, args, { cwd, stdio: 'inherit', env: { ...process.env } });
 }
 
