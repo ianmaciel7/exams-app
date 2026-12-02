@@ -11,7 +11,7 @@ Each pattern below has a live, interactive demo in the **Motion** group of the C
 | Duration, Easing, Spring Physics | `EasingSpring` | Token easings plus a real spring simulation with curve |
 | Shape Morphing | `ShapeMorph` | Avatar forms morphing through one shared path |
 | Microinteractions | `Microinteractions` | Row, option and button feedback |
-| Component Transitions | `ComponentTransitions` | Question change, list load, mobile sheet |
+| Component Transitions | `ComponentTransitions` | Page change, list load, mobile sheet |
 | Animated Brand Identity | `AnimatedBrand` | Round characters that bob, blink, follow the pointer, squash and change state |
 | Reduced Motion and accessibility | `ReducedMotion` | Simulated and real reduced motion, with rules |
 
@@ -82,7 +82,9 @@ function morph(el, from, to, ms = 480, ease = t => 1 - Math.pow(1 - t, 3)) {
 
 | Transition | Behavior |
 | --- | --- |
-| Question change | New card slides in 14px (from the right going forward, from the left going back) with fade, 220ms ease-out |
+| Page change | The new page of questions rises 10px and fades in (`ex-page-in`, 380ms, `ex-ease-out`) after the list jumps to the top; navigation is never delayed |
+| Statistics open | The panel grows from 0 to its height (`grid-template-rows`) while fading and sliding 4px, `ex-dur-base`, `ex-ease-out`; closing reverses it |
+| Feedback in | The correction banner rises 8px and fades in (`ex-rise`, 380ms) when a question is confirmed |
 | List load | Rows rise 8px and fade in, staggered 40ms, 380ms ease-out |
 | Answer feedback | Correct option pops (scale .9 → 1.06 → 1, 380ms spring); incorrect option shakes (±4px, 240ms ease-out); eliminated and disabled fade to 50–55% in 220ms; the elimination scissors fades in on option hover in `ex-dur-fast` with `ex-ease-out` (opacity plus a 4px translate, slot reserved, no layout shift); the strike-through color fades in over `ex-dur-base` | none under reduced motion |
 | Theme switch | New theme revealed as a circle growing from the toggle button (View Transitions, 480ms ease-out); fallback is a 380ms color cross-fade; none under reduced motion |
@@ -152,7 +154,7 @@ const stop = ExamsUI.lookAt(document);  // call stop() to detach
 ## Reduced motion and accessibility
 
 - With `prefers-reduced-motion: reduce`, keyframes stop and transitions drop to about 0ms; the `.ex-reduce` class does the same for demos and tests.
-- Question changes switch content instantly; state is still shown by color, border and text.
+- Page changes, statistics and feedback switch content instantly; state is still shown by color, border and text.
 - No flashing and no motion faster than 3 times per second.
 - The focus ring (2px `ex-focus`, 2px offset) appears instantly.
 - Nothing essential is animation-only.

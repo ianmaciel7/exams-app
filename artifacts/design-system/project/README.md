@@ -67,6 +67,8 @@ const { AnimatedCharacter, ExamMark, ExamRow } = window.ExamsUI;
 - `api/components/Sidebar.md` — Sidebar
 - `api/components/AppShell.md` — AppShell
 - `api/components/QuestionNavigator.md` — QuestionNavigator
+- `api/components/Question.md` — Question
+- `api/components/Pagination.md` — Pagination
 - `api/components/NavButtons.md` — NavButtons
 - `api/components/ThemeToggle.md` — ThemeToggle
 - `api/components/Button.md` — Button

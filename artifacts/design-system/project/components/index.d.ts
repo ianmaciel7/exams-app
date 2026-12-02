@@ -36,6 +36,8 @@ export interface QuestionNavigatorProps { total: number; current: number; status
 export interface ProgressSummaryProps { total: number; correct: number; incorrect: number; recorded?: number; annulled?: number }
 export interface QuestionHeaderProps { number: number | string; position?: string; subject?: string; accentColor?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode } }
 export interface AnnulledNoticeProps { children?: React.ReactNode }
+export interface QuestionProps { id?: string; number: number | string; position?: string; subject?: string; accentColor?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode }; topic?: string; meta?: string; uid?: string; support?: { text: string; images?: string[] } | null; text: string; images?: string[]; tables?: { caption?: string; rows: string[][] }[]; annulled?: boolean; options: { key: string; text: string; image?: string; state?: "idle" | "selected" | "correct" | "incorrect" | "eliminated" | "disabled"; disabled?: boolean }[]; onPick?: (key: string) => void; onEliminate?: (key: string) => void; canRespond?: boolean; respondDisabled?: boolean; onRespond?: () => void; canRedo?: boolean; onRedo?: () => void; statsOpen?: boolean; onToggleStats?: () => void; stats?: { k: string; v: string }[]; feedback?: { status: FeedbackStatus; description?: string } | null; focused?: boolean; onFocusQuestion?: () => void }
+export interface PaginationProps { page: number; pageCount: number; onChange?: (page: number) => void; summary?: string; label?: string }
 export interface NavButtonsProps { hasPrev?: boolean; hasNext?: boolean; onPrev?: () => void; onNext?: () => void }
 export interface CharacterOptions { seed?: string | number; compact?: boolean; static?: boolean }
 export interface CharacterInstance { destroy(): void; setStatic(isStatic: boolean): void }
@@ -56,6 +58,8 @@ export interface ExamsUIAPI {
   QuestionNavigator: React.FC<QuestionNavigatorProps>;
   ProgressSummary: React.FC<ProgressSummaryProps>;
   NavButtons: React.FC<NavButtonsProps>;
+  Question: React.FC<QuestionProps>;
+  Pagination: React.FC<PaginationProps>;
   ThemeToggle: React.FC;
   lookAt(root?: ParentNode): () => void;
   getTheme(): ThemeMode;

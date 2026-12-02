@@ -31,3 +31,4 @@
 - [Mirror project memory across Serena and Claude](serena-claude-memory-sync.md)
 - [Historical global agent configuration reference](serena-global-agents-cli-global-scope.md)
 - [Historical Antigravity conversation export reference](serena-global-agy-conversation-export.md)
+- [Paginated question list (10 per page), shared Question component](question-list-pagination.md)
