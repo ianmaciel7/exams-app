@@ -5,7 +5,7 @@ It composes `QuestionHeader`, `Badge`, `Option` (with the elimination scissors),
 | Region | Content |
 | --- | --- |
 | Header | Official number, position, subject and status |
-| Metadata | Topic and subtopic, differing exam metadata and the question id (exam-level metadata is shown once above the list) |
+| Metadata | Two trails of related-object links with previews (see `QuestionHeader`); the technical question id is not shown |
 | Content | Base text (expanded `<details>`), statement, images and tables exactly as in the exam |
 | Options | `Option` with the scissors at the left (hover, focus, touch) |
 | Actions | Estatísticas, Refazer, Responder |

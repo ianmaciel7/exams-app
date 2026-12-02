@@ -19,11 +19,15 @@ export interface QuestionProps {
   subject?: string;
   accentColor?: string;
   status?: { tone: "neutral" | "correct" | "incorrect" | "info" | "warning" | "accent"; label: string; icon?: React.ReactNode };
-  /** Topic and subtopic (e.g. "Assunto › Subassunto"). */
+  /** Related-object trails (exam context; discipline › topic › subtopic) rendered by QuestionHeader as links with previews. When present, `topic`, `meta` and `uid` are not shown. */
+  trails?: { label: string; items: import("../EntityTrail/EntityTrail").EntityRef[] }[];
+  /** Preview model for an entity id, or null when there is no destination. */
+  resolveEntity?: (id: string) => import("../EntityPreview/EntityPreview").EntityPreviewModel | null;
+  /** @deprecated Legacy string metadata, shown only without `trails`. */
   topic?: string;
-  /** Metadata that differs from the exam-level metadata (year, banca, órgão, cargo, prova). */
+  /** @deprecated Legacy string metadata, shown only without `trails`. */
   meta?: string;
-  /** Stable question id. */
+  /** Stable question id (legacy display; the technical id is not shown with `trails`). */
   uid?: string;
   /** Base text and its images, expanded by default. */
   support?: { text: string; images?: string[] } | null;

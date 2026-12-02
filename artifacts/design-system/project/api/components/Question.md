@@ -14,7 +14,8 @@
 | `number` | `number \| string` | Official question number. |
 | `position?` | `string` | e.g. "14 / 70". |
 | `subject?`, `accentColor?`, `status?` | | Header pills. |
-| `topic?`, `meta?`, `uid?` | `string` | Topic, differing exam metadata and question id. |
+| `trails?`, `resolveEntity?` | see QuestionHeader | Related-object links (exam context; discipline › topic › subtopic) with previews. |
+| `topic?`, `meta?`, `uid?` | `string` | Deprecated string metadata, shown only without `trails`. |
 | `support?` | `{ text; images? } \| null` | Base text, expanded by default. |
 | `text`, `images?`, `tables?` | | Statement content, word for word. |
 | `annulled?` | `boolean` | Shows the annulled notice; options are locked. |
@@ -35,7 +36,7 @@ It composes `QuestionHeader`, `Badge`, `Option` (with the elimination scissors),
 | Region | Content |
 | --- | --- |
 | Header | Official number, position, subject and status |
-| Metadata | Topic and subtopic, differing exam metadata and the question id (exam-level metadata is shown once above the list) |
+| Metadata | Two trails of related-object links with previews (see `QuestionHeader`); the technical question id is not shown |
 | Content | Base text (expanded `<details>`), statement, images and tables exactly as in the exam |
 | Options | `Option` with the scissors at the left (hover, focus, touch) |
 | Actions | Estatísticas, Refazer, Responder |

@@ -1,0 +1,3715 @@
+{
+ "version": 1,
+ "generatedFrom": "artifacts/prototype/data/*.js",
+ "items": {
+  "concurso:dataprev-2026": {
+   "type": "concurso",
+   "name": "DATAPREV 2026",
+   "year": 2026,
+   "date": "2026-10-11",
+   "rel": {
+    "banca": [
+     "banca:fgv"
+    ],
+    "orgao": [
+     "orgao:dataprev"
+    ],
+    "provas": [
+     "prova:dataprev-2026:prova-objetiva-tipo-1-tarde"
+    ],
+    "cargos": [
+     "cargo:analista-de-tecnologia-da-informacao"
+    ]
+   }
+  },
+  "banca:fgv": {
+   "type": "banca",
+   "name": "FGV",
+   "rel": {
+    "concursos": [
+     "concurso:dataprev-2026"
+    ]
+   }
+  },
+  "orgao:dataprev": {
+   "type": "orgao",
+   "name": "DATAPREV",
+   "fullName": "Empresa de Tecnologia e Informações da Previdência",
+   "rel": {
+    "concursos": [
+     "concurso:dataprev-2026"
+    ]
+   }
+  },
+  "cargo:analista-de-tecnologia-da-informacao": {
+   "type": "cargo",
+   "name": "Analista de Tecnologia da Informação",
+   "rel": {
+    "provas": [
+     "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+     "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303"
+    ],
+    "especialidades": [
+     "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+     "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas"
+    ],
+    "concursos": [
+     "concurso:dataprev-2026",
+     "concurso:ppsa-2025"
+    ]
+   }
+  },
+  "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software": {
+   "type": "especialidade",
+   "name": "Desenvolvimento de Software",
+   "rel": {
+    "provas": [
+     "prova:dataprev-2026:prova-objetiva-tipo-1-tarde"
+    ],
+    "cargo": [
+     "cargo:analista-de-tecnologia-da-informacao"
+    ]
+   }
+  },
+  "prova:dataprev-2026:prova-objetiva-tipo-1-tarde": {
+   "type": "prova",
+   "name": "Prova objetiva — Tipo 1 (tarde)",
+   "rel": {
+    "concurso": [
+     "concurso:dataprev-2026"
+    ],
+    "cargo": [
+     "cargo:analista-de-tecnologia-da-informacao"
+    ],
+    "especialidade": [
+     "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software"
+    ]
+   }
+  },
+  "disciplina:lingua-portuguesa": {
+   "type": "disciplina",
+   "name": "Língua Portuguesa",
+   "rel": {
+    "assuntos": [
+     "assunto:lingua-portuguesa:interpretacao-de-texto",
+     "assunto:lingua-portuguesa:gramatica",
+     "assunto:lingua-portuguesa:coesao-e-coerencia",
+     "assunto:lingua-portuguesa:semantica-e-estilo",
+     "assunto:lingua-portuguesa:estrutura-do-texto",
+     "assunto:lingua-portuguesa:sintaxe",
+     "assunto:lingua-portuguesa:tipologia-textual",
+     "assunto:lingua-portuguesa:morfologia"
+    ]
+   }
+  },
+  "assunto:lingua-portuguesa:interpretacao-de-texto": {
+   "type": "assunto",
+   "name": "Interpretação de texto",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ],
+    "subassuntos": [
+     "subassunto:lingua-portuguesa:interpretacao-de-texto:analise-de-afirmacoes-sobre-o-texto",
+     "subassunto:lingua-portuguesa:interpretacao-de-texto:analise-linguistica-de-trecho",
+     "subassunto:lingua-portuguesa:interpretacao-de-texto:analise-linguistica",
+     "subassunto:lingua-portuguesa:interpretacao-de-texto:vocabulario-antonimo",
+     "subassunto:lingua-portuguesa:interpretacao-de-texto:sintese-do-texto"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:interpretacao-de-texto:analise-de-afirmacoes-sobre-o-texto": {
+   "type": "subassunto",
+   "name": "Análise de afirmações sobre o texto",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:interpretacao-de-texto"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:interpretacao-de-texto:analise-linguistica-de-trecho": {
+   "type": "subassunto",
+   "name": "Análise linguística de trecho",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:interpretacao-de-texto"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "assunto:lingua-portuguesa:gramatica": {
+   "type": "assunto",
+   "name": "Gramática",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ],
+    "subassuntos": [
+     "subassunto:lingua-portuguesa:gramatica:pronomes-demonstrativos",
+     "subassunto:lingua-portuguesa:gramatica:correcao-gramatical",
+     "subassunto:lingua-portuguesa:gramatica:pontuacao",
+     "subassunto:lingua-portuguesa:gramatica:conjugacao-verbal",
+     "subassunto:lingua-portuguesa:gramatica:classe-de-palavras-locucao-conjuntiva",
+     "subassunto:lingua-portuguesa:gramatica:null",
+     "subassunto:lingua-portuguesa:gramatica:concordancia-verbal"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:gramatica:pronomes-demonstrativos": {
+   "type": "subassunto",
+   "name": "Pronomes demonstrativos",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:gramatica"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:interpretacao-de-texto:analise-linguistica": {
+   "type": "subassunto",
+   "name": "Análise linguística",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:interpretacao-de-texto"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:gramatica:correcao-gramatical": {
+   "type": "subassunto",
+   "name": "Correção gramatical",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:gramatica"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "assunto:lingua-portuguesa:coesao-e-coerencia": {
+   "type": "assunto",
+   "name": "Coesão e coerência",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ],
+    "subassuntos": [
+     "subassunto:lingua-portuguesa:coesao-e-coerencia:texto-coerente",
+     "subassunto:lingua-portuguesa:coesao-e-coerencia:referenciacao"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:coesao-e-coerencia:texto-coerente": {
+   "type": "subassunto",
+   "name": "Texto coerente",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:coesao-e-coerencia"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:coesao-e-coerencia:referenciacao": {
+   "type": "subassunto",
+   "name": "Referenciação",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:coesao-e-coerencia"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "assunto:lingua-portuguesa:semantica-e-estilo": {
+   "type": "assunto",
+   "name": "Semântica e estilo",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ],
+    "subassuntos": [
+     "subassunto:lingua-portuguesa:semantica-e-estilo:repeticao-de-palavras"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:semantica-e-estilo:repeticao-de-palavras": {
+   "type": "subassunto",
+   "name": "Repetição de palavras",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:semantica-e-estilo"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "assunto:lingua-portuguesa:estrutura-do-texto": {
+   "type": "assunto",
+   "name": "Estrutura do texto",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ],
+    "subassuntos": [
+     "subassunto:lingua-portuguesa:estrutura-do-texto:organizacao-textual"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:estrutura-do-texto:organizacao-textual": {
+   "type": "subassunto",
+   "name": "Organização textual",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:estrutura-do-texto"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "assunto:lingua-portuguesa:sintaxe": {
+   "type": "assunto",
+   "name": "Sintaxe",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ],
+    "subassuntos": [
+     "subassunto:lingua-portuguesa:sintaxe:funcoes-sintaticas"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:sintaxe:funcoes-sintaticas": {
+   "type": "subassunto",
+   "name": "Funções sintáticas",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:sintaxe"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "assunto:lingua-portuguesa:tipologia-textual": {
+   "type": "assunto",
+   "name": "Tipologia textual",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ],
+    "subassuntos": [
+     "subassunto:lingua-portuguesa:tipologia-textual:classificacao-quanto-a-estrutura"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:tipologia-textual:classificacao-quanto-a-estrutura": {
+   "type": "subassunto",
+   "name": "Classificação quanto à estrutura",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:tipologia-textual"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "assunto:lingua-portuguesa:morfologia": {
+   "type": "assunto",
+   "name": "Morfologia",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ],
+    "subassuntos": [
+     "subassunto:lingua-portuguesa:morfologia:adjetivos"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:morfologia:adjetivos": {
+   "type": "subassunto",
+   "name": "Adjetivos",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:morfologia"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "disciplina:lingua-inglesa": {
+   "type": "disciplina",
+   "name": "Língua Inglesa",
+   "rel": {
+    "assuntos": [
+     "assunto:lingua-inglesa:reading-comprehension",
+     "assunto:lingua-inglesa:vocabulary",
+     "assunto:lingua-inglesa:grammar"
+    ]
+   }
+  },
+  "assunto:lingua-inglesa:reading-comprehension": {
+   "type": "assunto",
+   "name": "Reading comprehension",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ],
+    "subassuntos": [
+     "subassunto:lingua-inglesa:reading-comprehension:text-i",
+     "subassunto:lingua-inglesa:reading-comprehension:figuras-de-linguagem",
+     "subassunto:lingua-inglesa:reading-comprehension:vocabulario",
+     "subassunto:lingua-inglesa:reading-comprehension:text-ii",
+     "subassunto:lingua-inglesa:reading-comprehension:text-iii",
+     "subassunto:lingua-inglesa:reading-comprehension:null"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:reading-comprehension:text-i": {
+   "type": "subassunto",
+   "name": "Text I",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:reading-comprehension"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:reading-comprehension:figuras-de-linguagem": {
+   "type": "subassunto",
+   "name": "Figuras de linguagem",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:reading-comprehension"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:reading-comprehension:vocabulario": {
+   "type": "subassunto",
+   "name": "Vocabulário",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:reading-comprehension"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "assunto:lingua-inglesa:vocabulary": {
+   "type": "assunto",
+   "name": "Vocabulary",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ],
+    "subassuntos": [
+     "subassunto:lingua-inglesa:vocabulary:phrasal-verbs",
+     "subassunto:lingua-inglesa:vocabulary:vocabulario-em-contexto"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:vocabulary:phrasal-verbs": {
+   "type": "subassunto",
+   "name": "Phrasal verbs",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:vocabulary"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:reading-comprehension:text-ii": {
+   "type": "subassunto",
+   "name": "Text II",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:reading-comprehension"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:vocabulary:vocabulario-em-contexto": {
+   "type": "subassunto",
+   "name": "Vocabulário em contexto",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:vocabulary"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:reading-comprehension:text-iii": {
+   "type": "subassunto",
+   "name": "Text III",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:reading-comprehension"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "disciplina:raciocinio-logico-matematico": {
+   "type": "disciplina",
+   "name": "Raciocínio lógico-matemático",
+   "rel": {
+    "assuntos": [
+     "assunto:raciocinio-logico-matematico:logica-proposicional",
+     "assunto:raciocinio-logico-matematico:logica",
+     "assunto:raciocinio-logico-matematico:raciocinio-matematico"
+    ]
+   }
+  },
+  "assunto:raciocinio-logico-matematico:logica-proposicional": {
+   "type": "assunto",
+   "name": "Lógica proposicional",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:raciocinio-logico-matematico"
+    ],
+    "subassuntos": [
+     "subassunto:raciocinio-logico-matematico:logica-proposicional:equivalencias",
+     "subassunto:raciocinio-logico-matematico:logica-proposicional:traducao-simbolica"
+    ]
+   }
+  },
+  "subassunto:raciocinio-logico-matematico:logica-proposicional:equivalencias": {
+   "type": "subassunto",
+   "name": "Equivalências",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:raciocinio-logico-matematico:logica-proposicional"
+    ],
+    "disciplina": [
+     "disciplina:raciocinio-logico-matematico"
+    ]
+   }
+  },
+  "assunto:raciocinio-logico-matematico:logica": {
+   "type": "assunto",
+   "name": "Lógica",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:raciocinio-logico-matematico"
+    ],
+    "subassuntos": [
+     "subassunto:raciocinio-logico-matematico:logica:argumentacao-condicional",
+     "subassunto:raciocinio-logico-matematico:logica:negacao-de-proposicoes-quantificadas"
+    ]
+   }
+  },
+  "subassunto:raciocinio-logico-matematico:logica:argumentacao-condicional": {
+   "type": "subassunto",
+   "name": "Argumentação condicional",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:raciocinio-logico-matematico:logica"
+    ],
+    "disciplina": [
+     "disciplina:raciocinio-logico-matematico"
+    ]
+   }
+  },
+  "assunto:raciocinio-logico-matematico:raciocinio-matematico": {
+   "type": "assunto",
+   "name": "Raciocínio matemático",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:raciocinio-logico-matematico"
+    ],
+    "subassuntos": [
+     "subassunto:raciocinio-logico-matematico:raciocinio-matematico:problemas-de-contagem"
+    ]
+   }
+  },
+  "subassunto:raciocinio-logico-matematico:raciocinio-matematico:problemas-de-contagem": {
+   "type": "subassunto",
+   "name": "Problemas de contagem",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:raciocinio-logico-matematico:raciocinio-matematico"
+    ],
+    "disciplina": [
+     "disciplina:raciocinio-logico-matematico"
+    ]
+   }
+  },
+  "subassunto:raciocinio-logico-matematico:logica-proposicional:traducao-simbolica": {
+   "type": "subassunto",
+   "name": "Tradução simbólica",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:raciocinio-logico-matematico:logica-proposicional"
+    ],
+    "disciplina": [
+     "disciplina:raciocinio-logico-matematico"
+    ]
+   }
+  },
+  "subassunto:raciocinio-logico-matematico:logica:negacao-de-proposicoes-quantificadas": {
+   "type": "subassunto",
+   "name": "Negação de proposições quantificadas",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:raciocinio-logico-matematico:logica"
+    ],
+    "disciplina": [
+     "disciplina:raciocinio-logico-matematico"
+    ]
+   }
+  },
+  "disciplina:atualidades-e-inteligencia-artificial": {
+   "type": "disciplina",
+   "name": "Atualidades e Inteligência Artificial",
+   "rel": {
+    "assuntos": [
+     "assunto:atualidades-e-inteligencia-artificial:atualidades",
+     "assunto:atualidades-e-inteligencia-artificial:inteligencia-artificial"
+    ]
+   }
+  },
+  "assunto:atualidades-e-inteligencia-artificial:atualidades": {
+   "type": "assunto",
+   "name": "Atualidades",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:atualidades-e-inteligencia-artificial"
+    ],
+    "subassuntos": [
+     "subassunto:atualidades-e-inteligencia-artificial:atualidades:impactos-ambientais-de-data-centers",
+     "subassunto:atualidades-e-inteligencia-artificial:atualidades:geopolitica",
+     "subassunto:atualidades-e-inteligencia-artificial:atualidades:comercio-internacional"
+    ]
+   }
+  },
+  "subassunto:atualidades-e-inteligencia-artificial:atualidades:impactos-ambientais-de-data-centers": {
+   "type": "subassunto",
+   "name": "Impactos ambientais de data centers",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:atualidades-e-inteligencia-artificial:atualidades"
+    ],
+    "disciplina": [
+     "disciplina:atualidades-e-inteligencia-artificial"
+    ]
+   }
+  },
+  "subassunto:atualidades-e-inteligencia-artificial:atualidades:geopolitica": {
+   "type": "subassunto",
+   "name": "Geopolítica",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:atualidades-e-inteligencia-artificial:atualidades"
+    ],
+    "disciplina": [
+     "disciplina:atualidades-e-inteligencia-artificial"
+    ]
+   }
+  },
+  "subassunto:atualidades-e-inteligencia-artificial:atualidades:comercio-internacional": {
+   "type": "subassunto",
+   "name": "Comércio internacional",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:atualidades-e-inteligencia-artificial:atualidades"
+    ],
+    "disciplina": [
+     "disciplina:atualidades-e-inteligencia-artificial"
+    ]
+   }
+  },
+  "assunto:atualidades-e-inteligencia-artificial:inteligencia-artificial": {
+   "type": "assunto",
+   "name": "Inteligência Artificial",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:atualidades-e-inteligencia-artificial"
+    ],
+    "subassuntos": [
+     "subassunto:atualidades-e-inteligencia-artificial:inteligencia-artificial:conceitos-de-ia",
+     "subassunto:atualidades-e-inteligencia-artificial:inteligencia-artificial:modelos-de-linguagem-llm",
+     "subassunto:atualidades-e-inteligencia-artificial:inteligencia-artificial:aprendizado-de-maquina"
+    ]
+   }
+  },
+  "subassunto:atualidades-e-inteligencia-artificial:inteligencia-artificial:conceitos-de-ia": {
+   "type": "subassunto",
+   "name": "Conceitos de IA",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:atualidades-e-inteligencia-artificial:inteligencia-artificial"
+    ],
+    "disciplina": [
+     "disciplina:atualidades-e-inteligencia-artificial"
+    ]
+   }
+  },
+  "subassunto:atualidades-e-inteligencia-artificial:inteligencia-artificial:modelos-de-linguagem-llm": {
+   "type": "subassunto",
+   "name": "Modelos de linguagem (LLM)",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:atualidades-e-inteligencia-artificial:inteligencia-artificial"
+    ],
+    "disciplina": [
+     "disciplina:atualidades-e-inteligencia-artificial"
+    ]
+   }
+  },
+  "subassunto:atualidades-e-inteligencia-artificial:inteligencia-artificial:aprendizado-de-maquina": {
+   "type": "subassunto",
+   "name": "Aprendizado de máquina",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:atualidades-e-inteligencia-artificial:inteligencia-artificial"
+    ],
+    "disciplina": [
+     "disciplina:atualidades-e-inteligencia-artificial"
+    ]
+   }
+  },
+  "disciplina:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados": {
+   "type": "disciplina",
+   "name": "Legislação Acerca de Segurança da Informação e Proteção de Dados",
+   "rel": {
+    "assuntos": [
+     "assunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao"
+    ]
+   }
+  },
+  "assunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao": {
+   "type": "assunto",
+   "name": "Legislação",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados"
+    ],
+    "subassuntos": [
+     "subassunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao:acesso-a-informacao-e-lgpd",
+     "subassunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao:crimes-ciberneticos-lei-12-737-2012",
+     "subassunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao:marco-civil-da-internet",
+     "subassunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao:lgpd"
+    ]
+   }
+  },
+  "subassunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao:acesso-a-informacao-e-lgpd": {
+   "type": "subassunto",
+   "name": "Acesso à informação e LGPD",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao"
+    ],
+    "disciplina": [
+     "disciplina:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados"
+    ]
+   }
+  },
+  "subassunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao:crimes-ciberneticos-lei-12-737-2012": {
+   "type": "subassunto",
+   "name": "Crimes cibernéticos (Lei 12.737/2012)",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao"
+    ],
+    "disciplina": [
+     "disciplina:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados"
+    ]
+   }
+  },
+  "subassunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao:marco-civil-da-internet": {
+   "type": "subassunto",
+   "name": "Marco Civil da Internet",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao"
+    ],
+    "disciplina": [
+     "disciplina:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados"
+    ]
+   }
+  },
+  "subassunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao:lgpd": {
+   "type": "subassunto",
+   "name": "LGPD",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao"
+    ],
+    "disciplina": [
+     "disciplina:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados"
+    ]
+   }
+  },
+  "disciplina:conhecimentos-especificos": {
+   "type": "disciplina",
+   "name": "Conhecimentos Específicos",
+   "rel": {
+    "assuntos": [
+     "assunto:conhecimentos-especificos:seguranca-da-informacao",
+     "assunto:conhecimentos-especificos:banco-de-dados",
+     "assunto:conhecimentos-especificos:engenharia-de-software",
+     "assunto:conhecimentos-especificos:arquitetura-de-software",
+     "assunto:conhecimentos-especificos:desenvolvimento-java",
+     "assunto:conhecimentos-especificos:business-intelligence",
+     "assunto:conhecimentos-especificos:processos-de-negocio",
+     "assunto:conhecimentos-especificos:gestao-de-projetos",
+     "assunto:conhecimentos-especificos:governanca-de-ti",
+     "assunto:conhecimentos-especificos:gestao-de-riscos-de-ti",
+     "assunto:conhecimentos-especificos:programacao-web",
+     "assunto:conhecimentos-especificos:algoritmos",
+     "assunto:conhecimentos-especificos:programacao",
+     "assunto:conhecimentos-especificos:legislacao",
+     "assunto:conhecimentos-especificos:ferramentas",
+     "assunto:conhecimentos-especificos:computacao",
+     "assunto:conhecimentos-especificos:redes",
+     "assunto:conhecimentos-especificos:sistemas-de-informacao"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:seguranca-da-informacao": {
+   "type": "assunto",
+   "name": "Segurança da informação",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:seguranca-da-informacao:incidentes-e-controles",
+     "subassunto:conhecimentos-especificos:seguranca-da-informacao:iso-iec-27001-e-27002",
+     "subassunto:conhecimentos-especificos:seguranca-da-informacao:controle-de-acesso-e-sso",
+     "subassunto:conhecimentos-especificos:seguranca-da-informacao:owasp-top-10",
+     "subassunto:conhecimentos-especificos:seguranca-da-informacao:testes-de-seguranca-sast",
+     "subassunto:conhecimentos-especificos:seguranca-da-informacao:null",
+     "subassunto:conhecimentos-especificos:seguranca-da-informacao:classificacao-da-informacao"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:seguranca-da-informacao:incidentes-e-controles": {
+   "type": "subassunto",
+   "name": "Incidentes e controles",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:seguranca-da-informacao"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:seguranca-da-informacao:iso-iec-27001-e-27002": {
+   "type": "subassunto",
+   "name": "ISO/IEC 27001 e 27002",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:seguranca-da-informacao"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:seguranca-da-informacao:controle-de-acesso-e-sso": {
+   "type": "subassunto",
+   "name": "Controle de acesso e SSO",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:seguranca-da-informacao"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:seguranca-da-informacao:owasp-top-10": {
+   "type": "subassunto",
+   "name": "OWASP Top 10",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:seguranca-da-informacao"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:seguranca-da-informacao:testes-de-seguranca-sast": {
+   "type": "subassunto",
+   "name": "Testes de segurança (SAST)",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:seguranca-da-informacao"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:banco-de-dados": {
+   "type": "assunto",
+   "name": "Banco de dados",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:banco-de-dados:normalizacao-2fn",
+     "subassunto:conhecimentos-especificos:banco-de-dados:integridade-referencial-sql",
+     "subassunto:conhecimentos-especificos:banco-de-dados:metadados-em-data-warehouse",
+     "subassunto:conhecimentos-especificos:banco-de-dados:modelo-dimensional",
+     "subassunto:conhecimentos-especificos:banco-de-dados:nosql",
+     "subassunto:conhecimentos-especificos:banco-de-dados:sql-update-com-subconsulta",
+     "subassunto:conhecimentos-especificos:banco-de-dados:modelagem-conceitual",
+     "subassunto:conhecimentos-especificos:banco-de-dados:modelo-entidade-relacionamento",
+     "subassunto:conhecimentos-especificos:banco-de-dados:sgbd-e-arquitetura-ansi-sparc",
+     "subassunto:conhecimentos-especificos:banco-de-dados:olap"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:banco-de-dados:normalizacao-2fn": {
+   "type": "subassunto",
+   "name": "Normalização (2FN)",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:banco-de-dados"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:banco-de-dados:integridade-referencial-sql": {
+   "type": "subassunto",
+   "name": "Integridade referencial (SQL)",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:banco-de-dados"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:banco-de-dados:metadados-em-data-warehouse": {
+   "type": "subassunto",
+   "name": "Metadados em data warehouse",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:banco-de-dados"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:banco-de-dados:modelo-dimensional": {
+   "type": "subassunto",
+   "name": "Modelo dimensional",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:banco-de-dados"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:banco-de-dados:nosql": {
+   "type": "subassunto",
+   "name": "NoSQL",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:banco-de-dados"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:banco-de-dados:sql-update-com-subconsulta": {
+   "type": "subassunto",
+   "name": "SQL (UPDATE com subconsulta)",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:banco-de-dados"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:banco-de-dados:modelagem-conceitual": {
+   "type": "subassunto",
+   "name": "Modelagem conceitual",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:banco-de-dados"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:engenharia-de-software": {
+   "type": "assunto",
+   "name": "Engenharia de software",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:engenharia-de-software:kanban",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:engenharia-de-requisitos",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:elicitacao-de-requisitos",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:praticas-ageis-tdd-bdd",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:analise-estatica-de-codigo",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:testes-unitarios-com-junit",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:testes-de-software",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:prototipacao",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:bdd",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:design-thinking",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:gerencia-de-configuracao",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:ciclo-de-vida",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:metodologias-tradicionais-e-ageis",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:devops",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:automacao-de-testes",
+     "subassunto:conhecimentos-especificos:engenharia-de-software:qualidade-de-software"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:kanban": {
+   "type": "subassunto",
+   "name": "Kanban",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:engenharia-de-requisitos": {
+   "type": "subassunto",
+   "name": "Engenharia de requisitos",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:elicitacao-de-requisitos": {
+   "type": "subassunto",
+   "name": "Elicitação de requisitos",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:praticas-ageis-tdd-bdd": {
+   "type": "subassunto",
+   "name": "Práticas ágeis (TDD/BDD)",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:analise-estatica-de-codigo": {
+   "type": "subassunto",
+   "name": "Análise estática de código",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:arquitetura-de-software": {
+   "type": "assunto",
+   "name": "Arquitetura de software",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:arquitetura-de-software:soa",
+     "subassunto:conhecimentos-especificos:arquitetura-de-software:arquitetura-orientada-a-eventos",
+     "subassunto:conhecimentos-especificos:arquitetura-de-software:rest",
+     "subassunto:conhecimentos-especificos:arquitetura-de-software:microsservicos",
+     "subassunto:conhecimentos-especificos:arquitetura-de-software:apis",
+     "subassunto:conhecimentos-especificos:arquitetura-de-software:null",
+     "subassunto:conhecimentos-especificos:arquitetura-de-software:cloud-native"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:arquitetura-de-software:soa": {
+   "type": "subassunto",
+   "name": "SOA",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:arquitetura-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:testes-unitarios-com-junit": {
+   "type": "subassunto",
+   "name": "Testes unitários com JUnit",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:desenvolvimento-java": {
+   "type": "assunto",
+   "name": "Desenvolvimento Java",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:desenvolvimento-java:jpa-e-hibernate",
+     "subassunto:conhecimentos-especificos:desenvolvimento-java:expressoes-lambda"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:desenvolvimento-java:jpa-e-hibernate": {
+   "type": "subassunto",
+   "name": "JPA e Hibernate",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:desenvolvimento-java"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:desenvolvimento-java:expressoes-lambda": {
+   "type": "subassunto",
+   "name": "Expressões lambda",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:desenvolvimento-java"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:business-intelligence": {
+   "type": "assunto",
+   "name": "Business Intelligence",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:business-intelligence:indicadores-e-mineracao-de-dados",
+     "subassunto:conhecimentos-especificos:business-intelligence:etl-e-data-warehouse",
+     "subassunto:conhecimentos-especificos:business-intelligence:regras-de-associacao"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:business-intelligence:indicadores-e-mineracao-de-dados": {
+   "type": "subassunto",
+   "name": "Indicadores e mineração de dados",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:business-intelligence"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:business-intelligence:etl-e-data-warehouse": {
+   "type": "subassunto",
+   "name": "ETL e data warehouse",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:business-intelligence"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:business-intelligence:regras-de-associacao": {
+   "type": "subassunto",
+   "name": "Regras de associação",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:business-intelligence"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:processos-de-negocio": {
+   "type": "assunto",
+   "name": "Processos de negócio",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:processos-de-negocio:gestao-e-modelagem",
+     "subassunto:conhecimentos-especificos:processos-de-negocio:bpmn"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:processos-de-negocio:gestao-e-modelagem": {
+   "type": "subassunto",
+   "name": "Gestão e modelagem",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:processos-de-negocio"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:processos-de-negocio:bpmn": {
+   "type": "subassunto",
+   "name": "BPMN",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:processos-de-negocio"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:gestao-de-projetos": {
+   "type": "assunto",
+   "name": "Gestão de projetos",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:gestao-de-projetos:pmbok",
+     "subassunto:conhecimentos-especificos:gestao-de-projetos:metodologias-ageis",
+     "subassunto:conhecimentos-especificos:gestao-de-projetos:mvp"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:gestao-de-projetos:pmbok": {
+   "type": "subassunto",
+   "name": "PMBOK",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:gestao-de-projetos"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:governanca-de-ti": {
+   "type": "assunto",
+   "name": "Governança de TI",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:governanca-de-ti:itil-4",
+     "subassunto:conhecimentos-especificos:governanca-de-ti:cobit-itil-e-pmbok",
+     "subassunto:conhecimentos-especificos:governanca-de-ti:null",
+     "subassunto:conhecimentos-especificos:governanca-de-ti:auditoria-de-sistemas"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:governanca-de-ti:itil-4": {
+   "type": "subassunto",
+   "name": "ITIL 4",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:governanca-de-ti"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:governanca-de-ti:cobit-itil-e-pmbok": {
+   "type": "subassunto",
+   "name": "COBIT, ITIL e PMBOK",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:governanca-de-ti"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:gestao-de-riscos-de-ti": {
+   "type": "assunto",
+   "name": "Gestão de riscos de TI",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:gestao-de-riscos-de-ti:conceitos-basicos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:gestao-de-riscos-de-ti:conceitos-basicos": {
+   "type": "subassunto",
+   "name": "Conceitos básicos",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:gestao-de-riscos-de-ti"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "concurso:ppsa-2025": {
+   "type": "concurso",
+   "name": "PPSA 2025",
+   "year": 2025,
+   "date": "2025-06-29",
+   "rel": {
+    "banca": [
+     "banca:idcap"
+    ],
+    "orgao": [
+     "orgao:ppsa"
+    ],
+    "provas": [
+     "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303"
+    ],
+    "cargos": [
+     "cargo:analista-de-tecnologia-da-informacao"
+    ]
+   }
+  },
+  "banca:idcap": {
+   "type": "banca",
+   "name": "IDCAP",
+   "rel": {
+    "concursos": [
+     "concurso:ppsa-2025"
+    ]
+   }
+  },
+  "orgao:ppsa": {
+   "type": "orgao",
+   "name": "PPSA",
+   "fullName": "Pré-Sal Petróleo S.A.",
+   "rel": {
+    "concursos": [
+     "concurso:ppsa-2025"
+    ]
+   }
+  },
+  "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas": {
+   "type": "especialidade",
+   "name": "Desenvolvimento de Sistemas",
+   "rel": {
+    "provas": [
+     "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303"
+    ],
+    "cargo": [
+     "cargo:analista-de-tecnologia-da-informacao"
+    ]
+   }
+  },
+  "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303": {
+   "type": "prova",
+   "name": "Prova objetiva — Edital 001/2025 (cargo 303)",
+   "rel": {
+    "concurso": [
+     "concurso:ppsa-2025"
+    ],
+    "cargo": [
+     "cargo:analista-de-tecnologia-da-informacao"
+    ],
+    "especialidade": [
+     "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:interpretacao-de-texto:vocabulario-antonimo": {
+   "type": "subassunto",
+   "name": "Vocabulário (antônimo)",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:interpretacao-de-texto"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:gramatica:pontuacao": {
+   "type": "subassunto",
+   "name": "Pontuação",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:gramatica"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:gramatica:conjugacao-verbal": {
+   "type": "subassunto",
+   "name": "Conjugação verbal",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:gramatica"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:gramatica:classe-de-palavras-locucao-conjuntiva": {
+   "type": "subassunto",
+   "name": "Classe de palavras (locução conjuntiva)",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:gramatica"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:interpretacao-de-texto:sintese-do-texto": {
+   "type": "subassunto",
+   "name": "Síntese do texto",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:interpretacao-de-texto"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:gramatica:null": {
+   "type": "subassunto",
+   "name": null,
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:gramatica"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "subassunto:lingua-portuguesa:gramatica:concordancia-verbal": {
+   "type": "subassunto",
+   "name": "Concordância verbal",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-portuguesa:gramatica"
+    ],
+    "disciplina": [
+     "disciplina:lingua-portuguesa"
+    ]
+   }
+  },
+  "assunto:lingua-inglesa:grammar": {
+   "type": "assunto",
+   "name": "Grammar",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ],
+    "subassuntos": [
+     "subassunto:lingua-inglesa:grammar:formacao-de-expressoes",
+     "subassunto:lingua-inglesa:grammar:pronomes-relativos",
+     "subassunto:lingua-inglesa:grammar:passive-voice",
+     "subassunto:lingua-inglesa:grammar:ordem-das-palavras-em-interrogativas",
+     "subassunto:lingua-inglesa:grammar:discurso-direto-e-indireto",
+     "subassunto:lingua-inglesa:grammar:substantivos-contaveis-e-incontaveis",
+     "subassunto:lingua-inglesa:grammar:concordancia-sujeito-verbo"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:grammar:formacao-de-expressoes": {
+   "type": "subassunto",
+   "name": "Formação de expressões",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:grammar"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:reading-comprehension:null": {
+   "type": "subassunto",
+   "name": null,
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:reading-comprehension"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:grammar:pronomes-relativos": {
+   "type": "subassunto",
+   "name": "Pronomes relativos",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:grammar"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:grammar:passive-voice": {
+   "type": "subassunto",
+   "name": "Passive voice",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:grammar"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:grammar:ordem-das-palavras-em-interrogativas": {
+   "type": "subassunto",
+   "name": "Ordem das palavras em interrogativas",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:grammar"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:grammar:discurso-direto-e-indireto": {
+   "type": "subassunto",
+   "name": "Discurso direto e indireto",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:grammar"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:grammar:substantivos-contaveis-e-incontaveis": {
+   "type": "subassunto",
+   "name": "Substantivos contáveis e incontáveis",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:grammar"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "subassunto:lingua-inglesa:grammar:concordancia-sujeito-verbo": {
+   "type": "subassunto",
+   "name": "Concordância sujeito-verbo",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:lingua-inglesa:grammar"
+    ],
+    "disciplina": [
+     "disciplina:lingua-inglesa"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:arquitetura-de-software:arquitetura-orientada-a-eventos": {
+   "type": "subassunto",
+   "name": "Arquitetura orientada a eventos",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:arquitetura-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:testes-de-software": {
+   "type": "subassunto",
+   "name": "Testes de software",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:programacao-web": {
+   "type": "assunto",
+   "name": "Programação web",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:programacao-web:javascript",
+     "subassunto:conhecimentos-especificos:programacao-web:padroes-w3c",
+     "subassunto:conhecimentos-especificos:programacao-web:html5-e-css3"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:programacao-web:javascript": {
+   "type": "subassunto",
+   "name": "JavaScript",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:programacao-web"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:banco-de-dados:modelo-entidade-relacionamento": {
+   "type": "subassunto",
+   "name": "Modelo Entidade-Relacionamento",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:banco-de-dados"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:algoritmos": {
+   "type": "assunto",
+   "name": "Algoritmos",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:algoritmos:passagem-de-parametros",
+     "subassunto:conhecimentos-especificos:algoritmos:estruturas-de-repeticao"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:algoritmos:passagem-de-parametros": {
+   "type": "subassunto",
+   "name": "Passagem de parâmetros",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:algoritmos"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:algoritmos:estruturas-de-repeticao": {
+   "type": "subassunto",
+   "name": "Estruturas de repetição",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:algoritmos"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:programacao": {
+   "type": "assunto",
+   "name": "Programação",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:programacao:python",
+     "subassunto:conhecimentos-especificos:programacao:orientacao-a-objetos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:programacao:python": {
+   "type": "subassunto",
+   "name": "Python",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:programacao"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:prototipacao": {
+   "type": "subassunto",
+   "name": "Prototipação",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:arquitetura-de-software:rest": {
+   "type": "subassunto",
+   "name": "REST",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:arquitetura-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:bdd": {
+   "type": "subassunto",
+   "name": "BDD",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:arquitetura-de-software:microsservicos": {
+   "type": "subassunto",
+   "name": "Microsserviços",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:arquitetura-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:programacao:orientacao-a-objetos": {
+   "type": "subassunto",
+   "name": "Orientação a objetos",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:programacao"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:legislacao": {
+   "type": "assunto",
+   "name": "Legislação",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:legislacao:lgpd"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:legislacao:lgpd": {
+   "type": "subassunto",
+   "name": "LGPD",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:legislacao"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:seguranca-da-informacao:null": {
+   "type": "subassunto",
+   "name": null,
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:seguranca-da-informacao"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:programacao-web:padroes-w3c": {
+   "type": "subassunto",
+   "name": "Padrões W3C",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:programacao-web"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:design-thinking": {
+   "type": "subassunto",
+   "name": "Design Thinking",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:programacao-web:html5-e-css3": {
+   "type": "subassunto",
+   "name": "HTML5 e CSS3",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:programacao-web"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:gerencia-de-configuracao": {
+   "type": "subassunto",
+   "name": "Gerência de configuração",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:arquitetura-de-software:apis": {
+   "type": "subassunto",
+   "name": "APIs",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:arquitetura-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:arquitetura-de-software:null": {
+   "type": "subassunto",
+   "name": null,
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:arquitetura-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:ferramentas": {
+   "type": "assunto",
+   "name": "Ferramentas",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:ferramentas:microsoft-365"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:ferramentas:microsoft-365": {
+   "type": "subassunto",
+   "name": "Microsoft 365",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:ferramentas"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:banco-de-dados:sgbd-e-arquitetura-ansi-sparc": {
+   "type": "subassunto",
+   "name": "SGBD e arquitetura ANSI/SPARC",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:banco-de-dados"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:banco-de-dados:olap": {
+   "type": "subassunto",
+   "name": "OLAP",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:banco-de-dados"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:ciclo-de-vida": {
+   "type": "subassunto",
+   "name": "Ciclo de vida",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:metodologias-tradicionais-e-ageis": {
+   "type": "subassunto",
+   "name": "Metodologias tradicionais e ágeis",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:devops": {
+   "type": "subassunto",
+   "name": "DevOps",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:governanca-de-ti:null": {
+   "type": "subassunto",
+   "name": null,
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:governanca-de-ti"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:computacao": {
+   "type": "assunto",
+   "name": "Computação",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:computacao:null"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:computacao:null": {
+   "type": "subassunto",
+   "name": null,
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:computacao"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:automacao-de-testes": {
+   "type": "subassunto",
+   "name": "Automação de testes",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:redes": {
+   "type": "assunto",
+   "name": "Redes",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:redes:tcp-ip"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:redes:tcp-ip": {
+   "type": "subassunto",
+   "name": "TCP/IP",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:redes"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:gestao-de-projetos:metodologias-ageis": {
+   "type": "subassunto",
+   "name": "Metodologias ágeis",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:gestao-de-projetos"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:seguranca-da-informacao:classificacao-da-informacao": {
+   "type": "subassunto",
+   "name": "Classificação da informação",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:seguranca-da-informacao"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "assunto:conhecimentos-especificos:sistemas-de-informacao": {
+   "type": "assunto",
+   "name": "Sistemas de informação",
+   "inferred": true,
+   "rel": {
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ],
+    "subassuntos": [
+     "subassunto:conhecimentos-especificos:sistemas-de-informacao:erp"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:sistemas-de-informacao:erp": {
+   "type": "subassunto",
+   "name": "ERP",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:sistemas-de-informacao"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:engenharia-de-software:qualidade-de-software": {
+   "type": "subassunto",
+   "name": "Qualidade de software",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:engenharia-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:governanca-de-ti:auditoria-de-sistemas": {
+   "type": "subassunto",
+   "name": "Auditoria de sistemas",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:governanca-de-ti"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:arquitetura-de-software:cloud-native": {
+   "type": "subassunto",
+   "name": "Cloud Native",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:arquitetura-de-software"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  },
+  "subassunto:conhecimentos-especificos:gestao-de-projetos:mvp": {
+   "type": "subassunto",
+   "name": "MVP",
+   "inferred": true,
+   "rel": {
+    "assunto": [
+     "assunto:conhecimentos-especificos:gestao-de-projetos"
+    ],
+    "disciplina": [
+     "disciplina:conhecimentos-especificos"
+    ]
+   }
+  }
+ },
+ "questions": {
+  "dataprev-2026-q01": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:interpretacao-de-texto",
+   "subassunto": "subassunto:lingua-portuguesa:interpretacao-de-texto:analise-de-afirmacoes-sobre-o-texto"
+  },
+  "dataprev-2026-q02": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:interpretacao-de-texto",
+   "subassunto": "subassunto:lingua-portuguesa:interpretacao-de-texto:analise-linguistica-de-trecho"
+  },
+  "dataprev-2026-q03": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:gramatica",
+   "subassunto": "subassunto:lingua-portuguesa:gramatica:pronomes-demonstrativos"
+  },
+  "dataprev-2026-q04": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:interpretacao-de-texto",
+   "subassunto": "subassunto:lingua-portuguesa:interpretacao-de-texto:analise-linguistica"
+  },
+  "dataprev-2026-q05": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:gramatica",
+   "subassunto": "subassunto:lingua-portuguesa:gramatica:correcao-gramatical"
+  },
+  "dataprev-2026-q06": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:coesao-e-coerencia",
+   "subassunto": "subassunto:lingua-portuguesa:coesao-e-coerencia:texto-coerente"
+  },
+  "dataprev-2026-q07": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:coesao-e-coerencia",
+   "subassunto": "subassunto:lingua-portuguesa:coesao-e-coerencia:referenciacao"
+  },
+  "dataprev-2026-q08": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:semantica-e-estilo",
+   "subassunto": "subassunto:lingua-portuguesa:semantica-e-estilo:repeticao-de-palavras"
+  },
+  "dataprev-2026-q09": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:estrutura-do-texto",
+   "subassunto": "subassunto:lingua-portuguesa:estrutura-do-texto:organizacao-textual"
+  },
+  "dataprev-2026-q10": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:sintaxe",
+   "subassunto": "subassunto:lingua-portuguesa:sintaxe:funcoes-sintaticas"
+  },
+  "dataprev-2026-q11": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:tipologia-textual",
+   "subassunto": "subassunto:lingua-portuguesa:tipologia-textual:classificacao-quanto-a-estrutura"
+  },
+  "dataprev-2026-q12": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:morfologia",
+   "subassunto": "subassunto:lingua-portuguesa:morfologia:adjetivos"
+  },
+  "dataprev-2026-q13": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:reading-comprehension",
+   "subassunto": "subassunto:lingua-inglesa:reading-comprehension:text-i"
+  },
+  "dataprev-2026-q14": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:reading-comprehension",
+   "subassunto": "subassunto:lingua-inglesa:reading-comprehension:text-i"
+  },
+  "dataprev-2026-q15": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:reading-comprehension",
+   "subassunto": "subassunto:lingua-inglesa:reading-comprehension:text-i"
+  },
+  "dataprev-2026-q16": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:reading-comprehension",
+   "subassunto": "subassunto:lingua-inglesa:reading-comprehension:figuras-de-linguagem"
+  },
+  "dataprev-2026-q17": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:reading-comprehension",
+   "subassunto": "subassunto:lingua-inglesa:reading-comprehension:vocabulario"
+  },
+  "dataprev-2026-q18": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:reading-comprehension",
+   "subassunto": "subassunto:lingua-inglesa:reading-comprehension:vocabulario"
+  },
+  "dataprev-2026-q19": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:vocabulary",
+   "subassunto": "subassunto:lingua-inglesa:vocabulary:phrasal-verbs"
+  },
+  "dataprev-2026-q20": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:reading-comprehension",
+   "subassunto": "subassunto:lingua-inglesa:reading-comprehension:text-ii"
+  },
+  "dataprev-2026-q21": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:vocabulary",
+   "subassunto": "subassunto:lingua-inglesa:vocabulary:vocabulario-em-contexto"
+  },
+  "dataprev-2026-q22": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:reading-comprehension",
+   "subassunto": "subassunto:lingua-inglesa:reading-comprehension:text-iii"
+  },
+  "dataprev-2026-q23": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:vocabulary",
+   "subassunto": "subassunto:lingua-inglesa:vocabulary:phrasal-verbs"
+  },
+  "dataprev-2026-q24": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:vocabulary",
+   "subassunto": "subassunto:lingua-inglesa:vocabulary:vocabulario-em-contexto"
+  },
+  "dataprev-2026-q25": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:raciocinio-logico-matematico",
+   "assunto": "assunto:raciocinio-logico-matematico:logica-proposicional",
+   "subassunto": "subassunto:raciocinio-logico-matematico:logica-proposicional:equivalencias"
+  },
+  "dataprev-2026-q26": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:raciocinio-logico-matematico",
+   "assunto": "assunto:raciocinio-logico-matematico:logica",
+   "subassunto": "subassunto:raciocinio-logico-matematico:logica:argumentacao-condicional"
+  },
+  "dataprev-2026-q27": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:raciocinio-logico-matematico",
+   "assunto": "assunto:raciocinio-logico-matematico:raciocinio-matematico",
+   "subassunto": "subassunto:raciocinio-logico-matematico:raciocinio-matematico:problemas-de-contagem"
+  },
+  "dataprev-2026-q28": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:raciocinio-logico-matematico",
+   "assunto": "assunto:raciocinio-logico-matematico:logica-proposicional",
+   "subassunto": "subassunto:raciocinio-logico-matematico:logica-proposicional:traducao-simbolica"
+  },
+  "dataprev-2026-q29": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:raciocinio-logico-matematico",
+   "assunto": "assunto:raciocinio-logico-matematico:logica",
+   "subassunto": "subassunto:raciocinio-logico-matematico:logica:negacao-de-proposicoes-quantificadas"
+  },
+  "dataprev-2026-q30": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:atualidades-e-inteligencia-artificial",
+   "assunto": "assunto:atualidades-e-inteligencia-artificial:atualidades",
+   "subassunto": "subassunto:atualidades-e-inteligencia-artificial:atualidades:impactos-ambientais-de-data-centers"
+  },
+  "dataprev-2026-q31": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:atualidades-e-inteligencia-artificial",
+   "assunto": "assunto:atualidades-e-inteligencia-artificial:atualidades",
+   "subassunto": "subassunto:atualidades-e-inteligencia-artificial:atualidades:geopolitica"
+  },
+  "dataprev-2026-q32": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:atualidades-e-inteligencia-artificial",
+   "assunto": "assunto:atualidades-e-inteligencia-artificial:atualidades",
+   "subassunto": "subassunto:atualidades-e-inteligencia-artificial:atualidades:comercio-internacional"
+  },
+  "dataprev-2026-q33": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:atualidades-e-inteligencia-artificial",
+   "assunto": "assunto:atualidades-e-inteligencia-artificial:inteligencia-artificial",
+   "subassunto": "subassunto:atualidades-e-inteligencia-artificial:inteligencia-artificial:conceitos-de-ia"
+  },
+  "dataprev-2026-q34": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:atualidades-e-inteligencia-artificial",
+   "assunto": "assunto:atualidades-e-inteligencia-artificial:inteligencia-artificial",
+   "subassunto": "subassunto:atualidades-e-inteligencia-artificial:inteligencia-artificial:modelos-de-linguagem-llm"
+  },
+  "dataprev-2026-q35": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:atualidades-e-inteligencia-artificial",
+   "assunto": "assunto:atualidades-e-inteligencia-artificial:inteligencia-artificial",
+   "subassunto": "subassunto:atualidades-e-inteligencia-artificial:inteligencia-artificial:aprendizado-de-maquina"
+  },
+  "dataprev-2026-q36": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados",
+   "assunto": "assunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao",
+   "subassunto": "subassunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao:acesso-a-informacao-e-lgpd"
+  },
+  "dataprev-2026-q37": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados",
+   "assunto": "assunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao",
+   "subassunto": "subassunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao:crimes-ciberneticos-lei-12-737-2012"
+  },
+  "dataprev-2026-q38": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados",
+   "assunto": "assunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao",
+   "subassunto": "subassunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao:marco-civil-da-internet"
+  },
+  "dataprev-2026-q39": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados",
+   "assunto": "assunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao",
+   "subassunto": "subassunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao:lgpd"
+  },
+  "dataprev-2026-q40": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados",
+   "assunto": "assunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao",
+   "subassunto": "subassunto:legislacao-acerca-de-seguranca-da-informacao-e-protecao-de-dados:legislacao:lgpd"
+  },
+  "dataprev-2026-q41": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:seguranca-da-informacao",
+   "subassunto": "subassunto:conhecimentos-especificos:seguranca-da-informacao:incidentes-e-controles"
+  },
+  "dataprev-2026-q42": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:seguranca-da-informacao",
+   "subassunto": "subassunto:conhecimentos-especificos:seguranca-da-informacao:iso-iec-27001-e-27002"
+  },
+  "dataprev-2026-q43": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:seguranca-da-informacao",
+   "subassunto": "subassunto:conhecimentos-especificos:seguranca-da-informacao:controle-de-acesso-e-sso"
+  },
+  "dataprev-2026-q44": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:seguranca-da-informacao",
+   "subassunto": "subassunto:conhecimentos-especificos:seguranca-da-informacao:owasp-top-10"
+  },
+  "dataprev-2026-q45": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:seguranca-da-informacao",
+   "subassunto": "subassunto:conhecimentos-especificos:seguranca-da-informacao:testes-de-seguranca-sast"
+  },
+  "dataprev-2026-q46": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:banco-de-dados",
+   "subassunto": "subassunto:conhecimentos-especificos:banco-de-dados:normalizacao-2fn"
+  },
+  "dataprev-2026-q47": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:banco-de-dados",
+   "subassunto": "subassunto:conhecimentos-especificos:banco-de-dados:integridade-referencial-sql"
+  },
+  "dataprev-2026-q48": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:banco-de-dados",
+   "subassunto": "subassunto:conhecimentos-especificos:banco-de-dados:metadados-em-data-warehouse"
+  },
+  "dataprev-2026-q49": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:banco-de-dados",
+   "subassunto": "subassunto:conhecimentos-especificos:banco-de-dados:modelo-dimensional"
+  },
+  "dataprev-2026-q50": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:banco-de-dados",
+   "subassunto": "subassunto:conhecimentos-especificos:banco-de-dados:nosql"
+  },
+  "dataprev-2026-q51": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:banco-de-dados",
+   "subassunto": "subassunto:conhecimentos-especificos:banco-de-dados:sql-update-com-subconsulta"
+  },
+  "dataprev-2026-q52": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:banco-de-dados",
+   "subassunto": "subassunto:conhecimentos-especificos:banco-de-dados:modelagem-conceitual"
+  },
+  "dataprev-2026-q53": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:kanban"
+  },
+  "dataprev-2026-q54": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:engenharia-de-requisitos"
+  },
+  "dataprev-2026-q55": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:elicitacao-de-requisitos"
+  },
+  "dataprev-2026-q56": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:praticas-ageis-tdd-bdd"
+  },
+  "dataprev-2026-q57": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:analise-estatica-de-codigo"
+  },
+  "dataprev-2026-q58": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:arquitetura-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:arquitetura-de-software:soa"
+  },
+  "dataprev-2026-q59": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:testes-unitarios-com-junit"
+  },
+  "dataprev-2026-q60": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:desenvolvimento-java",
+   "subassunto": "subassunto:conhecimentos-especificos:desenvolvimento-java:jpa-e-hibernate"
+  },
+  "dataprev-2026-q61": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:desenvolvimento-java",
+   "subassunto": "subassunto:conhecimentos-especificos:desenvolvimento-java:expressoes-lambda"
+  },
+  "dataprev-2026-q62": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:business-intelligence",
+   "subassunto": "subassunto:conhecimentos-especificos:business-intelligence:indicadores-e-mineracao-de-dados"
+  },
+  "dataprev-2026-q63": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:business-intelligence",
+   "subassunto": "subassunto:conhecimentos-especificos:business-intelligence:etl-e-data-warehouse"
+  },
+  "dataprev-2026-q64": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:business-intelligence",
+   "subassunto": "subassunto:conhecimentos-especificos:business-intelligence:regras-de-associacao"
+  },
+  "dataprev-2026-q65": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:processos-de-negocio",
+   "subassunto": "subassunto:conhecimentos-especificos:processos-de-negocio:gestao-e-modelagem"
+  },
+  "dataprev-2026-q66": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:processos-de-negocio",
+   "subassunto": "subassunto:conhecimentos-especificos:processos-de-negocio:bpmn"
+  },
+  "dataprev-2026-q67": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:gestao-de-projetos",
+   "subassunto": "subassunto:conhecimentos-especificos:gestao-de-projetos:pmbok"
+  },
+  "dataprev-2026-q68": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:governanca-de-ti",
+   "subassunto": "subassunto:conhecimentos-especificos:governanca-de-ti:itil-4"
+  },
+  "dataprev-2026-q69": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:governanca-de-ti",
+   "subassunto": "subassunto:conhecimentos-especificos:governanca-de-ti:cobit-itil-e-pmbok"
+  },
+  "dataprev-2026-q70": {
+   "concurso": "concurso:dataprev-2026",
+   "prova": "prova:dataprev-2026:prova-objetiva-tipo-1-tarde",
+   "banca": "banca:fgv",
+   "orgao": "orgao:dataprev",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-software",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:gestao-de-riscos-de-ti",
+   "subassunto": "subassunto:conhecimentos-especificos:gestao-de-riscos-de-ti:conceitos-basicos"
+  },
+  "ppsa-2025-q01": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:interpretacao-de-texto",
+   "subassunto": "subassunto:lingua-portuguesa:interpretacao-de-texto:vocabulario-antonimo"
+  },
+  "ppsa-2025-q02": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:gramatica",
+   "subassunto": "subassunto:lingua-portuguesa:gramatica:pontuacao"
+  },
+  "ppsa-2025-q03": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:gramatica",
+   "subassunto": "subassunto:lingua-portuguesa:gramatica:conjugacao-verbal"
+  },
+  "ppsa-2025-q04": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:gramatica",
+   "subassunto": "subassunto:lingua-portuguesa:gramatica:classe-de-palavras-locucao-conjuntiva"
+  },
+  "ppsa-2025-q05": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:interpretacao-de-texto",
+   "subassunto": "subassunto:lingua-portuguesa:interpretacao-de-texto:sintese-do-texto"
+  },
+  "ppsa-2025-q06": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:gramatica",
+   "subassunto": "subassunto:lingua-portuguesa:gramatica:null"
+  },
+  "ppsa-2025-q07": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:gramatica",
+   "subassunto": "subassunto:lingua-portuguesa:gramatica:null"
+  },
+  "ppsa-2025-q08": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:gramatica",
+   "subassunto": "subassunto:lingua-portuguesa:gramatica:null"
+  },
+  "ppsa-2025-q09": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:gramatica",
+   "subassunto": "subassunto:lingua-portuguesa:gramatica:null"
+  },
+  "ppsa-2025-q10": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-portuguesa",
+   "assunto": "assunto:lingua-portuguesa:gramatica",
+   "subassunto": "subassunto:lingua-portuguesa:gramatica:concordancia-verbal"
+  },
+  "ppsa-2025-q11": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:vocabulary",
+   "subassunto": "subassunto:lingua-inglesa:vocabulary:vocabulario-em-contexto"
+  },
+  "ppsa-2025-q12": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:grammar",
+   "subassunto": "subassunto:lingua-inglesa:grammar:formacao-de-expressoes"
+  },
+  "ppsa-2025-q13": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:reading-comprehension",
+   "subassunto": "subassunto:lingua-inglesa:reading-comprehension:null"
+  },
+  "ppsa-2025-q14": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:grammar",
+   "subassunto": "subassunto:lingua-inglesa:grammar:pronomes-relativos"
+  },
+  "ppsa-2025-q15": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:grammar",
+   "subassunto": "subassunto:lingua-inglesa:grammar:passive-voice"
+  },
+  "ppsa-2025-q16": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:reading-comprehension",
+   "subassunto": "subassunto:lingua-inglesa:reading-comprehension:null"
+  },
+  "ppsa-2025-q17": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:grammar",
+   "subassunto": "subassunto:lingua-inglesa:grammar:ordem-das-palavras-em-interrogativas"
+  },
+  "ppsa-2025-q18": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:grammar",
+   "subassunto": "subassunto:lingua-inglesa:grammar:discurso-direto-e-indireto"
+  },
+  "ppsa-2025-q19": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:grammar",
+   "subassunto": "subassunto:lingua-inglesa:grammar:substantivos-contaveis-e-incontaveis"
+  },
+  "ppsa-2025-q20": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:lingua-inglesa",
+   "assunto": "assunto:lingua-inglesa:grammar",
+   "subassunto": "subassunto:lingua-inglesa:grammar:concordancia-sujeito-verbo"
+  },
+  "ppsa-2025-q21": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:arquitetura-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:arquitetura-de-software:arquitetura-orientada-a-eventos"
+  },
+  "ppsa-2025-q22": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:testes-de-software"
+  },
+  "ppsa-2025-q23": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:programacao-web",
+   "subassunto": "subassunto:conhecimentos-especificos:programacao-web:javascript"
+  },
+  "ppsa-2025-q24": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:banco-de-dados",
+   "subassunto": "subassunto:conhecimentos-especificos:banco-de-dados:modelo-entidade-relacionamento"
+  },
+  "ppsa-2025-q25": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:algoritmos",
+   "subassunto": "subassunto:conhecimentos-especificos:algoritmos:passagem-de-parametros"
+  },
+  "ppsa-2025-q26": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:algoritmos",
+   "subassunto": "subassunto:conhecimentos-especificos:algoritmos:estruturas-de-repeticao"
+  },
+  "ppsa-2025-q27": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:programacao",
+   "subassunto": "subassunto:conhecimentos-especificos:programacao:python"
+  },
+  "ppsa-2025-q28": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:prototipacao"
+  },
+  "ppsa-2025-q29": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:arquitetura-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:arquitetura-de-software:rest"
+  },
+  "ppsa-2025-q30": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:bdd"
+  },
+  "ppsa-2025-q31": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:arquitetura-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:arquitetura-de-software:microsservicos"
+  },
+  "ppsa-2025-q32": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:programacao",
+   "subassunto": "subassunto:conhecimentos-especificos:programacao:orientacao-a-objetos"
+  },
+  "ppsa-2025-q33": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:legislacao",
+   "subassunto": "subassunto:conhecimentos-especificos:legislacao:lgpd"
+  },
+  "ppsa-2025-q34": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:seguranca-da-informacao",
+   "subassunto": "subassunto:conhecimentos-especificos:seguranca-da-informacao:null"
+  },
+  "ppsa-2025-q35": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:programacao-web",
+   "subassunto": "subassunto:conhecimentos-especificos:programacao-web:padroes-w3c"
+  },
+  "ppsa-2025-q36": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:design-thinking"
+  },
+  "ppsa-2025-q37": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:programacao-web",
+   "subassunto": "subassunto:conhecimentos-especificos:programacao-web:html5-e-css3"
+  },
+  "ppsa-2025-q38": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:gerencia-de-configuracao"
+  },
+  "ppsa-2025-q39": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:arquitetura-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:arquitetura-de-software:apis"
+  },
+  "ppsa-2025-q40": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:arquitetura-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:arquitetura-de-software:null"
+  },
+  "ppsa-2025-q41": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:ferramentas",
+   "subassunto": "subassunto:conhecimentos-especificos:ferramentas:microsoft-365"
+  },
+  "ppsa-2025-q42": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:banco-de-dados",
+   "subassunto": "subassunto:conhecimentos-especificos:banco-de-dados:sgbd-e-arquitetura-ansi-sparc"
+  },
+  "ppsa-2025-q43": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:banco-de-dados",
+   "subassunto": "subassunto:conhecimentos-especificos:banco-de-dados:olap"
+  },
+  "ppsa-2025-q44": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:ciclo-de-vida"
+  },
+  "ppsa-2025-q45": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:metodologias-tradicionais-e-ageis"
+  },
+  "ppsa-2025-q46": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:devops"
+  },
+  "ppsa-2025-q47": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:banco-de-dados",
+   "subassunto": "subassunto:conhecimentos-especificos:banco-de-dados:nosql"
+  },
+  "ppsa-2025-q48": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:governanca-de-ti",
+   "subassunto": "subassunto:conhecimentos-especificos:governanca-de-ti:null"
+  },
+  "ppsa-2025-q49": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:arquitetura-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:arquitetura-de-software:soa"
+  },
+  "ppsa-2025-q50": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:computacao",
+   "subassunto": "subassunto:conhecimentos-especificos:computacao:null"
+  },
+  "ppsa-2025-q51": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:automacao-de-testes"
+  },
+  "ppsa-2025-q52": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:processos-de-negocio",
+   "subassunto": "subassunto:conhecimentos-especificos:processos-de-negocio:bpmn"
+  },
+  "ppsa-2025-q53": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:redes",
+   "subassunto": "subassunto:conhecimentos-especificos:redes:tcp-ip"
+  },
+  "ppsa-2025-q54": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:gestao-de-projetos",
+   "subassunto": "subassunto:conhecimentos-especificos:gestao-de-projetos:metodologias-ageis"
+  },
+  "ppsa-2025-q55": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:seguranca-da-informacao",
+   "subassunto": "subassunto:conhecimentos-especificos:seguranca-da-informacao:classificacao-da-informacao"
+  },
+  "ppsa-2025-q56": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:sistemas-de-informacao",
+   "subassunto": "subassunto:conhecimentos-especificos:sistemas-de-informacao:erp"
+  },
+  "ppsa-2025-q57": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:engenharia-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:engenharia-de-software:qualidade-de-software"
+  },
+  "ppsa-2025-q58": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:governanca-de-ti",
+   "subassunto": "subassunto:conhecimentos-especificos:governanca-de-ti:auditoria-de-sistemas"
+  },
+  "ppsa-2025-q59": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:arquitetura-de-software",
+   "subassunto": "subassunto:conhecimentos-especificos:arquitetura-de-software:cloud-native"
+  },
+  "ppsa-2025-q60": {
+   "concurso": "concurso:ppsa-2025",
+   "prova": "prova:ppsa-2025:prova-objetiva-edital-001-2025-cargo-303",
+   "banca": "banca:idcap",
+   "orgao": "orgao:ppsa",
+   "cargo": "cargo:analista-de-tecnologia-da-informacao",
+   "especialidade": "especialidade:analista-de-tecnologia-da-informacao:desenvolvimento-de-sistemas",
+   "disciplina": "disciplina:conhecimentos-especificos",
+   "assunto": "assunto:conhecimentos-especificos:gestao-de-projetos",
+   "subassunto": "subassunto:conhecimentos-especificos:gestao-de-projetos:mvp"
+  }
+ }
+}
