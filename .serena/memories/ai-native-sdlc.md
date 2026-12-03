@@ -19,6 +19,7 @@ Official source: https://claude.com/resources/articles/the-ai-native-sdlc-playbo
   - `artifacts/design-system/` (16 reusable product components + 6 interactive Motion demos (the character demos AnimatedBrand/ShapeMorph/AnimatedCharacter were archived 2026-12-03), local Inter/JetBrains Mono, `patterns.md`, `motion.md`, WCAG 2.2 AA rules)
   - `artifacts/prototype/canvas/` was reset to a blank canvas on 2026-12-03; see [[prototype-restart]]. Prior implementation details are historical.
   - Motion is a section of the Design System (`motion.md`); the old film is archived in `docs/references/design/grok-bot-character/motion-film/`
+  - Icon motion (per-icon, interaction-triggered only, transform/opacity, DS tokens, no idle loops) visually approved by Ian on 2026-12-03 (PR #142, merge `10fb8fab`); animated icon libraries kept as reference notes in `docs/references/design/animated-icons/`
 - **Blocked:** **Stage 3 (Build)** — production app code, backend, database, auth, and infra — must not start without Ian's explicit approval after Design Review.
 
 **Why:** Ian wants a traceable process and explicit gates before moving from Design prototyping into Stage 3 Build.
