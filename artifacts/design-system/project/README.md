@@ -96,11 +96,14 @@ const { ExamMark, ExamRow, TopBar } = window.ExamsUI;
 - `api/components/Microinteractions.md` — Microinteractions
 - `api/components/MotionPrinciples.md` — MotionPrinciples
 - `api/components/MotionTokens.md` — MotionTokens
+- `api/components/PageHeader.md` — PageHeader
 - `api/components/PagerCompact.md` — PagerCompact
+- `api/components/PageToolbar.md` — PageToolbar
 - `api/components/Popover.md` — Popover
 - `api/components/ProgressRing.md` — ProgressRing
 - `api/components/QuestionGrid.md` — QuestionGrid
 - `api/components/ReducedMotion.md` — ReducedMotion
+- `api/components/RegionHeader.md` — RegionHeader
 - `api/components/SidebarToggle.md` — SidebarToggle
 - `api/components/SidePanelToggle.md` — SidePanelToggle
 - `api/components/SupportingPane.md` — SupportingPane

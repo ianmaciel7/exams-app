@@ -30,7 +30,10 @@ export interface SidebarItem { id?: string; title?: string; name?: string; meta?
 export interface SidebarProps { brand?: string | false; showThemeToggle?: boolean; heading?: string | false; ariaLabel?: string; items?: SidebarItem[]; className?: string; children?: React.ReactNode }
 export interface AppShellProps { phone?: boolean; reading?: boolean; width?: string | number; height?: string | number; sidebar?: React.ReactNode; sidebarCollapsed?: boolean; pane?: React.ReactNode; paneOpen?: boolean; onPaneClose?: () => void; className?: string; children?: React.ReactNode }
 export interface ShellToggleProps { expanded: boolean; onClick?: () => void; label?: string; tooltip?: string; disabled?: boolean; id?: string; className?: string }
-export interface TopBarProps { title: string; subtitle?: string; markColor?: string; markSize?: number; onToggleSidebar?: () => void; sidebarCollapsed?: boolean; onBack?: () => void; backLabel?: string; alwaysShowBack?: boolean; autoCheck?: boolean; onAutoCheckChange?: (next: boolean) => void; navOpen?: boolean; onToggleNav?: () => void; navLabel?: string; navButtonId?: string; onTogglePane?: () => void; paneOpen?: boolean; paneLabel?: string; paneButtonId?: string; className?: string; children?: React.ReactNode }
+export interface RegionHeaderProps { start?: React.ReactNode; end?: React.ReactNode; as?: "header" | "div"; label?: string; className?: string; children?: React.ReactNode }
+export interface TopBarProps { label?: string; onToggleSidebar?: () => void; sidebarCollapsed?: boolean; onBack?: () => void; backLabel?: string; alwaysShowBack?: boolean; autoCheck?: boolean; onAutoCheckChange?: (next: boolean) => void; navOpen?: boolean; onToggleNav?: () => void; navLabel?: string; navButtonId?: string; onTogglePane?: () => void; paneOpen?: boolean; paneLabel?: string; paneButtonId?: string; className?: string; children?: React.ReactNode }
+export interface PageHeaderProps { title: string; subtitle?: string; markColor?: string; markSize?: number; className?: string; children?: React.ReactNode }
+export interface PageToolbarProps { page?: number; pageCount?: number; onPageChange?: (page: number) => void; pagerLabel?: string; label?: string; className?: string; children?: React.ReactNode }
 export interface EmptyStateProps { title?: string; description?: string | false; markColor?: string; markSize?: number; items?: { id?: string; title?: string; name?: string; meta?: string; cargo?: string; color?: string; onClick?: () => void; open?: () => void }[]; className?: string; children?: React.ReactNode }
 export interface NavigatorModalProps { total: number; current: number; correct: number; incorrect: number; recorded?: number; annulled?: number; statuses?: Record<number, QuestionCellStatus>; onSelect?: (num: number) => void; onClose?: () => void; className?: string }
 export interface QuestionHeaderProps { number: number | string; position?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode }; trails?: { label: string; items: EntityRef[] }[]; resolveEntity?: (id: string) => EntityPreviewModel | null; onOpenEntity?: (id: string) => void; /** @deprecated */ subject?: string; /** @deprecated */ accentColor?: string }
@@ -56,7 +59,10 @@ export interface ExamsUIAPI {
   AppShell: React.FC<AppShellProps>;
   SidebarToggle: React.FC<ShellToggleProps>;
   SidePanelToggle: React.FC<ShellToggleProps>;
+  RegionHeader: React.FC<RegionHeaderProps>;
   TopBar: React.FC<TopBarProps>;
+  PageHeader: React.FC<PageHeaderProps>;
+  PageToolbar: React.FC<PageToolbarProps>;
   EmptyState: React.FC<EmptyStateProps>;
   NavigatorModal: React.FC<NavigatorModalProps>;
   Option: React.FC<OptionProps>;

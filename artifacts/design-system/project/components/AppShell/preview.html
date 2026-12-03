@@ -4,27 +4,31 @@
 <script>
 var h=React.createElement,U=window.ExamsUI;
 var EXAMS={
-  dataprev:{title:'DATAPREV 2026',meta:'Analista de TI · FGV · 70 questões',sub:'Analista de Tecnologia da Informação · Desenvolvimento de Software',color:'var(--ex-violet)',total:70,annulled:1},
-  ppsa:{title:'PPSA 2025',meta:'Analista de TI · IDCAP · 60 questões',sub:'Analista de Tecnologia da Informação · Desenvolvimento de Sistemas',color:'var(--ex-green)',total:60,annulled:0}
+  dataprev:{title:'DATAPREV 2026',meta:'Analista de TI · FGV · 70 questões',sub:'Analista de Tecnologia da Informação · Desenvolvimento de Software · FGV',color:'var(--ex-violet)',total:70,annulled:1,pages:7},
+  ppsa:{title:'PPSA 2025',meta:'Analista de TI · IDCAP · 60 questões',sub:'Analista de Tecnologia da Informação · Desenvolvimento de Sistemas · IDCAP',color:'var(--ex-green)',total:60,annulled:0,pages:6}
 };
 function Demo(){
   var e=React.useState('dataprev'),cur=e[0],setCur=e[1];
   var c=React.useState(false),collapsed=c[0],setCollapsed=c[1];
   var p=React.useState(true),pane=p[0],setPane=p[1];
   var a=React.useState(false),auto=a[0],setAuto=a[1];
-  var ex=EXAMS[cur];
+  var g=React.useState({dataprev:1,ppsa:1}),pages=g[0],setPages=g[1];
+  var ex=EXAMS[cur],page=pages[cur],first=(page-1)*10+1,last=Math.min(ex.total,page*10);
+  function go(n){var x=Object.assign({},pages);x[cur]=n;setPages(x)}
   var items=Object.keys(EXAMS).map(function(id){var x=EXAMS[id];return {id:id,title:x.title,meta:x.meta,color:x.color,selected:id===cur,onClick:function(){setCur(id)}}});
   return h(U.AppShell,{width:'100%',height:'520px',reading:true,sidebarCollapsed:collapsed,paneOpen:pane,onPaneClose:function(){setPane(false)},
       sidebar:h(U.Sidebar,{items:items}),
-      pane:h(U.ExamPane,{open:pane,onClose:function(){setPane(false)},title:ex.title,hasProgress:true,total:ex.total,correct:0,incorrect:0,recorded:0,annulled:ex.annulled,hasGrid:true,current:1,statuses:ex.annulled?{58:'annulled'}:{},pageFirst:1,pageLast:10})},
+      pane:h(U.ExamPane,{open:pane,onClose:function(){setPane(false)},title:ex.title,hasProgress:true,total:ex.total,correct:0,incorrect:0,recorded:0,annulled:ex.annulled,hasGrid:true,current:first,statuses:ex.annulled?{58:'annulled'}:{},pageFirst:first,pageLast:last})},
     h('section',{className:'ex-shell-main'},
-      h(U.TopBar,{title:ex.title,subtitle:ex.sub,markColor:ex.color,
+      h(U.TopBar,{label:'Controles da prova',
         onToggleSidebar:function(){setCollapsed(!collapsed)},sidebarCollapsed:collapsed,
         autoCheck:auto,onAutoCheckChange:setAuto,onToggleNav:function(){},
         onTogglePane:function(){setPane(!pane)},paneOpen:pane}),
-      h('div',{className:'ex-stage'},h('div',{className:'ex-stage-ql',style:{paddingTop:24}},
-        h('p',{style:{color:'var(--ex-text-2)',lineHeight:1.5}},'Recolha a sidebar (início do cabeçalho) e o painel (fim do cabeçalho): os dois botões ficam no mesmo lugar nos dois estados. Com o painel aberto em tela larga, o botão Questões some, porque a grade já está no painel.')))),
-    h(U.Dock,{label:'Questão 1 de '+ex.total,value:0,open:pane,onClick:function(){setPane(!pane)}}));
+      h('div',{className:'ex-stage'},h('div',{className:'ex-stage-ql',style:{paddingTop:24,display:'grid',gap:16}},
+        h(U.PageHeader,{title:ex.title,subtitle:ex.sub,markColor:ex.color}),
+        h(U.PageToolbar,{page:page,pageCount:ex.pages,onPageChange:go}),
+        h('p',{style:{color:'var(--ex-text-2)',lineHeight:1.5,margin:0}},'Questões '+first+' a '+last+' de '+ex.total+'. O cabeçalho da região tem só controles; o título e a página atual ficam no topo da página.')))),
+    h(U.Dock,{label:'Questão '+first+' de '+ex.total,value:0,open:pane,onClick:function(){setPane(!pane)}}));
 }
 ReactDOM.createRoot(document.getElementById('r')).render(h(Demo));
 </script>
