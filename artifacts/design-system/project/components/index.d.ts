@@ -3,7 +3,7 @@ export type ThemeMode = "light" | "dark";
 export interface ExamMarkProps { color?: string; size?: number; className?: string }
 export type ButtonVariant = "primary" | "secondary" | "ghost" | "icon";
 export type BadgeTone = "neutral" | "correct" | "incorrect" | "info" | "warning" | "accent";
-export type IconName = "close" | "chevron-up" | "chevron-down" | "chevron-left" | "chevron-right" | "arrow-up" | "arrow-left" | "arrow-right" | "check" | "search" | "info" | "menu" | "external-link";
+export type IconName = "close" | "chevron-up" | "chevron-down" | "chevron-left" | "chevron-right" | "arrow-up" | "arrow-left" | "arrow-right" | "check" | "search" | "info" | "menu" | "external-link" | "alert" | "panel-right";
 export interface IconProps { name: IconName; size?: 16 | 20 | 24; className?: string }
 export interface ButtonProps { variant?: ButtonVariant; leadingIcon?: IconName; trailingIcon?: IconName; size?: "md" | "sm"; disabled?: boolean; ariaLabel?: string; pressed?: boolean; expanded?: boolean; className?: string; onClick?: () => void; children?: React.ReactNode }
 export interface IconButtonProps { label: string; children: React.ReactNode; size?: "md" | "sm"; disabled?: boolean; pressed?: boolean; expanded?: boolean; className?: string; onClick?: () => void }
