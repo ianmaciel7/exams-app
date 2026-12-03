@@ -8,13 +8,13 @@ Themes: `light` (Light), `dark` (Dark).
 
 | Token | Light | Dark | Usage |
 |---|---|---|---|
-| `--ex-violet` | `#8b5cf6` | `#8b5cf6` | Brand accent. Avatars, selected states, question pill accents. Not for small text on white. |
+| `--ex-violet` | `#8b5cf6` | `#8b5cf6` | Brand accent. selected states, question pill accents. Not for small text on white. |
 | `--ex-violet-ink` | `#6d3fd6` | `#b9a2ff` | Violet for text and icons on white (6:1). Option letters, links to actions. |
-| `--ex-blue` | `#3b8cf5` | `#3b8cf5` | Brand blue. Avatars and decorative fields. |
+| `--ex-blue` | `#3b8cf5` | `#3b8cf5` | Brand blue. Decorative fields. |
 | `--ex-link` | `#1d6fe0` | `#6aa8ff` | Blue for text links on white (4.9:1). |
-| `--ex-green` | `#22c55e` | `#22c55e` | Brand green. Avatars and positive highlights. |
-| `--ex-orange` | `#f97316` | `#f97316` | Brand orange. Avatars. |
-| `--ex-pink` | `#ec4899` | `#ec4899` | Brand pink. Avatars. |
+| `--ex-green` | `#22c55e` | `#22c55e` | Brand green. Positive highlights. |
+| `--ex-orange` | `#f97316` | `#f97316` | Brand orange. |
+| `--ex-pink` | `#ec4899` | `#ec4899` | Brand pink. |
 | `--ex-red` | `#ef4444` | `#ef4444` | Reserved for errors; small use. |
 | `--ex-ink` | `#0b0b0c` | `#f2f2f3` | Primary buttons, user bubbles, question-number pill. Use ex-on-ink for text on it. Near-white in dark. |
 | `--ex-text` | `#111113` | `#ececec` | Body text on ex-surface. |
@@ -29,7 +29,7 @@ Themes: `light` (Light), `dark` (Dark).
 | `--ex-annulled-bg` | `{ex-warn-bg}` | `{ex-warn-bg}` | Alias of ex-warn-bg (annulled notice). |
 | `--ex-annulled-fg` | `{ex-warn}` | `{ex-warn}` | Alias of ex-warn (annulled notice). |
 | `--ex-bubble` | `#efeff1` | `#2a2a2c` | Neutral (assistant-style) bubble and option background. |
-| `--ex-teal` | `#14b8a6` | `#14b8a6` | Brand teal. Avatars. |
+| `--ex-teal` | `#14b8a6` | `#14b8a6` | Brand teal. |
 | `--ex-on-ink` | `#ffffff` | `#111113` | Text and icons on ex-ink. |
 | `--ex-ok` | `#15803d` | `#4ade80` | Correct answer: border, letter and icon (4.6:1 on ex-ok-bg, 5.0:1 on white). |
 | `--ex-ok-bg` | `#e6f7ec` | `#12301d` | Background of a correct option or message. |
@@ -102,7 +102,7 @@ Themes: `light` (Light), `dark` (Dark).
 | `--ex-dur-fast` | `120ms` | Press, hover nudge. |
 | `--ex-dur-base` | `220ms` | Row, option and question transitions. |
 | `--ex-dur-slow` | `380ms` | List load, pop, shape morph. |
-| `--ex-dur-morph` | `480ms` | Shape morph between avatar forms. |
+| `--ex-dur-morph` | `480ms` | Shape morph transitions. |
 
 ## Easing
 
@@ -111,7 +111,7 @@ Themes: `light` (Light), `dark` (Dark).
 | `--ex-ease-out` | `cubic-bezier(.22, 1, .36, 1)` | Default for entering and settling. |
 | `--ex-ease-in` | `cubic-bezier(.64, 0, .78, 0)` | Elements leaving the screen. |
 | `--ex-ease-in-out` | `cubic-bezier(.65, 0, .35, 1)` | Moves between two resting places. |
-| `--ex-ease-spring` | `cubic-bezier(.34, 1.56, .64, 1)` | Playful overshoot: avatar pop. |
+| `--ex-ease-spring` | `cubic-bezier(.34, 1.56, .64, 1)` | Playful overshoot (pop). |
 | `--ex-ease-spring-soft` | `linear(0, 0.16, 0.49, 0.81, 1.02, 1.12, 1.13, 1.1, 1.06, 1.02, 0.99, 0.98, 0.98, 0.99, 0.99, 1, 1, 1, 1)` | Spring-like settle (stiffness 170, damping 14) as CSS linear(). |
 
 ## Layout

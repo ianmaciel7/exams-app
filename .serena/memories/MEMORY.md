@@ -18,7 +18,7 @@
 
 ## Related memories
 
-- [Avatar visual fidelity rules (100% flat)](avatar-visual-rules.md)
+- [Grok Bot-style character is reference only (archived)](grok-bot-character-reference.md)
 - [Open Artifact Windows drive-letter casing rule](open-artifact-windows-drive-case.md)
 - [Open Artifact naming standard (Title Case, no prefix)](open-artifact-naming-standard.md)
 - [Current repository inventory](repo-state.md)

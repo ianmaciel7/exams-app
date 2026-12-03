@@ -13,7 +13,7 @@ export const ARTIFACT_SECTIONS = Object.freeze([
   {
     id: 'design-prototype',
     title: 'Design & Prototype',
-    description: 'Active Stage 2 Design System, Interactive Prototype, and Motion System.',
+    description: 'Active Stage 2 Design System, and Interactive Prototype.',
   },
 ]);
 
@@ -88,17 +88,6 @@ export const ARTIFACTS = Object.freeze([
     path: 'artifacts/prototype/canvas',
     status: 'Stage 2 · Active',
     summary: 'Desktop and mobile interactive exam-solving canvas with official exam data.',
-    current: true,
-  },
-  {
-    id: 'motion',
-    section: 'design-prototype',
-    type: 'motion',
-    typeTitle: 'Motion',
-    title: 'Motion System',
-    path: 'artifacts/motion',
-    status: 'Stage 2 · Active',
-    summary: '20s 60fps showcase film of motion tokens, spring physics, morphing, and character cast.',
     current: true,
   },
 ]);

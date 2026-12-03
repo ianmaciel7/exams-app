@@ -6,7 +6,7 @@ Composition patterns and domain state rules for Exams App (Stage 2, aligned with
 
 - **Desktop (`>= 900px`):** fixed `320px` sidebar (`--ex-sidebar-w`) + fluid reading stage centering a `max-width: 760px` (`--ex-content-max`) single-column list of questions.
 - **Mobile & Tablet Portrait (`< 900px`, `--ex-bp-mobile`):** sidebar collapses into a full-width selection view / navigation sheet that never covers the questions while reading. Validate under continuous resize (`360px` → `1440px`) so statements, options, images, tables, and SQL/Java code remain comfortable.
-- **Empty Start State (`R1`):** opens with no exam selected, showing the flat brand avatar, short PT-BR prompt, and quick-entry exam cards.
+- **Empty Start State (`R1`):** opens with no exam selected, showing the ExamMark, short PT-BR prompt, and quick-entry exam cards.
 
 ## 1b. Question List & Pagination (`Spec v0.3.0 R4`)
 
