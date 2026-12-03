@@ -33,6 +33,14 @@ jobs:
           key: npm-open-artifact-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('historical/scripts/open-artifact-pin.json') }}
           restore-keys: |
             npm-open-artifact-${{ runner.os }}-${{ runner.arch }}-
+      - name: Resolve native editor cache environment
+        id: editor-env
+        run: echo "key=$(node --version)-${ImageVersion:-unknown}" >> "$GITHUB_OUTPUT"
+      - name: Cache immutable compiled native editors
+        uses: actions/cache@v4
+        with:
+          path: historical/.ci-cache/open-artifact-editors
+          key: native-editors-v2-${{ runner.os }}-${{ runner.arch }}-${{ steps.editor-env.outputs.key }}-${{ hashFiles('historical/scripts/open-artifact-pin.json', 'historical/scripts/prepare-playground-editors.cjs') }}
       - name: Build archived native playground
         working-directory: historical
         timeout-minutes: 15
