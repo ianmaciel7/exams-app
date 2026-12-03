@@ -59,7 +59,7 @@
     var r = doc && doc.questions[questionId]; if (!r) return [];
     var item = function (id, sep) { var x = ref(id); if (x && sep) x.sep = sep; return x; };
     return [
-      { label: 'Concurso, prova, banca e órgão', items: [item(r.concurso), item(r.prova, '›'), item(r.banca, '·'), item(r.orgao, '·')].filter(Boolean) },
+      { label: 'Concurso, prova, banca, órgão, cargo e especialidade', items: [item(r.concurso), item(r.prova, '›'), item(r.banca, '·'), item(r.orgao, '·'), item(r.cargo, '·'), item(r.especialidade, '·')].filter(Boolean) },
       { label: 'Disciplina, assunto e subassunto', items: [item(r.disciplina), item(r.assunto, '›'), item(r.subassunto, '›')].filter(Boolean) }
     ];
   }

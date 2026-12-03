@@ -16,49 +16,48 @@
 body{margin:0}
 </style>
 </helmet>
-<div class="ex-shell" data-phone="{{isPhone}}" data-reading="{{isReading}}" style="width:{{w}};height:{{h}}">
+<div class="ex-shell" data-phone="{{isPhone}}" data-reading="{{isReading}}" data-pane="{{paneState}}" style="width:{{w}};height:{{h}}">
   <div class="ex-shell-app">
     <x-import component-from-global-scope="ExamsUI.Sidebar" items="{{exams}}"></x-import>
     <section class="ex-shell-main" tabindex="-1" onKeyDown="{{onKey}}">
       <sc-if value="{{showHero}}" hint-placeholder-val="{{ true }}">
-        <x-import component-from-global-scope="ExamsUI.EmptyState" items="{{exams}}" mark-size="{{heroSize}}"></x-import>
+        <x-import component-from-global-scope="ExamsUI.EmptyState" items="{{exams}}" last="{{last}}" mark-size="{{heroSize}}"></x-import>
       </sc-if>
       <sc-if value="{{showExam}}" hint-placeholder-val="{{ false }}">
-        <x-import component-from-global-scope="ExamsUI.TopBar" title="{{cur.name}}" subtitle="{{cur.meta}}" mark-color="{{cur.color}}" mark-size="{{markSize}}" on-back="{{goBack}}" back-label="Voltar aos concursos" auto-check="{{auto}}" on-auto-check-change="{{setAuto}}" nav-open="{{gridOpen}}" on-toggle-nav="{{toggleGrid}}" nav-button-id="xa-qbtn"></x-import>
+        <x-import component-from-global-scope="ExamsUI.TopBar" title="{{cur.name}}" subtitle="{{cur.meta}}" mark-color="{{cur.color}}" mark-size="{{markSize}}" on-back="{{goBack}}" back-label="Voltar aos concursos" page="{{pageNum}}" page-count="{{pageCount}}" on-page-change="{{goPage}}" pane-open="{{paneOpen}}" on-toggle-pane="{{togglePane}}" pane-button-id="xa-pane-btn"></x-import>
         <div class="ex-stage" id="exstage" tabindex="-1">
-          <div class="ex-stage-range" aria-live="polite">{{rangeLabel}}</div>
-          <x-import component-from-global-scope="ExamsUI.Pagination" page="{{pageNum}}" page-count="{{pageCount}}" on-change="{{goPage}}" label="Paginação de questões (topo)"></x-import>
           <div class="ex-stage-ql" id="exlist">
             <sc-for list="{{cards}}" as="c" hint-placeholder-count="1">
-              <x-import component-from-global-scope="ExamsUI.Question" id="{{c.dom}}" number="{{c.n}}" position="{{c.position}}" accent-color="{{c.accentColor}}" status="{{c.status}}" trails="{{c.trails}}" resolve-entity="{{resolveEntity}}" on-open-entity="{{openEntity}}" support="{{c.support}}" text="{{c.text}}" images="{{c.images}}" tables="{{c.tables}}" annulled="{{c.annulled}}" options="{{c.options}}" on-pick="{{c.pick}}" on-eliminate="{{c.elim}}" can-respond="{{c.canRespond}}" respond-disabled="{{c.respDisabled}}" on-respond="{{c.respond}}" can-redo="{{c.canRedo}}" on-redo="{{c.redo}}" stats-open="{{c.statsOpen}}" on-toggle-stats="{{c.toggleStats}}" stats="{{c.stats}}" feedback="{{c.feedback}}" focused="{{c.focused}}" on-focus-question="{{c.focus}}"></x-import>
+              <x-import component-from-global-scope="ExamsUI.Question" id="{{c.dom}}" number="{{c.n}}" position="{{c.position}}" accent-color="{{c.accentColor}}" status="{{c.status}}" trails="{{c.trails}}" resolve-entity="{{resolveEntity}}" on-open-entity="{{previewEntity}}" support="{{c.support}}" text="{{c.text}}" images="{{c.images}}" tables="{{c.tables}}" annulled="{{c.annulled}}" options="{{c.options}}" on-pick="{{c.pick}}" on-eliminate="{{c.elim}}" can-respond="{{c.canRespond}}" respond-disabled="{{c.respDisabled}}" on-respond="{{c.respond}}" can-redo="{{c.canRedo}}" on-redo="{{c.redo}}" feedback="{{c.feedback}}" focused="{{c.focused}}" on-focus-question="{{c.focus}}"></x-import>
             </sc-for>
           </div>
-          <div class="ex-stage-foot"><x-import component-from-global-scope="ExamsUI.Pagination" page="{{pageNum}}" page-count="{{pageCount}}" on-change="{{goPage}}" summary="{{pageSummary}}" label="Paginação de questões (fim)"></x-import></div>
+          <div class="ex-stage-foot"><x-import component-from-global-scope="ExamsUI.Pagination" page="{{pageNum}}" page-count="{{pageCount}}" on-change="{{goPage}}" summary="{{pageSummary}}" label="Paginação de questões"></x-import></div>
         </div>
-        <sc-if value="{{gridOpen}}" hint-placeholder-val="{{ false }}">
-          <x-import component-from-global-scope="ExamsUI.NavigatorModal" total="{{st.total}}" current="{{curN}}" correct="{{st.hits}}" incorrect="{{st.miss}}" recorded="{{st.noKey}}" annulled="{{st.annulled}}" statuses="{{statuses}}" on-select="{{jumpTo}}" on-close="{{closeGrid}}"></x-import>
-        </sc-if>
       </sc-if>
       <sc-if value="{{entityOpen}}" hint-placeholder-val="{{ false }}">
-        <x-import component-from-global-scope="ExamsUI.TopBar" title="{{curEntity.name}}" subtitle="{{entityMeta}}" on-back="{{closeEntity}}" back-label="{{entityBackLabel}}" always-show-back="{{alwaysBack}}" auto-check="{{auto}}" on-auto-check-change="{{setAuto}}"></x-import>
+        <x-import component-from-global-scope="ExamsUI.TopBar" title="{{curEntity.name}}" subtitle="{{entityMeta}}" on-back="{{closeEntity}}" back-label="{{entityBackLabel}}" always-show-back="{{alwaysBack}}" page="{{entityPageNum}}" page-count="{{entityPageCount}}" on-page-change="{{goEntityPage}}" pane-open="{{paneOpen}}" on-toggle-pane="{{togglePane}}"></x-import>
         <div class="ex-stage" id="exstage" tabindex="-1">
           <div class="ex-stage-eh"><x-import component-from-global-scope="ExamsUI.EntityHeader" entity="{{curEntity}}" on-open-entity="{{openEntity}}"></x-import></div>
           <div class="ex-stage-range" aria-live="polite">{{entityRangeLabel}}</div>
-          <sc-if value="{{entityHasPages}}" hint-placeholder-val="{{ false }}">
-            <x-import component-from-global-scope="ExamsUI.Pagination" page="{{entityPageNum}}" page-count="{{entityPageCount}}" on-change="{{goEntityPage}}" label="Paginação de questões (topo)"></x-import>
-          </sc-if>
           <div class="ex-stage-ql" id="exlist">
             <sc-for list="{{entityCards}}" as="c" hint-placeholder-count="1">
-              <x-import component-from-global-scope="ExamsUI.Question" id="{{c.dom}}" number="{{c.n}}" position="{{c.position}}" accent-color="{{c.accentColor}}" status="{{c.status}}" trails="{{c.trails}}" resolve-entity="{{resolveEntity}}" on-open-entity="{{openEntity}}" support="{{c.support}}" text="{{c.text}}" images="{{c.images}}" tables="{{c.tables}}" annulled="{{c.annulled}}" options="{{c.options}}" on-pick="{{c.pick}}" on-eliminate="{{c.elim}}" can-respond="{{c.canRespond}}" respond-disabled="{{c.respDisabled}}" on-respond="{{c.respond}}" can-redo="{{c.canRedo}}" on-redo="{{c.redo}}" stats-open="{{c.statsOpen}}" on-toggle-stats="{{c.toggleStats}}" stats="{{c.stats}}" feedback="{{c.feedback}}" focused="{{c.focused}}" on-focus-question="{{c.focus}}"></x-import>
+              <x-import component-from-global-scope="ExamsUI.Question" id="{{c.dom}}" number="{{c.n}}" position="{{c.position}}" accent-color="{{c.accentColor}}" status="{{c.status}}" trails="{{c.trails}}" resolve-entity="{{resolveEntity}}" on-open-entity="{{previewEntity}}" support="{{c.support}}" text="{{c.text}}" images="{{c.images}}" tables="{{c.tables}}" annulled="{{c.annulled}}" options="{{c.options}}" on-pick="{{c.pick}}" on-eliminate="{{c.elim}}" can-respond="{{c.canRespond}}" respond-disabled="{{c.respDisabled}}" on-respond="{{c.respond}}" can-redo="{{c.canRedo}}" on-redo="{{c.redo}}" feedback="{{c.feedback}}" focused="{{c.focused}}" on-focus-question="{{c.focus}}"></x-import>
             </sc-for>
           </div>
           <sc-if value="{{entityHasPages}}" hint-placeholder-val="{{ false }}">
-            <div class="ex-stage-foot"><x-import component-from-global-scope="ExamsUI.Pagination" page="{{entityPageNum}}" page-count="{{entityPageCount}}" on-change="{{goEntityPage}}" summary="{{entityPageSummary}}" label="Paginação de questões (fim)"></x-import></div>
+            <div class="ex-stage-foot"><x-import component-from-global-scope="ExamsUI.Pagination" page="{{entityPageNum}}" page-count="{{entityPageCount}}" on-change="{{goEntityPage}}" summary="{{entityPageSummary}}" label="Paginação de questões"></x-import></div>
           </sc-if>
         </div>
       </sc-if>
+      <sc-if value="{{showPane}}" hint-placeholder-val="{{ false }}">
+        <x-import component-from-global-scope="ExamsUI.Dock" label="{{dockLabel}}" value="{{dockValue}}" open="{{paneOpen}}" hidden="{{paneOpen}}" on-click="{{togglePane}}"></x-import>
+      </sc-if>
       <x-import component-from-global-scope="ExamsUI.BackToTop" target="#exstage"></x-import>
     </section>
+    <sc-if value="{{showPane}}" hint-placeholder-val="{{ false }}">
+      <div class="ex-scrim" data-open="{{paneScrim}}" onClick="{{closePane}}"></div>
+      <x-import component-from-global-scope="ExamsUI.ExamPane" open="{{paneOpen}}" on-close="{{closePane}}" preview="{{preview}}" has-progress="{{hasProgress}}" total="{{st.total}}" correct="{{st.hits}}" incorrect="{{st.miss}}" recorded="{{st.noKey}}" annulled="{{st.annulled}}" has-grid="{{hasGrid}}" current="{{curN}}" statuses="{{statuses}}" page-first="{{pageFirst}}" page-last="{{pageLast}}" on-select="{{jumpTo}}" stats="{{paneStats}}" stats-label="{{paneStatsLabel}}" auto="{{auto}}" on-auto-change="{{setAuto}}"></x-import>
+    </sc-if>
   </div>
 </div>
 </x-dc>
@@ -67,7 +66,7 @@ class Component extends DCLogic {
   componentDidMount() {
     const snap = !!this.props.snap;
     fetch('/_blob/605981b0e142e7233746fe708e6a5041').then(r => r.ok ? r.json() : []).then(d => { if (Array.isArray(d)) this.setState({ data: d }); }).catch(() => {});
-    if (!snap) { try { const raw = window.localStorage.getItem('exams-app-v2'); if (raw) this.setState(JSON.parse(raw)); } catch (e) {} }
+    if (!snap) { try { const raw = window.localStorage.getItem('exams-app-v2'); if (raw) { const sv = JSON.parse(raw); if (sv.examId && !this.props.exam) { sv.resumeId = sv.examId; sv.examId = ''; } this.setState(sv); } } catch (e) {} }
     try {
       const root = document.documentElement;
       let t = this.props.theme === 'dark' ? 'dark' : 'light';
@@ -93,7 +92,8 @@ class Component extends DCLogic {
     if (this.props.snap) return;
     try {
       const keep = {};
-      ['picks', 'elim', 'done', 'hist', 'auto', 'view', 'focus', 'examId'].forEach(k => { keep[k] = patch && patch[k] !== undefined ? patch[k] : this.gv(k, undefined); });
+      ['picks', 'elim', 'done', 'hist', 'auto', 'view', 'focus', 'examId', 'pane', 'resumeId'].forEach(k => { keep[k] = patch && patch[k] !== undefined ? patch[k] : this.gv(k, undefined); });
+      if (!keep.examId && keep.resumeId) keep.examId = keep.resumeId;
       window.localStorage.setItem('exams-app-v2', JSON.stringify(keep));
     } catch (e) {}
   }
@@ -142,12 +142,19 @@ class Component extends DCLogic {
     const curEntity = entityId && EN ? EN.resolve(entityId) : null;
     const entityOpen = !!curEntity;
     const showExam = reading && !entityOpen;
-    const gridOpen = this.gv('grid', false);
+    const gridOpen = false;
+    const overlay = phone || (typeof window !== 'undefined' && window.innerWidth < 1024);
+    const paneStored = this.gv('pane', undefined);
+    const paneOpen = overlay ? !!this.gv('paneOv', false) : (paneStored !== undefined ? !!paneStored : true);
+    const previewStack = this.gv('previewStack', []);
     const auto = this.gv('auto', false);
     const picks = this.gv('picks', {}), elim = this.gv('elim', {}), done = this.gv('done', {}), hist = this.gv('hist', {});
     const view = this.gv('view', {}), focusMap = this.gv('focus', {}), entityView = this.gv('entityView', {});
     const lastOf = (id, q) => { const h = hist[id + ':' + q.n]; return h && h.length ? h[h.length - 1] : null; };
-    const closeGrid = () => { this.setState({ grid: false }); setTimeout(() => { const b = document.querySelector('#xa-qbtn button'); if (b) b.focus(); }, 60); };
+    const focusPaneBtn = () => setTimeout(() => { const b = document.querySelector('#xa-pane-btn button'); if (b) b.focus(); }, 60);
+    const closeGrid = () => { if (overlay) { this.setState({ paneOv: false }); focusPaneBtn(); } };
+    const togglePane = () => { if (overlay) { this.setState({ paneOv: !paneOpen }); } else { this.upd({ pane: !paneOpen }); } };
+    const openPanePatch = () => (overlay ? { paneOv: true } : { pane: true });
     const pageOf = (n) => Math.ceil(n / PAGE);
     const ENT_LABEL = { concurso: 'Concurso', prova: 'Prova', banca: 'Banca', orgao: 'Órgão', cargo: 'Cargo', especialidade: 'Especialidade', disciplina: 'Disciplina', assunto: 'Assunto', subassunto: 'Subassunto' };
     // Opens an exam on its remembered page and scroll (first visit: page 1, top).
@@ -158,7 +165,7 @@ class Component extends DCLogic {
       const v = viewNow[id] || {};
       const pg = Math.min(Math.max(v.page || 1, 1), Math.ceil(ex.questions.length / PAGE));
       this._scrollTop = v.scroll || 0;
-      this.upd({ examId: id, grid: false, mobileReading: true, entityStack: [], view: Object.assign({}, viewNow, { [id]: Object.assign({}, v, { page: pg }) }) });
+      this.upd({ examId: id, resumeId: '', paneOv: false, previewStack: [], mobileReading: true, entityStack: [], view: Object.assign({}, viewNow, { [id]: Object.assign({}, v, { page: pg }) }) });
       this.setScroll(v.scroll || 0); this.restartAnim();
     };
     const openEntity = (id) => {
@@ -166,12 +173,17 @@ class Component extends DCLogic {
       if (!entityOpen) this.saveScroll(false);
       const next = entityStack[entityStack.length - 1] === id ? entityStack : entityStack.concat(id);
       this._scrollTop = 0;
-      this.setState({ entityStack: next, grid: false, mobileReading: true });
+      this.setState({ entityStack: next, previewStack: [], paneOv: false, mobileReading: true });
       this.setScroll(0); this.restartAnim();
+    };
+    const previewEntity = (id) => {
+      if (!id || !EN || !EN.resolve(id)) return;
+      const st = previewStack[previewStack.length - 1] === id ? previewStack : previewStack.concat(id);
+      this.setState(Object.assign({ previewStack: st }, openPanePatch()));
     };
     const closeEntity = () => {
       const next = entityStack.slice(0, -1);
-      this.setState({ entityStack: next, grid: false });
+      this.setState({ entityStack: next, previewStack: [], paneOv: false });
       if (!next.length && cur0) {
         const v = (this.gv('view', {})[cur0.id]) || {};
         this._scrollTop = v.scroll || 0;
@@ -185,17 +197,20 @@ class Component extends DCLogic {
     const exams = data.map(e => {
       const ans = e.questions.filter(q => !q.annulled && lastOf(e.id, q)).length;
       const v = view[e.id];
+      const valid = e.questions.filter(q => !q.annulled).length;
       return { name: e.name, cargo: e.cargo, sub: e.cargo + ' · ' + e.banca + ' · ' + e.questions.length + ' questões',
-        prog: ans ? ans + ' de ' + e.questions.length + ' respondidas' + (v && v.page > 1 ? ' · continuar na página ' + v.page : '') : '',
+        progressRatio: valid ? ans / valid : 0, progressLabel: ans ? ans + ' de ' + valid + ' respondidas' : '',
         color: COLOR[e.id] || 'var(--ex-blue)', sel: !entityOpen && e.id === examId, open: () => openExam(e.id) };
     });
     const prevEnt = entityStack.length > 1 && EN ? EN.resolve(entityStack[entityStack.length - 2]) : null;
     const out = {
-      exams, reading, showExam, entityOpen, showHero: !reading && !entityOpen, heroSize: 88, markSize: 40, alwaysBack: true,
+      exams, reading, showExam, entityOpen, showHero: !reading && !entityOpen, heroSize: 88, markSize: 28, alwaysBack: true,
       isPhone: phone ? 'true' : '', isReading: ((reading || entityOpen) && this.gv('mobileReading', true)) ? 'true' : '',
       w: Number(this.props.w) ? Number(this.props.w) + 'px' : '100%', h: Number(this.props.h) ? Number(this.props.h) + 'px' : '100vh',
-      goBack: () => { this.saveScroll(false); this.setState({ mobileReading: false }); },
-      toggleGrid: () => { if (gridOpen) closeGrid(); else { this.setState({ grid: true }); setTimeout(() => { const i = document.querySelector('.ex-navmodal input, .ex-navmodal button'); if (i) i.focus(); }, 80); } }, closeGrid,
+      goBack: () => { this.saveScroll(false); this.setState({ mobileReading: false, paneOv: false }); },
+      togglePane, closePane: () => { if (overlay) { this.setState({ paneOv: false }); focusPaneBtn(); } else { this.upd({ pane: false }); focusPaneBtn(); } }, paneOpen, previewEntity,
+      showPane: reading || entityOpen, paneState: (reading || entityOpen) ? (paneOpen ? 'open' : 'closed') : '', paneScrim: (overlay && paneOpen) ? 'true' : 'false',
+      hasProgress: false, hasGrid: false, pageFirst: 0, pageLast: 0, paneStats: [], paneStatsLabel: 'Esta questão', preview: null, last: null, dockLabel: '', dockValue: 0,
       setAuto: (v) => this.upd({ auto: !!v }), auto, gridOpen,
       resolveEntity: EN ? EN.resolve : null, openEntity, closeEntity,
       curEntity: curEntity || { name: '', type: '', props: [], relations: [], count: 0 },
@@ -206,6 +221,15 @@ class Component extends DCLogic {
       st: { pct: 0, line: '', total: 0, hits: 0, miss: 0, noKey: 0, annulled: 0 },
       cur: { name: '', meta: '', color: '#8b5cf6' }
     };
+    const pvEnt = previewStack.length && EN ? EN.resolve(previewStack[previewStack.length - 1]) : null;
+    const pvPrev = previewStack.length > 1 && EN ? EN.resolve(previewStack[previewStack.length - 2]) : null;
+    out.preview = pvEnt ? { entity: pvEnt, backLabel: pvPrev && pvPrev.name, onBack: pvPrev ? () => this.setState({ previewStack: previewStack.slice(0, -1) }) : undefined, onOpen: (id) => previewEntity(id), onClose: () => this.setState({ previewStack: [] }), action: { label: 'Ver questões', onClick: () => { this.setState({ previewStack: [] }); openEntity(pvEnt.id); } } } : null;
+    const resumeEx = !reading && !entityOpen ? data.find(e => e.id === this.gv('resumeId', '')) : null;
+    if (resumeEx) {
+      const valid = resumeEx.questions.filter(q => !q.annulled).length, ans = resumeEx.questions.filter(q => !q.annulled && lastOf(resumeEx.id, q)).length;
+      const pg = Math.min(Math.max((view[resumeEx.id] || {}).page || 1, 1), Math.ceil(resumeEx.questions.length / PAGE));
+      out.last = { title: resumeEx.name, meta: resumeEx.cargo + ' · ' + resumeEx.banca, color: COLOR[resumeEx.id] || 'var(--ex-blue)', progress: valid ? ans / valid : 0, progressLabel: ans + ' de ' + valid + ' respondidas', position: 'Parou na página ' + pg + ' de ' + Math.ceil(resumeEx.questions.length / PAGE), onContinue: () => openExam(resumeEx.id) };
+    }
     const statsOpenMap = this.gv('statsOpen', {});
     const bySubjectByExam = {};
     const getBySubject = (ex) => {
@@ -274,6 +298,7 @@ class Component extends DCLogic {
         focus: () => { if (focusMap[focusKey] !== kq) this.upd({ focus: Object.assign({}, focusMap, { [focusKey]: kq }) }); }
       };
     };
+    const fin = (cards) => { const f = cards.find(c => c.focused) || cards[0]; out.paneStats = f ? f.stats : []; out.paneStatsLabel = f ? 'Esta questão · ' + f.n : 'Esta questão'; };
     if (entityOpen) {
       const matched = [];
       data.forEach(ex => { (ex.questions || []).forEach(q => { if (EN && EN.matches && EN.matches(q.id, entityId)) matched.push({ ex, q }); }); });
@@ -285,6 +310,7 @@ class Component extends DCLogic {
       const eFocusStored = focusMap[eFocusKey];
       const eFocusVal = eSlice.some(x => (x.ex.id + ':' + x.q.n) === eFocusStored) ? eFocusStored : (eSlice[0] ? eSlice[0].ex.id + ':' + eSlice[0].q.n : '');
       out.entityCards = eSlice.map((item, idx) => buildCard(item.ex, item.q, item.ex.name + ' · ' + ((ePageNum - 1) * PAGE + idx + 1) + ' / ' + totalM, eFocusKey, eFocusVal));
+      fin(out.entityCards);
       out.entityPageNum = ePageNum; out.entityPageCount = ePageCount; out.entityHasPages = ePageCount > 1;
       const eFirst = totalM ? (ePageNum - 1) * PAGE + 1 : 0, eLast = (ePageNum - 1) * PAGE + eSlice.length;
       out.entityRangeLabel = totalM ? ('Questões ' + eFirst + '–' + eLast + ' de ' + totalM) : 'Nenhuma questão vinculada';
@@ -300,7 +326,7 @@ class Component extends DCLogic {
         if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
         if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
         const k = ev.key;
-        if (k === 'Escape') { closeEntity(); ev.preventDefault(); return; }
+        if (k === 'Escape') { if (previewStack.length) { this.setState({ previewStack: [] }); } else if (overlay && paneOpen) { closeGrid(); } else { closeEntity(); } ev.preventDefault(); return; }
         if (k === 'ArrowLeft') { out.goEntityPage(ePageNum - 1); ev.preventDefault(); return; }
         if (k === 'ArrowRight') { out.goEntityPage(ePageNum + 1); ev.preventDefault(); return; }
         const art = t && t.closest ? t.closest('article[id]') : null;
@@ -341,8 +367,12 @@ class Component extends DCLogic {
       card.dom = 'qc-' + q.n;
       return card;
     });
+    fin(out.cards);
+    out.hasProgress = true; out.hasGrid = true;
+    out.dockLabel = (hits + miss + noKey) + ' de ' + (N - annulled); out.dockValue = (N - annulled) ? (hits + miss + noKey) / (N - annulled) : 0;
     out.pageNum = pageNum; out.pageCount = pageCount;
     const first = slice[0].n, lastN = slice[slice.length - 1].n;
+    out.pageFirst = first; out.pageLast = lastN;
     out.rangeLabel = 'Questões ' + first + '–' + lastN + ' de ' + N + ' · ' + [year, cur0.banca, cur0.orgao, cur0.prova].filter(Boolean).join(' · ');
     out.pageSummary = 'Página ' + pageNum + ' de ' + pageCount + ' · Questões ' + first + '–' + lastN + ' de ' + N;
     out.goPage = (pg) => {
@@ -354,18 +384,17 @@ class Component extends DCLogic {
     out.jumpTo = (n) => {
       n = Math.min(Math.max(Number(n) || 1, 1), N);
       const pg = pageOf(n);
-      this.upd({ view: Object.assign({}, view, { [cur0.id]: { page: pg, scroll: 0 } }), focus: Object.assign({}, focusMap, { [cur0.id]: cur0.id + ':' + n }), grid: false });
+      this.upd({ view: Object.assign({}, view, { [cur0.id]: { page: pg, scroll: 0 } }), focus: Object.assign({}, focusMap, { [cur0.id]: cur0.id + ':' + n }) });
+      if (overlay) this.setState({ paneOv: false });
       if (pg !== pageNum) this.restartAnim();
       setTimeout(() => this.scrollToQuestion(n, 0), 80);
-      setTimeout(() => { const b = document.querySelector('#xa-qbtn button'); if (b) b.focus(); }, 90);
     };
     out.onKey = (ev) => {
       const t = ev.target, tag = t && t.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
       if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
       const k = ev.key;
-      if (k === 'Escape' && gridOpen) { closeGrid(); ev.preventDefault(); return; }
-      if (gridOpen) return;
+      if (k === 'Escape') { if (previewStack.length) { this.setState({ previewStack: [] }); ev.preventDefault(); return; } if (overlay && paneOpen) { closeGrid(); ev.preventDefault(); return; } }
       if (k === 'ArrowLeft') { out.goPage(pageNum - 1); ev.preventDefault(); return; }
       if (k === 'ArrowRight') { out.goPage(pageNum + 1); ev.preventDefault(); return; }
       // Letters and Enter act on the question in focus (clicked or reached with Tab).
