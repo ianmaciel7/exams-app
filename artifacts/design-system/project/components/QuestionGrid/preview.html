@@ -1,0 +1,7 @@
+<!-- @dsCard group="Navigation" height=300 -->
+<style>body{margin:0;font-family:var(--ex-font)}</style>
+<div id="r"></div>
+<script>
+var U=window.ExamsUI,h=React.createElement;
+ReactDOM.createRoot(r).render(h('div',{style:{width:300,padding:16}},h(U.QuestionGrid,{total:35,current:4,pageRange:[1,10],statuses:{1:'correct',2:'incorrect',3:'recorded',12:'annulled'}})));
+</script>

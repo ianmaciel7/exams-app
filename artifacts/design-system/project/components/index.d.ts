@@ -58,10 +58,25 @@ export interface ExamsUIAPI {
   Question: React.FC<QuestionProps>;
   Pagination: React.FC<PaginationProps>;
   BackToTop: React.FC<BackToTopProps>;
+  SupportingPane: React.FC<SupportingPaneProps>;
+  ProgressRing: React.FC<ProgressRingProps>;
+  QuestionGrid: React.FC<QuestionGridProps>;
+  Dock: React.FC<DockProps>;
+  ExamPane: React.FC<ExamPaneProps>;
+  PagerCompact: React.FC<PagerCompactProps>;
+  PaneSection: React.FC<{ label?: string; children?: React.ReactNode }>;
+  StatRows: React.FC<{ items: { k: string; v: string }[] }>;
   ThemeToggle: React.FC;
   getTheme(): ThemeMode;
   setTheme(mode: ThemeMode, anchor?: Element | null): void;
 }
+
+export interface SupportingPaneProps { open?: boolean; onClose?: () => void; title?: string; label?: string; className?: string; children?: React.ReactNode }
+export interface ProgressRingProps { total: number; correct: number; incorrect: number; recorded?: number; annulled?: number }
+export interface QuestionGridProps { total: number; current: number; statuses?: Record<number, QuestionCellStatus>; pageRange?: [number, number]; onSelect?: (num: number) => void }
+export interface DockProps { label: string; value?: number; hidden?: boolean; open?: boolean; onClick?: () => void }
+export interface ExamPaneProps { open?: boolean; onClose?: () => void; title?: string; hasProgress?: boolean; total?: number; correct?: number; incorrect?: number; recorded?: number; annulled?: number; hasGrid?: boolean; current?: number; statuses?: Record<number, QuestionCellStatus>; pageFirst?: number; pageLast?: number; onSelect?: (num: number) => void; stats?: { k: string; v: string }[]; statsLabel?: string; auto?: boolean; onAutoChange?: (v: boolean) => void; preview?: { entity: any; onBack?: () => void; backLabel?: string; onOpen?: () => void; onClose?: () => void; action?: React.ReactNode } }
+export interface PagerCompactProps { page: number; pageCount: number; onChange?: (page: number) => void; label?: string }
 
 declare global {
   interface Window {

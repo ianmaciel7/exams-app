@@ -1,0 +1,1 @@
+Right-hand panel of the exam shell. Props: open, onClose, title, children (PaneSection blocks). 320px column on desktop, slide-over on tablet, bottom sheet on phone. Animated with transform and opacity (grid column transition on desktop).

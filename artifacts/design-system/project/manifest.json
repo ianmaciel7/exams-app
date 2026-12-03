@@ -15,6 +15,8 @@
     "components/Button/Button.d.ts",
     "components/Button/README.md",
     "components/ComponentTransitions/README.md",
+    "components/Dock/Dock.d.ts",
+    "components/Dock/README.md",
     "components/EasingSpring/README.md",
     "components/EmptyState/EmptyState.d.ts",
     "components/EmptyState/README.md",
@@ -28,6 +30,8 @@
     "components/EntityTrail/README.md",
     "components/ExamMark/ExamMark.d.ts",
     "components/ExamMark/README.md",
+    "components/ExamPane/ExamPane.d.ts",
+    "components/ExamPane/README.md",
     "components/ExamRow/ExamRow.d.ts",
     "components/ExamRow/README.md",
     "components/Microinteractions/README.md",
@@ -39,12 +43,18 @@
     "components/NavigatorModal/README.md",
     "components/Option/Option.d.ts",
     "components/Option/README.md",
+    "components/PagerCompact/PagerCompact.d.ts",
+    "components/PagerCompact/README.md",
     "components/Pagination/Pagination.d.ts",
     "components/Pagination/README.md",
+    "components/ProgressRing/ProgressRing.d.ts",
+    "components/ProgressRing/README.md",
     "components/ProgressSummary/ProgressSummary.d.ts",
     "components/ProgressSummary/README.md",
     "components/Question/Question.d.ts",
     "components/Question/README.md",
+    "components/QuestionGrid/QuestionGrid.d.ts",
+    "components/QuestionGrid/README.md",
     "components/QuestionHeader/QuestionHeader.d.ts",
     "components/QuestionHeader/README.md",
     "components/QuestionNavigator/QuestionNavigator.d.ts",
@@ -52,6 +62,8 @@
     "components/ReducedMotion/README.md",
     "components/Sidebar/README.md",
     "components/Sidebar/Sidebar.d.ts",
+    "components/SupportingPane/README.md",
+    "components/SupportingPane/SupportingPane.d.ts",
     "components/Switch/README.md",
     "components/Switch/Switch.d.ts",
     "components/ThemeToggle/README.md",
@@ -138,17 +150,17 @@
     {
       "name": "Switch",
       "group": "Inputs",
-      "summary": "Accessible role=\"switch\" toggle (ExamsUI.Switch) used for Correção automática (Spec R4/R9)."
+      "summary": "Accessible role=\"switch\" toggle (ExamsUI.Switch) used for Corre\u00e7\u00e3o autom\u00e1tica (Spec R4/R9)."
     },
     {
       "name": "EntityLink",
       "group": "Question",
-      "summary": "Link to a related object (Banca, Órgão, Disciplina, Assunto…)."
+      "summary": "Link to a related object (Banca, \u00d3rg\u00e3o, Disciplina, Assunto\u2026)."
     },
     {
       "name": "EntityTrail",
       "group": "Question",
-      "summary": "One compact row of related-object links separated by › (hierarchy, e.g."
+      "summary": "One compact row of related-object links separated by \u203a (hierarchy, e.g."
     },
     {
       "name": "EntityPreview",
@@ -198,7 +210,7 @@
     {
       "name": "Pagination",
       "group": "Navigation",
-      "summary": "ExamTopics-style numbered pagination for the question list: Anterior, page numbers and Próxima."
+      "summary": "ExamTopics-style numbered pagination for the question list: Anterior, page numbers and Pr\u00f3xima."
     },
     {
       "name": "BackToTop",
