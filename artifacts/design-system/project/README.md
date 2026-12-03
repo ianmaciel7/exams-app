@@ -101,6 +101,8 @@ const { ExamMark, ExamRow, TopBar } = window.ExamsUI;
 - `api/components/ProgressRing.md` — ProgressRing
 - `api/components/QuestionGrid.md` — QuestionGrid
 - `api/components/ReducedMotion.md` — ReducedMotion
+- `api/components/SidebarToggle.md` — SidebarToggle
+- `api/components/SidePanelToggle.md` — SidePanelToggle
 - `api/components/SupportingPane.md` — SupportingPane
 - `api/components/Tooltip.md` — Tooltip
 - `api/icons.md` — Icons

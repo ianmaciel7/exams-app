@@ -16,6 +16,8 @@
 |---|---|---|---|
 | `open?` | `boolean` |  |  |
 | `onClose?` | `() => void` |  |  |
+| `onBack?` | `() => void` |  |  |
+| `backLabel?` | `string` |  |  |
 | `title?` | `string` |  |  |
 | `label?` | `string` |  |  |
 | `className?` | `string` |  |  |
@@ -23,6 +25,6 @@
 
 ## Notes
 
-Right-hand panel of the exam shell. Props: open, onClose, title, children (PaneSection blocks). 320px column on desktop, slide-over on tablet, bottom sheet on phone. Animated with transform and opacity (grid column transition on desktop).
+Right-hand panel of the exam shell. Props: open, onClose, onBack, backLabel, title, children (PaneSection blocks). inline column from `1024px` (closed from `SidePanelToggle`; its `X` is hidden there), slide-over on tablet and bottom sheet on phone (closed with its `X`, the scrim, or the toggle). Its 56px header aligns with `TopBar`. Animated with transform and opacity (grid column transition on desktop).
 
 Preview: `components/SupportingPane/preview.html`.

@@ -31,12 +31,10 @@
 | `onSelect?` | `(num: number) => void` |  |  |
 | `stats?` | `{ k: string; v: string }[]` |  |  |
 | `statsLabel?` | `string` |  |  |
-| `auto?` | `boolean` |  |  |
-| `onAutoChange?` | `(v: boolean) => void` |  |  |
 | `preview?` | `{ entity: any; onBack?: () => void; backLabel?: string; onOpen?: () => void; onClose?: () => void; action?: React.ReactNode }` |  |  |
 
 ## Notes
 
-Composite pane: entity preview, progress ring, question grid, this-question stats and preferences (Auto-check). Takes data props, not children.
+Composite pane: entity preview, progress ring, question grid and this-question stats. Takes data props, not children. Correção automática lives only in `TopBar`, not here.
 
 Preview: `components/ExamPane/preview.html`.

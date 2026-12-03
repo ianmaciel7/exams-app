@@ -94,7 +94,7 @@
   --ex-content-max: 720px; /* Maximum reading column width: 60 to 72 characters at the reading text size. */
   --ex-bp-mobile: 768px; /* Below this width the shell is a single column (phone layout). */
   --ex-pane-w: 320px; /* Supporting pane width (right side). */
-  --ex-rail-w: 64px; /* Collapsed sidebar rail width (1024 to 1279px). */
+  --ex-rail-w: 64px; /* Collapsed sidebar rail width (768 to 1279px, or wide screens when the sidebar is collapsed). */
   --ex-topbar-h: 56px; /* Height of the slim sticky top bar. */
   --ex-bp-rail: 1024px; /* Below this width the sidebar collapses to a rail and the pane becomes a slide-over. */
   --ex-bp-wide: 1280px; /* From this width the sidebar, reading column and supporting pane sit side by side. */
