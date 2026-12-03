@@ -1,0 +1,13 @@
+{
+    "x":  700,
+    "text":  "**Open questions**\nWhat are we still unsure about?",
+    "type":  "shape",
+    "color":  "pink",
+    "kind":  "rounded",
+    "w":  255,
+    "h":  165,
+    "by":  "agent",
+    "size":  "body",
+    "y":  551,
+    "textAlign":  "left"
+}

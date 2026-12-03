@@ -1,0 +1,13 @@
+{
+    "x":  313,
+    "text":  "**Learning**\nWhat did attempt 01 teach us?",
+    "type":  "shape",
+    "color":  "green",
+    "kind":  "rounded",
+    "w":  255,
+    "h":  165,
+    "by":  "agent",
+    "size":  "body",
+    "y":  596,
+    "textAlign":  "left"
+}

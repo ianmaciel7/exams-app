@@ -1,0 +1,13 @@
+{
+    "x":  983,
+    "text":  "**Experiments**\nWhat could we try to learn more?",
+    "type":  "shape",
+    "color":  "pink",
+    "kind":  "rounded",
+    "w":  255,
+    "h":  165,
+    "by":  "agent",
+    "size":  "body",
+    "y":  596,
+    "textAlign":  "left"
+}

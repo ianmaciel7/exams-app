@@ -1,0 +1,13 @@
+{
+    "x":  313,
+    "text":  "**Friction**\nWhat takes too much time or attention?",
+    "type":  "shape",
+    "color":  "yellow",
+    "kind":  "rounded",
+    "w":  255,
+    "h":  165,
+    "by":  "agent",
+    "size":  "body",
+    "y":  240,
+    "textAlign":  "left"
+}

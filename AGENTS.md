@@ -4,7 +4,7 @@ Personal exam-prep system (Exams App). Conversation with the owner is in Portugu
 
 ## Scope and current stage
 
-- Attempt 02 starts at Stage 1 (Intent). No active Intent, Spec, brand, design system or prototype has been approved. See README.md for proposed review gates.
+- Attempt 02 starts at Stage 0 (Ideation), a freeform ideas whiteboard. Exit only with explicit owner approval before Stage 1 (Intent). No active Intent, Spec, brand, design system or prototype has been approved. See README.md for proposed review gates.
 - Attempt 01 is historical only under archive/attempt-01; do not silently reintroduce its requirements. Stage 3 (Build) remains blocked until explicit owner approval.
 - See .serena/memories/repo-state.md for the current inventory and .serena/memories/ai-native-sdlc.md for the process.
 

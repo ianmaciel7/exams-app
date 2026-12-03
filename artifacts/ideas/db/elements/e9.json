@@ -1,0 +1,13 @@
+{
+    "x":  700,
+    "text":  "**Ideal experience**\nWhat could studying feel like?",
+    "type":  "shape",
+    "color":  "blue",
+    "kind":  "rounded",
+    "w":  255,
+    "h":  165,
+    "by":  "agent",
+    "size":  "body",
+    "y":  195,
+    "textAlign":  "left"
+}

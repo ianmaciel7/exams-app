@@ -1,0 +1,13 @@
+{
+    "x":  30,
+    "text":  "**Pain points**\nWhat makes exam preparation frustrating today?",
+    "type":  "shape",
+    "color":  "yellow",
+    "kind":  "rounded",
+    "w":  255,
+    "h":  165,
+    "by":  "agent",
+    "size":  "body",
+    "y":  195,
+    "textAlign":  "left"
+}

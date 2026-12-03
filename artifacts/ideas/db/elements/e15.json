@@ -1,0 +1,13 @@
+{
+    "x":  1330,
+    "text":  "**New idea**\nAdd anything here.",
+    "type":  "shape",
+    "color":  "white",
+    "kind":  "rounded",
+    "w":  220,
+    "h":  165,
+    "by":  "agent",
+    "size":  "body",
+    "y":  200,
+    "textAlign":  "left"
+}

@@ -1,0 +1,13 @@
+{
+    "x":  983,
+    "text":  "**Wild idea**\nWhat would be worth trying without worrying about feasibility?",
+    "type":  "shape",
+    "color":  "blue",
+    "kind":  "rounded",
+    "w":  255,
+    "h":  165,
+    "by":  "agent",
+    "size":  "body",
+    "y":  240,
+    "textAlign":  "left"
+}

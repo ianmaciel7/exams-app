@@ -7,6 +7,7 @@ on:
       - 'docs/portal/**'
       - 'artifacts/**'
       - 'README.md'
+      - 'scripts/publish-ideas.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -60,10 +61,14 @@ jobs:
               p = Path('_site') / rel
               source = p.read_text(encoding='utf-8')
               result, count = re.subn(r'(<body\b[^>]*>)', lambda m: m.group(1) + banner, source, count=1, flags=re.I)
+              if count == 0 and rel == 'brand-exploration/index.html':
+                  result, count = re.subn(r'(<header\b[^>]*>)', lambda m: banner + m.group(1), source, count=1, flags=re.I)
               if count != 1:
                   raise RuntimeError(f'Missing body in {p}')
               p.write_text(result, encoding='utf-8')
           PY
+          python3 scripts/publish-ideas.py
+          test -s _site/ideas/index.html
           test -s _site/index.html
           test -s _site/playground/index.html
           test -s _site/playground/demo.html
