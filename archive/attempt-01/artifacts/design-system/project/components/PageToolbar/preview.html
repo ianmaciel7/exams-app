@@ -1,8 +1,0 @@
-<!-- @dsCard group="Navigation" height=120 -->
-<div id="r" style="padding:24px;font-family:var(--ex-font);color:var(--ex-text)"></div>
-<script>
-var h=React.createElement,U=window.ExamsUI;
-function Demo(){var s=React.useState(1),pg=s[0],set=s[1];
-  return h(U.PageToolbar,{page:pg,pageCount:7,onPageChange:set},h('span',{style:{font:'var(--text-small)',color:'var(--ex-text-2)'}},'Questões '+((pg-1)*10+1)+' a '+Math.min(70,pg*10)+' de 70'));}
-ReactDOM.createRoot(document.getElementById('r')).render(h(Demo));
-</script>

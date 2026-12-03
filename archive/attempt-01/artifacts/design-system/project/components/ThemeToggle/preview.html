@@ -1,9 +1,0 @@
-<!-- @dsCard group="Navigation" height=300 -->
-<div id="r" style="padding:16px;max-width:420px;font-family:var(--ex-font);color:var(--ex-text)"></div>
-<script>var U=window.ExamsUI,h=React.createElement;
-function A(){var s=React.useState(0);return h("div",{style:{display:"grid",gap:12}},
-h("div",{style:{display:"flex",gap:12,alignItems:"center"}},h(U.ThemeToggle),h("span",{style:{color:"var(--ex-text-2)",fontSize:13}},"Alternar tema claro e escuro (transição circular)")),
-h("div",{style:{background:"var(--ex-surface-2)",border:"1px solid var(--ex-line)",borderRadius:18,padding:12,display:"grid",gap:8}},
-h(U.ExamRow,{title:"DATAPREV 2026",meta:"Analista de TI · FGV · 70 questões",selected:true}),
-h(U.Option,{letter:"A",selected:s[0]===0,onClick:function(){s[1](0)}},"Alternativa A"),h(U.Option,{letter:"B",selected:s[0]===1,onClick:function(){s[1](1)}},"Alternativa B"),h(U.NavButtons,{})))}
-ReactDOM.createRoot(r).render(h(A))</script>
