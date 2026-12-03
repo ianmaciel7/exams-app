@@ -63,6 +63,10 @@
       { label: 'Disciplina, assunto e subassunto', items: [item(r.disciplina), item(r.assunto, '›'), item(r.subassunto, '›')].filter(Boolean) }
     ];
   }
-  root.ExamsEntities = { derive: derive, init: init, resolve: resolve, trails: trails, get: get };
+  function matches(questionId, entityId) {
+    var r = doc && doc.questions[questionId]; if (!r) return false;
+    return Object.keys(r).some(function (k) { return r[k] === entityId; });
+  }
+  root.ExamsEntities = { derive: derive, init: init, resolve: resolve, trails: trails, get: get, matches: matches };
   if (typeof module !== 'undefined') module.exports = root.ExamsEntities;
 })(typeof window !== 'undefined' ? window : globalThis);
