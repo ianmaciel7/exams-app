@@ -19,7 +19,6 @@
 
 ## Notes
 
-
 An inline keyboard-input label using the semantic HTML `kbd` element.
 
 Use to show a key or shortcut next to an instruction, such as “Pressione Enter”. It communicates a shortcut; it does not register or execute it. For a combination, put each key in its own Kbd and show separators as text. Spell out unfamiliar symbols and avoid making keyboard shortcuts the only way to complete an action.

@@ -8,7 +8,6 @@ export type { AppShellProps } from "../index";
 
 ## Notes
 
-
 Application layout shell (`ExamsUI.AppShell`). On wide screens (`>= 1280px`) it has three regions: navigation (`Sidebar`, `280px`), reading, and a supporting pane (`SupportingPane` / `ExamPane`, `320px`), per the Spec. From `1024px` to `1279px` the sidebar is a `64px` rail with the pane inline; from `768px` to `1023px` the pane slides over with a scrim; below `768px` (or when `phone` is true) the reading view slides in over the sidebar and the pane becomes a bottom sheet opened from `Dock`. See `patterns.md` and `tokens.css`.
 
 Props: `sidebar`, `children` (the main region, usually `section.ex-shell-main` with a `TopBar`), `pane`, `paneOpen`, `onPaneClose` (scrim click), `sidebarCollapsed`, `reading`, `phone`, `width`, `height`.
