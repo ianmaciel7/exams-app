@@ -1,0 +1,2 @@
+# Open Artifact tools write LF; keep artifacts LF on every OS so generated files do not show as modified.
+artifacts/** text=auto eol=lf
