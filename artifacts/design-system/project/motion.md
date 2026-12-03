@@ -59,6 +59,26 @@ function spring(k = 170, c = 14, m = 1, seconds = 1.2, dt = 1 / 120) {
 | Option | Hover | 2px nudge | 120ms |
 | Option | Select | Bubble turns black, text white | 220ms |
 
+## Icon motion
+
+> **Status: visually approved by Ian on 2026-12-03** (PR #142, merge `10fb8fab`). The rest of this document is still pending final visual approval.
+
+Inspired by the archived Grok Bot reference (springs, a blink, one personality per shape), but interaction-triggered only: no idle loops in the chrome. Triggered by hover (pointer devices) or `focus-visible` of the parent control, reversing on leave; skipped on disabled controls; none under reduced motion.
+
+| Icon | Motion | Timing |
+| --- | --- | --- |
+| `arrow-left` / `arrow-right` | Nudge 2px in its own direction (also on keyboard focus) | 220ms, ease-out |
+| `arrow-up` | Rise 2px | 220ms, ease-out |
+| `chevron-*` | Nudge 2px in its direction; with `aria-expanded=true`, `chevron-down`/`chevron-up` flip 180° | 120ms, ease-out |
+| `close` | Rotate 90° | 220ms, spring |
+| `check` | Scale to 1.15 | 220ms, spring |
+| `search` | Lens tilts −14° and grows 6% | 220ms, spring |
+| `info` / `alert` | The dot blinks (scaleY to .1 at 45%, the reference blink recipe) | 220ms, ease-in-out |
+| `menu` | Lines shorten from the left in a 40ms stagger (top .6, bottom .8) | 220ms, ease-out |
+| `external-link` | Only the arrow moves 2px up and right | 220ms, ease-out |
+| `panel-right` | Divider slides 3px left; stays there while the panel is open (`aria-pressed=true`) | 220ms, ease-out |
+| Feedback icon | On appearance: `check` pops (correct), `close` shakes (incorrect), the `info`/`alert` dot blinks once | 380ms / 240ms / 220ms |
+
 ## Component transitions
 
 | Transition | Behavior |

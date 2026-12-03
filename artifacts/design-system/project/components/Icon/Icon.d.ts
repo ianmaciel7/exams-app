@@ -1,4 +1,4 @@
-export type IconName = "close" | "chevron-up" | "chevron-down" | "chevron-left" | "chevron-right" | "arrow-up" | "arrow-left" | "arrow-right" | "check" | "search" | "info" | "menu" | "external-link";
+export type IconName = "close" | "chevron-up" | "chevron-down" | "chevron-left" | "chevron-right" | "arrow-up" | "arrow-left" | "arrow-right" | "check" | "search" | "info" | "menu" | "external-link" | "alert" | "panel-left" | "panel-right";
 
 export interface IconProps {
   /** Semantic name from the shared registry (`ExamsUI.ICON_NAMES`). */
