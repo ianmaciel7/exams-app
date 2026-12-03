@@ -61,6 +61,8 @@ function spring(k = 170, c = 14, m = 1, seconds = 1.2, dt = 1 / 120) {
 
 ## Icon motion
 
+> **Status: visually approved by Ian on 2026-12-03** (PR #142, merge `10fb8fab`). The rest of this document is still pending final visual approval.
+
 Inspired by the archived Grok Bot reference (springs, a blink, one personality per shape), but interaction-triggered only: no idle loops in the chrome. Triggered by hover (pointer devices) or `focus-visible` of the parent control, reversing on leave; skipped on disabled controls; none under reduced motion.
 
 | Icon | Motion | Timing |
