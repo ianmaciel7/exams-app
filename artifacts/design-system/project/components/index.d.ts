@@ -3,7 +3,13 @@ export type ThemeMode = "light" | "dark";
 export interface ExamMarkProps { color?: string; size?: number; className?: string }
 export type ButtonVariant = "primary" | "secondary" | "ghost" | "icon";
 export type BadgeTone = "neutral" | "correct" | "incorrect" | "info" | "warning" | "accent";
-export interface ButtonProps { variant?: ButtonVariant; size?: "md" | "sm"; disabled?: boolean; ariaLabel?: string; pressed?: boolean; expanded?: boolean; className?: string; onClick?: () => void; children?: React.ReactNode }
+export type IconName = "close" | "chevron-up" | "chevron-down" | "chevron-left" | "chevron-right" | "arrow-up" | "arrow-left" | "arrow-right" | "check" | "search" | "info" | "menu" | "external-link";
+export interface IconProps { name: IconName; size?: 16 | 20 | 24; className?: string }
+export interface ButtonProps { variant?: ButtonVariant; leadingIcon?: IconName; trailingIcon?: IconName; size?: "md" | "sm"; disabled?: boolean; ariaLabel?: string; pressed?: boolean; expanded?: boolean; className?: string; onClick?: () => void; children?: React.ReactNode }
+export interface IconButtonProps { label: string; children: React.ReactNode; size?: "md" | "sm"; disabled?: boolean; pressed?: boolean; expanded?: boolean; className?: string; onClick?: () => void }
+export interface KbdProps { children: React.ReactNode; className?: string }
+export interface TooltipProps { children: React.ReactElement; content: string }
+export interface PopoverProps { trigger: string; label: string; children: React.ReactNode; className?: string }
 export interface SwitchProps { checked: boolean; onChange: (next: boolean) => void; label?: string; compactLabel?: string; disabled?: boolean; className?: string }
 export interface BadgeProps { tone?: BadgeTone; accentColor?: string; icon?: React.ReactNode; className?: string; children?: React.ReactNode }
 export interface ExamRowProps { title: string; meta?: string; color?: string; selected?: boolean; onClick?: () => void }
@@ -36,6 +42,12 @@ export interface NavButtonsProps { hasPrev?: boolean; hasNext?: boolean; onPrev?
 export interface ExamsUIAPI {
   ExamMark: React.FC<ExamMarkProps>;
   Button: React.FC<ButtonProps>;
+  Icon: React.FC<IconProps>;
+  ICON_NAMES: IconName[];
+  IconButton: React.FC<IconButtonProps>;
+  Kbd: React.FC<KbdProps>;
+  Tooltip: React.FC<TooltipProps>;
+  Popover: React.FC<PopoverProps>;
   Switch: React.FC<SwitchProps>;
   Badge: React.FC<BadgeProps>;
   ExamRow: React.FC<ExamRowProps>;

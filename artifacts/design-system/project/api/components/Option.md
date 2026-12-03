@@ -37,7 +37,7 @@ Answer alternative with a letter, in six states: `idle` (not selected), `selecte
 
 Feedback is never color-only: correct and incorrect add a mark, eliminated strikes the text. Annulled questions show no answer key and use the `ex-warn` notice instead. Tokens: `ex-ok`, `ex-ok-bg`, `ex-bad`, `ex-bad-bg`, `ex-warn`, `ex-warn-bg` (light and dark). Under reduced motion the pop and shake do not run.
 
-**Elimination control (when `onEliminate` is set).** A ghost Lucide `Scissors` button (16px, stroke 1.75, `currentColor`) floats in the outer 36px left gutter (QConcursos-style), leaving the option itself 100% flush-left aligned with the question stem and other options with zero layout shift on hover. On touch devices (`hover: none`), it sits inline on the left at 60% opacity. No background, border or container.
+**Elimination control (when `onEliminate` is set).** A ghost Lucide `Scissors` button (16px, stroke 1.75, `currentColor`) sits in its own 32px column left of the letter, vertically centered on the option (QConcursos-style flex row: scissors, letter, text). On wide screens the row pulls 36px into the left gutter so the option stays flush with the question stem; under 768px and on touch (`hover: none`) the column sits inside the content width, so it never stacks above the option. No absolute positioning, zero layout shift on hover. No background, border or container.
 
 | Situation | Scissors |
 | --- | --- |

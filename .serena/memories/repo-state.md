@@ -39,3 +39,7 @@ Retired 2026-12-03: `artifacts/motion/` (Motion System film, built around the Gr
 - Inventory note: `manifest.json` lists the product components plus 6 Motion pages (character demos archived 2026-12-03). Open items for a later round: D01–D09, M03/M05/M06/M08/M09 need real execution.
 
 - `docs/references/design/grok-bot-character/` — archived Grok Bot-style dot character (reference only; see grok-bot-character-reference memory).
+
+## Decisions confirmed 2026-12-03
+- Use three panes on wide screens: sidebar, reading area and supporting pane. Responsive details still require reconciliation.
+- Related entities open full entity pages. The blank prototype does not yet implement these decisions; see [[question-relations]] and [[prototype-restart]].
