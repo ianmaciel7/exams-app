@@ -17,7 +17,7 @@ Official source: https://claude.com/resources/articles/the-ai-native-sdlc-playbo
   - Block B (`creative-directions/`): 4 pages, **12 artboards** (including `Color-Foundation.dc.html` across *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*).
 - **Stage 2 (Design) — Design System (with Motion section) & Interactive Prototype** (active iteration on `dev`, PRs `#93`–`#113`, pending Ian's final visual approval):
   - `artifacts/design-system/` (16 reusable product components + 6 interactive Motion demos (the character demos AnimatedBrand/ShapeMorph/AnimatedCharacter were archived 2026-12-03), local Inter/JetBrains Mono, `patterns.md`, `motion.md`, WCAG 2.2 AA rules)
-  - `artifacts/prototype/canvas/` (desktop/mobile interactive prototype consuming `./ds/exams-app/tokens.css`, `900px` breakpoint, `aria-live="polite"`, neutral `Próxima` button)
+  - `artifacts/prototype/canvas/` was reset to a blank canvas on 2026-12-03; see [[prototype-restart]]. Prior implementation details are historical.
   - Motion is a section of the Design System (`motion.md`); the old film is archived in `docs/references/design/grok-bot-character/motion-film/`
 - **Blocked:** **Stage 3 (Build)** — production app code, backend, database, auth, and infra — must not start without Ian's explicit approval after Design Review.
 

@@ -1,6 +1,6 @@
 ---
 name: repo-state
-description: Single source of truth for the current exams-app repository inventory on dev (8 native Open Artifact folders, prototype data/assets, static pages, and memories)
+description: Single source of truth for the current exams-app repository inventory on dev (7 active native Open Artifact folders, prototype data/assets, static pages, and memories)
 metadata:
   type: project
   modified: 2026-12-02T23:10:00Z
@@ -8,7 +8,7 @@ metadata:
 
 Current state on `dev`: `ianmaciel7/exams-app` is in **Stage 2 (Design) prototyping** — no production application backend or tech stack yet (Stage 3 Build remains blocked).
 
-## Native Open Artifact folders (8)
+## Native Open Artifact folders (7 active)
 
 1. `artifacts/intent/` — **Intent** (`docs`, Stage 1 Intent, approved; single tab: `Intent`; the former `Spec (historical)` tab was removed because `artifacts/spec/` is the Spec).
 2. `artifacts/spec/` — **Spec** (`docs`, Stage 2 Spec, approved; tab: `Spec`).
@@ -17,7 +17,7 @@ Current state on `dev`: `ianmaciel7/exams-app` is in **Stage 2 (Design) prototyp
 5. `artifacts/brand-exploration/creative-directions/` — **Creative Directions** (`design`, Brand Exploration Block B: 4 pages, 12 artboards including `Color-Foundation.dc.html` across *Folio & Ink*, *Lattice*, *Meridian*, *Aperture*).
 6. `artifacts/design-system/` — **Design System** (`design-system`, under `project/`: `design-system.json`, `tokens.json` with `ex-info`/`Mono`/`900px`, `Inter` + `JetBrains Mono` local fonts, `README.md` with Iconography & PT-BR Content Guidelines, `motion.md`, `patterns.md`, `components/bundle.js`, `components/index.d.ts`, **16 reusable product components** (incl. `AppShell`, `Sidebar`, `ExamMark`) + **6 interactive Motion demos**).
 7. `artifacts/prototype/canvas/` — **Interactive Prototype**, BLANK since 2026-12-03 (Ian asked to delete it and restart from zero): `project/canvas.json` and an empty `Main.dc.html`. The previous prototype is in git history (fc09b51).
-8. Retired 2026-12-03: `artifacts/motion/` (Motion System film, built around the Grok Bot-style character) moved to `docs/references/design/grok-bot-character/motion-film/`. Motion lives in `artifacts/design-system/project/motion.md`.
+Retired 2026-12-03: `artifacts/motion/` (Motion System film, built around the Grok Bot-style character) moved to `docs/references/design/grok-bot-character/motion-film/`. Motion lives in `artifacts/design-system/project/motion.md`.
 
 ## Other tracked folders and files
 
@@ -35,7 +35,7 @@ Current state on `dev`: `ianmaciel7/exams-app` is in **Stage 2 (Design) prototyp
 - Refazer keeps the last confirmed result in progress/navigator/statistics until the new attempt is confirmed; it clears the selection and eliminations.
 - Theme follows the system preference on first visit, then persists the user's choice.
 - No community statistic in Estatísticas (field removed, no placeholder).
-- Keyboard shortcuts (A–E, Enter, arrows, Escape/focus in the navigator) and right-click elimination are in scope for the prototype (implemented in the prototype thread).
+- Keyboard shortcuts (A–E, Enter, arrows, Escape/focus in the navigator) and right-click elimination were in scope; implementation in the former prototype was removed in the reset.
 - Inventory note: `manifest.json` lists the product components plus 6 Motion pages (character demos archived 2026-12-03). Open items for a later round: D01–D09, M03/M05/M06/M08/M09 need real execution.
 
 - `docs/references/design/grok-bot-character/` — archived Grok Bot-style dot character (reference only; see grok-bot-character-reference memory).
