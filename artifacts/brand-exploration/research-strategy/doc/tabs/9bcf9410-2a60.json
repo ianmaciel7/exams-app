@@ -1,5 +1,5 @@
 {
-  "rev": 7,
+  "rev": 8,
   "blocks": [
     {
       "id": "nhv93etb74e.1",
@@ -60,6 +60,23 @@
         {
           "id": "nhv93etb74e.150",
           "text": "This document synthesizes the approved product constraints, verifies real tool compatibility between Claude and Open Artifact, and records benchmark research for visual and behavioural exploration."
+        }
+      ]
+    },
+    {
+      "id": "nhv93etb74e.24082",
+      "type": "paragraph",
+      "inline": [
+        {
+          "id": "nhv93etb74e.24083",
+          "text": "Scope context — 2026-12-03.",
+          "marks": {
+            "bold": true
+          }
+        },
+        {
+          "id": "nhv93etb74e.24110",
+          "text": " The reading-only exclusions and related research assessments below document the scope understood when Block A was researched; they are historical, not the current prototype requirements. The approved Intent v0.2 and Spec v0.3 include question answering, explicit confirmation and official answer-key feedback, option elimination, retries, personal statistics and local persistence; Spec R4 specifies a paginated question list. Use the current native Intent and Spec for requirements. This clarification preserves the original research evidence and Ian's recorded approval of Block A on 2026-12-01; it does not approve a new visual direction or change a design decision."
         }
       ]
     },
@@ -10578,15 +10595,15 @@
     {
       "id": "i65.6",
       "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
       "inline": [
         {
           "id": "i65.5",
           "text": "3.5 Grok Bot — Consolidated Animation Catalog (2026-12-01, Issue #65)"
         }
-      ],
-      "attrs": {
-        "heading": 3
-      }
+      ]
     },
     {
       "id": "i65.13",
@@ -10630,15 +10647,15 @@
     {
       "id": "i65.15",
       "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
       "inline": [
         {
           "id": "i65.14",
           "text": "3.5.1 Evidence and Key Findings"
         }
-      ],
-      "attrs": {
-        "heading": 3
-      }
+      ]
     },
     {
       "id": "i65.44",
@@ -10844,15 +10861,15 @@
     {
       "id": "i65.52",
       "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
       "inline": [
         {
           "id": "i65.51",
           "text": "3.5.2 The 53 Desktop States"
         }
-      ],
-      "attrs": {
-        "heading": 3
-      }
+      ]
     },
     {
       "id": "i65.54",
@@ -10888,6 +10905,9 @@
             {
               "id": "i65.86",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.87",
@@ -10899,14 +10919,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.89",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.90",
@@ -10918,14 +10938,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.92",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.93",
@@ -10937,10 +10957,7 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             }
           ]
         },
@@ -11979,6 +11996,9 @@
             {
               "id": "i65.270",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.271",
@@ -11990,14 +12010,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.273",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.274",
@@ -12009,14 +12029,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.276",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.277",
@@ -12028,10 +12048,7 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             }
           ]
         },
@@ -13049,6 +13066,9 @@
             {
               "id": "i65.465",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.466",
@@ -13060,14 +13080,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.468",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.469",
@@ -13079,14 +13099,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.471",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.472",
@@ -13098,10 +13118,7 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             }
           ]
         },
@@ -13911,6 +13928,9 @@
             {
               "id": "i65.585",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.586",
@@ -13922,14 +13942,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.588",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.589",
@@ -13941,14 +13961,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.591",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.592",
@@ -13960,10 +13980,7 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             }
           ]
         },
@@ -14164,6 +14181,9 @@
             {
               "id": "i65.631",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.632",
@@ -14175,14 +14195,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.634",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.635",
@@ -14194,14 +14214,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.637",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.638",
@@ -14213,10 +14233,7 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             }
           ]
         },
@@ -14408,15 +14425,15 @@
     {
       "id": "i65.668",
       "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
       "inline": [
         {
           "id": "i65.667",
           "text": "3.5.3 The 28 Desktop Motion Clips"
         }
-      ],
-      "attrs": {
-        "heading": 3
-      }
+      ]
     },
     {
       "id": "i65.670",
@@ -14439,6 +14456,9 @@
             {
               "id": "i65.673",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.674",
@@ -14450,14 +14470,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.676",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.677",
@@ -14469,14 +14489,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.679",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.680",
@@ -14488,14 +14508,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.682",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.683",
@@ -14507,10 +14527,7 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             }
           ]
         },
@@ -15499,15 +15516,15 @@
     {
       "id": "i65.868",
       "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
       "inline": [
         {
           "id": "i65.867",
           "text": "3.5.4 Eyes and Expressions"
         }
-      ],
-      "attrs": {
-        "heading": 3
-      }
+      ]
     },
     {
       "id": "i65.889",
@@ -15913,15 +15930,15 @@
     {
       "id": "i65.940",
       "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
       "inline": [
         {
           "id": "i65.939",
           "text": "3.5.5 Transformations and Morph Effects"
         }
-      ],
-      "attrs": {
-        "heading": 3
-      }
+      ]
     },
     {
       "id": "i65.1046",
@@ -15934,6 +15951,9 @@
             {
               "id": "i65.957",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.958",
@@ -15945,14 +15965,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.960",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.961",
@@ -15964,10 +15984,7 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             }
           ]
         },
@@ -16571,15 +16588,15 @@
     {
       "id": "i65.1052",
       "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
       "inline": [
         {
           "id": "i65.1051",
           "text": "3.5.6 Body Movement and Interaction"
         }
-      ],
-      "attrs": {
-        "heading": 3
-      }
+      ]
     },
     {
       "id": "i65.1172",
@@ -16592,6 +16609,9 @@
             {
               "id": "i65.1055",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.1056",
@@ -16603,14 +16623,14 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             },
             {
               "id": "i65.1058",
               "type": "cell",
+              "attrs": {
+                "header": true
+              },
               "children": [
                 {
                   "id": "i65.1059",
@@ -16622,10 +16642,7 @@
                     }
                   ]
                 }
-              ],
-              "attrs": {
-                "header": true
-              }
+              ]
             }
           ]
         },
@@ -17252,15 +17269,15 @@
     {
       "id": "i65.1176",
       "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
       "inline": [
         {
           "id": "i65.1175",
           "text": "3.5.7 Cadence, Randomness and Transitions"
         }
-      ],
-      "attrs": {
-        "heading": 3
-      }
+      ]
     },
     {
       "id": "i65.1178",
@@ -17562,15 +17579,15 @@
     {
       "id": "i65.1232",
       "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
       "inline": [
         {
           "id": "i65.1231",
           "text": "3.5.8 Brand Choreography and Experimental Concepts"
         }
-      ],
-      "attrs": {
-        "heading": 3
-      }
+      ]
     },
     {
       "id": "i65.1234",
@@ -17755,15 +17772,15 @@
     {
       "id": "i65.1265",
       "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
       "inline": [
         {
           "id": "i65.1264",
           "text": "3.5.9 References, Demos and Sources"
         }
-      ],
-      "attrs": {
-        "heading": 3
-      }
+      ]
     },
     {
       "id": "i65.1267",
@@ -18393,15 +18410,15 @@
     {
       "id": "i65.1378",
       "type": "paragraph",
+      "attrs": {
+        "heading": 3
+      },
       "inline": [
         {
           "id": "i65.1377",
           "text": "3.5.10 Usage Limits and Guardrails"
         }
-      ],
-      "attrs": {
-        "heading": 3
-      }
+      ]
     },
     {
       "id": "i65.1380",
@@ -18953,11 +18970,7 @@
                 },
                 {
                   "id": "nhv93etb74e.15705",
-                  "text": " ("
-                },
-                {
-                  "id": "nhv93etb74e.15707",
-                  "text": "superseded private Claude artifact"
+                  "text": " (superseded private Claude artifact"
                 },
                 {
                   "id": "nhv93etb74e.15748",
@@ -18984,11 +18997,7 @@
                 },
                 {
                   "id": "nhv93etb74e.15847",
-                  "text": " ("
-                },
-                {
-                  "id": "nhv93etb74e.15849",
-                  "text": "retired private Claude artifact"
+                  "text": " (retired private Claude artifact"
                 },
                 {
                   "id": "nhv93etb74e.15890",
@@ -19026,11 +19035,7 @@
                 },
                 {
                   "id": "nhv93etb74e.16118",
-                  "text": " ("
-                },
-                {
-                  "id": "nhv93etb74e.16120",
-                  "text": "deleted private Claude artifact"
+                  "text": " (deleted private Claude artifact"
                 },
                 {
                   "id": "nhv93etb74e.16161",

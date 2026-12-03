@@ -52,7 +52,7 @@ Text styles are classes: `<h1 class="title">`.
 Components are React components on `window.ExamsUI` after loading `components/bundle.js` and `components/bundle.css`:
 
 ```js
-const { ExamMark, ExamRow } = window.ExamsUI;
+const { ExamMark, ExamRow, TopBar } = window.ExamsUI;
 ```
 
 - Inter (100 900, normal): `fonts/Inter-Variable.woff2`.
@@ -72,6 +72,9 @@ const { ExamMark, ExamRow } = window.ExamsUI;
 - `api/components/NavButtons.md` — NavButtons
 - `api/components/ThemeToggle.md` — ThemeToggle
 - `api/components/Button.md` — Button
+- `api/components/Icon.md` — Icon
+- `api/components/IconButton.md` — IconButton
+- `api/components/Kbd.md` — Kbd
 - `api/components/Switch.md` — Switch
 - `api/components/EntityLink.md` — EntityLink
 - `api/components/EntityTrail.md` — EntityTrail
@@ -87,10 +90,19 @@ const { ExamMark, ExamRow } = window.ExamsUI;
 - `api/components/Pagination.md` — Pagination
 - `api/components/BackToTop.md` — BackToTop
 - `api/components/ComponentTransitions.md` — ComponentTransitions
+- `api/components/Dock.md` — Dock
 - `api/components/EasingSpring.md` — EasingSpring
+- `api/components/ExamPane.md` — ExamPane
 - `api/components/Microinteractions.md` — Microinteractions
 - `api/components/MotionPrinciples.md` — MotionPrinciples
 - `api/components/MotionTokens.md` — MotionTokens
+- `api/components/PagerCompact.md` — PagerCompact
+- `api/components/Popover.md` — Popover
+- `api/components/ProgressRing.md` — ProgressRing
+- `api/components/QuestionGrid.md` — QuestionGrid
 - `api/components/ReducedMotion.md` — ReducedMotion
+- `api/components/SupportingPane.md` — SupportingPane
+- `api/components/Tooltip.md` — Tooltip
+- `api/icons.md` — Icons
 - `api/README.md` — Design System — agent reference
 <!-- /open-artifact:usage -->

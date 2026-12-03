@@ -3,10 +3,12 @@
   "name": "Design System",
   "namespace": "ExamsUI",
   "files": [
+    "component-standards.md",
     "components/AnnulledNotice/AnnulledNotice.d.ts",
     "components/AnnulledNotice/README.md",
     "components/AnswerFeedback/AnswerFeedback.d.ts",
     "components/AnswerFeedback/README.md",
+    "components/AppShell/AppShell.d.ts",
     "components/AppShell/README.md",
     "components/BackToTop/BackToTop.d.ts",
     "components/BackToTop/README.md",
@@ -34,6 +36,12 @@
     "components/ExamPane/README.md",
     "components/ExamRow/ExamRow.d.ts",
     "components/ExamRow/README.md",
+    "components/Icon/Icon.d.ts",
+    "components/Icon/README.md",
+    "components/IconButton/IconButton.d.ts",
+    "components/IconButton/README.md",
+    "components/Kbd/Kbd.d.ts",
+    "components/Kbd/README.md",
     "components/Microinteractions/README.md",
     "components/MotionPrinciples/README.md",
     "components/MotionTokens/README.md",
@@ -47,6 +55,8 @@
     "components/PagerCompact/README.md",
     "components/Pagination/Pagination.d.ts",
     "components/Pagination/README.md",
+    "components/Popover/Popover.d.ts",
+    "components/Popover/README.md",
     "components/ProgressRing/ProgressRing.d.ts",
     "components/ProgressRing/README.md",
     "components/ProgressSummary/ProgressSummary.d.ts",
@@ -68,6 +78,8 @@
     "components/Switch/Switch.d.ts",
     "components/ThemeToggle/README.md",
     "components/ThemeToggle/ThemeToggle.d.ts",
+    "components/Tooltip/README.md",
+    "components/Tooltip/Tooltip.d.ts",
     "components/TopBar/README.md",
     "components/TopBar/TopBar.d.ts",
     "components/bundle.css",
@@ -148,24 +160,39 @@
       "summary": "Primary, secondary, ghost, and icon actions (ExamsUI.Button) with WCAG 2.2 AA focus-visible rings and 44px mobile touch targets."
     },
     {
+      "name": "Icon",
+      "group": "Actions",
+      "summary": "A decorative inline SVG from the shared semantic icon registry."
+    },
+    {
+      "name": "IconButton",
+      "group": "Actions",
+      "summary": "An icon-only action with a required accessible name, using the standard Button appearance and interaction states."
+    },
+    {
+      "name": "Kbd",
+      "group": "Inputs",
+      "summary": "An inline keyboard-input label using the semantic HTML kbd element."
+    },
+    {
       "name": "Switch",
       "group": "Inputs",
-      "summary": "Accessible role=\"switch\" toggle (ExamsUI.Switch) used for Corre\u00e7\u00e3o autom\u00e1tica (Spec R4/R9)."
+      "summary": "Accessible role=\"switch\" toggle (ExamsUI.Switch) used for Correção automática (Spec R4/R9)."
     },
     {
       "name": "EntityLink",
       "group": "Question",
-      "summary": "Link to a related object (Banca, \u00d3rg\u00e3o, Disciplina, Assunto\u2026)."
+      "summary": "Link to a related object (Banca, Órgão, Disciplina, Assunto…)."
     },
     {
       "name": "EntityTrail",
       "group": "Question",
-      "summary": "One compact row of related-object links separated by \u203a (hierarchy, e.g."
+      "summary": "One compact row of related-object links separated by › (hierarchy, e.g."
     },
     {
       "name": "EntityPreview",
       "group": "Question",
-      "summary": "Non-modal preview of an entity opened from an EntityLink: type label, name, primitive properties (static), relations (links that swap the content, with a back button), the real number of linked questions, and an \"Inferida\" note for inferred classifications."
+      "summary": "Status (2026-12-03): not the destination of an EntityLink."
     },
     {
       "name": "EntityHeader",
@@ -210,7 +237,7 @@
     {
       "name": "Pagination",
       "group": "Navigation",
-      "summary": "ExamTopics-style numbered pagination for the question list: Anterior, page numbers and Pr\u00f3xima."
+      "summary": "ExamTopics-style numbered pagination for the question list: Anterior, page numbers and Próxima."
     },
     {
       "name": "BackToTop",
@@ -224,10 +251,20 @@
       "page": true
     },
     {
+      "name": "Dock",
+      "group": "Navigation",
+      "summary": "Floating phone button showing the current question and progress; opens the pane as a bottom sheet."
+    },
+    {
       "name": "EasingSpring",
       "group": "Motion",
       "summary": "Compare token easings and tune a real spring simulation (stiffness, damping, mass) with a live curve and damping ratio.",
       "page": true
+    },
+    {
+      "name": "ExamPane",
+      "group": "Layout",
+      "summary": "Composite pane: entity preview, progress ring, question grid, this-question stats and preferences (Auto-check)."
     },
     {
       "name": "Microinteractions",
@@ -238,7 +275,7 @@
     {
       "name": "MotionPrinciples",
       "group": "Motion",
-      "summary": "Four motion principles (calm, confirm without blocking, character over decoration, always optional), each with a working example.",
+      "summary": "Four motion principles (calm, confirm without blocking, decoration stays small, always optional), each with a working example.",
       "page": true
     },
     {
@@ -248,10 +285,40 @@
       "page": true
     },
     {
+      "name": "PagerCompact",
+      "group": "Navigation",
+      "summary": "Compact previous/next pager with page counter, used in the TopBar."
+    },
+    {
+      "name": "Popover",
+      "group": "Feedback",
+      "summary": "Show contextual content in a named, non-modal dialog opened by a text button."
+    },
+    {
+      "name": "ProgressRing",
+      "group": "Data Visualization",
+      "summary": "Progress ring with correct, incorrect, remaining and annulled counts."
+    },
+    {
+      "name": "QuestionGrid",
+      "group": "Navigation",
+      "summary": "Numbered grid to jump to any question, with status colors and the current page range highlighted."
+    },
+    {
       "name": "ReducedMotion",
       "group": "Motion",
       "summary": "Shows reduced-motion behavior: a switch simulates it with .ex-reduce, and the real system setting is reported.",
       "page": true
+    },
+    {
+      "name": "SupportingPane",
+      "group": "Layout",
+      "summary": "Right-hand panel of the exam shell."
+    },
+    {
+      "name": "Tooltip",
+      "group": "Feedback",
+      "summary": "Supplement a native focusable control with a short, non-interactive description."
     }
   ],
   "assetGroups": [],

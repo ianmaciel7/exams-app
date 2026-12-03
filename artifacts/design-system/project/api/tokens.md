@@ -39,6 +39,8 @@ Themes: `light` (Light), `dark` (Dark).
 | `--ex-warn-bg` | `#fff4ed` | `#3a2414` | Background of the annulled notice and warnings. |
 | `--ex-info` | `{ex-link}` | `{ex-link}` | Informational feedback and answered-without-key text/icon (4.9:1 on light, 5.2:1 on dark). |
 | `--ex-info-bg` | `#eaf1ff` | `#17283f` | Background of informational feedback banners and answered-without-key pills. |
+| `--ex-line-strong` | `#767680` | `#85858a` | Borders of interactive rows (options, inputs) that must remain visible; hairlines keep using ex-line. |
+| `--ex-scrim` | `rgba(10,10,12,0.32)` | `rgba(0,0,0,0.55)` | Backdrop behind sheets and slide-over panes. |
 
 ## Text styles
 
@@ -46,11 +48,13 @@ Themes: `light` (Light), `dark` (Dark).
 |---|---|---|---|---|
 | `.title` | var(--font-sans) | 28px / 34px | 700 | Page title. |
 | `.heading` | var(--font-sans) | 20px / 26px | 600 | Section heading. |
-| `.stem` | var(--font-sans) | 16px / 25px | 400 | Question statement. |
+| `.stem` | var(--font-sans) | 17px / 28px | 400 | Question statement (reading size, 60 to 72 characters per line). |
 | `.body` | var(--font-sans) | 15px / 22px | 400 | Options, bubbles, body text. |
+| `.option` | var(--font-sans) | 16px / 24px | 400 | Answer option text. |
 | `.row-title` | var(--font-sans) | 15px / 20px | 500 | Exam name in the sidebar. |
 | `.small` | var(--font-sans) | 13px / 18px | 400 | Meta and secondary text. |
 | `.caption` | var(--font-sans) | 12px / 16px | 600 | Labels, uppercase section titles. |
+| `.overline` | var(--font-sans) | 11px / 16px | 600 | Pane and sidebar section labels (uppercase, wide tracking). |
 | `.code` | var(--font-mono) | 14px / 22px | 400 | SQL, Java, and technical code blocks inside official exam statements. |
 | `.uid` | var(--font-mono) | 12px / 16px | 500 | Question identifiers, token values, and tabular numeric metrics. |
 
@@ -70,8 +74,9 @@ Themes: `light` (Light), `dark` (Dark).
 
 | Token | Light | Dark | Usage |
 |---|---|---|---|
-| `--ex-shadow-1` | 0 1px 2px rgba(0,0,0,0.06) | 0 1px 2px rgba(0,0,0,0.5) | Cards. |
-| `--ex-shadow-2` | 0 8px 30px rgba(20,40,90,0.12) | 0 8px 30px rgba(0,0,0,0.6) | The app window only. |
+| `--ex-shadow-1` | 0 1px 2px rgba(0,0,0,0.06) | 0 1px 2px rgba(0,0,0,0.5) | Raised surfaces: dock, floating buttons. |
+| `--ex-shadow-2` | 0 8px 30px rgba(20,40,90,0.12) | 0 8px 30px rgba(0,0,0,0.6) | Popovers and the app window. |
+| `--ex-shadow-3` | 0 16px 48px rgba(10,20,40,0.18) | 0 16px 48px rgba(0,0,0,0.7) | Sheets and the slide-over pane. |
 
 ## Spacing
 
@@ -118,6 +123,11 @@ Themes: `light` (Light), `dark` (Dark).
 
 | Token | Value | Usage |
 |---|---|---|
-| `--ex-sidebar-w` | `320px` | Desktop exam sidebar width. |
-| `--ex-content-max` | `760px` | Maximum comfortable reading column width for question statements and options. |
-| `--ex-bp-mobile` | `900px` | Primary responsive breakpoint below which the sidebar collapses so tables and code stay readable. |
+| `--ex-sidebar-w` | `280px` | Desktop exam sidebar width (three-pane shell). |
+| `--ex-content-max` | `720px` | Maximum reading column width: 60 to 72 characters at the reading text size. |
+| `--ex-bp-mobile` | `768px` | Below this width the shell is a single column (phone layout). |
+| `--ex-pane-w` | `320px` | Supporting pane width (right side). |
+| `--ex-rail-w` | `64px` | Collapsed sidebar rail width (1024 to 1279px). |
+| `--ex-topbar-h` | `56px` | Height of the slim sticky top bar. |
+| `--ex-bp-rail` | `1024px` | Below this width the sidebar collapses to a rail and the pane becomes a slide-over. |
+| `--ex-bp-wide` | `1280px` | From this width the sidebar, reading column and supporting pane sit side by side. |

@@ -1,0 +1,7 @@
+<!-- @dsCard group="Actions" height=100 -->
+<div id="r" style="display:flex;gap:12px;align-items:center;padding:16px"></div>
+<script>
+var h=React.createElement,U=window.ExamsUI;
+var close=h('svg',{width:20,height:20,viewBox:'0 0 24 24',fill:'none',stroke:'currentColor',strokeWidth:1.75,strokeLinecap:'round'},h('path',{d:'M18 6 6 18M6 6l12 12'}));
+ReactDOM.createRoot(document.getElementById('r')).render(h(React.Fragment,null,h(U.IconButton,{label:'Fechar painel',onClick:function(){document.getElementById('status').textContent='Painel fechado'}},close),h(U.IconButton,{label:'Fechar painel',disabled:true},close),h('span',{id:'status',role:'status'})));
+</script>

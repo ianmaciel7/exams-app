@@ -1,5 +1,5 @@
 {
-  "rev": 5,
+  "rev": 7,
   "blocks": [
     {
       "id": "m0f8g0ettgs.1",
@@ -421,7 +421,15 @@
         },
         {
           "id": "m0f8g0ettgs.3087",
-          "text": " Two regions: a sidebar with the two exams, and a reading area with a paginated list of questions (10 per page). On a phone the sidebar collapses into a navigation that does not cover the questions while reading. Brand, type, color, themes, motion and the exact navigation controls are decided at their own approval points, not here."
+          "text": " "
+        },
+        {
+          "id": "m0f8g0ettgs.9012",
+          "text": "On wide screens, three regions: a sidebar with the two exams, a reading area with a paginated list of questions (10 per page), and a supporting pane. Opening a related entity navigates to its full page."
+        },
+        {
+          "id": "m0f8g0ettgs.3199",
+          "text": " On a phone the sidebar collapses into a navigation that does not cover the questions while reading. Brand, type, color, themes, motion and the exact navigation controls are decided at their own approval points, not here."
         }
       ]
     },
@@ -743,7 +751,15 @@
                   "inline": [
                     {
                       "id": "m0f8g0ettgs.3981",
-                      "text": "Scope limited to the flow (no filters, search, answering, checking, mock exams, timer, reports, notes, graphs, flashcards, spaced repetition, advanced PDF reading, AI)"
+                      "text": "Scope limited to the flow ("
+                    },
+                    {
+                      "id": "m0f8g0ettgs.8982",
+                      "text": "no filters, search, mock exams"
+                    },
+                    {
+                      "id": "m0f8g0ettgs.4059",
+                      "text": ", timer, reports, notes, graphs, flashcards, spaced repetition, advanced PDF reading, AI)"
                     }
                   ]
                 }

@@ -1,0 +1,8 @@
+<!-- @dsCard group="Actions" height=150 -->
+<div id="r" style="padding:16px;color:var(--ex-text);font-family:var(--ex-font)"></div>
+<script>
+var h=React.createElement,U=window.ExamsUI;
+ReactDOM.createRoot(document.getElementById('r')).render(h('div',{style:{display:'grid',gap:'14px'}},
+  h('div',{style:{display:'flex',flexWrap:'wrap',gap:'14px'}},U.ICON_NAMES.map(function(n){return h('span',{key:n,title:n,style:{display:'inline-flex',flexDirection:'column',alignItems:'center',gap:'4px',fontSize:'11px',color:'var(--ex-text-2)'}},h(U.Icon,{name:n,size:24}),n)})),
+  h('div',{style:{display:'flex',flexWrap:'wrap',gap:'8px'}},h(U.Button,{leadingIcon:'arrow-left'},'Anterior'),h(U.Button,{trailingIcon:'arrow-right'},'Próxima'),h(U.Button,{size:'sm',leadingIcon:'search',variant:'ghost'},'Buscar questão'))));
+</script>

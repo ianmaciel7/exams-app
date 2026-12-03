@@ -1,5 +1,5 @@
 {
-  "rev": 3,
+  "rev": 4,
   "blocks": [
     {
       "id": "zvr2qsf92de.1",
@@ -208,8 +208,12 @@
               "type": "paragraph",
               "inline": [
                 {
-                  "id": "zvr2qsf92de.1585",
-                  "text": "Navigate one question at a time (plus direct jump by number), answer questions with official answer-key feedback, eliminate options, retry without losing attempt history, and view personal attempt statistics."
+                  "id": "zvr2qsf92de.12860",
+                  "text": "Navigate a paginated list of 10 questions per page (plus direct jump by number)"
+                },
+                {
+                  "id": "zvr2qsf92de.1645",
+                  "text": ", answer questions with official answer-key feedback, eliminate options, retry without losing attempt history, and view personal attempt statistics."
                 }
               ]
             }
