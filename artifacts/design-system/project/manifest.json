@@ -10,13 +10,20 @@
     "components/AnnulledNotice/README.md",
     "components/AnswerFeedback/AnswerFeedback.d.ts",
     "components/AnswerFeedback/README.md",
+    "components/AppShell/AppShell.d.ts",
     "components/AppShell/README.md",
+    "components/BackToTop/BackToTop.d.ts",
+    "components/BackToTop/README.md",
     "components/Badge/Badge.d.ts",
     "components/Badge/README.md",
     "components/Button/Button.d.ts",
     "components/Button/README.md",
     "components/ComponentTransitions/README.md",
     "components/EasingSpring/README.md",
+    "components/EmptyState/EmptyState.d.ts",
+    "components/EmptyState/README.md",
+    "components/EntityHeader/EntityHeader.d.ts",
+    "components/EntityHeader/README.md",
     "components/EntityLink/EntityLink.d.ts",
     "components/EntityLink/README.md",
     "components/EntityPreview/EntityPreview.d.ts",
@@ -32,6 +39,8 @@
     "components/MotionTokens/README.md",
     "components/NavButtons/NavButtons.d.ts",
     "components/NavButtons/README.md",
+    "components/NavigatorModal/NavigatorModal.d.ts",
+    "components/NavigatorModal/README.md",
     "components/Option/Option.d.ts",
     "components/Option/README.md",
     "components/Pagination/Pagination.d.ts",
@@ -47,10 +56,13 @@
     "components/ReducedMotion/README.md",
     "components/ShapeMorph/README.md",
     "components/Sidebar/README.md",
+    "components/Sidebar/Sidebar.d.ts",
     "components/Switch/README.md",
     "components/Switch/Switch.d.ts",
     "components/ThemeToggle/README.md",
     "components/ThemeToggle/ThemeToggle.d.ts",
+    "components/TopBar/README.md",
+    "components/TopBar/TopBar.d.ts",
     "components/bundle.css",
     "components/bundle.js",
     "components/index.d.ts",
@@ -89,14 +101,29 @@
     {
       "name": "Sidebar",
       "group": "Navigation",
-      "summary": "Navigation pattern for selecting an exam.",
+      "summary": "Navigation sidebar (ExamsUI.Sidebar) for selecting an exam: renders the brand header with ThemeToggle, section heading, and scrollable list of ExamRow items with optional progress line.",
       "page": true
     },
     {
       "name": "AppShell",
       "group": "Navigation",
-      "summary": "Application layout composition: an exam navigation sidebar and a centered, fluid reading area.",
+      "summary": "Application layout shell (ExamsUI.AppShell): composes a 320 px desktop Sidebar and a fluid reading column, switching to a slide-in mobile reading view below 900 px (or when phone is true).",
       "page": true
+    },
+    {
+      "name": "TopBar",
+      "group": "Navigation",
+      "summary": "Reading and entity page top bar (ExamsUI.TopBar)."
+    },
+    {
+      "name": "EmptyState",
+      "group": "Navigation",
+      "summary": "Initial exam-selection view (ExamsUI.EmptyState): displays the ExamMark, heading, short helper copy, and quick-launch ExamRow cards when no exam is open yet on desktop."
+    },
+    {
+      "name": "NavigatorModal",
+      "group": "Navigation",
+      "summary": "Overlay panel (ExamsUI.NavigatorModal) combining ProgressSummary and QuestionNavigator over the reading stage."
     },
     {
       "name": "QuestionNavigator",
@@ -139,6 +166,11 @@
       "summary": "Non-modal preview of an entity opened from an EntityLink: type label, name, primitive properties (static), relations (links that swap the content, with a back button), the real number of linked questions, and an \"Inferida\" note for inferred classifications."
     },
     {
+      "name": "EntityHeader",
+      "group": "Question",
+      "summary": "Page header for an entity view (ExamsUI.EntityHeader): displays entity type label, title, optional subtitle, inferred classification notice, primitive properties, clickable related entities, and linked question count."
+    },
+    {
       "name": "QuestionHeader",
       "group": "Question",
       "summary": "Ink pill with the original question number, an optional status badge and \"n / total\" position."
@@ -177,6 +209,11 @@
       "name": "Pagination",
       "group": "Navigation",
       "summary": "ExamTopics-style numbered pagination for the question list: Anterior, page numbers and Próxima."
+    },
+    {
+      "name": "BackToTop",
+      "group": "Navigation",
+      "summary": "Discreet floating ChevronUp button (ExamsUI.BackToTop) anchored to the bottom-right corner of the active question scroll area, inspired by ExamTopics."
     },
     {
       "name": "AnimatedBrand",

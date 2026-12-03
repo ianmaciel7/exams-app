@@ -1,20 +1,18 @@
 <!-- @dsCard group="Navigation" height=430 page -->
-<style>
-  html,body,#r{width:100%;min-height:100%;margin:0}
-  body{font-family:var(--ex-font);color:var(--ex-text)}
-  .shell-demo{box-sizing:border-box;display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);width:100%;min-height:100vh;background:var(--ex-surface);border:1px solid var(--ex-line);border-radius:18px;overflow:hidden}
-  .shell-demo *{box-sizing:border-box}.shell-demo nav{padding:16px 10px;background:var(--ex-surface-2);border-right:1px solid var(--ex-line)}
-  .shell-demo h2{margin:0;padding:8px 10px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ex-text-2)}
-  .shell-demo main{padding:24px;min-width:0}.shell-demo .reading{max-width:760px;margin:auto}.shell-demo h3{margin:0 0 12px;font-size:18px}.shell-demo p{margin:0;color:var(--ex-text-2);line-height:1.5}
-  @media(max-width:600px){.shell-demo{display:block}.shell-demo nav{border-right:0;border-bottom:1px solid var(--ex-line)}.shell-demo main{padding:20px}}
-</style>
+<style>html,body,#r{width:100%;height:100%;margin:0}</style>
 <div id="r"></div>
 <script>
 var h=React.createElement,U=window.ExamsUI;
 function Demo(){
-  var state=React.useState('DATAPREV 2026'),current=state[0],select=state[1];
-  var exams=[{title:'DATAPREV 2026',meta:'Analista de TI · 70 questões',color:'#8b5cf6'},{title:'PPSA 2025',meta:'Analista de TI · 60 questões',color:'#22c55e'}];
-  return h('div',{className:'shell-demo'},h('nav',{'aria-label':'Concursos'},h('h2',null,'Concursos'),exams.map(function(e){return h(U.ExamRow,{key:e.title,title:e.title,meta:e.meta,color:e.color,selected:current===e.title,onClick:function(){select(e.title)}})})),h('main',null,h('div',{className:'reading'},h('h3',null,current),h('p',null,'Área de leitura das questões. O conteúdo permanece centrado e limitado em largura para facilitar a leitura.'))));
+  var s=React.useState('DATAPREV 2026'),cur=s[0],set=s[1];
+  var exams=[
+    {id:'dataprev',title:'DATAPREV 2026',meta:'Analista de TI · FGV · 70 questões',progress:'12 de 70 respondidas',color:'var(--ex-violet)',selected:cur==='DATAPREV 2026',onClick:function(){set('DATAPREV 2026')}},
+    {id:'ppsa',title:'PPSA 2025',meta:'Analista de TI · IDCAP · 60 questões',color:'var(--ex-green)',selected:cur==='PPSA 2025',onClick:function(){set('PPSA 2025')}}
+  ];
+  return h(U.AppShell,{width:'100%',height:'430px',reading:true,sidebar:h(U.Sidebar,{items:exams})},
+    h('section',{className:'ex-shell-main'},
+      h(U.TopBar,{title:cur,subtitle:'Analista de Tecnologia da Informação',markColor:cur==='PPSA 2025'?'var(--ex-green)':'var(--ex-violet)',autoCheck:false,onAutoCheckChange:function(){},onToggleNav:function(){}}),
+      h('div',{className:'ex-stage'},h('div',{className:'ex-stage-ql',style:{paddingTop:24}},h('p',{style:{color:'var(--ex-text-2)',lineHeight:1.5}},'Área de leitura das questões composta com AppShell, Sidebar e TopBar do Design System.')))));
 }
 ReactDOM.createRoot(document.getElementById('r')).render(h(Demo));
 </script>
