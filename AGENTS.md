@@ -33,3 +33,15 @@ Use these token-saving tools on every task before falling back to plain grep, fi
 - **CodeGraph** ([.codegraph](.codegraph)): query the index (`codegraph_explore` or `codegraph explore "<query>"`) to locate and understand JS/TS code (Design System and Prototype). The index is local and gitignored.
 - **Serena** ([.serena](.serena)): read the Serena instructions manual first, use its memories and symbol tools, and keep [.serena/memories](.serena/memories) in English and mirrored with Claude project memory.
 - For native Open Artifact Docs and Design canvases not indexed as code, use Open Artifact tools (`Artifact`, `ArtifactData`, or `open-artifact` CLI).
+
+## Token-efficient workflow
+
+Apply these tools whenever their purpose fits the task; do not invoke tools pointlessly on unrelated tasks. Follow higher-priority instructions and disclose unavailable or failed tools.
+
+- **token-saviour**: select an efficient retrieval and output strategy before substantial code exploration or verbose commands.
+- **RTK**: use `rtk` for supported shell commands and verbose output, preserving raw output and exit status when exact results are needed. Fall back to the original command if unsupported.
+- **context-mode**: use `ctx_execute` for filtering or analyzing outputs longer than about 20 lines; use its index/search for large material and `ctx_resume` after context recovery.
+- **ctx**: search indexed agent history for relevant prior decisions and use blame for provenance when available. Report index failures rather than treating missing results as evidence. Use `ctx sift` for verbose commands when appropriate, retaining raw output when exact bytes matter.
+- **Ponytail**: apply its smallest complete change principles to coding tasks, retaining necessary validation, accessibility and tests.
+- **Caveman**: use concise responses while preserving technical facts, warnings and clarity. Follow the owner's preferred tone.
+- **Engram**: consult durable memory when relevant; record verified durable decisions only when appropriate, without replacing the versioned Serena project memories.

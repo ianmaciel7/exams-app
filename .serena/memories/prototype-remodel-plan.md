@@ -1,6 +1,6 @@
 ---
 name: prototype-remodel-plan
-description: HISTÓRICO: plano de remodelação do protótipo (03/12), implementado e depois apagado; ver prototype-restart
+description: 'HISTÓRICO: plano de remodelação do protótipo (03/12), implementado e depois apagado; ver prototype-restart'
 metadata:
   type: project
 ---
