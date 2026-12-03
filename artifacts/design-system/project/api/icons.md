@@ -1,6 +1,5 @@
 # Icons
 
-- `alert`
 - `arrow-left`
 - `arrow-right`
 - `arrow-up`
@@ -13,5 +12,4 @@
 - `external-link`
 - `info`
 - `menu`
-- `panel-right`
 - `search`
