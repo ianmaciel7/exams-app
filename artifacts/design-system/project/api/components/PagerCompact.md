@@ -21,6 +21,6 @@
 
 ## Notes
 
-Compact previous/next pager with page counter, used in the TopBar.
+Compact previous/next pager with page counter, used in `PageToolbar` (below `PageHeader`).
 
 Preview: `components/PagerCompact/preview.html`.

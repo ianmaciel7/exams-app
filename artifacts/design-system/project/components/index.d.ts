@@ -3,7 +3,7 @@ export type ThemeMode = "light" | "dark";
 export interface ExamMarkProps { color?: string; size?: number; className?: string }
 export type ButtonVariant = "primary" | "secondary" | "ghost" | "icon";
 export type BadgeTone = "neutral" | "correct" | "incorrect" | "info" | "warning" | "accent";
-export type IconName = "close" | "chevron-up" | "chevron-down" | "chevron-left" | "chevron-right" | "arrow-up" | "arrow-left" | "arrow-right" | "check" | "search" | "info" | "menu" | "external-link" | "alert" | "panel-left" | "panel-right";
+export type IconName = "close" | "chevron-up" | "chevron-down" | "chevron-left" | "chevron-right" | "arrow-up" | "arrow-left" | "arrow-right" | "check" | "search" | "info" | "menu" | "external-link" | "alert" | "panel-left" | "panel-right" | "pin" | "ellipsis" | "maximize" | "minimize" | "move-horizontal";
 export interface IconProps { name: IconName; size?: 16 | 20 | 24; className?: string }
 export interface ButtonProps { variant?: ButtonVariant; leadingIcon?: IconName; trailingIcon?: IconName; size?: "md" | "sm"; disabled?: boolean; ariaLabel?: string; pressed?: boolean; expanded?: boolean; className?: string; onClick?: () => void; children?: React.ReactNode }
 export interface IconButtonProps { label: string; children: React.ReactNode; size?: "md" | "sm"; disabled?: boolean; pressed?: boolean; expanded?: boolean; className?: string; onClick?: () => void }
@@ -28,10 +28,23 @@ export interface EntityPreviewProps { entity: EntityPreviewModel | null; anchor:
 export interface EntityHeaderProps { entity: EntityPreviewModel | null; onOpenEntity?: (id: string) => void }
 export interface SidebarItem { id?: string; title?: string; name?: string; meta?: string; sub?: string; progress?: string; prog?: string; progressRatio?: number; progressLabel?: string; color?: string; selected?: boolean; sel?: boolean; onClick?: () => void; open?: () => void }
 export interface SidebarProps { brand?: string | false; showThemeToggle?: boolean; heading?: string | false; ariaLabel?: string; items?: SidebarItem[]; className?: string; children?: React.ReactNode }
-export interface AppShellProps { phone?: boolean; reading?: boolean; width?: string | number; height?: string | number; sidebar?: React.ReactNode; sidebarCollapsed?: boolean; pane?: React.ReactNode; paneOpen?: boolean; onPaneClose?: () => void; className?: string; children?: React.ReactNode }
+export interface AppShellProps { phone?: boolean; reading?: boolean; width?: string | number; height?: string | number; leftWidth?: number; rightWidth?: number; sidebar?: React.ReactNode; sidebarCollapsed?: boolean; sidebarPeek?: boolean; onSidebarPeekEnter?: () => void; onSidebarPeekLeave?: () => void; onSidebarPin?: () => void; sidebarDrawerOpen?: boolean; onSidebarDrawerClose?: () => void; focusMode?: boolean; onExitFocus?: () => void; leftResizeHandle?: React.ReactNode; rightResizeHandle?: React.ReactNode; pane?: React.ReactNode; paneOpen?: boolean; onPaneClose?: () => void; className?: string; children?: React.ReactNode }
 export interface ShellToggleProps { expanded: boolean; onClick?: () => void; label?: string; tooltip?: string; disabled?: boolean; id?: string; className?: string }
+export interface FocusModeToggleProps { active: boolean; onClick?: () => void; label?: string; tooltip?: string; disabled?: boolean; id?: string; className?: string }
+export interface HistoryNavProps { canBack?: boolean; canForward?: boolean; onBack?: () => void; onForward?: () => void; backLabel?: string; forwardLabel?: string; label?: string }
 export interface RegionHeaderProps { start?: React.ReactNode; end?: React.ReactNode; as?: "header" | "div"; label?: string; className?: string; children?: React.ReactNode }
-export interface TopBarProps { label?: string; onToggleSidebar?: () => void; sidebarCollapsed?: boolean; onBack?: () => void; backLabel?: string; alwaysShowBack?: boolean; autoCheck?: boolean; onAutoCheckChange?: (next: boolean) => void; navOpen?: boolean; onToggleNav?: () => void; navLabel?: string; navButtonId?: string; onTogglePane?: () => void; paneOpen?: boolean; paneLabel?: string; paneButtonId?: string; className?: string; children?: React.ReactNode }
+export interface WorkspaceLocation { objectId: string | null; viewKind: "exam" | "entity" | "exam-context" | string; title: string }
+export interface WorkspaceViewState { page: number | null; scrollAnchor: string | null; scrollOffset: number | null; focusedElementId: string | null }
+export interface SideWorkspaceState { visible: boolean; preferredWidthPx: number; activeTabId: string | null; tabs: WorkspaceTab[]; presentation: "inline" | "overlay" | "sheet" | "full-screen" }
+export interface WorkspaceTab { id: string; objectId: string | null; viewKind: "exam" | "entity" | "exam-context" | string; title: string; icon?: string | null; pinned?: boolean; closable?: boolean; history: { entries: WorkspaceLocation[]; index: number }; viewState: WorkspaceViewState; sideWorkspace?: SideWorkspaceState }
+export interface WorkspaceState { leftSidebar: { visibility: "expanded" | "collapsed" | "peek" | "drawer"; preferredWidthPx: number; pinned: boolean; drawerOpen: boolean }; activeMainTabId: string | null; mainTabs: WorkspaceTab[]; focusedRegion: "main" | "side" | "sidebar"; layoutMode: "wide" | "compact" | "tablet" | "phone" | "focus"; rightPreferredWidthPx: number; focusSnapshot: { leftVisibility: string; sideVisible: boolean; prevLayoutMode: string } | null; resize: { side: "left" | "right" | null; initialWidthPx: number | null }; closedSnapshots: WorkspaceTab[] }
+export interface TabItemProps { tab?: WorkspaceTab; id?: string; title?: string; pinned?: boolean; closable?: boolean; region?: "main" | "side"; active?: boolean; draggable?: boolean; dragging?: boolean; dropTarget?: boolean; onSelect?: (id: string) => void; onClose?: (id: string) => void; onPin?: (id: string) => void; onMove?: (id: string) => void; onReorder?: (id: string, delta: number) => void; onStepFocus?: (dir: number) => void; className?: string }
+export interface TabOverflowProps { tabs: WorkspaceTab[]; activeId?: string | null; compactLabel?: boolean; label?: string; onSelect?: (id: string) => void; onClose?: (id: string) => void; className?: string }
+export interface TabBarProps { region?: "main" | "side"; tabs: WorkspaceTab[]; activeId?: string | null; label?: string; overflowLabel?: string; onSelect?: (id: string) => void; onClose?: (id: string) => void; onPin?: (id: string) => void; onMove?: (id: string) => void; onReorder?: (id: string, toIndex: number) => void; className?: string }
+export interface AppSpaceHeaderProps { label?: string; onToggleSidebar?: () => void; sidebarCollapsed?: boolean; canBack?: boolean; canForward?: boolean; onBack?: () => void; onForward?: () => void; backLabel?: string; forwardLabel?: string; tabs?: WorkspaceTab[]; activeTabId?: string | null; onSelectTab?: (id: string) => void; onCloseTab?: (id: string) => void; onPinTab?: (id: string) => void; onMoveTab?: (id: string) => void; onReorderTab?: (id: string, toIndex: number) => void; actions?: React.ReactNode; focusMode?: boolean; onToggleFocus?: () => void; onTogglePane?: () => void; paneOpen?: boolean; keepPaneToggle?: boolean; paneLabel?: string; paneButtonId?: string; className?: string; children?: React.ReactNode }
+export interface AppSidePanelHeaderProps { label?: string; title?: string; canBack?: boolean; canForward?: boolean; onBack?: () => void; onForward?: () => void; backLabel?: string; forwardLabel?: string; tabs?: WorkspaceTab[]; activeTabId?: string | null; onSelectTab?: (id: string) => void; onCloseTab?: (id: string) => void; onPinTab?: (id: string) => void; onMoveTab?: (id: string) => void; onReorderTab?: (id: string, toIndex: number) => void; actions?: React.ReactNode; onTogglePane?: () => void; paneOpen?: boolean; paneLabel?: string; onClose?: () => void; className?: string }
+export interface ResizeHandleProps { side?: "left" | "right"; min?: number; max?: number; value: number; disabled?: boolean; label?: string; onResizeStart?: (initialWidth: number) => void; onResize?: (widthPx: number) => void; onResizeEnd?: (widthPx?: number) => void; onCancel?: (initialWidth: number) => void; className?: string }
+export interface TopBarProps { label?: string; onToggleSidebar?: () => void; sidebarCollapsed?: boolean; canBack?: boolean; canForward?: boolean; onBack?: () => void; onForward?: () => void; backLabel?: string; forwardLabel?: string; alwaysShowBack?: boolean; actions?: React.ReactNode; /** @deprecated Use ExamPane autoCheck (D01) */ autoCheck?: boolean; /** @deprecated Use ExamPane onAutoCheckChange (D01) */ onAutoCheckChange?: (next: boolean) => void; navOpen?: boolean; onToggleNav?: () => void; navLabel?: string; navButtonId?: string; focusMode?: boolean; onToggleFocus?: () => void; onTogglePane?: () => void; paneOpen?: boolean; hidePaneToggleWhenOpen?: boolean; paneLabel?: string; paneButtonId?: string; className?: string; children?: React.ReactNode }
 export interface PageHeaderProps { title: string; subtitle?: string; markColor?: string; markSize?: number; className?: string; children?: React.ReactNode }
 export interface PageToolbarProps { page?: number; pageCount?: number; onPageChange?: (page: number) => void; pagerLabel?: string; label?: string; className?: string; children?: React.ReactNode }
 export interface EmptyStateProps { title?: string; description?: string | false; markColor?: string; markSize?: number; items?: { id?: string; title?: string; name?: string; meta?: string; cargo?: string; color?: string; onClick?: () => void; open?: () => void }[]; className?: string; children?: React.ReactNode }
@@ -59,8 +72,17 @@ export interface ExamsUIAPI {
   AppShell: React.FC<AppShellProps>;
   SidebarToggle: React.FC<ShellToggleProps>;
   SidePanelToggle: React.FC<ShellToggleProps>;
+  FocusModeToggle: React.FC<FocusModeToggleProps>;
+  HistoryNav: React.FC<HistoryNavProps>;
   RegionHeader: React.FC<RegionHeaderProps>;
   TopBar: React.FC<TopBarProps>;
+  TabBar: React.FC<TabBarProps>;
+  TabItem: React.FC<TabItemProps>;
+  TabOverflow: React.FC<TabOverflowProps>;
+  AppSpaceHeader: React.FC<AppSpaceHeaderProps>;
+  AppSidePanelHeader: React.FC<AppSidePanelHeaderProps>;
+  SideWorkspace: React.FC<SupportingPaneProps>;
+  ResizeHandle: React.FC<ResizeHandleProps>;
   PageHeader: React.FC<PageHeaderProps>;
   PageToolbar: React.FC<PageToolbarProps>;
   EmptyState: React.FC<EmptyStateProps>;
@@ -88,15 +110,20 @@ export interface ExamsUIAPI {
   PaneSection: React.FC<{ label?: string; children?: React.ReactNode }>;
   StatRows: React.FC<{ items: { k: string; v: string }[] }>;
   ThemeToggle: React.FC;
+  WORKSPACE_BOUNDS: { leftMin: number; leftMax: number; leftDefault: number; rightMin: number; rightMax: number; rightDefault: number };
+  createWorkspaceState(init?: Partial<{ leftWidthPx: number; rightWidthPx: number; leftVisibility: string; mainTabs: Partial<WorkspaceTab>[]; activeMainTabId: string | null; focusedRegion: string; layoutMode: string }>): WorkspaceState;
+  workspaceReducer(state: WorkspaceState, action: { type: string; [key: string]: any }): WorkspaceState;
+  serializeWorkspaceState(state: WorkspaceState): Record<string, any>;
+  restoreWorkspaceState(payload: any, validObjectIds?: string[]): WorkspaceState;
   getTheme(): ThemeMode;
   setTheme(mode: ThemeMode, anchor?: Element | null): void;
 }
 
-export interface SupportingPaneProps { open?: boolean; onClose?: () => void; onBack?: () => void; backLabel?: string; title?: string; label?: string; className?: string; children?: React.ReactNode }
+export interface SupportingPaneProps { open?: boolean; onClose?: () => void; onTogglePane?: () => void; header?: React.ReactNode; tabs?: WorkspaceTab[]; activeTabId?: string | null; onSelectTab?: (id: string) => void; onCloseTab?: (id: string) => void; onPinTab?: (id: string) => void; onMoveTab?: (id: string) => void; onReorderTab?: (id: string, toIndex: number) => void; canBack?: boolean; canForward?: boolean; onBack?: () => void; onForward?: () => void; backLabel?: string; forwardLabel?: string; title?: string; label?: string; className?: string; children?: React.ReactNode }
 export interface ProgressRingProps { total: number; correct: number; incorrect: number; recorded?: number; annulled?: number }
 export interface QuestionGridProps { total: number; current: number; statuses?: Record<number, QuestionCellStatus>; pageRange?: [number, number]; onSelect?: (num: number) => void }
 export interface DockProps { label: string; value?: number; hidden?: boolean; open?: boolean; onClick?: () => void }
-export interface ExamPaneProps { open?: boolean; onClose?: () => void; title?: string; hasProgress?: boolean; total?: number; correct?: number; incorrect?: number; recorded?: number; annulled?: number; hasGrid?: boolean; current?: number; statuses?: Record<number, QuestionCellStatus>; pageFirst?: number; pageLast?: number; onSelect?: (num: number) => void; stats?: { k: string; v: string }[]; statsLabel?: string; preview?: { entity: any; onBack?: () => void; backLabel?: string; onOpen?: () => void; onClose?: () => void; action?: React.ReactNode } }
+export interface ExamPaneProps { open?: boolean; embedded?: boolean; onClose?: () => void; onTogglePane?: () => void; title?: string; autoCheck?: boolean; onAutoCheckChange?: (next: boolean) => void; autoCheckLabel?: string; autoCheckCompactLabel?: string; hasProgress?: boolean; total?: number; correct?: number; incorrect?: number; recorded?: number; annulled?: number; hasGrid?: boolean; current?: number; statuses?: Record<number, QuestionCellStatus>; pageFirst?: number; pageLast?: number; onSelect?: (num: number) => void; stats?: { k: string; v: string }[]; statsLabel?: string; preview?: { entity: any; onBack?: () => void; backLabel?: string; onOpen?: () => void; onClose?: () => void; action?: React.ReactNode } }
 export interface PagerCompactProps { page: number; pageCount: number; onChange?: (page: number) => void; label?: string }
 
 declare global {

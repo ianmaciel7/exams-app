@@ -18,6 +18,6 @@ export type { ShellToggleProps as SidebarToggleProps } from "../index";
 
 ## Notes
 
-Persistent shell control (`ExamsUI.SidebarToggle`) that collapses the wide sidebar to the rail and expands it again. Icon-only `panel-left` button with the accessible name "Sidebar", `aria-expanded`, and a contextual `Tooltip` ("Recolher sidebar" / "Mostrar sidebar"). Rendered by `TopBar` in a fixed slot when `onToggleSidebar` is given; not applicable below `1280px`, where the layout decides the sidebar.
+Persistent shell control (`ExamsUI.SidebarToggle`) that collapses/expands the sidebar on wide screens (`>= 1280px`) and opens/closes the accessible sidebar drawer overlay on compact/tablet widths (`768–1279px`, per `A03`/`D06`). Icon-only `panel-left` button with the accessible name "Sidebar", `aria-expanded`, and a contextual `Tooltip` ("Recolher sidebar" / "Mostrar sidebar").
 
 Preview: `components/SidebarToggle/preview.html`.

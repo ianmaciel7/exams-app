@@ -10,9 +10,14 @@
 - `chevron-right`
 - `chevron-up`
 - `close`
+- `ellipsis`
 - `external-link`
 - `info`
+- `maximize`
 - `menu`
+- `minimize`
+- `move-horizontal`
 - `panel-left`
 - `panel-right`
+- `pin`
 - `search`
