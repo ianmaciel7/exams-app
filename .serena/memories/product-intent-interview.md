@@ -1,6 +1,6 @@
 ---
 name: product-intent-interview
-description: Ian's answers in the Exams App Product Intent interview (2026-12-01); intent/intent.md later superseded by native Open Artifact Docs, now at Stage 2 Brand Exploration Block A
+description: Historical product intent interview from 2026-12-01; approved native Intent and Spec are authoritative
 metadata:
   type: project
   modified: 2026-12-01T18:46:42Z
@@ -8,7 +8,7 @@ metadata:
 
 **Current status annotation (2026-12-02):** Ian widened item 4 on 2026-12-01: the prototype now also solves questions (official answer keys, feedback, statistics, local persistence). The approved native Intent/Spec v0.2.0 are authoritative; the project is in Stage 2 (Design) with Brand Exploration, Design System and Prototype on `dev` (see [[repo-state]]). Original annotation: The interview answers below remain the foundational product context, so these questions do not need to be asked again. However, the early `intent/intent.md` file (PR #27) referenced in item 6 was **superseded** by the approved native Open Artifact Docs in `artifacts/intent/` (Stage 1 Intent) and `artifacts/spec/` (Stage 2 Spec). The project is now in **Stage 2 (Design) -> Brand Exploration -> Block A: Research, Benchmark & Brand Strategy** (`artifacts/brand-exploration/research-strategy/` and `artifacts/brand-exploration/visual-benchmark/`), awaiting explicit owner approval before Creative Directions. See [[ai-native-sdlc]].
 
-Answers from the Product Intent interview (Ian's words, summarized):
+Historical answers from the Product Intent interview (Ian's words, summarized). The old scope and approval status below are not current requirements; consult the approved native Intent and Spec and [[prototype-restart]].
 
 1. Problem: studying for public-service exams (concursos) involves disconnected activities (gathering official documents, looking up questions, checking answer keys, tracking results, understanding mistakes, deciding what to restudy) scattered across PDFs, exam-board sites, question platforms, note apps and AI. There is no link between wrong questions, missing knowledge, notes, materials and future reviews. Examples: PPSA 2025 and DATAPREV 2026. He does not want just to solve questions nor just to store documents: he wants each exam to help build knowledge progressively without losing history and context. There have already been several earlier attempts to build the product.
 
