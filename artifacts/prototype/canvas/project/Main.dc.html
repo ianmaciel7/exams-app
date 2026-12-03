@@ -14,10 +14,9 @@
 <helmet>
 <style>
 body{margin:0}
-.xa{--bg1:#eaf2ff;--bg2:#a9cdfb;--bg3:#6aa6f5;font-family:var(--ex-font);color:var(--ex-text);position:relative;overflow:hidden;box-sizing:border-box;background:radial-gradient(120% 90% at 85% 0,var(--bg3),transparent 60%),linear-gradient(160deg,var(--bg1),var(--bg2));transition:background .4s}
-:root[data-theme=dark] .xa{--bg1:#0f1b2e;--bg2:#17335c;--bg3:#1f4f94}
+.xa{font-family:var(--ex-font);color:var(--ex-text);position:relative;overflow:hidden;box-sizing:border-box;background:var(--ex-surface)}
 .xa *{box-sizing:border-box}.xa h1,.xa h2,.xa p{margin:0}
-.xa .app{position:absolute;inset:24px;background:var(--ex-surface);border-radius:22px;display:grid;grid-template-columns:var(--ex-sidebar-w,320px) 1fr;overflow:hidden;box-shadow:0 30px 80px -20px rgba(20,60,130,.35),0 0 0 1px rgba(0,0,0,.04)}
+.xa .app{position:absolute;inset:0;background:var(--ex-surface);border-radius:0;display:grid;grid-template-columns:var(--ex-sidebar-w,320px) 1fr;overflow:hidden}
 .xa.ph .app{inset:0;border-radius:0;display:block}
 .xa .side{background:var(--ex-surface-2);display:flex;flex-direction:column;border-right:1px solid var(--ex-line);min-height:0}
 .xa .brand{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 6px 20px;font-weight:650;font-size:16px}
@@ -132,7 +131,7 @@ body{margin:0}
 class Component extends DCLogic {
   componentDidMount() {
     const snap = !!this.props.snap;
-    fetch('/_blob/b22d79d5ca474077ea122d5777cbd73c').then(r => r.ok ? r.json() : []).then(d => { if (Array.isArray(d)) this.setState({ data: d }); }).catch(() => {});
+    fetch('/_blob/605981b0e142e7233746fe708e6a5041').then(r => r.ok ? r.json() : []).then(d => { if (Array.isArray(d)) this.setState({ data: d }); }).catch(() => {});
     if (!snap) { try { const raw = window.localStorage.getItem('exams-app-v2'); if (raw) this.setState(JSON.parse(raw)); } catch (e) {} }
     try {
       const root = document.documentElement;
