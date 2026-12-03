@@ -20,7 +20,6 @@
 
 ## Notes
 
-
 A decorative inline SVG from the shared semantic icon registry. Geometry follows Lucide (ISC license): `24 × 24` viewBox, `1.75` stroke width, round caps and joins, `currentColor`.
 
 Each semantic name has one meaning and one shape: `close`, `chevron-up`, `chevron-down`, `chevron-left`, `chevron-right`, `arrow-up`, `arrow-left`, `arrow-right`, `check`, `search`, `info`, `alert`, `menu`, `external-link`, `panel-right`. `ExamsUI.ICON_NAMES` lists them. An unknown name renders nothing. Add a name only for a real use case, and never reuse one shape for two meanings. Identity marks (`ExamMark`, `ThemeToggle`) stay outside the registry.
