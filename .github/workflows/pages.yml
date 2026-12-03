@@ -1,0 +1,88 @@
+name: Exams App — GitHub Pages
+on:
+  push:
+    branches: [dev]
+    paths:
+      - '.github/workflows/pages.yml'
+      - 'docs/portal/**'
+      - 'artifacts/**'
+      - 'README.md'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: exam-app-boards-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 449474f6378e666a45bbc4af4d854850468780ba
+          path: historical
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Cache npm downloads
+        uses: actions/cache@v4
+        with:
+          path: ~/.npm
+          key: npm-open-artifact-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('historical/scripts/open-artifact-pin.json') }}
+          restore-keys: |
+            npm-open-artifact-${{ runner.os }}-${{ runner.arch }}-
+      - name: Resolve native editor cache environment
+        id: editor-env
+        run: echo "key=$(node --version)-${ImageVersion:-unknown}" >> "$GITHUB_OUTPUT"
+      - name: Cache immutable compiled native editors
+        uses: actions/cache@v4
+        with:
+          path: historical/.ci-cache/open-artifact-editors
+          key: native-editors-v2-${{ runner.os }}-${{ runner.arch }}-${{ steps.editor-env.outputs.key }}-${{ hashFiles('historical/scripts/open-artifact-pin.json', 'historical/scripts/prepare-playground-editors.cjs') }}
+      - name: Build archived native playground
+        working-directory: historical
+        timeout-minutes: 15
+        run: node scripts/build-native-playground.cjs
+      - name: Assemble current landing and historical pages
+        run: |
+          mkdir -p _site
+          cp -R historical/_site/. _site/
+          mkdir -p _site/brand-exploration
+          cp -R historical/docs/portal/brand-exploration/. _site/brand-exploration/
+          cp docs/portal/index.html _site/index.html
+          python3 - <<'PY'
+          from pathlib import Path
+          banner = '<aside role="note" style="padding:12px 20px;background:#eee;color:#222;font:14px system-ui;position:relative;z-index:10">Tentativa 01 arquivada (449474f) — referência histórica. <a href="../index.html" style="color:#222;text-decoration:underline">Voltar ao projeto atual</a></aside>'
+          import re
+          for rel in ('playground/index.html', 'playground/demo.html', 'brand-exploration/index.html'):
+              p = Path('_site') / rel
+              source = p.read_text(encoding='utf-8')
+              result, count = re.subn(r'(<body\b[^>]*>)', lambda m: m.group(1) + banner, source, count=1, flags=re.I)
+              if count != 1:
+                  raise RuntimeError(f'Missing body in {p}')
+              p.write_text(result, encoding='utf-8')
+          PY
+          test -s _site/index.html
+          test -s _site/playground/index.html
+          test -s _site/playground/demo.html
+          test -s _site/playground/publication-inventory.json
+          test -s _site/brand-exploration/index.html
+          grep -q 'Tentativa 02' _site/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -4,17 +4,18 @@ Personal exam-prep system (Exams App). Conversation with the owner is in Portugu
 
 ## Scope and current stage
 
-- Current stage: **Stage 2 (Design)** prototyping on `dev` (Intent, Spec, Brand Exploration, Design System, and Interactive Prototype; motion lives inside the Design System). **Stage 3 (Build)** — backend, auth, database, and production app code — remains blocked until Ian gives explicit approval.
-- See [.serena/memories/repo-state.md](.serena/memories/repo-state.md) for the single inventory of artifacts and folders, and [.serena/memories/ai-native-sdlc.md](.serena/memories/ai-native-sdlc.md) for the SDLC process and gates.
+- Attempt 02 starts at Stage 1 (Intent). No active Intent, Spec, brand, design system or prototype has been approved. See README.md for proposed review gates.
+- Attempt 01 is historical only under archive/attempt-01; do not silently reintroduce its requirements. Stage 3 (Build) remains blocked until explicit owner approval.
+- See .serena/memories/repo-state.md for the current inventory and .serena/memories/ai-native-sdlc.md for the process.
 
 ## Portable artifacts
 
-- Native Open Artifact folders (Open Artifact `0.17.0`+) under `artifacts/` are the single versioned source of truth (`intent`, `spec`, `brand-exploration/*`, `design-system`, `prototype/canvas`). Do not commit duplicate Markdown exports; generate temporary exports on demand with `open-artifact export`.
+- Native Open Artifact folders (Open Artifact `0.17.0`+) under `artifacts/` will be the single active versioned source of truth once created and approved. Do not commit duplicate Markdown exports; generate temporary exports on demand with `open-artifact export`.
 - Run the artifact `check` action/command for each changed native folder before committing. For Docs, export `--tab Intent` or `--tab Spec` when needed.
 - Use `open-artifact` on `PATH` or the connected Open Artifact MCP tools (`Artifact`, `ArtifactData`, `ArtifactComments`). If `open-artifact` is unavailable on `PATH`, fall back to `node ~/.agents/open-artifact/runtime/<version>/scripts/open-artifact.mjs`.
 - Keep native Doc tab files, `doc/.sessions.json`, and `doc/.people.json` together. Keep local runtime state (`.artifact.json`, `_agent/`, `history/`, `doc/history/`, `.sharing.json`, logs, scratch files), private comments, reference PDFs, and credentials out of Git (per each artifact's `.gitignore`).
 - Apply agreed changes from Claude Projects to the native source in one PR. After merge, align the Claude Docs/Artifacts to that commit and record the commit reference.
-- Standing rule (Ian, 2026-12-01): Claude artifacts must always stay synchronized with `artifacts/` on `dev`. Every merge that changes `artifacts/` must be followed, in the same session, by updating the matching Claude artifact (Docs and Design) to the merged commit, never creating duplicates. Create any missing counterpart; never delete without Ian's OK. Where they differ, `dev` wins.
+- Standing rule (Ian, 2026-12-01): Claude artifacts must always stay synchronized with `artifacts/` on `dev`. Every merge that changes `artifacts/` must be followed, in the same session, by updating the matching Claude artifact (Docs and Design) to the merged commit, never creating duplicates. Create any missing counterpart; never delete without Ian's OK. Where they differ, `dev` wins. For the restart, preserve existing Claude artifacts as historical; reconcile their organization with the owner before creating new counterparts or modifying old content.
 
 ## Project memory
 
