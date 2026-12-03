@@ -25,6 +25,7 @@
 
 ## Notes
 
+
 An icon-only action with a required accessible name, using the standard Button appearance and interaction states.
 
 Use for familiar, compact actions such as closing a panel; prefer a text button when the meaning is not immediately clear. Supply a concise action in `label` (for example, “Fechar painel”), and pass one decorative icon as `children`. An empty or missing label renders nothing to prevent an unnamed control. The icon is hidden from assistive technology.

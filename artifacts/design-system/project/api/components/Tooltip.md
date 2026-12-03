@@ -19,6 +19,7 @@
 
 ## Notes
 
+
 Supplement a native focusable control with a short, non-interactive description.
 
 Pass a single native button or link as `children` and a plain string as `content`. Give the trigger its own accessible name. Existing `aria-describedby` references are preserved. Keyboard focus and non-touch pointer hover show the tooltip; Escape dismisses it. The tooltip is placed outside clipping ancestors, flips near viewport edges, and follows scroll and resize.

@@ -1,2 +1,4 @@
 # Local ctx graph index
 .graf/
+.tmp/
+

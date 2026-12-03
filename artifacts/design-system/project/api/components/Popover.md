@@ -21,6 +21,7 @@
 
 ## Notes
 
+
 Show contextual content in a named, non-modal dialog opened by a text button.
 
 Provide a visible `trigger`, an accessible dialog `label` and `children`. The trigger reports whether the dialog is expanded; opening moves focus to the dialog. Escape or the close button returns focus to the trigger; an outside pointer dismisses without stealing focus. The surface is portaled outside clipping ancestors, follows scroll and resize, flips near viewport edges, and scrolls when content exceeds the viewport. Tab is not trapped: this is non-modal.
