@@ -3,7 +3,7 @@ export type ThemeMode = "light" | "dark";
 export interface ExamMarkProps { color?: string; size?: number; className?: string }
 export type ButtonVariant = "primary" | "secondary" | "ghost" | "icon";
 export type BadgeTone = "neutral" | "correct" | "incorrect" | "info" | "warning" | "accent";
-export type IconName = "close" | "chevron-up" | "chevron-down" | "chevron-left" | "chevron-right" | "arrow-up" | "arrow-left" | "arrow-right" | "check" | "search" | "info" | "menu" | "external-link" | "alert" | "panel-right";
+export type IconName = "close" | "chevron-up" | "chevron-down" | "chevron-left" | "chevron-right" | "arrow-up" | "arrow-left" | "arrow-right" | "check" | "search" | "info" | "menu" | "external-link" | "alert" | "panel-left" | "panel-right";
 export interface IconProps { name: IconName; size?: 16 | 20 | 24; className?: string }
 export interface ButtonProps { variant?: ButtonVariant; leadingIcon?: IconName; trailingIcon?: IconName; size?: "md" | "sm"; disabled?: boolean; ariaLabel?: string; pressed?: boolean; expanded?: boolean; className?: string; onClick?: () => void; children?: React.ReactNode }
 export interface IconButtonProps { label: string; children: React.ReactNode; size?: "md" | "sm"; disabled?: boolean; pressed?: boolean; expanded?: boolean; className?: string; onClick?: () => void }
@@ -12,7 +12,7 @@ export interface TooltipProps { children: React.ReactElement; content: string }
 export interface PopoverProps { trigger: string; label: string; children: React.ReactNode; className?: string }
 export interface SwitchProps { checked: boolean; onChange: (next: boolean) => void; label?: string; compactLabel?: string; disabled?: boolean; className?: string }
 export interface BadgeProps { tone?: BadgeTone; accentColor?: string; icon?: React.ReactNode; className?: string; children?: React.ReactNode }
-export interface ExamRowProps { title: string; meta?: string; color?: string; selected?: boolean; onClick?: () => void }
+export interface ExamRowProps { title: string; meta?: string; color?: string; progress?: number; progressLabel?: string; selected?: boolean; onClick?: () => void }
 export type FeedbackStatus = "correct" | "incorrect" | "recorded" | "annulled";
 export type QuestionCellStatus = "unanswered" | "correct" | "incorrect" | "recorded" | "annulled";
 export interface OptionProps { letter: string; state?: "idle" | "selected" | "correct" | "incorrect" | "eliminated" | "disabled"; selected?: boolean; disabled?: boolean; onClick?: () => void; onEliminate?: () => void; children: React.ReactNode }
@@ -26,10 +26,11 @@ export interface EntityLinkProps { onOpen?: (trigger: HTMLElement) => void; infe
 export interface EntityTrailProps { label: string; items: EntityRef[]; openId?: string; onOpen?: (item: EntityRef, trigger: HTMLElement) => void }
 export interface EntityPreviewProps { entity: EntityPreviewModel | null; anchor: HTMLElement | null; onOpen?: (id: string) => void; onBack?: () => void; backLabel?: string; onClose?: (why: string) => void }
 export interface EntityHeaderProps { entity: EntityPreviewModel | null; onOpenEntity?: (id: string) => void }
-export interface SidebarItem { id?: string; title?: string; name?: string; meta?: string; sub?: string; progress?: string; prog?: string; color?: string; selected?: boolean; sel?: boolean; onClick?: () => void; open?: () => void }
+export interface SidebarItem { id?: string; title?: string; name?: string; meta?: string; sub?: string; progress?: string; prog?: string; progressRatio?: number; progressLabel?: string; color?: string; selected?: boolean; sel?: boolean; onClick?: () => void; open?: () => void }
 export interface SidebarProps { brand?: string | false; showThemeToggle?: boolean; heading?: string | false; ariaLabel?: string; items?: SidebarItem[]; className?: string; children?: React.ReactNode }
-export interface AppShellProps { phone?: boolean; reading?: boolean; width?: string | number; height?: string | number; sidebar?: React.ReactNode; className?: string; children?: React.ReactNode }
-export interface TopBarProps { title: string; subtitle?: string; markColor?: string; markSize?: number; onBack?: () => void; backLabel?: string; alwaysShowBack?: boolean; autoCheck?: boolean; onAutoCheckChange?: (next: boolean) => void; navOpen?: boolean; onToggleNav?: () => void; navLabel?: string; navButtonId?: string; className?: string; children?: React.ReactNode }
+export interface AppShellProps { phone?: boolean; reading?: boolean; width?: string | number; height?: string | number; sidebar?: React.ReactNode; sidebarCollapsed?: boolean; pane?: React.ReactNode; paneOpen?: boolean; onPaneClose?: () => void; className?: string; children?: React.ReactNode }
+export interface ShellToggleProps { expanded: boolean; onClick?: () => void; label?: string; tooltip?: string; disabled?: boolean; id?: string; className?: string }
+export interface TopBarProps { title: string; subtitle?: string; markColor?: string; markSize?: number; onToggleSidebar?: () => void; sidebarCollapsed?: boolean; onBack?: () => void; backLabel?: string; alwaysShowBack?: boolean; autoCheck?: boolean; onAutoCheckChange?: (next: boolean) => void; navOpen?: boolean; onToggleNav?: () => void; navLabel?: string; navButtonId?: string; onTogglePane?: () => void; paneOpen?: boolean; paneLabel?: string; paneButtonId?: string; className?: string; children?: React.ReactNode }
 export interface EmptyStateProps { title?: string; description?: string | false; markColor?: string; markSize?: number; items?: { id?: string; title?: string; name?: string; meta?: string; cargo?: string; color?: string; onClick?: () => void; open?: () => void }[]; className?: string; children?: React.ReactNode }
 export interface NavigatorModalProps { total: number; current: number; correct: number; incorrect: number; recorded?: number; annulled?: number; statuses?: Record<number, QuestionCellStatus>; onSelect?: (num: number) => void; onClose?: () => void; className?: string }
 export interface QuestionHeaderProps { number: number | string; position?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode }; trails?: { label: string; items: EntityRef[] }[]; resolveEntity?: (id: string) => EntityPreviewModel | null; onOpenEntity?: (id: string) => void; /** @deprecated */ subject?: string; /** @deprecated */ accentColor?: string }
@@ -53,6 +54,8 @@ export interface ExamsUIAPI {
   ExamRow: React.FC<ExamRowProps>;
   Sidebar: React.FC<SidebarProps>;
   AppShell: React.FC<AppShellProps>;
+  SidebarToggle: React.FC<ShellToggleProps>;
+  SidePanelToggle: React.FC<ShellToggleProps>;
   TopBar: React.FC<TopBarProps>;
   EmptyState: React.FC<EmptyStateProps>;
   NavigatorModal: React.FC<NavigatorModalProps>;
@@ -83,11 +86,11 @@ export interface ExamsUIAPI {
   setTheme(mode: ThemeMode, anchor?: Element | null): void;
 }
 
-export interface SupportingPaneProps { open?: boolean; onClose?: () => void; title?: string; label?: string; className?: string; children?: React.ReactNode }
+export interface SupportingPaneProps { open?: boolean; onClose?: () => void; onBack?: () => void; backLabel?: string; title?: string; label?: string; className?: string; children?: React.ReactNode }
 export interface ProgressRingProps { total: number; correct: number; incorrect: number; recorded?: number; annulled?: number }
 export interface QuestionGridProps { total: number; current: number; statuses?: Record<number, QuestionCellStatus>; pageRange?: [number, number]; onSelect?: (num: number) => void }
 export interface DockProps { label: string; value?: number; hidden?: boolean; open?: boolean; onClick?: () => void }
-export interface ExamPaneProps { open?: boolean; onClose?: () => void; title?: string; hasProgress?: boolean; total?: number; correct?: number; incorrect?: number; recorded?: number; annulled?: number; hasGrid?: boolean; current?: number; statuses?: Record<number, QuestionCellStatus>; pageFirst?: number; pageLast?: number; onSelect?: (num: number) => void; stats?: { k: string; v: string }[]; statsLabel?: string; auto?: boolean; onAutoChange?: (v: boolean) => void; preview?: { entity: any; onBack?: () => void; backLabel?: string; onOpen?: () => void; onClose?: () => void; action?: React.ReactNode } }
+export interface ExamPaneProps { open?: boolean; onClose?: () => void; title?: string; hasProgress?: boolean; total?: number; correct?: number; incorrect?: number; recorded?: number; annulled?: number; hasGrid?: boolean; current?: number; statuses?: Record<number, QuestionCellStatus>; pageFirst?: number; pageLast?: number; onSelect?: (num: number) => void; stats?: { k: string; v: string }[]; statsLabel?: string; preview?: { entity: any; onBack?: () => void; backLabel?: string; onOpen?: () => void; onClose?: () => void; action?: React.ReactNode } }
 export interface PagerCompactProps { page: number; pageCount: number; onChange?: (page: number) => void; label?: string }
 
 declare global {

@@ -17,6 +17,8 @@
 | `title` | `string` |  | Exam title. |
 | `meta?` | `string` |  | One-line metadata (position · board · question count). |
 | `color?` | `string` | `"var(--ex-violet)"` | Exam mark color. |
+| `progress?` | `number` |  | Progress ratio from 0 to 1; draws the thin progress bar. |
+| `progressLabel?` | `string` |  | Text form of the progress, also appended to the accessible name. |
 | `selected?` | `boolean` |  | Active/selected row state. |
 | `onClick?` | `() => void` |  |  |
 

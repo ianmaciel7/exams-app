@@ -1,0 +1,14 @@
+<!-- @dsCard group="Navigation" height=120 -->
+<div id="r" style="padding:24px;font-family:var(--ex-font);color:var(--ex-text);display:flex;gap:24px;align-items:center"></div>
+<script>
+var h=React.createElement,U=window.ExamsUI;
+function Demo(){
+  var s=React.useState(true),open=s[0],set=s[1];
+  return h(React.Fragment,null,
+    h(U.SidePanelToggle,{expanded:open,onClick:function(){set(!open)}}),
+    h('span',{style:{font:'var(--text-small)',color:'var(--ex-text-2)'}},open?'Expandido (aria-expanded=true)':'Recolhido (aria-expanded=false)'),
+    h(U.SidePanelToggle,{expanded:false,disabled:true}),
+    h('span',{style:{font:'var(--text-small)',color:'var(--ex-text-2)'}},'Desabilitado'));
+}
+ReactDOM.createRoot(document.getElementById('r')).render(h(Demo));
+</script>

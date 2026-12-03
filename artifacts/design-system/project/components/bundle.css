@@ -279,6 +279,18 @@ body{font-family:var(--font-sans);background:var(--ex-surface);color:var(--ex-te
 .ex-dock-n{font:var(--text-row-title);font-variant-numeric:tabular-nums;white-space:nowrap}
 .ex-dock-bar{flex:1;display:block;height:4px;border-radius:2px;background:var(--ex-line);overflow:hidden}.ex-dock-bar>i{display:block;height:100%;background:var(--ex-ink);border-radius:2px;transition:width var(--ex-dur-slow) var(--ex-ease-out)}
 .ex-dock[data-hidden=true]{transform:translateY(120%);opacity:0;pointer-events:none}
+/* Shell controls (Phase 1): SidebarToggle and SidePanelToggle keep a stable slot in the main header. */
+.ex-shell-toggle{display:inline-flex;flex:none}
+@media(min-width:1280px){
+.ex-shell[data-sidebar=collapsed]:not([data-phone=true]) .ex-shell-app{grid-template-columns:var(--ex-rail-w,64px) minmax(0,1fr) 0px}
+.ex-shell[data-sidebar=collapsed]:not([data-phone=true])[data-pane=open] .ex-shell-app{grid-template-columns:var(--ex-rail-w,64px) minmax(0,1fr) var(--ex-pane-w,320px)}
+.ex-shell[data-sidebar=collapsed]:not([data-phone=true]) .ex-side-brand,.ex-shell[data-sidebar=collapsed]:not([data-phone=true]) .ex-side-cap,.ex-shell[data-sidebar=collapsed]:not([data-phone=true]) .ex-row-t,.ex-shell[data-sidebar=collapsed]:not([data-phone=true]) .ex-side-prog,.ex-shell[data-sidebar=collapsed]:not([data-phone=true]) .ex-side-foot-l{display:none}
+.ex-shell[data-sidebar=collapsed]:not([data-phone=true]) .ex-side{padding-top:var(--ex-4)}.ex-shell[data-sidebar=collapsed]:not([data-phone=true]) .ex-side-list{padding:0 var(--ex-2)}
+.ex-shell[data-sidebar=collapsed]:not([data-phone=true]) .ex-row{justify-content:center;padding:10px 0}.ex-shell[data-sidebar=collapsed]:not([data-phone=true]) .ex-side-foot{justify-content:center;padding:var(--ex-3) 0}
+}
+@media(min-width:1024px){.ex-shell:not([data-phone=true])[data-pane=open] .ex-topbar-nav{display:none}.ex-shell:not([data-phone=true]) .ex-pane-x{display:none}}
+@media(max-width:1279px){.ex-topbar-side{display:none}}
+.ex-shell[data-phone=true] .ex-topbar-side{display:none}
 @media(min-width:768px) and (max-width:1279px){
 .ex-shell:not([data-phone=true]) .ex-shell-app{grid-template-columns:var(--ex-rail-w,64px) minmax(0,1fr) 0px}
 .ex-shell:not([data-phone=true])[data-pane=open] .ex-shell-app{grid-template-columns:var(--ex-rail-w,64px) minmax(0,1fr) var(--ex-pane-w,320px)}

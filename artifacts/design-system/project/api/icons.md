@@ -13,5 +13,6 @@
 - `external-link`
 - `info`
 - `menu`
+- `panel-left`
 - `panel-right`
 - `search`

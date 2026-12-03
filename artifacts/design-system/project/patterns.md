@@ -4,8 +4,9 @@ Composition patterns and domain state rules for Exams App (Stage 2, aligned with
 
 ## 1. App Shell & Responsive Layout
 
-- **Wide (`>= 1280px`):** `280px` sidebar + reading column (`max-width: 720px`) + `320px` supporting pane (ExamPane: progress ring, question grid, this-question stats, entity preview, preferences).
+- **Wide (`>= 1280px`):** `280px` sidebar + reading column (`max-width: 720px`) + `320px` supporting pane (ExamPane: progress ring, question grid, this-question stats, entity preview). The sidebar can be collapsed to the `64px` rail with `SidebarToggle` (session-only).
 - **Laptop (`1024-1279px`):** `64px` rail + reading column + inline pane.
+- **Shell controls:** `SidebarToggle` (start) and `SidePanelToggle` (end) sit in fixed slots of the main header, aligned with the pane header, and never move or unmount when a region opens or closes. Hiding a region never resets its content. Correção automática appears once, in the main header. From `1024px`, where the pane is inline, it closes from its toggle (no `X`), and `Questões` is hidden while the pane shows the question grid.
 - **Tablet (`768-1023px`):** rail; the pane slides over with a scrim.
 - **Phone (`< 768px`, `--ex-bp-mobile`):** single column; the pane is a bottom sheet opened from the floating Dock. Validate under continuous resize (`360px` to `1440px`).
 - **Empty Start State (`R1`):** opens with no exam selected, showing the ExamMark, short PT-BR prompt, and quick-entry exam cards.

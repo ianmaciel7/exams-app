@@ -5,9 +5,11 @@ var h=React.createElement,U=window.ExamsUI;
 function Demo(){
   var s=React.useState(false),auto=s[0],setAuto=s[1];
   var g=React.useState(false),nav=g[0],setNav=g[1];
+  var c=React.useState(false),col=c[0],setCol=c[1];
+  var p=React.useState(false),pane=p[0],setPane=p[1];
   return h(React.Fragment,null,
     h('div',{style:{border:'1px solid var(--ex-line)',borderRadius:14,overflow:'hidden'}},
-      h(U.TopBar,{title:'PPSA 2025',subtitle:'Analista de Tecnologia da Informação · IDCAP · 29/06/2025',markColor:'var(--ex-green)',onBack:function(){},autoCheck:auto,onAutoCheckChange:setAuto,navOpen:nav,onToggleNav:function(){setNav(!nav)}})),
+      h(U.TopBar,{title:'PPSA 2025',subtitle:'Analista de Tecnologia da Informação · IDCAP · 29/06/2025',markColor:'var(--ex-green)',onToggleSidebar:function(){setCol(!col)},sidebarCollapsed:col,autoCheck:auto,onAutoCheckChange:setAuto,navOpen:nav,onToggleNav:function(){setNav(!nav)},onTogglePane:function(){setPane(!pane)},paneOpen:pane})),
     h('div',{style:{border:'1px solid var(--ex-line)',borderRadius:14,overflow:'hidden'}},
       h(U.TopBar,{title:'Língua Inglesa',subtitle:'Disciplina · 10 questões',onBack:function(){},backLabel:'Voltar para PPSA 2025',alwaysShowBack:true,autoCheck:auto,onAutoCheckChange:setAuto})));
 }

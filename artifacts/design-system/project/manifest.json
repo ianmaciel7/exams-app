@@ -70,8 +70,12 @@
     "components/QuestionNavigator/QuestionNavigator.d.ts",
     "components/QuestionNavigator/README.md",
     "components/ReducedMotion/README.md",
+    "components/SidePanelToggle/README.md",
+    "components/SidePanelToggle/SidePanelToggle.d.ts",
     "components/Sidebar/README.md",
     "components/Sidebar/Sidebar.d.ts",
+    "components/SidebarToggle/README.md",
+    "components/SidebarToggle/SidebarToggle.d.ts",
     "components/SupportingPane/README.md",
     "components/SupportingPane/SupportingPane.d.ts",
     "components/Switch/README.md",
@@ -121,13 +125,13 @@
     {
       "name": "AppShell",
       "group": "Navigation",
-      "summary": "Application layout shell (ExamsUI.AppShell): composes a 320 px desktop Sidebar and a fluid reading column, switching to a slide-in mobile reading view below 900 px (or when phone is true).",
+      "summary": "Application layout shell (ExamsUI.AppShell).",
       "page": true
     },
     {
       "name": "TopBar",
       "group": "Navigation",
-      "summary": "Reading and entity page top bar (ExamsUI.TopBar)."
+      "summary": "Main region header (ExamsUI.TopBar), 56px high and aligned with the SupportingPane header."
     },
     {
       "name": "EmptyState",
@@ -264,7 +268,7 @@
     {
       "name": "ExamPane",
       "group": "Layout",
-      "summary": "Composite pane: entity preview, progress ring, question grid, this-question stats and preferences (Auto-check)."
+      "summary": "Composite pane: entity preview, progress ring, question grid and this-question stats."
     },
     {
       "name": "Microinteractions",
@@ -309,6 +313,16 @@
       "group": "Motion",
       "summary": "Shows reduced-motion behavior: a switch simulates it with .ex-reduce, and the real system setting is reported.",
       "page": true
+    },
+    {
+      "name": "SidebarToggle",
+      "group": "Navigation",
+      "summary": "Persistent shell control (ExamsUI.SidebarToggle) that collapses the wide sidebar to the rail and expands it again."
+    },
+    {
+      "name": "SidePanelToggle",
+      "group": "Navigation",
+      "summary": "Persistent shell control (ExamsUI.SidePanelToggle) that shows or hides the supporting pane."
     },
     {
       "name": "SupportingPane",
