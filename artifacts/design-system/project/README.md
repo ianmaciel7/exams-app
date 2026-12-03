@@ -66,6 +66,9 @@ const { AnimatedCharacter, ExamMark, ExamRow } = window.ExamsUI;
 - `api/components/ExamRow.md` — ExamRow
 - `api/components/Sidebar.md` — Sidebar
 - `api/components/AppShell.md` — AppShell
+- `api/components/TopBar.md` — TopBar
+- `api/components/EmptyState.md` — EmptyState
+- `api/components/NavigatorModal.md` — NavigatorModal
 - `api/components/QuestionNavigator.md` — QuestionNavigator
 - `api/components/NavButtons.md` — NavButtons
 - `api/components/ThemeToggle.md` — ThemeToggle
@@ -74,6 +77,7 @@ const { AnimatedCharacter, ExamMark, ExamRow } = window.ExamsUI;
 - `api/components/EntityLink.md` — EntityLink
 - `api/components/EntityTrail.md` — EntityTrail
 - `api/components/EntityPreview.md` — EntityPreview
+- `api/components/EntityHeader.md` — EntityHeader
 - `api/components/QuestionHeader.md` — QuestionHeader
 - `api/components/Option.md` — Option
 - `api/components/AnnulledNotice.md` — AnnulledNotice
@@ -82,6 +86,7 @@ const { AnimatedCharacter, ExamMark, ExamRow } = window.ExamsUI;
 - `api/components/ProgressSummary.md` — ProgressSummary
 - `api/components/Question.md` — Question
 - `api/components/Pagination.md` — Pagination
+- `api/components/BackToTop.md` — BackToTop
 - `api/components/AnimatedBrand.md` — AnimatedBrand
 - `api/components/ComponentTransitions.md` — ComponentTransitions
 - `api/components/EasingSpring.md` — EasingSpring

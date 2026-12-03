@@ -1,0 +1,16 @@
+<!-- @dsCard group="Question" height=300 -->
+<div id="r" style="padding:16px;max-width:760px;font-family:var(--ex-font);color:var(--ex-text)"></div>
+<script>
+var h=React.createElement,U=window.ExamsUI;
+var ent={
+  id:'assunto:vocabularios',
+  type:'assunto',
+  name:'Vocabulário em contexto',
+  subtitle:'Língua Inglesa',
+  inferred:true,
+  props:[{label:'Disciplina',value:'Língua Inglesa'}],
+  relations:[{label:'Provas relacionadas',items:[{id:'prova:ppsa-2025',type:'prova',label:'PPSA 2025'},{id:'banca:idcap',type:'banca',label:'IDCAP'}]}],
+  count:6
+};
+ReactDOM.createRoot(document.getElementById('r')).render(h(U.EntityHeader,{entity:ent,onOpenEntity:function(){}}));
+</script>

@@ -40,10 +40,18 @@ export interface EntityPreviewModel { id: string; type: EntityType; name: string
 export interface EntityLinkProps { onOpen?: (trigger: HTMLElement) => void; inferred?: boolean; expanded?: boolean; children: React.ReactNode }
 export interface EntityTrailProps { label: string; items: EntityRef[]; openId?: string; onOpen?: (item: EntityRef, trigger: HTMLElement) => void }
 export interface EntityPreviewProps { entity: EntityPreviewModel | null; anchor: HTMLElement | null; onOpen?: (id: string) => void; onBack?: () => void; backLabel?: string; onClose?: (why: string) => void }
-export interface QuestionHeaderProps { number: number | string; position?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode }; trails?: { label: string; items: EntityRef[] }[]; resolveEntity?: (id: string) => EntityPreviewModel | null; /** @deprecated */ subject?: string; /** @deprecated */ accentColor?: string }
+export interface EntityHeaderProps { entity: EntityPreviewModel | null; onOpenEntity?: (id: string) => void }
+export interface SidebarItem { id?: string; title?: string; name?: string; meta?: string; sub?: string; progress?: string; prog?: string; color?: string; selected?: boolean; sel?: boolean; onClick?: () => void; open?: () => void }
+export interface SidebarProps { brand?: string | false; showThemeToggle?: boolean; heading?: string | false; ariaLabel?: string; items?: SidebarItem[]; className?: string; children?: React.ReactNode }
+export interface AppShellProps { phone?: boolean; reading?: boolean; width?: string | number; height?: string | number; sidebar?: React.ReactNode; className?: string; children?: React.ReactNode }
+export interface TopBarProps { title: string; subtitle?: string; markColor?: string; markSize?: number; onBack?: () => void; backLabel?: string; alwaysShowBack?: boolean; autoCheck?: boolean; onAutoCheckChange?: (next: boolean) => void; navOpen?: boolean; onToggleNav?: () => void; navLabel?: string; navButtonId?: string; className?: string; children?: React.ReactNode }
+export interface EmptyStateProps { title?: string; description?: string | false; markColor?: string; markSize?: number; items?: { id?: string; title?: string; name?: string; meta?: string; cargo?: string; color?: string; onClick?: () => void; open?: () => void }[]; className?: string; children?: React.ReactNode }
+export interface NavigatorModalProps { total: number; current: number; correct: number; incorrect: number; recorded?: number; annulled?: number; statuses?: Record<number, QuestionCellStatus>; onSelect?: (num: number) => void; onClose?: () => void; className?: string }
+export interface QuestionHeaderProps { number: number | string; position?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode }; trails?: { label: string; items: EntityRef[] }[]; resolveEntity?: (id: string) => EntityPreviewModel | null; onOpenEntity?: (id: string) => void; /** @deprecated */ subject?: string; /** @deprecated */ accentColor?: string }
 export interface AnnulledNoticeProps { children?: React.ReactNode }
-export interface QuestionProps { trails?: { label: string; items: EntityRef[] }[]; resolveEntity?: (id: string) => EntityPreviewModel | null; id?: string; number: number | string; position?: string; subject?: string; accentColor?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode }; topic?: string; meta?: string; uid?: string; support?: { text: string; images?: string[] } | null; text: string; images?: string[]; tables?: { caption?: string; rows: string[][] }[]; annulled?: boolean; options: { key: string; text: string; image?: string; state?: "idle" | "selected" | "correct" | "incorrect" | "eliminated" | "disabled"; disabled?: boolean }[]; onPick?: (key: string) => void; onEliminate?: (key: string) => void; canRespond?: boolean; respondDisabled?: boolean; onRespond?: () => void; canRedo?: boolean; onRedo?: () => void; statsOpen?: boolean; onToggleStats?: () => void; stats?: { k: string; v: string }[]; feedback?: { status: FeedbackStatus; description?: string } | null; focused?: boolean; onFocusQuestion?: () => void }
+export interface QuestionProps { trails?: { label: string; items: EntityRef[] }[]; resolveEntity?: (id: string) => EntityPreviewModel | null; onOpenEntity?: (id: string) => void; id?: string; number: number | string; position?: string; subject?: string; accentColor?: string; status?: { tone: BadgeTone; label: string; icon?: React.ReactNode }; topic?: string; meta?: string; uid?: string; support?: { text: string; images?: string[] } | null; text: string; images?: string[]; tables?: { caption?: string; rows: string[][] }[]; annulled?: boolean; options: { key: string; text: string; image?: string; state?: "idle" | "selected" | "correct" | "incorrect" | "eliminated" | "disabled"; disabled?: boolean }[]; onPick?: (key: string) => void; onEliminate?: (key: string) => void; canRespond?: boolean; respondDisabled?: boolean; onRespond?: () => void; canRedo?: boolean; onRedo?: () => void; statsOpen?: boolean; onToggleStats?: () => void; stats?: { k: string; v: string }[]; feedback?: { status: FeedbackStatus; description?: string } | null; focused?: boolean; onFocusQuestion?: () => void }
 export interface PaginationProps { page: number; pageCount: number; onChange?: (page: number) => void; summary?: string; label?: string }
+export interface BackToTopProps { target?: string | HTMLElement | React.RefObject<HTMLElement> | null; threshold?: number; label?: string; className?: string; onClick?: () => void }
 export interface NavButtonsProps { hasPrev?: boolean; hasNext?: boolean; onPrev?: () => void; onNext?: () => void }
 export interface CharacterOptions { seed?: string | number; compact?: boolean; static?: boolean }
 export interface CharacterInstance { destroy(): void; setStatic(isStatic: boolean): void }
@@ -57,7 +65,16 @@ export interface ExamsUIAPI {
   Switch: React.FC<SwitchProps>;
   Badge: React.FC<BadgeProps>;
   ExamRow: React.FC<ExamRowProps>;
+  Sidebar: React.FC<SidebarProps>;
+  AppShell: React.FC<AppShellProps>;
+  TopBar: React.FC<TopBarProps>;
+  EmptyState: React.FC<EmptyStateProps>;
+  NavigatorModal: React.FC<NavigatorModalProps>;
   Option: React.FC<OptionProps>;
+  EntityLink: React.FC<EntityLinkProps>;
+  EntityTrail: React.FC<EntityTrailProps>;
+  EntityPreview: React.FC<EntityPreviewProps>;
+  EntityHeader: React.FC<EntityHeaderProps>;
   QuestionHeader: React.FC<QuestionHeaderProps>;
   AnnulledNotice: React.FC<AnnulledNoticeProps>;
   AnswerFeedback: React.FC<AnswerFeedbackProps>;
@@ -66,6 +83,7 @@ export interface ExamsUIAPI {
   NavButtons: React.FC<NavButtonsProps>;
   Question: React.FC<QuestionProps>;
   Pagination: React.FC<PaginationProps>;
+  BackToTop: React.FC<BackToTopProps>;
   ThemeToggle: React.FC;
   lookAt(root?: ParentNode): () => void;
   getTheme(): ThemeMode;
