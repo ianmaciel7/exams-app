@@ -4,9 +4,9 @@ Personal exam-prep system (Exams App). Conversation with the owner is in Portugu
 
 ## Scope and current stage
 
-- Attempt 02 starts at Stage 0 (Ideation), a freeform ideas whiteboard. Exit only with explicit owner approval before Stage 1 (Intent). No active Intent, Spec, brand, design system or prototype has been approved. See README.md for proposed review gates.
+- Attempt 02 is in Product discovery (P.1 Ideas). The first release begins with Plan (Intent). No active Intent, Spec, brand, design system or prototype has been approved. Follow PROJECT_STRUCTURE.md; Stage 3 Build requires explicit owner approval.
 - Attempt 01 is historical only under archive/attempt-01; do not silently reintroduce its requirements. Stage 3 (Build) remains blocked until explicit owner approval.
-- See .serena/memories/repo-state.md for the current inventory and .serena/memories/ai-native-sdlc.md for the process.
+- See PROJECT_STRUCTURE.md and the active artifacts for current structure and decisions.
 
 ## Portable artifacts
 
@@ -19,7 +19,7 @@ Personal exam-prep system (Exams App). Conversation with the owner is in Portugu
 
 ## Project memory
 
-- Project memory is mirrored in [.serena/memories](.serena/memories) for Serena and other agents; updates go through a PR into `dev`.
+- Active .serena/memories/MEMORY.md is intentionally empty; do not recreate removed memory files. Project instructions live in AGENTS.md and PROJECT_STRUCTURE.md.
 
 ## Subagent orchestration
 
@@ -32,7 +32,7 @@ Use these token-saving tools on every task before falling back to plain grep, fi
 
 - **context7**: look up current library, framework, and API documentation instead of answering from memory.
 - **CodeGraph** ([.codegraph](.codegraph)): query the index (`codegraph_explore` or `codegraph explore "<query>"`) to locate and understand JS/TS code (Design System and Prototype). The index is local and gitignored.
-- **Serena** ([.serena](.serena)): read the Serena instructions manual first, use its memories and symbol tools, and keep [.serena/memories](.serena/memories) in English and mirrored with Claude project memory.
+- **Serena** ([.serena](.serena)): read the Serena instructions manual first and use its symbol tools when relevant; keep the active memory reset as instructed above.
 - For native Open Artifact Docs and Design canvases not indexed as code, use Open Artifact tools (`Artifact`, `ArtifactData`, or `open-artifact` CLI).
 
 ## Token-efficient workflow
@@ -45,4 +45,4 @@ Apply these tools whenever their purpose fits the task; do not invoke tools poin
 - **ctx**: search indexed agent history for relevant prior decisions and use blame for provenance when available. Report index failures rather than treating missing results as evidence. Use `ctx sift` for verbose commands when appropriate, retaining raw output when exact bytes matter.
 - **Ponytail**: apply its smallest complete change principles to coding tasks, retaining necessary validation, accessibility and tests.
 - **Caveman**: use concise responses while preserving technical facts, warnings and clarity. Follow the owner's preferred tone.
-- **Engram**: consult durable memory when relevant; record verified durable decisions only when appropriate, without replacing the versioned Serena project memories.
+- **Engram**: consult durable memory when relevant; record verified durable decisions only when appropriate, without repopulating the reset Serena project memories.
