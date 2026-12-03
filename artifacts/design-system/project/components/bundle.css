@@ -355,3 +355,41 @@ body{font-family:var(--font-sans);background:var(--ex-surface);color:var(--ex-te
 @media(max-width:767px){.ex-btt{right:var(--ex-4);width:44px;height:44px}}
 @media(prefers-reduced-motion:reduce){.ex-btt,.ex-btt[data-visible=true]{transition:none;transform:none}.ex-btt[data-visible=true]:hover,.ex-btt[data-visible=true]:active{transform:none}}
 .ex-icon{display:inline-block;flex:none;vertical-align:middle}.ex-btn .ex-btn-icon{width:20px;height:20px;margin-block:-2px}.ex-btn.sm .ex-btn-icon{width:16px;height:16px}
+/* Icon motion (proposal, not approved). Each registry icon has its own interaction-triggered micro-motion: transform and opacity only, ex-dur-fast/base, no idle loops; reverses on leave; none under reduced motion. */
+.ex-icon,.ex-icon *{transition:transform var(--ex-dur-base) var(--ex-ease-out)}
+.ex-icon *{transform-box:fill-box;transform-origin:center}
+.ex-icon .l1,.ex-icon .l2,.ex-icon .l3{transform-origin:left center}.ex-icon .l2{transition-delay:40ms}.ex-icon .l3{transition-delay:80ms}
+.ex-icon[data-icon=close],.ex-icon[data-icon=check],.ex-icon[data-icon=search]{transition-timing-function:var(--ex-ease-spring)}
+.ex-icon[data-icon^=chevron]{transition-duration:var(--ex-dur-fast)}
+@keyframes ex-icon-blink{0%,100%{transform:scaleY(1)}45%{transform:scaleY(.1)}}
+@media(prefers-reduced-motion:no-preference){
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):focus-visible .ex-icon[data-icon=arrow-right]{transform:translateX(2px)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):focus-visible .ex-icon[data-icon=arrow-left]{transform:translateX(-2px)}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon[data-icon=arrow-right]{transform:translateX(2px)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon[data-icon=arrow-left]{transform:translateX(-2px)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon[data-icon=arrow-up]{transform:translateY(-2px)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon[data-icon=chevron-right]{transform:translateX(2px)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon[data-icon=chevron-left]{transform:translateX(-2px)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):not([aria-expanded=true]):hover .ex-icon[data-icon=chevron-down]{transform:translateY(2px)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):not([aria-expanded=true]):hover .ex-icon[data-icon=chevron-up]{transform:translateY(-2px)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon[data-icon=close]{transform:rotate(90deg)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon[data-icon=check]{transform:scale(1.15)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon[data-icon=search]{transform:rotate(-14deg) scale(1.06)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon :is(.dot){animation:ex-icon-blink var(--ex-dur-base) var(--ex-ease-in-out)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon .l1{transform:scaleX(.6)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon .l3{transform:scaleX(.8)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon .arrow{transform:translate(2px,-2px)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon .divider{transform:translateX(-3px)}
+}
+/* State-driven: disclosure chevrons flip, the open panel keeps its divider moved, feedback icons react once when they appear. */
+[aria-expanded=true] .ex-icon[data-icon=chevron-down],[aria-expanded=true] .ex-icon[data-icon=chevron-up]{transform:rotate(180deg)}
+[aria-pressed=true] .ex-icon .divider{transform:translateX(-3px)}
+.ex-fb-icon{flex:none;margin-top:0}
+.ex-fb[data-status=correct] .ex-fb-icon{animation:ex-pop var(--ex-dur-slow) var(--ex-ease-spring) both}
+.ex-fb[data-status=incorrect] .ex-fb-icon{animation:ex-shake 240ms var(--ex-ease-out)}
+.ex-fb:is([data-status=recorded],[data-status=annulled]) .ex-fb-icon .dot{animation:ex-icon-blink var(--ex-dur-base) var(--ex-ease-in-out) var(--ex-dur-slow)}
+@media(prefers-reduced-motion:reduce){.ex-icon,.ex-icon *{transition:none!important;animation:none!important}}
+.ex-reduce .ex-icon,.ex-reduce .ex-icon *{transition:none!important;animation:none!important}
+.ex-reduce .ex-icon:not([data-icon^=chevron]),.ex-reduce .ex-icon :is(.l1,.l3,.arrow,.lens){transform:none!important}
