@@ -2,15 +2,30 @@
 
 `const { QuestionHeader } = window.ExamsUI;`
 
-Ink pill with the original question number, optional status badge and position; with `trails` + `resolveEntity` it adds two rows of related-object links with previews (`EntityTrail`, `EntityPreview`).
+~~~jsx
+<ExamsUI.QuestionHeader />
+~~~
 
-| Prop | Type | Description |
-|---|---|---|
-| `number` | `number \| string` | Official question number. |
-| `position?` | `string` | e.g. "14 / 70". |
-| `status?` | `{ tone, label, icon? }` | Correta, Incorreta, Respondida, Anulada. |
-| `trails?` | `{ label, items: EntityRef[] }[]` | Exam context row, classification row. |
-| `resolveEntity?` | `(id) => EntityPreviewModel \| null` | Returns null when an entity has no destination (renders static text). |
-| `subject?`, `accentColor?` | | Deprecated legacy pill, used only without `trails`. |
+~~~html
+<x-import component-from-global-scope="ExamsUI.QuestionHeader"></x-import>
+~~~
 
-Types: `components/QuestionHeader/QuestionHeader.d.ts`. Preview: `components/QuestionHeader/preview.html`.
+## Props
+
+| Prop | Type | Default | Description |
+|---|---|---|---|
+| `number` | `number \| string` |  | Official question number as printed in the exam (a primitive property, static text). |
+| `position?` | `string` |  | Optional position indicator (e.g. "14 / 70"). |
+| `status?` | `{ tone: BadgeTone; label: string; icon?: React.ReactNode }` |  | Optional status badge (Correta, Incorreta, Respondida, Anulada). |
+| `trails?` | `{ label: string; items: EntityRef[] }[]` |  | Related-object trails, one row each (exam context; discipline > topic > subtopic). Items render as links only when resolveEntity returns a destination. |
+| `resolveEntity?` | `(id: string) => EntityPreviewModel \| null` |  | Returns the preview model for an entity id, or null when there is no destination. |
+| `subject?` | `string` |  |  |
+| `accentColor?` | `string` |  |  |
+
+## Notes
+
+Ink pill with the original question number, an optional status badge and "n / total" position. With `trails` and `resolveEntity` it adds two compact rows of related-object links (exam context; discipline › topic › subtopic) whose previews open inside the header (`EntityTrail` + `EntityPreview`). Only the number pill and the status badge stay capsules; everything else is text or a link. Always use the exam's own numbering. The technical question id is not shown.
+
+Preview: `components/QuestionHeader/preview.html`.
+
+Preview: `components/QuestionHeader/preview.html`.

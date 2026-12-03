@@ -26,6 +26,7 @@
 
 ## Notes
 
+
 Flat procedural brand character (`ExamsUI.AnimatedCharacter`). `ExamsUI.Avatar` remains available as a compatibility alias. Use `ExamMark` to represent an exam.
 
 ## Rules

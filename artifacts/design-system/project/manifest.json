@@ -104,16 +104,6 @@
       "summary": "Direct-jump question grid and numeric input (ExamsUI.QuestionNavigator) with status legend and Escape keyboard dismissal (Spec R4, Q9)."
     },
     {
-      "name": "Question",
-      "group": "Question",
-      "summary": "One official question: header, metadata, base text, statement, images and tables, options with scissors, actions, feedback and statistics (ExamsUI.Question)."
-    },
-    {
-      "name": "Pagination",
-      "group": "Navigation",
-      "summary": "Numbered ExamTopics-style pagination for the question list (ExamsUI.Pagination)."
-    },
-    {
       "name": "NavButtons",
       "group": "Navigation",
       "summary": "Previous/next pair."
@@ -134,9 +124,24 @@
       "summary": "Accessible role=\"switch\" toggle (ExamsUI.Switch) used for Correção automática (Spec R4/R9)."
     },
     {
+      "name": "EntityLink",
+      "group": "Question",
+      "summary": "Link to a related object (Banca, Órgão, Disciplina, Assunto…)."
+    },
+    {
+      "name": "EntityTrail",
+      "group": "Question",
+      "summary": "One compact row of related-object links separated by › (hierarchy, e.g."
+    },
+    {
+      "name": "EntityPreview",
+      "group": "Question",
+      "summary": "Non-modal preview of an entity opened from an EntityLink: type label, name, primitive properties (static), relations (links that swap the content, with a back button), the real number of linked questions, and an \"Inferida\" note for inferred classifications."
+    },
+    {
       "name": "QuestionHeader",
       "group": "Question",
-      "summary": "Ink pill with the original question number and an optional \"n / total\" position on the right."
+      "summary": "Ink pill with the original question number, an optional status badge and \"n / total\" position."
     },
     {
       "name": "Option",
@@ -164,6 +169,16 @@
       "summary": "Segmented exam progress bar and tabular metric tiles (ExamsUI.ProgressSummary)."
     },
     {
+      "name": "Question",
+      "group": "Question",
+      "summary": "One official question, the only component that renders a question."
+    },
+    {
+      "name": "Pagination",
+      "group": "Navigation",
+      "summary": "ExamTopics-style numbered pagination for the question list: Anterior, page numbers and Próxima."
+    },
+    {
       "name": "AnimatedBrand",
       "group": "Motion",
       "summary": "Procedural exam characters: round dots with slanted eyes driven by ExamsCharacter (seeded PRNG, weighted action queue, 260ms blink with double blinks, through-the-blink changes, 120Hz springs, squash and stretch, limited pointer gaze, compact mode under 48px, off-screen and hidde",
@@ -172,7 +187,7 @@
     {
       "name": "ComponentTransitions",
       "group": "Motion",
-      "summary": "Question slide, staggered list load and mobile sheet transitions.",
+      "summary": "Page rise, statistics reveal, staggered list load and mobile sheet transitions.",
       "page": true
     },
     {
