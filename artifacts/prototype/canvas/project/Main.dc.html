@@ -32,7 +32,10 @@ body{margin:0}
 .xa .top h1 span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .xa .top h1 small{display:block;font-size:12.5px;font-weight:450;color:var(--ex-text-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .xa .back{display:none}
+.xa .back-always{display:block}
 .xa.ph .back{display:block}
+.xa .eh-wrap{max-width:var(--ex-content-max,760px);margin:0 auto;padding:24px 24px 0}
+.xa.ph .eh-wrap{padding:16px 16px 0}
 .xa .stage{flex:1;overflow:auto;min-height:0}
 .xa .ql{max-width:var(--ex-content-max,760px);margin:0 auto;padding:4px 24px 24px}
 .xa.ph .ql{padding:0 16px 16px}
@@ -65,6 +68,7 @@ body{margin:0}
 .xa .hero{display:none}
 .xa .top{padding:10px 12px;flex-wrap:wrap;row-gap:6px}
 .xa .top h1{order:10;flex:1 1 100%}
+.xa .eh-wrap{padding:16px 16px 0}
 }
 @media (prefers-reduced-motion:reduce){.xa *{transition-duration:.01ms!important}}
 </style>
@@ -98,7 +102,7 @@ body{margin:0}
           </div>
         </div>
       </sc-if>
-      <sc-if value="{{reading}}" hint-placeholder-val="{{ false }}">
+      <sc-if value="{{showExam}}" hint-placeholder-val="{{ false }}">
         <div class="top">
           <div class="back"><x-import component-from-global-scope="ExamsUI.Button" variant="icon" aria-label="Voltar aos concursos" on-click="{{goBack}}">←</x-import></div>
           <x-import component-from-global-scope="ExamsUI.ExamMark" color="{{cur.color}}" size="{{markSize}}"></x-import>
@@ -111,7 +115,7 @@ body{margin:0}
           <x-import component-from-global-scope="ExamsUI.Pagination" page="{{pageNum}}" page-count="{{pageCount}}" on-change="{{goPage}}" label="Paginação de questões (topo)"></x-import>
           <div class="ql" id="exlist">
             <sc-for list="{{cards}}" as="c" hint-placeholder-count="1">
-              <x-import component-from-global-scope="ExamsUI.Question" id="{{c.dom}}" number="{{c.n}}" position="{{c.position}}" accent-color="{{cur.color}}" status="{{c.status}}" trails="{{c.trails}}" resolve-entity="{{resolveEntity}}" support="{{c.support}}" text="{{c.text}}" images="{{c.images}}" tables="{{c.tables}}" annulled="{{c.annulled}}" options="{{c.options}}" on-pick="{{c.pick}}" on-eliminate="{{c.elim}}" can-respond="{{c.canRespond}}" respond-disabled="{{c.respDisabled}}" on-respond="{{c.respond}}" can-redo="{{c.canRedo}}" on-redo="{{c.redo}}" stats-open="{{c.statsOpen}}" on-toggle-stats="{{c.toggleStats}}" stats="{{c.stats}}" feedback="{{c.feedback}}" focused="{{c.focused}}" on-focus-question="{{c.focus}}"></x-import>
+              <x-import component-from-global-scope="ExamsUI.Question" id="{{c.dom}}" number="{{c.n}}" position="{{c.position}}" accent-color="{{c.accentColor}}" status="{{c.status}}" trails="{{c.trails}}" resolve-entity="{{resolveEntity}}" on-open-entity="{{openEntity}}" support="{{c.support}}" text="{{c.text}}" images="{{c.images}}" tables="{{c.tables}}" annulled="{{c.annulled}}" options="{{c.options}}" on-pick="{{c.pick}}" on-eliminate="{{c.elim}}" can-respond="{{c.canRespond}}" respond-disabled="{{c.respDisabled}}" on-respond="{{c.respond}}" can-redo="{{c.canRedo}}" on-redo="{{c.redo}}" stats-open="{{c.statsOpen}}" on-toggle-stats="{{c.toggleStats}}" stats="{{c.stats}}" feedback="{{c.feedback}}" focused="{{c.focused}}" on-focus-question="{{c.focus}}"></x-import>
             </sc-for>
           </div>
           <div class="foot"><x-import component-from-global-scope="ExamsUI.Pagination" page="{{pageNum}}" page-count="{{pageCount}}" on-change="{{goPage}}" summary="{{pageSummary}}" label="Paginação de questões (fim)"></x-import></div>
@@ -122,6 +126,28 @@ body{margin:0}
             <x-import component-from-global-scope="ExamsUI.QuestionNavigator" total="{{st.total}}" current="{{curN}}" statuses="{{statuses}}" on-select="{{jumpTo}}" on-close="{{closeGrid}}"></x-import>
           </div></div>
         </sc-if>
+      </sc-if>
+      <sc-if value="{{entityOpen}}" hint-placeholder-val="{{ false }}">
+        <div class="top">
+          <div class="back-always"><x-import component-from-global-scope="ExamsUI.Button" variant="icon" aria-label="{{entityBackLabel}}" on-click="{{closeEntity}}">←</x-import></div>
+          <h1><span>{{curEntity.name}}</span><small>{{entityMeta}}</small></h1>
+          <div class="tops"><x-import component-from-global-scope="ExamsUI.Switch" checked="{{auto}}" on-change="{{setAuto}}"></x-import></div>
+        </div>
+        <div class="stage" id="exstage" tabindex="-1">
+          <div class="eh-wrap"><x-import component-from-global-scope="ExamsUI.EntityHeader" entity="{{curEntity}}" on-open-entity="{{openEntity}}"></x-import></div>
+          <div class="range" aria-live="polite">{{entityRangeLabel}}</div>
+          <sc-if value="{{entityHasPages}}" hint-placeholder-val="{{ false }}">
+            <x-import component-from-global-scope="ExamsUI.Pagination" page="{{entityPageNum}}" page-count="{{entityPageCount}}" on-change="{{goEntityPage}}" label="Paginação de questões (topo)"></x-import>
+          </sc-if>
+          <div class="ql" id="exlist">
+            <sc-for list="{{entityCards}}" as="c" hint-placeholder-count="1">
+              <x-import component-from-global-scope="ExamsUI.Question" id="{{c.dom}}" number="{{c.n}}" position="{{c.position}}" accent-color="{{c.accentColor}}" status="{{c.status}}" trails="{{c.trails}}" resolve-entity="{{resolveEntity}}" on-open-entity="{{openEntity}}" support="{{c.support}}" text="{{c.text}}" images="{{c.images}}" tables="{{c.tables}}" annulled="{{c.annulled}}" options="{{c.options}}" on-pick="{{c.pick}}" on-eliminate="{{c.elim}}" can-respond="{{c.canRespond}}" respond-disabled="{{c.respDisabled}}" on-respond="{{c.respond}}" can-redo="{{c.canRedo}}" on-redo="{{c.redo}}" stats-open="{{c.statsOpen}}" on-toggle-stats="{{c.toggleStats}}" stats="{{c.stats}}" feedback="{{c.feedback}}" focused="{{c.focused}}" on-focus-question="{{c.focus}}"></x-import>
+            </sc-for>
+          </div>
+          <sc-if value="{{entityHasPages}}" hint-placeholder-val="{{ false }}">
+            <div class="foot"><x-import component-from-global-scope="ExamsUI.Pagination" page="{{entityPageNum}}" page-count="{{entityPageCount}}" on-change="{{goEntityPage}}" summary="{{entityPageSummary}}" label="Paginação de questões (fim)"></x-import></div>
+          </sc-if>
+        </div>
       </sc-if>
     </section>
   </div>
