@@ -1,11 +1,17 @@
 {
   "v": 3,
-  "createdOnFiles": { "v": 1, "at": "2026-12-01T22:40:00Z" },
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-01T22:40:00Z"
+  },
   "title": "Interactive Prototype",
-  "launch": { "file": "Main.dc.html", "view": "focused" },
+  "launch": {
+    "view": "focused",
+    "file": "Main.dc.html"
+  },
   "pages": [],
-  "boards": { "Main.dc.html": { "x": 0, "y": 0, "w": 1180, "h": 780, "title": "Protótipo", "expand": "fill" } },
-  "order": ["Main.dc.html"],
+  "boards": {},
+  "order": [],
   "notes": {},
   "designSystems": []
 }
