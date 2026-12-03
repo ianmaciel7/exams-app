@@ -1,6 +1,6 @@
 ---
 name: prototype-remodel-plan
-description: Approved plan (2026-12-03) to remodel the prototype layout: three-pane shell, supporting pane, new Question/Option, DS token additions; five decisions by Ian
+description: HISTÓRICO: plano de remodelação do protótipo (03/12), implementado e depois apagado; ver prototype-restart
 metadata:
   type: project
 ---
