@@ -76,7 +76,7 @@ Inspired by the archived Grok Bot reference (springs, a blink, one personality p
 | `info` / `alert` | The dot blinks (scaleY to .1 at 45%, the reference blink recipe) | 220ms, ease-in-out |
 | `menu` | Lines shorten from the left in a 40ms stagger (top .6, bottom .8) | 220ms, ease-out |
 | `external-link` | Only the arrow moves 2px up and right | 220ms, ease-out |
-| `panel-right` | Divider slides 3px left; stays there while the panel is open (`aria-pressed=true`) | 220ms, ease-out |
+| `panel-left` / `panel-right` | Divider slides 3px toward the panel edge it opens (right for `panel-left`, left for `panel-right`); stays there while the panel is open (`aria-expanded=true` or `aria-pressed=true`) | 220ms, ease-out |
 | Feedback icon | On appearance: `check` pops (correct), `close` shakes (incorrect), the `info`/`alert` dot blinks once | 380ms / 240ms / 220ms |
 
 ## Component transitions

@@ -394,10 +394,12 @@ body{font-family:var(--font-sans);background:var(--ex-surface);color:var(--ex-te
 :is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon .l3{transform:scaleX(.8)}
 :is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon .arrow{transform:translate(2px,-2px)}
 :is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon .divider{transform:translateX(-3px)}
+:is(button,a,[role=button],summary):not(:disabled):not([aria-disabled=true]):hover .ex-icon[data-icon=panel-left] .divider{transform:translateX(3px)}
 }
 /* State-driven: disclosure chevrons flip, the open panel keeps its divider moved, feedback icons react once when they appear. */
 [aria-expanded=true] .ex-icon[data-icon=chevron-down],[aria-expanded=true] .ex-icon[data-icon=chevron-up]{transform:rotate(180deg)}
-[aria-pressed=true] .ex-icon .divider{transform:translateX(-3px)}
+:is([aria-pressed=true],[aria-expanded=true]) .ex-icon .divider{transform:translateX(-3px)}
+:is([aria-pressed=true],[aria-expanded=true]) .ex-icon[data-icon=panel-left] .divider{transform:translateX(3px)}
 .ex-fb-icon{flex:none;margin-top:0}
 .ex-fb[data-status=correct] .ex-fb-icon{animation:ex-pop var(--ex-dur-slow) var(--ex-ease-spring) both}
 .ex-fb[data-status=incorrect] .ex-fb-icon{animation:ex-shake 240ms var(--ex-ease-out)}
