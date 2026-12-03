@@ -4,7 +4,7 @@ Personal exam-preparation project. Attempt 02 begins at Stage 1 (Intent). No new
 
 - [Active artifacts](artifacts/README.md)
 - [Archived attempt 01](archive/attempt-01/README.md)
-- [Reference research and exam index](docs/references/)
+- [Archived reference research and exam index](archive/attempt-01/docs/references/)
 
 The previous design is evidence, not an active requirement. Reuse official exam data and research only after verifying their provenance and relevance. No production code, backend, or authentication until explicitly approved.
 

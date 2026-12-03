@@ -6,7 +6,7 @@ Personal exam-prep system (Exams App). Conversation with the owner is in Portugu
 
 - Attempt 02 starts at Stage 1 (Intent). No active Intent, Spec, brand, design system or prototype has been approved. See README.md for proposed review gates.
 - Attempt 01 is historical only under archive/attempt-01; do not silently reintroduce its requirements. Stage 3 (Build) remains blocked until explicit owner approval.
-- See .serena/memories/repo-state.md for the current inventory and .serena/memories/ai-native-sdlc.md for the process.
+- The active inventory and review gates are in README.md. Attempt 01 memories and process notes are archived under archive/attempt-01/.serena/memories; consult them only as historical evidence.
 
 ## Portable artifacts
 
@@ -19,7 +19,7 @@ Personal exam-prep system (Exams App). Conversation with the owner is in Portugu
 
 ## Project memory
 
-- Project memory is mirrored in [.serena/memories](.serena/memories) for Serena and other agents; updates go through a PR into `dev`.
+- Attempt 02 starts without inherited Serena memories. Create new English project memories in `.serena/memories/` only from verified Attempt 02 facts and approved decisions; mirror them with Claude project memory and submit updates by PR into `dev`. Do not restore archived memories as active instructions.
 
 ## Subagent orchestration
 
@@ -32,7 +32,7 @@ Use these token-saving tools on every task before falling back to plain grep, fi
 
 - **context7**: look up current library, framework, and API documentation instead of answering from memory.
 - **CodeGraph** ([.codegraph](.codegraph)): query the index (`codegraph_explore` or `codegraph explore "<query>"`) to locate and understand JS/TS code (Design System and Prototype). The index is local and gitignored.
-- **Serena** ([.serena](.serena)): read the Serena instructions manual first, use its memories and symbol tools, and keep [.serena/memories](.serena/memories) in English and mirrored with Claude project memory.
+- **Serena** ([.serena](.serena)): read the Serena instructions manual first, use its symbol tools and, when created, the new Attempt 02 memories in `.serena/memories/`; keep those memories in English and mirrored with Claude project memory.
 - For native Open Artifact Docs and Design canvases not indexed as code, use Open Artifact tools (`Artifact`, `ArtifactData`, or `open-artifact` CLI).
 
 ## Token-efficient workflow

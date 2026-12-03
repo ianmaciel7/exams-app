@@ -4,7 +4,7 @@ on:
     branches: [dev]
     paths:
       - '.github/workflows/pages.yml'
-      - 'docs/portal/**'
+      - '.github/pages/**'
       - 'artifacts/**'
       - 'README.md'
   workflow_dispatch:
@@ -51,7 +51,7 @@ jobs:
           cp -R historical/_site/. _site/
           mkdir -p _site/brand-exploration
           cp -R historical/docs/portal/brand-exploration/. _site/brand-exploration/
-          cp docs/portal/index.html _site/index.html
+          cp .github/pages/index.html _site/index.html
           python3 - <<'PY'
           from pathlib import Path
           banner = '<aside role="note" style="padding:12px 20px;background:#eee;color:#222;font:14px system-ui;position:relative;z-index:10">Tentativa 01 arquivada (449474f) — referência histórica. <a href="../index.html" style="color:#222;text-decoration:underline">Voltar ao projeto atual</a></aside>'
