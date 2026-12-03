@@ -1,0 +1,7 @@
+<!-- @dsCard group="Layout" height=560 -->
+<style>body{margin:0;font-family:var(--ex-font)}</style>
+<div id="r"></div>
+<script>
+var U=window.ExamsUI,h=React.createElement;
+ReactDOM.createRoot(r).render(h('div',{style:{width:320,height:540,position:'relative',border:'1px solid var(--ex-line)'}},h(U.ExamPane,{open:true,hasProgress:true,total:70,correct:5,incorrect:2,recorded:0,annulled:1,hasGrid:true,current:8,statuses:{1:'correct',2:'incorrect'},pageFirst:6,pageLast:10,stats:[{k:'Tentativas',v:'nenhuma'}],auto:true,onAutoChange:function(){}})));
+</script>

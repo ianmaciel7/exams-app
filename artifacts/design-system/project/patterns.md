@@ -4,8 +4,10 @@ Composition patterns and domain state rules for Exams App (Stage 2, aligned with
 
 ## 1. App Shell & Responsive Layout
 
-- **Desktop (`>= 900px`):** fixed `320px` sidebar (`--ex-sidebar-w`) + fluid reading stage centering a `max-width: 760px` (`--ex-content-max`) single-column list of questions.
-- **Mobile & Tablet Portrait (`< 900px`, `--ex-bp-mobile`):** sidebar collapses into a full-width selection view / navigation sheet that never covers the questions while reading. Validate under continuous resize (`360px` → `1440px`) so statements, options, images, tables, and SQL/Java code remain comfortable.
+- **Wide (`>= 1280px`):** `280px` sidebar + reading column (`max-width: 720px`) + `320px` supporting pane (ExamPane: progress ring, question grid, this-question stats, entity preview, preferences).
+- **Laptop (`1024-1279px`):** `64px` rail + reading column + inline pane.
+- **Tablet (`768-1023px`):** rail; the pane slides over with a scrim.
+- **Phone (`< 768px`, `--ex-bp-mobile`):** single column; the pane is a bottom sheet opened from the floating Dock. Validate under continuous resize (`360px` to `1440px`).
 - **Empty Start State (`R1`):** opens with no exam selected, showing the ExamMark, short PT-BR prompt, and quick-entry exam cards.
 
 ## 1b. Question List & Pagination (`Spec v0.3.0 R4`)
