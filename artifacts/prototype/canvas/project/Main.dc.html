@@ -228,81 +228,98 @@ class Component extends DCLogic {
     const examId = this.gv('examId', this.props.exam || '');
     const reading = !!examId && data.some(e => e.id === examId);
     const cur0 = data.find(e => e.id === examId);
+    const entityStack = this.gv('entityStack', []);
+    const entityId = entityStack.length ? entityStack[entityStack.length - 1] : '';
+    const curEntity = entityId && EN ? EN.resolve(entityId) : null;
+    const entityOpen = !!curEntity;
+    const showExam = reading && !entityOpen;
     const gridOpen = this.gv('grid', false);
     const auto = this.gv('auto', false);
     const picks = this.gv('picks', {}), elim = this.gv('elim', {}), done = this.gv('done', {}), hist = this.gv('hist', {});
-    const view = this.gv('view', {}), focusMap = this.gv('focus', {});
-    const key = (q) => (cur0 ? cur0.id : '') + ':' + q.n;
+    const view = this.gv('view', {}), focusMap = this.gv('focus', {}), entityView = this.gv('entityView', {});
     const lastOf = (id, q) => { const h = hist[id + ':' + q.n]; return h && h.length ? h[h.length - 1] : null; };
     const closeGrid = () => { this.setState({ grid: false }); setTimeout(() => { const b = document.querySelector('#xa-qbtn button'); if (b) b.focus(); }, 60); };
     const pageOf = (n) => Math.ceil(n / PAGE);
+    const ENT_LABEL = { concurso: 'Concurso', prova: 'Prova', banca: 'Banca', orgao: 'Órgão', cargo: 'Cargo', especialidade: 'Especialidade', disciplina: 'Disciplina', assunto: 'Assunto', subassunto: 'Subassunto' };
     // Opens an exam on its remembered page and scroll (first visit: page 1, top).
     const openExam = (id) => {
-      this.saveScroll(false);
+      if (!entityOpen) this.saveScroll(false);
       const ex = data.find(e => e.id === id); if (!ex) return;
       const viewNow = this.gv('view', {});
       const v = viewNow[id] || {};
       const pg = Math.min(Math.max(v.page || 1, 1), Math.ceil(ex.questions.length / PAGE));
       this._scrollTop = v.scroll || 0;
-      this.upd({ examId: id, grid: false, mobileReading: true, view: Object.assign({}, viewNow, { [id]: Object.assign({}, v, { page: pg }) }) });
+      this.upd({ examId: id, grid: false, mobileReading: true, entityStack: [], view: Object.assign({}, viewNow, { [id]: Object.assign({}, v, { page: pg }) }) });
       this.setScroll(v.scroll || 0); this.restartAnim();
+    };
+    const openEntity = (id) => {
+      if (!id || !EN || !EN.resolve(id)) return;
+      if (!entityOpen) this.saveScroll(false);
+      const next = entityStack[entityStack.length - 1] === id ? entityStack : entityStack.concat(id);
+      this._scrollTop = 0;
+      this.setState({ entityStack: next, grid: false, mobileReading: true });
+      this.setScroll(0); this.restartAnim();
+    };
+    const closeEntity = () => {
+      const next = entityStack.slice(0, -1);
+      this.setState({ entityStack: next, grid: false });
+      if (!next.length && cur0) {
+        const v = (this.gv('view', {})[cur0.id]) || {};
+        this._scrollTop = v.scroll || 0;
+        this.setScroll(v.scroll || 0);
+      } else {
+        this._scrollTop = 0;
+        this.setScroll(0);
+      }
+      this.restartAnim();
     };
     const exams = data.map(e => {
       const ans = e.questions.filter(q => !q.annulled && lastOf(e.id, q)).length;
       const v = view[e.id];
       return { name: e.name, cargo: e.cargo, sub: e.cargo + ' · ' + e.banca + ' · ' + e.questions.length + ' questões',
         prog: ans ? ans + ' de ' + e.questions.length + ' respondidas' + (v && v.page > 1 ? ' · continuar na página ' + v.page : '') : '',
-        color: COLOR[e.id] || 'var(--ex-blue)', sel: e.id === examId, open: () => openExam(e.id) };
+        color: COLOR[e.id] || 'var(--ex-blue)', sel: !entityOpen && e.id === examId, open: () => openExam(e.id) };
     });
+    const prevEnt = entityStack.length > 1 && EN ? EN.resolve(entityStack[entityStack.length - 2]) : null;
     const out = {
-      exams, reading, showHero: !reading, heroSize: 88, markSize: 40,
-      cls: (phone ? 'ph' : '') + ((reading && this.gv('mobileReading', true)) ? ' reading' : ''),
+      exams, reading, showExam, entityOpen, showHero: !reading && !entityOpen, heroSize: 88, markSize: 40,
+      cls: (phone ? 'ph' : '') + (((reading || entityOpen) && this.gv('mobileReading', true)) ? ' reading' : ''),
       w: Number(this.props.w) ? Number(this.props.w) + 'px' : '100%', h: Number(this.props.h) ? Number(this.props.h) + 'px' : '100vh',
       goBack: () => { this.saveScroll(false); this.setState({ mobileReading: false }); },
       toggleGrid: () => { if (gridOpen) closeGrid(); else { this.setState({ grid: true }); setTimeout(() => { const i = document.querySelector('.navp input, .navp button'); if (i) i.focus(); }, 80); } }, closeGrid,
       setAuto: (v) => this.upd({ auto: !!v }), auto, gridOpen,
+      resolveEntity: EN ? EN.resolve : null, openEntity, closeEntity,
+      curEntity: curEntity || { name: '', type: '', props: [], relations: [], count: 0 },
+      entityMeta: curEntity ? (ENT_LABEL[curEntity.type] || curEntity.type) + ' · ' + curEntity.count + ' ' + (curEntity.countLabel || 'questões no app') : '',
+      entityBackLabel: prevEnt ? 'Voltar para ' + prevEnt.name : (cur0 ? 'Voltar para ' + cur0.name : 'Voltar aos concursos'),
+      entityCards: [], entityPageNum: 1, entityPageCount: 1, entityHasPages: false, entityRangeLabel: '', entityPageSummary: '', goEntityPage: () => {},
       cards: [], statuses: {}, curN: 1, pageNum: 1, pageCount: 1, rangeLabel: '', pageSummary: '', goPage: () => {}, jumpTo: () => {}, onKey: () => {},
       st: { pct: 0, line: '', total: 0, hits: 0, miss: 0, noKey: 0, annulled: 0 },
       cur: { name: '', meta: '', color: '#8b5cf6' }
     };
-    if (!reading) return out;
-    const N = cur0.questions.length, pageCount = Math.ceil(N / PAGE);
-    const snapIdx = Number(this.props.page) || 0;
-    const v0 = view[cur0.id] || {};
-    const pageNum = Math.min(Math.max(v0.page || (this.props.snap ? pageOf(snapIdx + 1) : 1), 1), pageCount);
-    const slice = cur0.questions.slice((pageNum - 1) * PAGE, pageNum * PAGE);
-    const focusStored = this.props.snap ? snapIdx + 1 : focusMap[cur0.id];
-    const focusN = slice.some(x => x.n === focusStored) ? focusStored : slice[0].n;
-    // progress: last confirmed attempt per question; retried questions never counted twice
-    let hits = 0, miss = 0, noKey = 0, annulled = 0;
-    const statuses = {};
-    cur0.questions.forEach(x => {
-      if (x.annulled) { annulled++; statuses[x.n] = 'annulled'; return; }
-      const l = lastOf(cur0.id, x); if (!l) return;
-      if (l.ok === true) { hits++; statuses[x.n] = 'correct'; } else if (l.ok === false) { miss++; statuses[x.n] = 'incorrect'; } else { noKey++; statuses[x.n] = 'recorded'; }
-    });
-    out.st = { total: N, hits, miss, noKey, annulled };
-    out.statuses = statuses; out.curN = focusN;
-    const dt = cur0.date ? cur0.date.split('-') : [];
-    out.cur = { name: cur0.name, color: COLOR[cur0.id] || 'var(--ex-blue)', meta: cur0.cargo + ' · ' + cur0.banca + (dt.length ? ' · ' + dt.slice().reverse().join('/') : '') };
-    const bySubject = {};
-    cur0.questions.forEach(x => { const l = lastOf(cur0.id, x); if (l && l.ok !== null && !x.annulled) { const s = bySubject[x.disciplina || x.subject] = bySubject[x.disciplina || x.subject] || { t: 0, h: 0 }; s.t++; if (l.ok) s.h++; } });
     const statsOpenMap = this.gv('statsOpen', {});
-    const year = dt[0] || '';
+    const bySubjectByExam = {};
+    const getBySubject = (ex) => {
+      if (bySubjectByExam[ex.id]) return bySubjectByExam[ex.id];
+      const map = {};
+      ex.questions.forEach(x => { const l = lastOf(ex.id, x); if (l && l.ok !== null && !x.annulled) { const s = map[x.disciplina || x.subject] = map[x.disciplina || x.subject] || { t: 0, h: 0 }; s.t++; if (l.ok) s.h++; } });
+      bySubjectByExam[ex.id] = map;
+      return map;
+    };
     const ctl = {};
-    const build = (q) => {
-      const kq = key(q), dn = done[kq], sel = picks[kq], el = elim[kq] || {}, sp = q.supportId && cur0.supports && cur0.supports[q.supportId];
+    const buildCard = (ex, q, posLabel, focusKey, focusVal) => {
+      const kq = ex.id + ':' + q.n, dn = done[kq], sel = picks[kq], el = elim[kq] || {}, sp = q.supportId && ex.supports && ex.supports[q.supportId];
       const hasKey = !!q.answer, isDone = !!dn && !q.annulled;
       const confirm = (letter) => {
         const ok = q.answer ? letter === q.answer : null;
         const h = (hist[kq] || []).concat([{ c: letter, ok }]);
-        this.upd({ done: Object.assign({}, done, { [kq]: { choice: letter, ok } }), picks: Object.assign({}, picks, { [kq]: letter }), hist: Object.assign({}, hist, { [kq]: h }), focus: Object.assign({}, focusMap, { [cur0.id]: q.n }) });
+        this.upd({ done: Object.assign({}, done, { [kq]: { choice: letter, ok } }), picks: Object.assign({}, picks, { [kq]: letter }), hist: Object.assign({}, hist, { [kq]: h }), focus: Object.assign({}, focusMap, { [focusKey]: kq }) });
       };
       const choose = (letter) => {
         if (q.annulled || isDone || el[letter]) return;
         const np = Object.assign({}, picks, { [kq]: sel === letter ? undefined : letter });
         if (auto && np[kq]) return confirm(letter);
-        this.upd({ picks: np, focus: Object.assign({}, focusMap, { [cur0.id]: q.n }) });
+        this.upd({ picks: np, focus: Object.assign({}, focusMap, { [focusKey]: kq }) });
       };
       const redo = () => this.upd({ done: Object.assign({}, done, { [kq]: undefined }), picks: Object.assign({}, picks, { [kq]: undefined }), elim: Object.assign({}, elim, { [kq]: undefined }) });
       const toggleElim = (letter) => {
@@ -323,7 +340,7 @@ class Component extends DCLogic {
       else if (isDone && dn.ok === false) feedback = { status: 'incorrect', description: 'Você marcou ' + dn.choice + '. A alternativa correta é ' + q.answer + ' (gabarito oficial).' };
       else if (isDone) feedback = { status: 'recorded', description: 'Você marcou ' + dn.choice + '. O gabarito oficial desta questão não está disponível, então a resposta foi registrada sem correção.' };
       const tries = hist[kq] || [], th = tries.filter(t => t.ok === true).length, tm = tries.filter(t => t.ok === false).length;
-      const sb = bySubject[q.disciplina || q.subject];
+      const sb = getBySubject(ex)[q.disciplina || q.subject];
       const stats = [
         { k: 'Suas tentativas nesta questão', v: tries.length ? tries.length + ' (' + th + ' certa(s), ' + tm + ' errada(s))' : 'nenhuma' },
         { k: 'Seu aproveitamento em ' + (q.disciplina || q.subject || 'disciplina'), v: sb ? sb.h + ' de ' + sb.t + ' (' + Math.round(sb.h / sb.t * 100) + '%)' : 'sem questões corrigidas' },
@@ -331,12 +348,12 @@ class Component extends DCLogic {
       if (q.annulled) stats.push({ k: 'Gabarito', v: 'anulada (' + (q.answerSource || 'oficial') + ')' });
       else if (isDone && q.answerSource) stats.push({ k: 'Fonte do gabarito', v: q.answerSource });
       if (isDone && q.answerHistory) stats.push({ k: 'Histórico do gabarito', v: q.answerHistory.map(h => h.stage.replace('gabarito ', '') + ': ' + (h.answer || 'anulada')).join(' → ') });
-      const lc = lastOf(cur0.id, q);
+      const lc = lastOf(ex.id, q);
       const status = q.annulled ? { tone: 'warning', label: 'Anulada' } : lc ? (lc.ok === true ? { tone: 'correct', label: 'Correta', icon: '✓' } : lc.ok === false ? { tone: 'incorrect', label: 'Incorreta', icon: '✕' } : { tone: 'info', label: 'Respondida' }) : null;
       const statsOpen = !!statsOpenMap[kq];
-      ctl[q.n] = { choose, confirm, canConfirm: !!sel && !isDone && !auto && !q.annulled && !el[sel], el };
+      ctl[kq] = { choose, confirm, canConfirm: !!sel && !isDone && !auto && !q.annulled && !el[sel], el, q, kq };
       return {
-        n: q.n, dom: 'qc-' + q.n, position: q.n + ' / ' + N, status, focused: q.n === focusN,
+        n: q.n, dom: 'qc-' + ex.id + '-' + q.n, position: posLabel, accentColor: COLOR[ex.id] || 'var(--ex-blue)', status, focused: kq === focusVal,
         trails: EN ? EN.trails(q.id) : [], annulled: !!q.annulled,
         support: sp ? { text: sp.text, images: sp.images || [] } : null,
         text: q.text, images: q.images || [],
@@ -345,11 +362,76 @@ class Component extends DCLogic {
         pick: choose, elim: toggleElim, canRedo: isDone, redo, statsOpen,
         toggleStats: () => this.setState({ statsOpen: Object.assign({}, statsOpenMap, { [kq]: !statsOpen }) }),
         feedback, stats,
-        focus: () => { if (focusMap[cur0.id] !== q.n) this.upd({ focus: Object.assign({}, focusMap, { [cur0.id]: q.n }) }); }
+        focus: () => { if (focusMap[focusKey] !== kq) this.upd({ focus: Object.assign({}, focusMap, { [focusKey]: kq }) }); }
       };
     };
-    out.cards = slice.map(build);
-    out.resolveEntity = EN ? EN.resolve : null;
+    if (entityOpen) {
+      const matched = [];
+      data.forEach(ex => { (ex.questions || []).forEach(q => { if (EN && EN.matches && EN.matches(q.id, entityId)) matched.push({ ex, q }); }); });
+      const totalM = matched.length;
+      const ePageCount = Math.max(1, Math.ceil(totalM / PAGE));
+      const ePageNum = Math.min(Math.max((entityView[entityId] || 1), 1), ePageCount);
+      const eSlice = matched.slice((ePageNum - 1) * PAGE, ePageNum * PAGE);
+      const eFocusKey = 'ent:' + entityId;
+      const eFocusStored = focusMap[eFocusKey];
+      const eFocusVal = eSlice.some(x => (x.ex.id + ':' + x.q.n) === eFocusStored) ? eFocusStored : (eSlice[0] ? eSlice[0].ex.id + ':' + eSlice[0].q.n : '');
+      out.entityCards = eSlice.map((item, idx) => buildCard(item.ex, item.q, item.ex.name + ' · ' + ((ePageNum - 1) * PAGE + idx + 1) + ' / ' + totalM, eFocusKey, eFocusVal));
+      out.entityPageNum = ePageNum; out.entityPageCount = ePageCount; out.entityHasPages = ePageCount > 1;
+      const eFirst = totalM ? (ePageNum - 1) * PAGE + 1 : 0, eLast = (ePageNum - 1) * PAGE + eSlice.length;
+      out.entityRangeLabel = totalM ? ('Questões ' + eFirst + '–' + eLast + ' de ' + totalM) : 'Nenhuma questão vinculada';
+      out.entityPageSummary = 'Página ' + ePageNum + ' de ' + ePageCount + ' · Questões ' + eFirst + '–' + eLast + ' de ' + totalM;
+      out.goEntityPage = (pg) => {
+        if (pg < 1 || pg > ePageCount || pg === ePageNum) return;
+        this._scrollTop = 0;
+        this.setState({ entityView: Object.assign({}, entityView, { [entityId]: pg }) });
+        this.setScroll(0); this.restartAnim();
+      };
+      out.onKey = (ev) => {
+        const t = ev.target, tag = t && t.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+        if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+        const k = ev.key;
+        if (k === 'Escape') { closeEntity(); ev.preventDefault(); return; }
+        if (k === 'ArrowLeft') { out.goEntityPage(ePageNum - 1); ev.preventDefault(); return; }
+        if (k === 'ArrowRight') { out.goEntityPage(ePageNum + 1); ev.preventDefault(); return; }
+        const art = t && t.closest ? t.closest('article[id]') : null;
+        const domId = art ? art.id : '';
+        const found = eSlice.find(x => ('qc-' + x.ex.id + '-' + x.q.n) === domId);
+        const kq = found ? (found.ex.id + ':' + found.q.n) : eFocusVal;
+        const c = ctl[kq];
+        if (!c) return;
+        if (/^[a-eA-E]$/.test(k)) { const L = k.toUpperCase(); if ((c.q.options || []).some(o => o.key === L)) { c.choose(L); ev.preventDefault(); } return; }
+        if (k === 'Enter' && tag !== 'BUTTON' && c.canConfirm) { c.confirm(picks[kq]); ev.preventDefault(); }
+      };
+      return out;
+    }
+    if (!reading) return out;
+    const N = cur0.questions.length, pageCount = Math.ceil(N / PAGE);
+    const snapIdx = Number(this.props.page) || 0;
+    const v0 = view[cur0.id] || {};
+    const pageNum = Math.min(Math.max(v0.page || (this.props.snap ? pageOf(snapIdx + 1) : 1), 1), pageCount);
+    const slice = cur0.questions.slice((pageNum - 1) * PAGE, pageNum * PAGE);
+    const focusStored = this.props.snap ? (cur0.id + ':' + (snapIdx + 1)) : (typeof focusMap[cur0.id] === 'number' ? cur0.id + ':' + focusMap[cur0.id] : focusMap[cur0.id]);
+    const focusVal = slice.some(x => (cur0.id + ':' + x.n) === focusStored) ? focusStored : (cur0.id + ':' + slice[0].n);
+    const focusN = Number(String(focusVal).split(':')[1]) || slice[0].n;
+    // progress: last confirmed attempt per question; retried questions never counted twice
+    let hits = 0, miss = 0, noKey = 0, annulled = 0;
+    const statuses = {};
+    cur0.questions.forEach(x => {
+      if (x.annulled) { annulled++; statuses[x.n] = 'annulled'; return; }
+      const l = lastOf(cur0.id, x); if (!l) return;
+      if (l.ok === true) { hits++; statuses[x.n] = 'correct'; } else if (l.ok === false) { miss++; statuses[x.n] = 'incorrect'; } else { noKey++; statuses[x.n] = 'recorded'; }
+    });
+    out.st = { total: N, hits, miss, noKey, annulled };
+    out.statuses = statuses; out.curN = focusN;
+    const dt = cur0.date ? cur0.date.split('-') : [];
+    out.cur = { name: cur0.name, color: COLOR[cur0.id] || 'var(--ex-blue)', meta: cur0.cargo + ' · ' + cur0.banca + (dt.length ? ' · ' + dt.slice().reverse().join('/') : '') };
+    const year = dt[0] || '';
+    out.cards = slice.map(q => {
+      const card = buildCard(cur0, q, q.n + ' / ' + N, cur0.id, focusVal);
+      card.dom = 'qc-' + q.n;
+      return card;
+    });
     out.pageNum = pageNum; out.pageCount = pageCount;
     const first = slice[0].n, lastN = slice[slice.length - 1].n;
     out.rangeLabel = 'Questões ' + first + '–' + lastN + ' de ' + N + ' · ' + [year, cur0.banca, cur0.orgao, cur0.prova].filter(Boolean).join(' · ');
@@ -363,7 +445,7 @@ class Component extends DCLogic {
     out.jumpTo = (n) => {
       n = Math.min(Math.max(Number(n) || 1, 1), N);
       const pg = pageOf(n);
-      this.upd({ view: Object.assign({}, view, { [cur0.id]: { page: pg, scroll: 0 } }), focus: Object.assign({}, focusMap, { [cur0.id]: n }), grid: false });
+      this.upd({ view: Object.assign({}, view, { [cur0.id]: { page: pg, scroll: 0 } }), focus: Object.assign({}, focusMap, { [cur0.id]: cur0.id + ':' + n }), grid: false });
       if (pg !== pageNum) this.restartAnim();
       setTimeout(() => this.scrollToQuestion(n, 0), 80);
       setTimeout(() => { const b = document.querySelector('#xa-qbtn button'); if (b) b.focus(); }, 90);
@@ -380,10 +462,11 @@ class Component extends DCLogic {
       // Letters and Enter act on the question in focus (clicked or reached with Tab).
       const art = t && t.closest ? t.closest('article[data-n]') : null;
       const n = art ? Number(art.getAttribute('data-n')) : focusN;
-      const c = ctl[n], q = c && cur0.questions[n - 1];
-      if (!c || !q) return;
-      if (/^[a-eA-E]$/.test(k)) { const L = k.toUpperCase(); if ((q.options || []).some(o => o.key === L)) { c.choose(L); ev.preventDefault(); } return; }
-      if (k === 'Enter' && tag !== 'BUTTON' && c.canConfirm) { c.confirm(picks[cur0.id + ':' + n]); ev.preventDefault(); }
+      const kq = cur0.id + ':' + n;
+      const c = ctl[kq];
+      if (!c) return;
+      if (/^[a-eA-E]$/.test(k)) { const L = k.toUpperCase(); if ((c.q.options || []).some(o => o.key === L)) { c.choose(L); ev.preventDefault(); } return; }
+      if (k === 'Enter' && tag !== 'BUTTON' && c.canConfirm) { c.confirm(picks[kq]); ev.preventDefault(); }
     };
     return out;
   }
