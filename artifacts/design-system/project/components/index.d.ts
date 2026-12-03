@@ -1,33 +1,12 @@
-export type ExamShape = "dot" | "blob" | "drop" | "cloud" | "square";
 export type ThemeMode = "light" | "dark";
 
-export interface AnimatedCharacterProps {
-  /** Solid token color fill. @default "#8b5cf6" */
-  color?: string;
-  /** Silhouette shape. @default "dot" */
-  shape?: ExamShape;
-  /** Size in px (defaults to 40px via .ex-av). */
-  size?: number;
-  /** Deterministic seed for procedural blink/gaze/idle behavior. */
-  seed?: string | number;
-  /** Compact mode (under 48px: smaller gaze reach, no tilt/hop/expressions). */
-  compact?: boolean;
-  /** Static pose (reduced motion). */
-  static?: boolean;
-  /** Trigger squash-and-stretch on click. */
-  interactive?: boolean;
-  className?: string;
-  onClick?: () => void;
-}
-/** @deprecated Use AnimatedCharacterProps. */
-export type AvatarProps = AnimatedCharacterProps;
 export interface ExamMarkProps { color?: string; size?: number; className?: string }
 export type ButtonVariant = "primary" | "secondary" | "ghost" | "icon";
 export type BadgeTone = "neutral" | "correct" | "incorrect" | "info" | "warning" | "accent";
 export interface ButtonProps { variant?: ButtonVariant; size?: "md" | "sm"; disabled?: boolean; ariaLabel?: string; pressed?: boolean; expanded?: boolean; className?: string; onClick?: () => void; children?: React.ReactNode }
 export interface SwitchProps { checked: boolean; onChange: (next: boolean) => void; label?: string; compactLabel?: string; disabled?: boolean; className?: string }
 export interface BadgeProps { tone?: BadgeTone; accentColor?: string; icon?: React.ReactNode; className?: string; children?: React.ReactNode }
-export interface ExamRowProps { title: string; meta?: string; shape?: ExamShape; color?: string; selected?: boolean; onClick?: () => void }
+export interface ExamRowProps { title: string; meta?: string; color?: string; selected?: boolean; onClick?: () => void }
 export type FeedbackStatus = "correct" | "incorrect" | "recorded" | "annulled";
 export type QuestionCellStatus = "unanswered" | "correct" | "incorrect" | "recorded" | "annulled";
 export interface OptionProps { letter: string; state?: "idle" | "selected" | "correct" | "incorrect" | "eliminated" | "disabled"; selected?: boolean; disabled?: boolean; onClick?: () => void; onEliminate?: () => void; children: React.ReactNode }
@@ -53,13 +32,8 @@ export interface QuestionProps { trails?: { label: string; items: EntityRef[] }[
 export interface PaginationProps { page: number; pageCount: number; onChange?: (page: number) => void; summary?: string; label?: string }
 export interface BackToTopProps { target?: string | HTMLElement | React.RefObject<HTMLElement> | null; threshold?: number; label?: string; className?: string; onClick?: () => void }
 export interface NavButtonsProps { hasPrev?: boolean; hasNext?: boolean; onPrev?: () => void; onNext?: () => void }
-export interface CharacterOptions { seed?: string | number; compact?: boolean; static?: boolean }
-export interface CharacterInstance { destroy(): void; setStatic(isStatic: boolean): void }
 
 export interface ExamsUIAPI {
-  AnimatedCharacter: React.FC<AnimatedCharacterProps>;
-  /** @deprecated Use AnimatedCharacter. */
-  Avatar: React.FC<AnimatedCharacterProps>;
   ExamMark: React.FC<ExamMarkProps>;
   Button: React.FC<ButtonProps>;
   Switch: React.FC<SwitchProps>;
@@ -85,10 +59,8 @@ export interface ExamsUIAPI {
   Pagination: React.FC<PaginationProps>;
   BackToTop: React.FC<BackToTopProps>;
   ThemeToggle: React.FC;
-  lookAt(root?: ParentNode): () => void;
   getTheme(): ThemeMode;
   setTheme(mode: ThemeMode, anchor?: Element | null): void;
-  createCharacter(svg: SVGSVGElement, options?: CharacterOptions): CharacterInstance;
 }
 
 declare global {

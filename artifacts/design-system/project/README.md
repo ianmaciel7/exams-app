@@ -1,26 +1,26 @@
 # Exams App
 
-Design system for the Exams App prototype: a calm, colorful way to read real exam questions (DATAPREV 2026, PPSA 2025) on desktop and phone. The question is always the hero; color and character live in the exam avatars and small moments.
+Design system for the Exams App prototype: a calm, colorful way to read real exam questions (DATAPREV 2026, PPSA 2025) on desktop and phone. The question is always the hero; color lives in the exam marks and small moments.
 
 ## Direction (Brand Exploration, closed)
 
-Decision from Ian, 2026-12-01: a light, friendly direction inspired by light chat apps with colorful character avatars, with an identity of our own. No third-party names, mascots or exact shapes. Reference image: `References/design/grok-bot/grok-bot-color-reference.png` (inspiration only). Prior evidence remains in `artifacts/brand-exploration`.
+Decision from Ian, 2026-12-01: a light, friendly direction inspired by light chat apps, with an identity of our own. No third-party names, mascots or exact shapes. Reference image: `References/design/grok-bot/grok-bot-color-reference.png` (inspiration only). The Grok Bot-style animated dot character was only a reference and is not part of the product: it lives in `docs/references/design/grok-bot-character/` (2026-12-03). Prior evidence remains in `artifacts/brand-exploration`.
 
 ## Brand Guidelines
 
 **Principles**
 - Calm focus: chrome stays quiet; the question leads.
-- Friendly, not childish: character and color appear in avatars and small details.
+- Friendly, not childish: color appears in exam marks and small details.
 - Faithful content: statements, tables and images appear exactly as in the original exam. Annulled questions show as annulled, without an answer key.
 - Alive but gentle: motion confirms actions and never delays reading.
 
 **Content fundamentals.** UI copy is short, direct Portuguese ("Escolha um concurso", "Próxima"). Project documents are in English. Use the exam's own numbering and wording.
 
-**Visual foundations.** Light surfaces (`ex-surface`, `ex-surface-2` sidebar) on a soft blue canvas. Vivid violet, blue, green, orange and pink are for avatars and accents, never large text blocks. Ink (`ex-ink`) carries the question-number pill and primary buttons. Radii are generous (12 rows, 18 bubbles and cards, pill buttons). Shadows are soft and used only on the app window. Type follows the platform UI font (SF Pro on Apple devices, Inter elsewhere): body 15px, exam names 15px/500, meta 13px, question statement 16px. Bubbles and options use 18px radius; the selected option turns into a black bubble. Spacing follows a 4px grid.
+**Visual foundations.** Light surfaces (`ex-surface`, `ex-surface-2` sidebar) on a soft blue canvas. Vivid violet, blue, green, orange and pink are for exam marks and accents, never large text blocks. Ink (`ex-ink`) carries the question-number pill and primary buttons. Radii are generous (12 rows, 18 bubbles and cards, pill buttons). Shadows are soft and used only on the app window. Type follows the platform UI font (SF Pro on Apple devices, Inter elsewhere): body 15px, exam names 15px/500, meta 13px, question statement 16px. Bubbles and options use 18px radius; the selected option turns into a black bubble. Spacing follows a 4px grid.
 
-**Identity.** `AnimatedCharacter` preserves the flat animated brand character, including its round default, alternate silhouettes and two slanted eyes. Do not add mouths, limbs or third-party mascots. `ExamMark` represents an exam using a flat sheet with lines; its color supplements the visible exam title.
+**Identity.** The product has no mascot or animated character (retired to `docs/references/design/grok-bot-character/`). Do not add mouths, limbs or third-party mascots. `ExamMark` represents an exam using a flat sheet with lines; its color supplements the visible exam title.
 
-**Iconography.** Lucide-compatible inline SVGs (for offline artifact portability) on a `24×24` viewBox, `stroke-width: 1.75` (`round` caps and joins), in `currentColor` / `ex-text-2`. Standard optical sizes: `16px` (inline/badges), `20px` (buttons/controls), `24px` (header). Preserve existing identity icons (`ThemeToggle`, avatars); never mix filled icons with avatars (avatars are the only filled color shapes).
+**Iconography.** Lucide-compatible inline SVGs (for offline artifact portability) on a `24×24` viewBox, `stroke-width: 1.75` (`round` caps and joins), in `currentColor` / `ex-text-2`. Standard optical sizes: `16px` (inline/badges), `20px` (buttons/controls), `24px` (header). Preserve existing identity icons (`ThemeToggle`, `ExamMark`).
 
 **Dark theme.** A dark theme (near-black `ex-surface` #1c1c1c, sidebar #161616, hairlines #2c2c2e, text #ececec) follows the dark Grok Bot reference. Brand colors stay the same; `ex-ink` flips to near-white with `ex-on-ink` text, so the selected option is a light bubble on dark. Switch with the ThemeToggle (`ExamsUI.setTheme`); with no choice the system setting applies.
 
@@ -52,7 +52,7 @@ Text styles are classes: `<h1 class="title">`.
 Components are React components on `window.ExamsUI` after loading `components/bundle.js` and `components/bundle.css`:
 
 ```js
-const { AnimatedCharacter, ExamMark, ExamRow } = window.ExamsUI;
+const { ExamMark, ExamRow } = window.ExamsUI;
 ```
 
 - Inter (100 900, normal): `fonts/Inter-Variable.woff2`.
@@ -61,7 +61,6 @@ const { AnimatedCharacter, ExamMark, ExamRow } = window.ExamsUI;
 ## Index (generated — do not edit)
 
 - `api/tokens.md` — Tokens
-- `api/components/AnimatedCharacter.md` — AnimatedCharacter
 - `api/components/ExamMark.md` — ExamMark
 - `api/components/ExamRow.md` — ExamRow
 - `api/components/Sidebar.md` — Sidebar
@@ -87,13 +86,11 @@ const { AnimatedCharacter, ExamMark, ExamRow } = window.ExamsUI;
 - `api/components/Question.md` — Question
 - `api/components/Pagination.md` — Pagination
 - `api/components/BackToTop.md` — BackToTop
-- `api/components/AnimatedBrand.md` — AnimatedBrand
 - `api/components/ComponentTransitions.md` — ComponentTransitions
 - `api/components/EasingSpring.md` — EasingSpring
 - `api/components/Microinteractions.md` — Microinteractions
 - `api/components/MotionPrinciples.md` — MotionPrinciples
 - `api/components/MotionTokens.md` — MotionTokens
 - `api/components/ReducedMotion.md` — ReducedMotion
-- `api/components/ShapeMorph.md` — ShapeMorph
 - `api/README.md` — Design System — agent reference
 <!-- /open-artifact:usage -->

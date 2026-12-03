@@ -16,7 +16,6 @@
 |---|---|---|---|
 | `title` | `string` |  | Exam title. |
 | `meta?` | `string` |  | One-line metadata (position · board · question count). |
-| `shape?` | `ExamShape` |  |  |
 | `color?` | `string` | `"var(--ex-violet)"` | Exam mark color. |
 | `selected?` | `boolean` |  | Active/selected row state. |
 | `onClick?` | `() => void` |  |  |

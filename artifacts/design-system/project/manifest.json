@@ -3,9 +3,6 @@
   "name": "Design System",
   "namespace": "ExamsUI",
   "files": [
-    "components/AnimatedBrand/README.md",
-    "components/AnimatedCharacter/AnimatedCharacter.d.ts",
-    "components/AnimatedCharacter/README.md",
     "components/AnnulledNotice/AnnulledNotice.d.ts",
     "components/AnnulledNotice/README.md",
     "components/AnswerFeedback/AnswerFeedback.d.ts",
@@ -53,7 +50,6 @@
     "components/QuestionNavigator/QuestionNavigator.d.ts",
     "components/QuestionNavigator/README.md",
     "components/ReducedMotion/README.md",
-    "components/ShapeMorph/README.md",
     "components/Sidebar/README.md",
     "components/Sidebar/Sidebar.d.ts",
     "components/Switch/README.md",
@@ -82,11 +78,6 @@
     }
   ],
   "components": [
-    {
-      "name": "AnimatedCharacter",
-      "group": "Identity",
-      "summary": "Flat procedural brand character (ExamsUI.AnimatedCharacter)."
-    },
     {
       "name": "ExamMark",
       "group": "Identity",
@@ -215,12 +206,6 @@
       "summary": "Discreet floating ChevronUp button (ExamsUI.BackToTop) anchored to the bottom-right corner of the active question scroll area, inspired by ExamTopics."
     },
     {
-      "name": "AnimatedBrand",
-      "group": "Motion",
-      "summary": "Procedural exam characters: round dots with slanted eyes driven by ExamsCharacter (seeded PRNG, weighted action queue, 260ms blink with double blinks, through-the-blink changes, 120Hz springs, squash and stretch, limited pointer gaze, compact mode under 48px, off-screen and hidde",
-      "page": true
-    },
-    {
       "name": "ComponentTransitions",
       "group": "Motion",
       "summary": "Page rise, statistics reveal, staggered list load and mobile sheet transitions.",
@@ -254,12 +239,6 @@
       "name": "ReducedMotion",
       "group": "Motion",
       "summary": "Shows reduced-motion behavior: a switch simulates it with .ex-reduce, and the real system setting is reported.",
-      "page": true
-    },
-    {
-      "name": "ShapeMorph",
-      "group": "Motion",
-      "summary": "Avatar shapes (blob, drop, cloud, square) morph into each other because they share one four-segment path.",
       "page": true
     }
   ],
