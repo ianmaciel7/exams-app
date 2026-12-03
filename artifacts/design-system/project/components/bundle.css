@@ -99,9 +99,9 @@ body{font-family:var(--font-sans);background:var(--ex-surface);color:var(--ex-te
 .ex-opt[data-state=eliminated]:hover,.ex-opt[data-state=disabled]:hover{transform:none;background:var(--ex-bubble)}
 @keyframes ex-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}50%{transform:translateX(4px)}75%{transform:translateX(-2px)}}
 .ex-opt[data-state=correct]{animation:ex-pop var(--ex-dur-slow) var(--ex-ease-spring)}.ex-opt[data-state=incorrect]{animation:ex-shake 240ms var(--ex-ease-out)}
-.ex-opt-row{display:flex;align-items:stretch;gap:var(--ex-1);width:100%}
+.ex-opt-row{display:flex;align-items:flex-start;gap:var(--ex-1);width:100%}
 .ex-opt-row .ex-opt{flex:1;min-width:0}
-.ex-opt-elim{width:32px;flex:none;padding:0;border:0;border-radius:10px;background:transparent;color:var(--ex-text-2);display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateX(-4px);transition:opacity var(--ex-dur-fast) var(--ex-ease-out),transform var(--ex-dur-fast) var(--ex-ease-out),color var(--ex-dur-instant) var(--ex-ease-out)}
+.ex-opt-elim{width:32px;height:46px;flex:none;padding:0;border:0;border-radius:10px;background:transparent;color:var(--ex-text-2);display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateX(-4px);transition:opacity var(--ex-dur-fast) var(--ex-ease-out),transform var(--ex-dur-fast) var(--ex-ease-out),color var(--ex-dur-instant) var(--ex-ease-out)}
 .ex-opt-row:hover .ex-opt-elim:not(:disabled),.ex-opt-elim:focus-visible{opacity:1;transform:none}
 .ex-opt-elim svg{transition:transform var(--ex-dur-fast) var(--ex-ease-spring)}
 .ex-opt-elim:hover:not(:disabled){color:var(--ex-text)}.ex-opt-elim:hover:not(:disabled) svg{transform:scale(1.15) rotate(-8deg)}
@@ -157,10 +157,13 @@ body{font-family:var(--font-sans);background:var(--ex-surface);color:var(--ex-te
 @media(max-width:900px){.ex-prog-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.ex-qnav-jump input{height:44px}.ex-qnav-cell{height:44px}}
 .ex-ok{color:var(--ex-ok)}.ex-bad{color:var(--ex-bad)}.ex-warn{color:var(--ex-warn)}
 /* Question (one reusable instance per official question) and Pagination */
-.ex-q{display:grid;gap:var(--ex-3);padding:var(--ex-6) 0 var(--ex-6) var(--ex-4);border-top:1px solid var(--ex-line);position:relative}
-.ex-q::before{content:"";position:absolute;left:0;top:var(--ex-6);bottom:var(--ex-6);width:2px;border-radius:1px;background:var(--ex-ink);opacity:0;transition:opacity var(--ex-dur-base) var(--ex-ease-out)}
+.ex-q{display:grid;gap:var(--ex-3);padding:var(--ex-6) 0;border-top:1px solid var(--ex-line);position:relative}
+.ex-q::before{content:"";position:absolute;left:-40px;top:var(--ex-6);bottom:var(--ex-6);width:2px;border-radius:1px;background:var(--ex-ink);opacity:0;transition:opacity var(--ex-dur-base) var(--ex-ease-out)}
 .ex-q[data-focused=true]::before{opacity:.9}
 .ex-q>*{min-width:0}
+.ex-q .ex-opt-row{position:relative;gap:0}
+.ex-q .ex-opt-elim{position:absolute;right:100%;top:0;width:36px;padding-right:4px}
+@media(max-width:900px){.ex-q::before{left:-10px}.ex-q .ex-opt-row{gap:var(--ex-1)}.ex-q .ex-opt-elim{position:static;width:32px;padding-right:0}}
 .ex-q-meta{font-size:12.5px;line-height:1.5;color:var(--ex-text-2)}.ex-q-uid{font-family:var(--ex-mono,ui-monospace,Menlo,monospace);font-size:11.5px}
 .ex-q-text{font-size:16px;line-height:1.6;white-space:pre-wrap}
 .ex-q-sup{background:var(--ex-bubble);border-radius:var(--ex-r-md,12px);padding:2px 16px}
