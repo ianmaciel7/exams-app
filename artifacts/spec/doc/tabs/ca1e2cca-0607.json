@@ -248,23 +248,11 @@
               "inline": [
                 {
                   "id": "m0f8g0ettgs.9217",
-                  "text": "R12. Proposed (Phase 2, App Shell workspace; Ian's review pending). Exams and entity pages open as tabs in the main region's header. Opening an object that is already open selects its tab instead of opening a duplicate. Each tab keeps its own page, scroll and focus; closing a tab (its X) closes only that tab and moves to a neighbouring tab or to the start state. Answers, eliminations and attempts belong to the exam, not to the tab. Open tabs persist locally like the other preferences in R11. On a phone, tabs are reached from an overflow selector instead of a tab strip.",
-                  "suggest": {
-                    "id": "sg_2e69b22dbdd6",
-                    "op": "ins"
-                  }
+                  "text": "R12. Approved (Phase 2, App Shell workspace, 2026-12-03). Exams and entity pages open as tabs in the main region’s header. Deduplication is global across the workspace: opening an object that is already open selects and focuses its existing tab instead of opening a duplicate (moving across regions requires an explicit action). Each tab keeps its own page, scroll and focus; closing a tab (its X) closes only that tab and moves to a neighbouring tab or to the start state without silently discarding linked side-pane tabs. Answers, eliminations and attempts belong to the exam, not to the tab. Open tabs persist locally like the other preferences in R11. On a phone, tabs are reached from an overflow selector instead of a tab strip."
                 }
-              ],
-              "suggest": {
-                "id": "sg_2e69b22dbdd6",
-                "op": "ins"
-              }
+              ]
             }
-          ],
-          "suggest": {
-            "id": "sg_2e69b22dbdd6",
-            "op": "ins"
-          }
+          ]
         },
         {
           "id": "m0f8g0ettgs.9793",
@@ -276,23 +264,11 @@
               "inline": [
                 {
                   "id": "m0f8g0ettgs.9795",
-                  "text": "R13. Proposed (Phase 2). Each tab keeps its own navigation history between the exam and entity pages. Back and Forward at the start of the main region header act on the active tab only and are disabled at either end. History is not pagination: changing page does not add history entries.",
-                  "suggest": {
-                    "id": "sg_41ae525db20d",
-                    "op": "ins"
-                  }
+                  "text": "R13. Approved (Phase 2, 2026-12-03). Each tab keeps its own navigation history between the exam and entity pages. Back and Forward are integrated at the start of the region’s RegionHeader (no second redundant toolbar), act on the active tab only, and are disabled at either end. History is not pagination: changing page does not add history entries."
                 }
-              ],
-              "suggest": {
-                "id": "sg_41ae525db20d",
-                "op": "ins"
-              }
+              ]
             }
-          ],
-          "suggest": {
-            "id": "sg_41ae525db20d",
-            "op": "ins"
-          }
+          ]
         },
         {
           "id": "m0f8g0ettgs.10083",
@@ -304,23 +280,11 @@
               "inline": [
                 {
                   "id": "m0f8g0ettgs.10085",
-                  "text": "R14. Proposed (Phase 2). The supporting pane can hold its own tabs: the exam context (progress, question grid, this-question statistics) and related entity pages opened beside the reading. Each main tab remembers its pane tabs and whether the pane is open, and restores them when selected again. Hiding the pane never closes its tabs.",
-                  "suggest": {
-                    "id": "sg_acca0e0520a1",
-                    "op": "ins"
-                  }
+                  "text": "R14. Approved (Phase 2, 2026-12-03). The supporting pane (SideWorkspace) holds its own tabs: the exam context (ExamPane: progress, question grid, this-question statistics, and the single Correção automática switch) and related entity pages opened beside the reading. Each main tab remembers its pane tabs and whether the pane is open, and restores them when selected again. Hiding the pane never closes its tabs."
                 }
-              ],
-              "suggest": {
-                "id": "sg_acca0e0520a1",
-                "op": "ins"
-              }
+              ]
             }
-          ],
-          "suggest": {
-            "id": "sg_acca0e0520a1",
-            "op": "ins"
-          }
+          ]
         },
         {
           "id": "m0f8g0ettgs.10420",
@@ -332,23 +296,11 @@
               "inline": [
                 {
                   "id": "m0f8g0ettgs.10422",
-                  "text": "R15. Proposed (Phase 2). A tab can be moved between the main region and the pane, keeping its identity, history and view state, without creating a duplicate.",
-                  "suggest": {
-                    "id": "sg_d6aefe4ce458",
-                    "op": "ins"
-                  }
+                  "text": "R15. Approved (Phase 2, 2026-12-03). A tab can be moved between the main region and the pane, keeping its identity, history and view state, without creating a duplicate. Moving a main tab that owns linked side-pane tabs preserves/re-anchors those child tabs without silent discard."
                 }
-              ],
-              "suggest": {
-                "id": "sg_d6aefe4ce458",
-                "op": "ins"
-              }
+              ]
             }
-          ],
-          "suggest": {
-            "id": "sg_d6aefe4ce458",
-            "op": "ins"
-          }
+          ]
         },
         {
           "id": "m0f8g0ettgs.10580",
@@ -360,23 +312,11 @@
               "inline": [
                 {
                   "id": "m0f8g0ettgs.10582",
-                  "text": "R16. Proposed (Phase 2). Tabs can be pinned and reordered, by drag and by keyboard. Pinning and reordering never change a tab's identity or state.",
-                  "suggest": {
-                    "id": "sg_d5d5e3e16085",
-                    "op": "ins"
-                  }
+                  "text": "R16. Approved (Phase 2, 2026-12-03). Tabs can be pinned and reordered, by drag and by keyboard. Pinning and reordering never change a tab’s identity or state."
                 }
-              ],
-              "suggest": {
-                "id": "sg_d5d5e3e16085",
-                "op": "ins"
-              }
+              ]
             }
-          ],
-          "suggest": {
-            "id": "sg_d5d5e3e16085",
-            "op": "ins"
-          }
+          ]
         },
         {
           "id": "m0f8g0ettgs.10729",
@@ -388,23 +328,11 @@
               "inline": [
                 {
                   "id": "m0f8g0ettgs.10731",
-                  "text": "R17. Proposed (Phase 2). The sidebar and pane widths can be resized by drag and by keyboard within minimum and maximum limits (Escape cancels a drag), and the chosen widths persist locally. A collapsed sidebar can be peeked by hovering or focusing its edge and pinned open.",
-                  "suggest": {
-                    "id": "sg_ad9e24bbc016",
-                    "op": "ins"
-                  }
+                  "text": "R17. Approved (Phase 2, 2026-12-03). The sidebar and pane widths can be resized by drag and by keyboard within minimum and maximum limits (Escape cancels a drag), and the chosen widths persist locally. A collapsed sidebar can be peeked by hovering or focusing its edge and pinned open. Below 1280px, the sidebar stays a 64px rail with an accessible drawer/overlay toggle (768–1279px) or full-screen/drawer navigation (<768px) without squeezing three inline columns."
                 }
-              ],
-              "suggest": {
-                "id": "sg_ad9e24bbc016",
-                "op": "ins"
-              }
+              ]
             }
-          ],
-          "suggest": {
-            "id": "sg_ad9e24bbc016",
-            "op": "ins"
-          }
+          ]
         },
         {
           "id": "m0f8g0ettgs.11005",
@@ -416,23 +344,11 @@
               "inline": [
                 {
                   "id": "m0f8g0ettgs.11007",
-                  "text": "R18. Proposed (Phase 2). A focus mode hides the sidebar and the pane without losing their state, with a visible exit that restores the previous layout.",
-                  "suggest": {
-                    "id": "sg_fd147fb3e306",
-                    "op": "ins"
-                  }
+                  "text": "R18. Approved (Phase 2, 2026-12-03). A focus mode hides the sidebar and the pane without losing their state, with a visible exit that restores the previous layout."
                 }
-              ],
-              "suggest": {
-                "id": "sg_fd147fb3e306",
-                "op": "ins"
-              }
+              ]
             }
-          ],
-          "suggest": {
-            "id": "sg_fd147fb3e306",
-            "op": "ins"
-          }
+          ]
         }
       ]
     },

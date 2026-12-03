@@ -1,34 +1,86 @@
-<!-- @dsCard group="Navigation" height=520 page -->
+<!-- @dsCard group="Navigation" height=560 page -->
 <style>html,body,#r{width:100%;height:100%;margin:0}</style>
 <div id="r"></div>
 <script>
 var h=React.createElement,U=window.ExamsUI;
 var EXAMS={
-  dataprev:{title:'DATAPREV 2026',meta:'Analista de TI · FGV · 70 questões',sub:'Analista de Tecnologia da Informação · Desenvolvimento de Software · FGV',color:'var(--ex-violet)',total:70,annulled:1,pages:7},
-  ppsa:{title:'PPSA 2025',meta:'Analista de TI · IDCAP · 60 questões',sub:'Analista de Tecnologia da Informação · Desenvolvimento de Sistemas · IDCAP',color:'var(--ex-green)',total:60,annulled:0,pages:6}
+  'exam:dataprev-2026':{title:'DATAPREV 2026',meta:'Analista de TI · FGV · 70 questões',sub:'Analista de Tecnologia da Informação · Desenvolvimento de Software · FGV',color:'var(--ex-violet)',total:70,annulled:1,pages:7,banca:{id:'entity:banca:fgv',title:'FGV',sub:'Banca organizadora · DATAPREV 2026'}},
+  'exam:ppsa-2025':{title:'PPSA 2025',meta:'Analista de TI · IDCAP · 60 questões',sub:'Analista de Tecnologia da Informação · Desenvolvimento de Sistemas · IDCAP',color:'var(--ex-green)',total:60,annulled:0,pages:6,banca:{id:'entity:banca:idcap',title:'IDCAP',sub:'Banca organizadora · PPSA 2025'}}
 };
 function Demo(){
-  var e=React.useState('dataprev'),cur=e[0],setCur=e[1];
-  var c=React.useState(false),collapsed=c[0],setCollapsed=c[1];
-  var p=React.useState(true),pane=p[0],setPane=p[1];
+  var ws=React.useReducer(U.workspaceReducer,null,function(){
+    var s=U.createWorkspaceState();
+    return U.workspaceReducer(s,{type:'OPEN_OBJECT',objectId:'exam:dataprev-2026',viewKind:'exam',title:'DATAPREV 2026'});
+  });
+  var state=ws[0],dispatch=ws[1];
   var a=React.useState(false),auto=a[0],setAuto=a[1];
-  var g=React.useState({dataprev:1,ppsa:1}),pages=g[0],setPages=g[1];
-  var ex=EXAMS[cur],page=pages[cur],first=(page-1)*10+1,last=Math.min(ex.total,page*10);
-  function go(n){var x=Object.assign({},pages);x[cur]=n;setPages(x)}
-  var items=Object.keys(EXAMS).map(function(id){var x=EXAMS[id];return {id:id,title:x.title,meta:x.meta,color:x.color,selected:id===cur,onClick:function(){setCur(id)}}});
-  return h(U.AppShell,{width:'100%',height:'520px',reading:true,sidebarCollapsed:collapsed,paneOpen:pane,onPaneClose:function(){setPane(false)},
+  var activeMain=state.mainTabs.find(function(t){return t.id===state.activeMainTabId})||null;
+  var side=activeMain?activeMain.sideWorkspace:null;
+  var activeSide=side?(side.tabs.find(function(t){return t.id===side.activeTabId})||side.tabs[0]):null;
+  var ex=activeMain&&EXAMS[activeMain.objectId]?EXAMS[activeMain.objectId]:null;
+  var page=(activeMain&&activeMain.viewState&&activeMain.viewState.page)||1;
+  var first=ex?(page-1)*10+1:1,last=ex?Math.min(ex.total,page*10):10;
+  var items=Object.keys(EXAMS).map(function(id){var x=EXAMS[id];return{id:id,title:x.title,meta:x.meta,color:x.color,selected:activeMain&&activeMain.objectId===id,onClick:function(){dispatch({type:'OPEN_OBJECT',objectId:id,viewKind:'exam',title:x.title})}}});
+  var collapsed=state.leftSidebar.visibility==='collapsed'||state.leftSidebar.visibility==='peek';
+  var peek=state.leftSidebar.visibility==='peek';
+  var focus=state.layoutMode==='focus';
+  var paneOpen=!!(side&&side.visible);
+  var mainCanBack=!!(activeMain&&activeMain.history.index>0);
+  var mainCanFwd=!!(activeMain&&activeMain.history.index<activeMain.history.entries.length-1);
+  return h(U.AppShell,{
+      width:'100%',height:'560px',reading:true,
+      leftWidth:state.leftSidebar.preferredWidthPx,
+      rightWidth:state.rightPreferredWidthPx,
+      sidebarCollapsed:collapsed,sidebarPeek:peek,
+      onSidebarPeekEnter:function(){dispatch({type:'PEEK_ENTER'})},
+      onSidebarPeekLeave:function(){dispatch({type:'PEEK_LEAVE'})},
+      onSidebarPin:function(){dispatch({type:'PIN_SIDEBAR'})},
+      sidebarDrawerOpen:state.leftSidebar.drawerOpen,
+      onSidebarDrawerClose:function(){dispatch({type:'TOGGLE_LEFT'})},
+      focusMode:focus,onExitFocus:function(){dispatch({type:'EXIT_FOCUS'})},
+      leftResizeHandle:h(U.ResizeHandle,{side:'left',value:state.leftSidebar.preferredWidthPx,onResizeStart:function(){dispatch({type:'RESIZE_START',side:'left'})},onResize:function(w){dispatch({type:'RESIZE_MOVE',side:'left',widthPx:w})},onResizeEnd:function(){dispatch({type:'RESIZE_END'})},onCancel:function(){dispatch({type:'RESIZE_CANCEL'})}}),
+      rightResizeHandle:h(U.ResizeHandle,{side:'right',value:state.rightPreferredWidthPx,onResizeStart:function(){dispatch({type:'RESIZE_START',side:'right'})},onResize:function(w){dispatch({type:'RESIZE_MOVE',side:'right',widthPx:w})},onResizeEnd:function(){dispatch({type:'RESIZE_END'})},onCancel:function(){dispatch({type:'RESIZE_CANCEL'})}}),
+      paneOpen:paneOpen,onPaneClose:function(){dispatch({type:'TOGGLE_RIGHT',visible:false})},
       sidebar:h(U.Sidebar,{items:items}),
-      pane:h(U.ExamPane,{open:pane,onClose:function(){setPane(false)},title:ex.title,hasProgress:true,total:ex.total,correct:0,incorrect:0,recorded:0,annulled:ex.annulled,hasGrid:true,current:first,statuses:ex.annulled?{58:'annulled'}:{},pageFirst:first,pageLast:last})},
+      pane:side?h(U.SideWorkspace,{
+        open:paneOpen,onClose:function(){dispatch({type:'TOGGLE_RIGHT',visible:false})},
+        onTogglePane:function(){dispatch({type:'TOGGLE_RIGHT'})},
+        tabs:side.tabs,activeTabId:side.activeTabId,
+        onSelectTab:function(id){dispatch({type:'SELECT_SIDE_TAB',tabId:id})},
+        onCloseTab:function(id){dispatch({type:'CLOSE_TAB',region:'side',tabId:id})},
+        onPinTab:function(id){dispatch({type:'PIN_TAB',region:'side',tabId:id})},
+        onMoveTab:function(id){dispatch({type:'MOVE_TAB',fromRegion:'side',tabId:id})},
+        onReorderTab:function(id,idx){dispatch({type:'REORDER_TAB',region:'side',tabId:id,toIndex:idx})}
+      },activeSide&&activeSide.viewKind==='exam-context'&&ex
+        ?h(U.ExamPane,{embedded:true,autoCheck:auto,onAutoCheckChange:setAuto,hasProgress:true,total:ex.total,correct:0,incorrect:0,recorded:0,annulled:ex.annulled,hasGrid:true,current:first,statuses:ex.annulled?{58:'annulled'}:{},pageFirst:first,pageLast:last})
+        :h('div',{style:{padding:16,display:'grid',gap:8}},h('strong',null,activeSide?activeSide.title:'Entidade'),h('p',{style:{margin:0,color:'var(--ex-text-2)',fontSize:14}},'Página de entidade aberta no painel direito (R14). Use o botão de mover para levar à área principal (R15).'))):null
+    },
     h('section',{className:'ex-shell-main'},
-      h(U.TopBar,{label:'Controles da prova',
-        onToggleSidebar:function(){setCollapsed(!collapsed)},sidebarCollapsed:collapsed,
-        autoCheck:auto,onAutoCheckChange:setAuto,onToggleNav:function(){},
-        onTogglePane:function(){setPane(!pane)},paneOpen:pane}),
-      h('div',{className:'ex-stage'},h('div',{className:'ex-stage-ql',style:{paddingTop:24,display:'grid',gap:16}},
-        h(U.PageHeader,{title:ex.title,subtitle:ex.sub,markColor:ex.color}),
-        h(U.PageToolbar,{page:page,pageCount:ex.pages,onPageChange:go}),
-        h('p',{style:{color:'var(--ex-text-2)',lineHeight:1.5,margin:0}},'Questões '+first+' a '+last+' de '+ex.total+'. O cabeçalho da região tem só controles; o título e a página atual ficam no topo da página.')))),
-    h(U.Dock,{label:'Questão '+first+' de '+ex.total,value:0,open:pane,onClick:function(){setPane(!pane)}}));
+      h(U.AppSpaceHeader,{
+        onToggleSidebar:function(){dispatch({type:'TOGGLE_LEFT'})},sidebarCollapsed:collapsed,
+        canBack:mainCanBack,canForward:mainCanFwd,
+        onBack:function(){dispatch({type:'BACK',region:'main'})},onForward:function(){dispatch({type:'FORWARD',region:'main'})},
+        tabs:state.mainTabs,activeTabId:state.activeMainTabId,
+        onSelectTab:function(id){dispatch({type:'SELECT_MAIN_TAB',tabId:id})},
+        onCloseTab:function(id){dispatch({type:'CLOSE_TAB',region:'main',tabId:id})},
+        onPinTab:function(id){dispatch({type:'PIN_TAB',region:'main',tabId:id})},
+        onMoveTab:function(id){dispatch({type:'MOVE_TAB',fromRegion:'main',tabId:id})},
+        onReorderTab:function(id,idx){dispatch({type:'REORDER_TAB',region:'main',tabId:id,toIndex:idx})},
+        focusMode:focus,onToggleFocus:function(){dispatch({type:focus?'EXIT_FOCUS':'ENTER_FOCUS'})},
+        onTogglePane:function(){dispatch({type:'TOGGLE_RIGHT'})},paneOpen:paneOpen
+      }),
+      h('div',{className:'ex-stage'},activeMain&&ex
+        ?h('div',{className:'ex-stage-ql',style:{paddingTop:24,display:'grid',gap:16}},
+          h(U.PageHeader,{title:ex.title,subtitle:ex.sub,markColor:ex.color}),
+          h(U.PageToolbar,{page:page,pageCount:ex.pages,onPageChange:function(n){dispatch({type:'UPDATE_VIEW_STATE',region:'main',tabId:activeMain.id,viewState:{page:n}})}}),
+          h('p',{style:{color:'var(--ex-text-2)',lineHeight:1.5,margin:0}},'Questões '+first+' a '+last+' de '+ex.total+'. Paginação preserva histórico (R13) e Correção automática fica no ExamPane (D01).'),
+          h('div',{style:{display:'flex',gap:8,flexWrap:'wrap'}},
+            h(U.Button,{variant:'secondary',size:'sm',onClick:function(){dispatch({type:'OPEN_OBJECT',objectId:ex.banca.id,viewKind:'entity',title:ex.banca.title,target:'side'})}},'Abrir '+ex.banca.title+' no painel direito'),
+            h(U.Button,{variant:'ghost',size:'sm',onClick:function(){dispatch({type:'NAVIGATE_IN_TAB',region:'main',objectId:ex.banca.id,viewKind:'entity',title:ex.banca.title})}},'Navegar para '+ex.banca.title+' nesta aba')))
+        :activeMain
+          ?h('div',{className:'ex-stage-ql',style:{paddingTop:24,display:'grid',gap:12}},h(U.PageHeader,{title:activeMain.title,subtitle:'Página de entidade na aba principal (R12/R13)'}))
+          :h(U.EmptyState,{items:items}))),
+    ex?h(U.Dock,{label:'Questão '+first+' de '+ex.total,value:0,open:paneOpen,onClick:function(){dispatch({type:'TOGGLE_RIGHT'})}}):null);
 }
 ReactDOM.createRoot(document.getElementById('r')).render(h(Demo));
 </script>

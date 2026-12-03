@@ -1,15 +1,20 @@
 # Patterns & States
 
-Composition patterns and domain state rules for Exams App (Stage 2, aligned with `Spec v0.2.0` `R1–R11` and `/grill-me` decisions `Q1–Q14`).
+Composition patterns and domain state rules for Exams App (Stage 2, aligned with `Spec v0.3.0` `R1–R18`, `/grill-me` decisions `Q1–Q14`, and App Shell workspace decisions `D01–D06` approved 2026-12-03).
 
-## 1. App Shell & Responsive Layout
+## 1. App Shell & Responsive Layout (`Spec v0.3.0 R12–R18`, `D01–D06`)
 
-- **Wide (`>= 1280px`):** `280px` sidebar + reading column (`max-width: 720px`) + `320px` supporting pane (ExamPane: progress ring, question grid, this-question stats, entity preview). The sidebar can be collapsed to the `64px` rail with `SidebarToggle` (session-only).
-- **Laptop (`1024-1279px`):** `64px` rail + reading column + inline pane.
-- **Shell controls:** `SidebarToggle` (start) and `SidePanelToggle` (end) sit in fixed slots of the main header, aligned with the pane header, and never move or unmount when a region opens or closes. Hiding a region never resets its content. Correção automática appears once, in the main header. From `1024px`, where the pane is inline, it closes from its toggle (no `X`), and `Questões` is hidden while the pane shows the question grid.
-- **Region and page anatomy:** each region has a `RegionHeader` (`56px`; start / middle / end slots): `TopBar` in the main region holds controls only, the pane header holds its title and close button. The page starts with `PageHeader` (ExamMark, `h1` title, subtitle) and `PageToolbar` (compact page indicator and page actions), which scroll with the content; the numbered `Pagination` above and below the list stays the primary page control.
-- **Tablet (`768-1023px`):** rail; the pane slides over with a scrim.
-- **Phone (`< 768px`, `--ex-bp-mobile`):** single column; the pane is a bottom sheet opened from the floating Dock. Validate under continuous resize (`360px` to `1440px`).
+- **Wide (`>= 1280px`):** Adaptive Sidebar-First Tabbed Workspace — `280px` sidebar (resizable `200–360px`) + reading column (`max-width: 720px`) + `320px` `SideWorkspace` (resizable `260–480px`, hosting `ExamPane` and entity tabs). The sidebar collapses to a `64px` rail with `SidebarToggle`; hovering or focusing the collapsed rail edge peeks the full sidebar with an explicit pin control (`R17`).
+- **Laptop (`1024–1279px`):** `64px` rail + reading column + inline `SideWorkspace`; `SidebarToggle` stays visible and opens the full sidebar as an accessible drawer overlay without squeezing three inline columns (`D06`).
+- **Persistent shell controls (`A03`, `A04`):** `SidebarToggle` (start of `AppSpaceHeader`) and `SidePanelToggle` (top-right edge of the workspace: in `AppSidePanelHeader` when the inline pane is open, re-anchored at the end of `AppSpaceHeader` when closed) never duplicate or lose access. Hiding a region never closes its tabs or resets content. In desktop inline mode (`>= 1024px`) the pane closes from `SidePanelToggle` (no `X`); `X` is reserved for closing individual tabs or dismissing temporary overlays/sheets.
+- **Region and page anatomy (`A02`, `D01`, `D04`):** Both regions share `RegionHeader` (`56px`; start / middle / end slots): `AppSpaceHeader` holds `SidebarToggle`, per-tab `Back`/`Forward` (`HistoryNav`, `R13` — no second redundant toolbar), `TabBar` (`R12`), domain action slots, `FocusModeToggle` (`R18`), and re-anchored `SidePanelToggle`. `AppSidePanelHeader` holds `HistoryNav`, side `TabBar` (`R14`), and `SidePanelToggle` / overlay `X`. **`Correção automática` appears once, inside `ExamPane` (`D01`).** Page title (`PageHeader`) and `PageToolbar` scroll with content; numbered `Pagination` stays primary.
+- **Tabs, history, deduplication & focus (`R12–R18`, `D02`, `D03`):**
+  - **Global deduplication (`D02`):** opening an object that is already open focuses its existing tab across the workspace; moving a tab between main and side (`R15`) is an explicit atomic action preserving identity, history and view state.
+  - **Linked side workspace (`R14`, `D03`):** each main tab remembers its `SideWorkspaceState` (visibility and side tabs). Closing or moving a main tab preserves/re-anchors child entity tabs and snapshots state instead of silently discarding them.
+  - **Pin, reorder & focus (`R16`, `R18`):** tabs support pin and drag/keyboard reorder (`Alt+←/→`) without changing identity; Focus mode hides sidebar and side pane without losing state and provides a visible exit restoring the previous layout.
+  - **Persistence (`R11`, `R12`, `R17`):** open tabs and manual left/right widths persist locally and are revalidated on restore; `Escape` cancels an active resize drag.
+- **Tablet (`768–1023px`):** `64px` rail with accessible sidebar drawer toggle; `SideWorkspace` slides over with a scrim.
+- **Phone (`< 768px`, `--ex-bp-mobile`):** single column; tabs use `TabOverflow` selector; `SideWorkspace` opens as a bottom sheet from the floating `Dock`. Validate under continuous resize (`360px` to `1440px`).
 - **Empty Start State (`R1`):** opens with no exam selected, showing the ExamMark, short PT-BR prompt, and quick-entry exam cards.
 
 ## 1b. Question List & Pagination (`Spec v0.3.0 R4`)

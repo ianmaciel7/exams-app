@@ -10,6 +10,10 @@
     "components/AnswerFeedback/README.md",
     "components/AppShell/AppShell.d.ts",
     "components/AppShell/README.md",
+    "components/AppSidePanelHeader/AppSidePanelHeader.d.ts",
+    "components/AppSidePanelHeader/README.md",
+    "components/AppSpaceHeader/AppSpaceHeader.d.ts",
+    "components/AppSpaceHeader/README.md",
     "components/BackToTop/BackToTop.d.ts",
     "components/BackToTop/README.md",
     "components/Badge/Badge.d.ts",
@@ -36,6 +40,8 @@
     "components/ExamPane/README.md",
     "components/ExamRow/ExamRow.d.ts",
     "components/ExamRow/README.md",
+    "components/FocusModeToggle/FocusModeToggle.d.ts",
+    "components/FocusModeToggle/README.md",
     "components/Icon/Icon.d.ts",
     "components/Icon/README.md",
     "components/IconButton/IconButton.d.ts",
@@ -76,8 +82,12 @@
     "components/ReducedMotion/README.md",
     "components/RegionHeader/README.md",
     "components/RegionHeader/RegionHeader.d.ts",
+    "components/ResizeHandle/README.md",
+    "components/ResizeHandle/ResizeHandle.d.ts",
     "components/SidePanelToggle/README.md",
     "components/SidePanelToggle/SidePanelToggle.d.ts",
+    "components/SideWorkspace/README.md",
+    "components/SideWorkspace/SideWorkspace.d.ts",
     "components/Sidebar/README.md",
     "components/Sidebar/Sidebar.d.ts",
     "components/SidebarToggle/README.md",
@@ -86,6 +96,8 @@
     "components/SupportingPane/SupportingPane.d.ts",
     "components/Switch/README.md",
     "components/Switch/Switch.d.ts",
+    "components/TabBar/README.md",
+    "components/TabBar/TabBar.d.ts",
     "components/ThemeToggle/README.md",
     "components/ThemeToggle/ThemeToggle.d.ts",
     "components/Tooltip/README.md",
@@ -125,19 +137,74 @@
     {
       "name": "Sidebar",
       "group": "Navigation",
-      "summary": "Navigation sidebar (ExamsUI.Sidebar) for selecting an exam: renders the brand header with ThemeToggle, section heading, and scrollable list of ExamRow items with optional progress line.",
+      "summary": "Navigation sidebar (ExamsUI.Sidebar) for selecting an exam: renders the brand header, section heading, scrollable list of ExamRow items with optional progress line, and footer with ThemeToggle (.ex-side-foot).",
       "page": true
     },
     {
       "name": "AppShell",
       "group": "Navigation",
-      "summary": "Application layout shell (ExamsUI.AppShell).",
+      "summary": "Application layout shell (ExamsUI.AppShell) implementing the Adaptive Sidebar-First Tabbed Workspace (Spec v0.3.0 R12–R18, D01–D06).",
       "page": true
     },
     {
       "name": "TopBar",
       "group": "Navigation",
-      "summary": "Main region header (ExamsUI.TopBar), a RegionHeader composition aligned with the SupportingPane header."
+      "summary": "Legacy-compatible main region header (ExamsUI.TopBar), built on RegionHeader."
+    },
+    {
+      "name": "RegionHeader",
+      "group": "Navigation",
+      "summary": "Shared region header (ExamsUI.RegionHeader): one 56px bar with start, middle (children) and end slots and a bottom hairline, so the main region and the supporting pane headers stay aligned."
+    },
+    {
+      "name": "SidebarToggle",
+      "group": "Navigation",
+      "summary": "Persistent shell control (ExamsUI.SidebarToggle) that collapses/expands the sidebar on wide screens (= 1280px) and opens/closes the accessible sidebar drawer overlay on compact/tablet widths (768–1279px, per A03/D06)."
+    },
+    {
+      "name": "SidePanelToggle",
+      "group": "Navigation",
+      "summary": "Persistent shell control (ExamsUI.SidePanelToggle) anchored at the top-right edge of the workspace (AppSidePanelHeader when the inline pane is open on desktop; re-anchored at the end of AppSpaceHeader when closed, per A04)."
+    },
+    {
+      "name": "FocusModeToggle",
+      "summary": "Shell control (ExamsUI.FocusModeToggle, Spec R18) that toggles Focus Mode (Maximize2/Minimize2), hiding sidebar and side workspace without losing state and restoring the previous visibility snapshot on exit."
+    },
+    {
+      "name": "TabBar",
+      "summary": "Reusable tab strip (ExamsUI.TabBar, composing TabItem and TabOverflow) with isolated state per workspace region (region=\"main\" | \"side\", Spec R12, R14, R15, R16)."
+    },
+    {
+      "name": "TabItem"
+    },
+    {
+      "name": "TabOverflow"
+    },
+    {
+      "name": "AppSpaceHeader",
+      "summary": "Main workspace header (ExamsUI.AppSpaceHeader), built on RegionHeader (56px)."
+    },
+    {
+      "name": "AppSidePanelHeader",
+      "summary": "Secondary workspace header (ExamsUI.AppSidePanelHeader), built on RegionHeader (56px), aligned with AppSpaceHeader."
+    },
+    {
+      "name": "SideWorkspace",
+      "summary": "Secondary workspace container (ExamsUI.SideWorkspace, evolving SupportingPane, Spec R14)."
+    },
+    {
+      "name": "ResizeHandle",
+      "summary": "Accessible vertical region separator (ExamsUI.ResizeHandle, role=\"separator\", Spec R17) for resizing LeftSidebar (200–360px) and SideWorkspace (260–480px)."
+    },
+    {
+      "name": "PageHeader",
+      "group": "Navigation",
+      "summary": "Page title block (ExamsUI.PageHeader) at the top of the page content: optional ExamMark, the page h1 (title) and a subtitle line, plus optional children (e.g."
+    },
+    {
+      "name": "PageToolbar",
+      "group": "Navigation",
+      "summary": "Page-level toolbar (ExamsUI.PageToolbar, role=\"toolbar\") below PageHeader: the compact page indicator (PagerCompact, when pageCount 1 and onPageChange is given) and page actions in children at the end."
     },
     {
       "name": "EmptyState",
@@ -295,19 +362,9 @@
       "page": true
     },
     {
-      "name": "PageHeader",
-      "group": "Navigation",
-      "summary": "Page title block (ExamsUI.PageHeader) at the top of the page content: optional ExamMark, the page h1 (title) and a subtitle line, plus optional children (e.g."
-    },
-    {
       "name": "PagerCompact",
       "group": "Navigation",
-      "summary": "Compact previous/next pager with page counter, used in the TopBar."
-    },
-    {
-      "name": "PageToolbar",
-      "group": "Navigation",
-      "summary": "Page-level toolbar (ExamsUI.PageToolbar, role=\"toolbar\") below PageHeader: the compact page indicator (PagerCompact, when pageCount 1 and onPageChange is given) and page actions in children at the end."
+      "summary": "Compact previous/next pager with page counter, used in PageToolbar (below PageHeader)."
     },
     {
       "name": "Popover",
@@ -331,24 +388,9 @@
       "page": true
     },
     {
-      "name": "RegionHeader",
-      "group": "Navigation",
-      "summary": "Shared region header (ExamsUI.RegionHeader): one 56px bar with start, middle (children) and end slots and a bottom hairline, so the main region and the supporting pane headers stay aligned."
-    },
-    {
-      "name": "SidebarToggle",
-      "group": "Navigation",
-      "summary": "Persistent shell control (ExamsUI.SidebarToggle) that collapses the wide sidebar to the rail and expands it again."
-    },
-    {
-      "name": "SidePanelToggle",
-      "group": "Navigation",
-      "summary": "Persistent shell control (ExamsUI.SidePanelToggle) that shows or hides the supporting pane."
-    },
-    {
       "name": "SupportingPane",
       "group": "Layout",
-      "summary": "Right-hand panel of the exam shell."
+      "summary": "Right-hand panel container (ExamsUI.SupportingPane, aliased as ExamsUI.SideWorkspace)."
     },
     {
       "name": "Tooltip",

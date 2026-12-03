@@ -3,15 +3,16 @@
 <script>
 var h=React.createElement,U=window.ExamsUI;
 function Demo(){
-  var s=React.useState(false),auto=s[0],setAuto=s[1];
-  var g=React.useState(false),nav=g[0],setNav=g[1];
   var c=React.useState(false),col=c[0],setCol=c[1];
   var p=React.useState(false),pane=p[0],setPane=p[1];
+  var f=React.useState(false),focus=f[0],setFocus=f[1];
+  var tabs=[{id:'t1',objectId:'exam:dataprev-2026',viewKind:'exam',title:'DATAPREV 2026',pinned:true,history:{entries:[],index:0},viewState:{page:1,scrollAnchor:null,scrollOffset:0,focusedElementId:null}},{id:'t2',objectId:'exam:ppsa-2025',viewKind:'exam',title:'PPSA 2025',history:{entries:[],index:0},viewState:{page:1,scrollAnchor:null,scrollOffset:0,focusedElementId:null}}];
+  var a=React.useState('t1'),act=a[0],setAct=a[1];
   return h(React.Fragment,null,
     h('div',{style:{border:'1px solid var(--ex-line)',borderRadius:14,overflow:'hidden'}},
-      h(U.TopBar,{onToggleSidebar:function(){setCol(!col)},sidebarCollapsed:col,autoCheck:auto,onAutoCheckChange:setAuto,navOpen:nav,onToggleNav:function(){setNav(!nav)},onTogglePane:function(){setPane(!pane)},paneOpen:pane})),
+      h(U.AppSpaceHeader,{onToggleSidebar:function(){setCol(!col)},sidebarCollapsed:col,canBack:true,canForward:false,onBack:function(){},onForward:function(){},tabs:tabs,activeTabId:act,onSelectTab:setAct,focusMode:focus,onToggleFocus:function(){setFocus(!focus)},onTogglePane:function(){setPane(!pane)},paneOpen:pane})),
     h('div',{style:{border:'1px solid var(--ex-line)',borderRadius:14,overflow:'hidden'}},
-      h(U.TopBar,{onBack:function(){},backLabel:'Voltar para PPSA 2025',alwaysShowBack:true,autoCheck:auto,onAutoCheckChange:setAuto})));
+      h(U.TopBar,{canBack:true,canForward:false,onBack:function(){},onForward:function(){},onTogglePane:function(){setPane(!pane)},paneOpen:pane})));
 }
 ReactDOM.createRoot(document.getElementById('r')).render(h(Demo));
 </script>
