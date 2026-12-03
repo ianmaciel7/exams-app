@@ -2,3 +2,6 @@
 .graf/
 .tmp/
 
+
+# Retired 2026-12-03 (moved to docs/references/design/grok-bot-character/motion-film/); only local Open Artifact daemon state remains here.
+artifacts/motion/
