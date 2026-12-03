@@ -14,147 +14,50 @@
 <helmet>
 <style>
 body{margin:0}
-.xa{font-family:var(--ex-font);color:var(--ex-text);position:relative;overflow:hidden;box-sizing:border-box;background:var(--ex-surface)}
-.xa *{box-sizing:border-box}.xa h1,.xa h2,.xa p{margin:0}
-.xa .app{position:absolute;inset:0;background:var(--ex-surface);border-radius:0;display:grid;grid-template-columns:var(--ex-sidebar-w,320px) 1fr;overflow:hidden}
-.xa.ph .app{inset:0;border-radius:0;display:block}
-.xa .side{background:var(--ex-surface-2);display:flex;flex-direction:column;border-right:1px solid var(--ex-line);min-height:0}
-.xa .brand{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 6px 20px;font-weight:650;font-size:16px}
-.xa .cap{font-size:12px;font-weight:600;color:var(--ex-text-2);text-transform:uppercase;letter-spacing:.06em;padding:10px 20px 6px}
-.xa .list>div{min-width:0}.xa .cards>*{min-width:0}
-.xa .list{padding:0 10px;display:grid;grid-template-columns:minmax(0,1fr);gap:2px;align-content:start;overflow:auto;flex:1}
-.xa .rowmeta{display:block;font-size:12.5px;color:var(--ex-text-2);padding:0 12px 6px 64px;margin-top:-4px}
-.xa .main:focus{outline:none}
-.xa .main{display:flex;flex-direction:column;min-width:0;min-height:0;position:relative;height:100%;background:var(--ex-surface)}
-.xa .top{display:flex;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid var(--ex-line);min-height:68px}
-.xa .top h1{font-size:17px;font-weight:650;line-height:1.2;min-width:0;flex:1}
-.xa .tops{margin-left:auto}
-.xa .top h1 span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.xa .top h1 small{display:block;font-size:12.5px;font-weight:450;color:var(--ex-text-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.xa .back{display:none}
-.xa .back-always{display:block}
-.xa.ph .back{display:block}
-.xa .eh-wrap{max-width:calc(var(--ex-content-max,760px) + 48px);margin:0 auto;padding:24px 48px 0}
-.xa.ph .eh-wrap{padding:16px 16px 0}
-.xa .stage{flex:1;overflow:auto;min-height:0}
-.xa .ql{max-width:calc(var(--ex-content-max,760px) + 48px);margin:0 auto;padding:4px 48px 24px}
-.xa.ph .ql{padding:0 16px 16px}
-.xa .range{max-width:calc(var(--ex-content-max,760px) + 48px);margin:0 auto;padding:14px 48px 0;font-size:13px;color:var(--ex-text-2)}
-.xa.ph .range{padding:12px 16px 0}
-.xa .foot{max-width:calc(var(--ex-content-max,760px) + 48px);margin:0 auto;padding:0 48px 32px;border-top:1px solid var(--ex-line)}
-.xa.ph .foot{padding:0 16px 24px}
-.xa.ph .ex-q::before{left:-10px}
-.xa.ph .ex-q .ex-opt-row{gap:var(--ex-1)}
-.xa.ph .ex-q .ex-opt-elim{position:static;width:32px;padding-right:0}
-.xa .stage:focus{outline:none}
-.xa .navp{position:absolute;inset:0;z-index:5;display:grid;place-items:start center;padding:76px 16px 16px;background:rgba(0,0,0,.28);overflow:auto}
-.xa .navp .box{width:min(100%,460px);display:grid;gap:12px}
-.xa .hero{flex:1;display:grid;place-content:center;justify-items:center;text-align:center;gap:10px;padding:24px}
-.xa .hero p{color:var(--ex-text-2);max-width:360px;line-height:1.5}
-.xa .cards{grid-template-columns:minmax(0,1fr);display:grid;gap:8px;margin-top:14px;width:min(100%,420px);text-align:left}
-.xa.ph .side,.xa.ph .main{position:absolute;inset:0;transition:transform .45s var(--ex-ease-out,cubic-bezier(.22,1,.36,1))}
-.xa.ph .side{border:0;background:var(--ex-surface)}
-.xa.ph .main{transform:translateX(100%)}
-.xa.ph.reading .main{transform:none}
-.xa.ph.reading .side{transform:translateX(-24%)}
-.xa.ph:not(.reading) .main{pointer-events:none}
-.xa.ph .hero{display:none}
-@media (max-width:900px){
-.xa .app{inset:0;border-radius:0;display:block}.xa .back{display:block}
-.xa .side,.xa .main{position:absolute;inset:0;transition:transform .45s var(--ex-ease-out,cubic-bezier(.22,1,.36,1))}
-.xa .side{border:0;background:var(--ex-surface)}
-.xa .main:focus{outline:none}
-.xa .main{transform:translateX(100%)}
-.xa.reading .main{transform:none}
-.xa.reading .side{transform:translateX(-24%)}
-.xa:not(.reading) .main{pointer-events:none}
-.xa .hero{display:none}
-.xa .top{padding:10px 12px;flex-wrap:wrap;row-gap:6px}
-.xa .top h1{order:10;flex:1 1 100%}
-.xa .eh-wrap{padding:16px 16px 0}
-.xa .ql{padding:0 16px 16px}
-.xa .range{padding:12px 16px 0}
-.xa .foot{padding:0 16px 24px}
-}
-@media (prefers-reduced-motion:reduce){.xa *{transition-duration:.01ms!important}}
 </style>
 </helmet>
-<div class="xa {{cls}}" style="width:{{w}};height:{{h}}">
-  <div class="app">
-    <aside class="side">
-      <div class="brand">Exams
-        <x-import component-from-global-scope="ExamsUI.ThemeToggle"></x-import>
-      </div>
-      <h2 class="cap" id="xa-cap">Concursos</h2>
-      <nav class="list" aria-labelledby="xa-cap">
-        <sc-for list="{{exams}}" as="e" hint-placeholder-count="2">
-          <div>
-            <x-import component-from-global-scope="ExamsUI.ExamRow" title="{{e.name}}" meta="{{e.sub}}" color="{{e.color}}" selected="{{e.sel}}" on-click="{{e.open}}"></x-import>
-            <span class="rowmeta">{{e.prog}}</span>
-          </div>
-        </sc-for>
-      </nav>
-    </aside>
-    <section class="main" tabindex="-1" onKeyDown="{{onKey}}">
+<div class="ex-shell" data-phone="{{isPhone}}" data-reading="{{isReading}}" style="width:{{w}};height:{{h}}">
+  <div class="ex-shell-app">
+    <x-import component-from-global-scope="ExamsUI.Sidebar" items="{{exams}}"></x-import>
+    <section class="ex-shell-main" tabindex="-1" onKeyDown="{{onKey}}">
       <sc-if value="{{showHero}}" hint-placeholder-val="{{ true }}">
-        <div class="hero">
-          <x-import component-from-global-scope="ExamsUI.ExamMark" color="var(--ex-violet)" size="{{heroSize}}"></x-import>
-          <h1>Escolha um concurso</h1>
-          <p>Selecione uma prova para resolver as questões originais.</p>
-          <div class="cards">
-            <sc-for list="{{exams}}" as="e" hint-placeholder-count="2">
-              <x-import component-from-global-scope="ExamsUI.ExamRow" title="{{e.name}}" meta="{{e.cargo}}" color="{{e.color}}" on-click="{{e.open}}"></x-import>
-            </sc-for>
-          </div>
-        </div>
+        <x-import component-from-global-scope="ExamsUI.EmptyState" items="{{exams}}" mark-size="{{heroSize}}"></x-import>
       </sc-if>
       <sc-if value="{{showExam}}" hint-placeholder-val="{{ false }}">
-        <div class="top">
-          <div class="back"><x-import component-from-global-scope="ExamsUI.Button" variant="icon" aria-label="Voltar aos concursos" on-click="{{goBack}}">←</x-import></div>
-          <x-import component-from-global-scope="ExamsUI.ExamMark" color="{{cur.color}}" size="{{markSize}}"></x-import>
-          <h1><span>{{cur.name}}</span><small>{{cur.meta}}</small></h1>
-          <div class="tops"><x-import component-from-global-scope="ExamsUI.Switch" checked="{{auto}}" on-change="{{setAuto}}"></x-import></div>
-          <div id="xa-qbtn"><x-import component-from-global-scope="ExamsUI.Button" variant="secondary" expanded="{{gridOpen}}" on-click="{{toggleGrid}}">Questões</x-import></div>
-        </div>
-        <div class="stage" id="exstage" tabindex="-1">
-          <div class="range" aria-live="polite">{{rangeLabel}}</div>
+        <x-import component-from-global-scope="ExamsUI.TopBar" title="{{cur.name}}" subtitle="{{cur.meta}}" mark-color="{{cur.color}}" mark-size="{{markSize}}" on-back="{{goBack}}" back-label="Voltar aos concursos" auto-check="{{auto}}" on-auto-check-change="{{setAuto}}" nav-open="{{gridOpen}}" on-toggle-nav="{{toggleGrid}}" nav-button-id="xa-qbtn"></x-import>
+        <div class="ex-stage" id="exstage" tabindex="-1">
+          <div class="ex-stage-range" aria-live="polite">{{rangeLabel}}</div>
           <x-import component-from-global-scope="ExamsUI.Pagination" page="{{pageNum}}" page-count="{{pageCount}}" on-change="{{goPage}}" label="Paginação de questões (topo)"></x-import>
-          <div class="ql" id="exlist">
+          <div class="ex-stage-ql" id="exlist">
             <sc-for list="{{cards}}" as="c" hint-placeholder-count="1">
               <x-import component-from-global-scope="ExamsUI.Question" id="{{c.dom}}" number="{{c.n}}" position="{{c.position}}" accent-color="{{c.accentColor}}" status="{{c.status}}" trails="{{c.trails}}" resolve-entity="{{resolveEntity}}" on-open-entity="{{openEntity}}" support="{{c.support}}" text="{{c.text}}" images="{{c.images}}" tables="{{c.tables}}" annulled="{{c.annulled}}" options="{{c.options}}" on-pick="{{c.pick}}" on-eliminate="{{c.elim}}" can-respond="{{c.canRespond}}" respond-disabled="{{c.respDisabled}}" on-respond="{{c.respond}}" can-redo="{{c.canRedo}}" on-redo="{{c.redo}}" stats-open="{{c.statsOpen}}" on-toggle-stats="{{c.toggleStats}}" stats="{{c.stats}}" feedback="{{c.feedback}}" focused="{{c.focused}}" on-focus-question="{{c.focus}}"></x-import>
             </sc-for>
           </div>
-          <div class="foot"><x-import component-from-global-scope="ExamsUI.Pagination" page="{{pageNum}}" page-count="{{pageCount}}" on-change="{{goPage}}" summary="{{pageSummary}}" label="Paginação de questões (fim)"></x-import></div>
+          <div class="ex-stage-foot"><x-import component-from-global-scope="ExamsUI.Pagination" page="{{pageNum}}" page-count="{{pageCount}}" on-change="{{goPage}}" summary="{{pageSummary}}" label="Paginação de questões (fim)"></x-import></div>
         </div>
         <sc-if value="{{gridOpen}}" hint-placeholder-val="{{ false }}">
-          <div class="navp"><div class="box">
-            <x-import component-from-global-scope="ExamsUI.ProgressSummary" total="{{st.total}}" correct="{{st.hits}}" incorrect="{{st.miss}}" recorded="{{st.noKey}}" annulled="{{st.annulled}}"></x-import>
-            <x-import component-from-global-scope="ExamsUI.QuestionNavigator" total="{{st.total}}" current="{{curN}}" statuses="{{statuses}}" on-select="{{jumpTo}}" on-close="{{closeGrid}}"></x-import>
-          </div></div>
+          <x-import component-from-global-scope="ExamsUI.NavigatorModal" total="{{st.total}}" current="{{curN}}" correct="{{st.hits}}" incorrect="{{st.miss}}" recorded="{{st.noKey}}" annulled="{{st.annulled}}" statuses="{{statuses}}" on-select="{{jumpTo}}" on-close="{{closeGrid}}"></x-import>
         </sc-if>
       </sc-if>
       <sc-if value="{{entityOpen}}" hint-placeholder-val="{{ false }}">
-        <div class="top">
-          <div class="back-always"><x-import component-from-global-scope="ExamsUI.Button" variant="icon" aria-label="{{entityBackLabel}}" on-click="{{closeEntity}}">←</x-import></div>
-          <h1><span>{{curEntity.name}}</span><small>{{entityMeta}}</small></h1>
-          <div class="tops"><x-import component-from-global-scope="ExamsUI.Switch" checked="{{auto}}" on-change="{{setAuto}}"></x-import></div>
-        </div>
-        <div class="stage" id="exstage" tabindex="-1">
-          <div class="eh-wrap"><x-import component-from-global-scope="ExamsUI.EntityHeader" entity="{{curEntity}}" on-open-entity="{{openEntity}}"></x-import></div>
-          <div class="range" aria-live="polite">{{entityRangeLabel}}</div>
+        <x-import component-from-global-scope="ExamsUI.TopBar" title="{{curEntity.name}}" subtitle="{{entityMeta}}" on-back="{{closeEntity}}" back-label="{{entityBackLabel}}" always-show-back="{{alwaysBack}}" auto-check="{{auto}}" on-auto-check-change="{{setAuto}}"></x-import>
+        <div class="ex-stage" id="exstage" tabindex="-1">
+          <div class="ex-stage-eh"><x-import component-from-global-scope="ExamsUI.EntityHeader" entity="{{curEntity}}" on-open-entity="{{openEntity}}"></x-import></div>
+          <div class="ex-stage-range" aria-live="polite">{{entityRangeLabel}}</div>
           <sc-if value="{{entityHasPages}}" hint-placeholder-val="{{ false }}">
             <x-import component-from-global-scope="ExamsUI.Pagination" page="{{entityPageNum}}" page-count="{{entityPageCount}}" on-change="{{goEntityPage}}" label="Paginação de questões (topo)"></x-import>
           </sc-if>
-          <div class="ql" id="exlist">
+          <div class="ex-stage-ql" id="exlist">
             <sc-for list="{{entityCards}}" as="c" hint-placeholder-count="1">
               <x-import component-from-global-scope="ExamsUI.Question" id="{{c.dom}}" number="{{c.n}}" position="{{c.position}}" accent-color="{{c.accentColor}}" status="{{c.status}}" trails="{{c.trails}}" resolve-entity="{{resolveEntity}}" on-open-entity="{{openEntity}}" support="{{c.support}}" text="{{c.text}}" images="{{c.images}}" tables="{{c.tables}}" annulled="{{c.annulled}}" options="{{c.options}}" on-pick="{{c.pick}}" on-eliminate="{{c.elim}}" can-respond="{{c.canRespond}}" respond-disabled="{{c.respDisabled}}" on-respond="{{c.respond}}" can-redo="{{c.canRedo}}" on-redo="{{c.redo}}" stats-open="{{c.statsOpen}}" on-toggle-stats="{{c.toggleStats}}" stats="{{c.stats}}" feedback="{{c.feedback}}" focused="{{c.focused}}" on-focus-question="{{c.focus}}"></x-import>
             </sc-for>
           </div>
           <sc-if value="{{entityHasPages}}" hint-placeholder-val="{{ false }}">
-            <div class="foot"><x-import component-from-global-scope="ExamsUI.Pagination" page="{{entityPageNum}}" page-count="{{entityPageCount}}" on-change="{{goEntityPage}}" summary="{{entityPageSummary}}" label="Paginação de questões (fim)"></x-import></div>
+            <div class="ex-stage-foot"><x-import component-from-global-scope="ExamsUI.Pagination" page="{{entityPageNum}}" page-count="{{entityPageCount}}" on-change="{{goEntityPage}}" summary="{{entityPageSummary}}" label="Paginação de questões (fim)"></x-import></div>
           </sc-if>
         </div>
       </sc-if>
+      <x-import component-from-global-scope="ExamsUI.BackToTop" target="#exstage"></x-import>
     </section>
   </div>
 </div>
@@ -288,11 +191,11 @@ class Component extends DCLogic {
     });
     const prevEnt = entityStack.length > 1 && EN ? EN.resolve(entityStack[entityStack.length - 2]) : null;
     const out = {
-      exams, reading, showExam, entityOpen, showHero: !reading && !entityOpen, heroSize: 88, markSize: 40,
-      cls: (phone ? 'ph' : '') + (((reading || entityOpen) && this.gv('mobileReading', true)) ? ' reading' : ''),
+      exams, reading, showExam, entityOpen, showHero: !reading && !entityOpen, heroSize: 88, markSize: 40, alwaysBack: true,
+      isPhone: phone ? 'true' : '', isReading: ((reading || entityOpen) && this.gv('mobileReading', true)) ? 'true' : '',
       w: Number(this.props.w) ? Number(this.props.w) + 'px' : '100%', h: Number(this.props.h) ? Number(this.props.h) + 'px' : '100vh',
       goBack: () => { this.saveScroll(false); this.setState({ mobileReading: false }); },
-      toggleGrid: () => { if (gridOpen) closeGrid(); else { this.setState({ grid: true }); setTimeout(() => { const i = document.querySelector('.navp input, .navp button'); if (i) i.focus(); }, 80); } }, closeGrid,
+      toggleGrid: () => { if (gridOpen) closeGrid(); else { this.setState({ grid: true }); setTimeout(() => { const i = document.querySelector('.ex-navmodal input, .ex-navmodal button'); if (i) i.focus(); }, 80); } }, closeGrid,
       setAuto: (v) => this.upd({ auto: !!v }), auto, gridOpen,
       resolveEntity: EN ? EN.resolve : null, openEntity, closeEntity,
       curEntity: curEntity || { name: '', type: '', props: [], relations: [], count: 0 },
