@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 16900,
+  "y": 1520,
+  "size": "large",
+  "wrap": 950,
+  "text": "**Original source collection**\n- Workspace components and Ladle stories\n- Compact menus and shared styles\n- Tabs, side panels and object icons\n- Flashcard components when present\n- old-4 measured design contract\n\nOriginal files: research/12-history-previews/selected-historical-design\nHistorical reference, not product requirements.",
+  "color": "ink",
+  "by": "agent"
+}

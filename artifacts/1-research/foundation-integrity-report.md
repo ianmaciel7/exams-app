@@ -25,7 +25,26 @@ Baseline: `.foundation-backups/inventario-acervo-20261204.csv` (8,380 files). Cu
 | `history/` | 1,988 | 1,988 | identical |
 | **Total** | **8,380** | **12,332** | 0 removed, 1 changed, 3,952 added |
 
-`project/` remains an empty directory; Git does not track it. No physical reorganization into the proposed `research/01-…13-…` tree has been made. The move map and owner approval required by requirement 05 are still pending.
+`project/` remains an empty directory; Git does not track it.
+
+### Physical reorganization (owner request, 2026-12-04)
+
+After this inventory, the owner asked that only the new organization remain. The 4,958 files of `archive-recovered/` and the 33 of `grok-bot/` were moved into `research/NN-…/`, numbered like the boards. After the move every file had the same SHA-256 as before, and both old folders are gone. [`research/01-index/move-map-20261204.csv`](research/01-index/move-map-20261204.csv) lists every old path, new path and hash, so the move can be reversed.
+
+| Destination | Files |
+|---|---:|
+| `01-index/` | 16 + move map |
+| `03-learning-assessment/` | 189 |
+| `04-knowledge-workspace/` | 426 |
+| `05-ai-native-products/` | 31 |
+| `06-app-shell-navigation/` | 93 |
+| `07-components-interaction/` | 62 |
+| `08-visual-foundations-brand/` | 68 |
+| `09-motion-animation/` | 40 |
+| `10-design-systems-source-kits/` | 3,869 |
+| `12-history-previews/` | 197 |
+
+The 14 thematic-board elements that cited `archive-recovered/` paths were rewritten through the native data API, which recorded the change in each board's `history/`. `scripts/foundation-migrate.mjs` now reads `research/01-index/historical-indexes/research-final-index.json`. Paths written inside the moved historical files, and the original board's own text, still use the old layout.
 
 ## Board dependencies
 
@@ -78,7 +97,7 @@ I opened every board in a 1600 × 1000 browser viewport on the local service and
 ## Documentation links and commands
 
 - Project-authored Markdown (`README.md`, `CONTRIBUTING.md`, `SECURITY.md`, `artifacts/1-research/README.md`, `boards/README.md`, `research-reference-catalog.md`, `.serena/memories/MEMORY.md`): 17 relative links, none broken. The 34 external links were not fetched.
-- Recovered historical docs under `archive-recovered/` and `grok-bot/`: 163 of 321 relative links point to files that are absent, in 26 files (98 in `obsidian-deep`). These files are unchanged from the baseline, so the links were already broken; they reflect a partial recovery, not a regression. The list is in the ignored `.foundation-backups/archive-broken-relative-links-20261204.csv`.
+- Recovered historical docs (formerly under `archive-recovered/` and `grok-bot/`, now in `research/`): 163 of 321 relative links point to files that are absent, in 26 files (98 in `obsidian-deep`). These files are unchanged from the baseline, so the links were already broken; they reflect a partial recovery, not a regression. The list is in the ignored `.foundation-backups/archive-broken-relative-links-20261204.csv`.
 - Fixed in this change: two commands in `scripts/README.md` had lost their leading `` `n`` (a PowerShell escape had turned it into a line break), and `boards/README.md` had two artifact IDs whose leading `a` had become a control character.
 - `foundation-layout.mjs` and `foundation-relayout.mjs` crash with a Node path error when run without arguments, instead of printing usage. Both scripts, and the checker helper, hard-code the Open Artifact 0.17.0 CLI path inside the Codex plugin cache. The relayout script needs the `open-artifact://artifact/<id>` URL form; the `http://127.0.0.1:4800/a/<id>` form returns `not_found`.
 
@@ -86,6 +105,6 @@ I opened every board in a 1600 × 1000 browser viewport on the local service and
 
 1. Owner visual review at detail zoom of each board, including the blank HTML embeds and the four oversized boards, which need a second layout pass or a split.
 2. Export test for at least one board.
-3. Physical reorganization of unmanaged `archive-recovered/` and `grok-bot/` into the proposed taxonomy, with a reversible move map, only after owner approval.
+3. Owner decision on the original board `art_0mx7t708o0bf8ebfe2a515cbc`: delete it, now that its content is in the thematic boards, or keep it as an archive.
 4. Project fields Priority, Stage, Size and Approval, which need configuration by the owner.
 5. Contest-document gaps listed in [contest-documents-audit.md](contest-documents-audit.md).

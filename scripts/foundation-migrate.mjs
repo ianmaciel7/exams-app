@@ -103,7 +103,7 @@ function readSource() {
   });
 }
 function selection(sections) {
-  const index = JSON.parse(readFileSync(join(root, 'archive-recovered', 'research-final-index.json'), 'utf8'));
+  const index = JSON.parse(readFileSync(join(root, 'research', '01-index', 'historical-indexes', 'research-final-index.json'), 'utf8'));
   const found = index.sections.filter(s => sections.includes(s.id));
   if (found.length !== sections.length) throw new Error('Source sections missing or duplicated.');
   const ids = found.flatMap(s => [s.id, ...s.elements]);

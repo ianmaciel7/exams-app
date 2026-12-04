@@ -8,12 +8,15 @@ This is the shared research root for [Foundation #246](https://github.com/ianmac
 - [Additional reference catalog](research-reference-catalog.md): unverified research leads from the updated issue, not approved implementation scope.
 - [Contest documents audit](contest-documents-audit.md): metadata-only audit of the 177 DATAPREV and PPSA PDFs, with gaps and privacy notes.
 - [Foundation integrity report](foundation-integrity-report.md): before/after inventory, board dependencies, native checks, visual review and remaining gaps.
-- `archive-recovered/`: recovered source material, screenshots, kits, previews and indexes; classification and licenses remain under review.
-- `grok-bot/`: Grok Bot research sources.
+- `research/`: source files, organized with the same two-digit numbering as the boards. Each folder groups material by product, then by collection (`visual-reference/`, `coverage-expansion/`, `historical-references/` and so on). Licenses remain under review.
+  - `01-index/`: `historical-indexes/` (the former root indexes), `provenance/`, `collections/` (collection-level manifests) and [`move-map-20261204.csv`](research/01-index/move-map-20261204.csv), which lists the old path, new path and SHA-256 of each of the 4,991 moved files.
+  - `03-learning-assessment/` to `12-history-previews/`: material for the board with the same number. Boards 02, 11 and 13 have no source files; the contest PDFs stay outside the repository.
 - `boards/`: the master index and thematic boards. The original `.artifact.json`, `_agent/`, `_blobs/`, `db/` and `history/` are runtime-managed; preserve their integrity and use native operations for managed writes.
 - `project/` was empty in the baseline inventory; its purpose has not been confirmed. Do not remove it by inference.
 
-The indexes in `archive-recovered/` are historical starting points, not proof of completeness. On 2026-12-04, `research-final-index.json` listed 133 sections and 1,017 distinct stored IDs; 65 stored IDs did not appear in those fields, which did not establish they were orphaned. The thematic index listed 11 boards and 35 source records; the old relative paths were absent at this root, but a file with the recorded name and SHA-256 was located for each record.
+On 2026-12-04 the former `archive-recovered/` (4,958 files) and `grok-bot/` (33 files) were moved into `research/`. Every file kept its bytes (SHA-256 checked after the move), and the 14 board elements that cited the old paths were updated with native writes. Paths inside the moved historical files still use the old layout; resolve them with the move map.
+
+The indexes in `research/01-index/historical-indexes/` are historical starting points, not proof of completeness. On 2026-12-04, `research-final-index.json` listed 133 sections and 1,017 distinct stored IDs; 65 stored IDs did not appear in those fields, which did not establish they were orphaned. The thematic index listed 11 boards and 35 source records; the old relative paths were absent at this root, but a file with the recorded name and SHA-256 was located for each record.
 
 ## Baseline and backup
 
