@@ -6,6 +6,7 @@ This is the shared research root for [Foundation #246](https://github.com/ianmac
 
 - [Local master index](http://127.0.0.1:4800/a/art_0mx99a9y93f0426421bc3e593) and [board migration map](boards/README.md). Local links require the Open Artifact service and are not public links.
 - [Additional reference catalog](research-reference-catalog.md): unverified research leads from the updated issue, not approved implementation scope.
+- [Contest documents audit](contest-documents-audit.md): metadata-only audit of the 177 DATAPREV and PPSA PDFs, with gaps and privacy notes.
 - `archive-recovered/`: recovered source material, screenshots, kits, previews and indexes; classification and licenses remain under review.
 - `grok-bot/`: Grok Bot research sources.
 - `boards/`: the master index and thematic boards. The original `.artifact.json`, `_agent/`, `_blobs/`, `db/` and `history/` are runtime-managed; preserve their integrity and use native operations for managed writes.
