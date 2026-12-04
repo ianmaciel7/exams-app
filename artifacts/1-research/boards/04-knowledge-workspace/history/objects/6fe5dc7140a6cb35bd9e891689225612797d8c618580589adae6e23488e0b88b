@@ -1,0 +1,14 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 4404,
+  "y": 615,
+  "w": 490,
+  "h": 280,
+  "color": "white",
+  "stroke": "ink",
+  "text": "**Daily note with related objects**\nIndependent screenshot · 2024\n\nDaily note and contextual query panels side by side.\n\n[Open original screenshot](https://miro.medium.com/v2/resize%3Afit%3A1400/1%2AqObil2jKZIevHCxGfacvBA.png)\n[Source and context](https://francescod.medium.com/this-note-taking-app-is-better-looking-than-notion-object-based-450d46b3f7de)",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

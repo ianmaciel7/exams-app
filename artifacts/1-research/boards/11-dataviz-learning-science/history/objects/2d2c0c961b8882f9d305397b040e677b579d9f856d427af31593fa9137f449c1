@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 2085,
+  "y": 700,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Revisit weak areas",
+  "color": "blue",
+  "textAlign": "center",
+  "by": "agent"
+}

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T18:25:42.771Z",
+  "at": "2026-12-04T18:51:33.780Z",
   "client": "814e4a1eacbde1ef",
   "context": {
     "viewer": {
@@ -13,6 +13,39 @@
       "h": 14020,
       "zoom": 0.05
     },
-    "claim": "c34t65te"
+    "claim": "c34t65te",
+    "issues": [
+      {
+        "kind": "sticking_out",
+        "id": "e791",
+        "section": "e769",
+        "by": 377
+      },
+      {
+        "kind": "words_covered",
+        "id": "e984",
+        "by": "e986",
+        "hidden": 1
+      },
+      {
+        "kind": "words_covered",
+        "id": "e986",
+        "by": "e989",
+        "hidden": 1
+      },
+      {
+        "kind": "words_covered",
+        "id": "e790",
+        "by": "e792",
+        "hidden": 0.71
+      },
+      {
+        "kind": "words_covered",
+        "id": "e792",
+        "by": "e794",
+        "hidden": 0.71
+      }
+    ],
+    "issuesMore": 2
   }
 }

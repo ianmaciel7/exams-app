@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 13650,
+  "y": 600,
+  "w": 2450,
+  "h": 400,
+  "color": "purple",
+  "textAlign": "left",
+  "size": "large",
+  "text": "**Design foundations**\nDesign system practice, application examples, agent-ready completeness, identity before palette, visual hierarchy.",
+  "by": "agent"
+}

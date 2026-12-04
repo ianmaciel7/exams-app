@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 14860,
+  "y": 34631,
+  "w": 3320,
+  "h": 1030,
+  "html": "<style>body{margin:28px;color:#242424;background:#fff;font:25px system-ui}h1{font-size:44px;margin:0 0 12px}h2{font-size:30px;margin:20px 0 10px}.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:14px}.sw{height:95px;border:1px solid #bbb;border-radius:8px}b{display:block;font:21px monospace;margin-top:8px}p{line-height:1.35;margin:14px 0}small{font-size:19px;color:#555;overflow-wrap:anywhere}</style><h1>NotebookLM | Foundations</h1><p>Source-based learning, quizzes and flashcards; exact product tokens not verified.</p><h2>Publisher illustration</h2><div class=\"grid\"><div><div class=\"sw\" style=\"background:#FFFFFF\"></div><b>#FFFFFF</b></div><div><div class=\"sw\" style=\"background:#3D3D3D\"></div><b>#3D3D3D</b></div><div><div class=\"sw\" style=\"background:#E2E2E2\"></div><b>#E2E2E2</b></div><div><div class=\"sw\" style=\"background:#929292\"></div><b>#929292</b></div><div><div class=\"sw\" style=\"background:#4259FF\"></div><b>#4259FF</b></div><div><div class=\"sw\" style=\"background:#6071D0\"></div><b>#6071D0</b></div><div><div class=\"sw\" style=\"background:#A3B2FF\"></div><b>#A3B2FF</b></div><div><div class=\"sw\" style=\"background:#7483F7\"></div><b>#7483F7</b></div></div><small>Observed image pixels | https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-app-quizzes-flashcards/</small><p><small>Reference scope: visual evidence, components and interaction states in the adjoining gallery. Not the approved Exams App design system.</small></p>",
+  "by": "agent"
+}

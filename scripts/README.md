@@ -14,3 +14,7 @@ The script does not delete, move or deduplicate originals. A failure after image
 
 
 ode scripts/foundation-relayout.mjs <map.csv> <artifact-url> apply|revert: set element coordinates from a map of old and new positions. It skips any element whose current position differs from the expected one, so user edits are not overwritten.
+
+
+
+ode scripts/foundation-layout.mjs <board-dir> <out.csv> [maxRowWidth] [gap]: read-only planner that writes a position map for `foundation-relayout.mjs`.

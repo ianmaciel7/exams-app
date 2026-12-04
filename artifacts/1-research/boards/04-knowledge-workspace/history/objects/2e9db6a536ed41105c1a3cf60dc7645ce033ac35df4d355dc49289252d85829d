@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 100,
+  "y": 33928,
+  "text": "bases-map-places",
+  "size": "body",
+  "color": "ink",
+  "wrap": 3380,
+  "by": "agent"
+}

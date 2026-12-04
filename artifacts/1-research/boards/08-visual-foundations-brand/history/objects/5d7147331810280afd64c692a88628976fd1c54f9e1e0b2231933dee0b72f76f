@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 14510,
+  "y": 16014,
+  "size": "body",
+  "color": "ink",
+  "text": "6 frames | 1100 ms cycle | Quiet blinking / breathing",
+  "wrap": 1650,
+  "by": "agent"
+}

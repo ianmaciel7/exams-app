@@ -1,0 +1,14 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 15404,
+  "y": 29996,
+  "w": 490,
+  "h": 280,
+  "color": "white",
+  "stroke": "ink",
+  "text": "**Table and database toolbar**\nOfficial documentation\n\nProperties, rows, view actions and compact information hierarchy.\n\n[Source and context](https://www.notion.com/help/tables)",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

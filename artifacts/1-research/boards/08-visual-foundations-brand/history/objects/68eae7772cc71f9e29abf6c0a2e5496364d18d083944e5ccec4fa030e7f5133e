@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 11100,
+  "y": 10478,
+  "w": 3200,
+  "h": 550,
+  "html": "<style>body{margin:24px;background:white;color:#222;font:24px system-ui}h1{font-size:38px;margin:0 0 10px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}b{display:block;font:22px monospace;margin-top:8px}p{font-size:22px}</style><h1>Shadcn Ui</h1><p>UI example</p><div class=\"grid\"><div><div style=\"height:96px;background:#FAFAFA;border:1px solid #aaa5;border-radius:8px\"></div><b>#FAFAFA</b></div><div><div style=\"height:96px;background:#C7C7C9;border:1px solid #aaa5;border-radius:8px\"></div><b>#C7C7C9</b></div><div><div style=\"height:96px;background:#E3E3E4;border:1px solid #aaa5;border-radius:8px\"></div><b>#E3E3E4</b></div><div><div style=\"height:96px;background:#97909A;border:1px solid #aaa5;border-radius:8px\"></div><b>#97909A</b></div></div><p>Source: sidebar-demo-light.png</p>",
+  "by": "agent"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 92,
+  "y": 2970,
+  "w": 570,
+  "h": 330,
+  "color": "blue",
+  "textAlign": "left",
+  "text": "**Notion · context while browsing**\n\nVerified: database pages can open in side peek, center peek, or full page.\n\nOpportunity: compare how a detail view preserves the surrounding list.\n\n[Official documentation](https://www.notion.com/help/views-filters-and-sorts)",
+  "by": "agent"
+}

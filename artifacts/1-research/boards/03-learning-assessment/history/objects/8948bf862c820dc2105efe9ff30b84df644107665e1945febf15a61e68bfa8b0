@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 100,
+  "y": 32050,
+  "w": 8000,
+  "h": 720,
+  "html": "<style>body{font:24px system-ui;margin:20px;color:#222;background:#fff}h2{font-size:30px}.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:16px}.sw{height:84px;border:1px solid #aaa;border-radius:7px}b{display:block;font:21px monospace;margin-top:7px}small{color:#555;font-size:18px}</style><h2>Color references</h2><div class=\"grid\"><div><div class=\"sw\" style=\"background:#FFFFFF\"></div><b>#FFFFFF</b></div><div><div class=\"sw\" style=\"background:#000000\"></div><b>#000000</b></div><div><div class=\"sw\" style=\"background:#D1EAFE\"></div><b>#D1EAFE</b></div><div><div class=\"sw\" style=\"background:#C0C0C0\"></div><b>#C0C0C0</b></div><div><div class=\"sw\" style=\"background:#3186FF\"></div><b>#3186FF</b></div><div><div class=\"sw\" style=\"background:#FFACC2\"></div><b>#FFACC2</b></div><div><div class=\"sw\" style=\"background:#84B6FF\"></div><b>#84B6FF</b></div><div><div class=\"sw\" style=\"background:#B1D1FF\"></div><b>#B1D1FF</b></div></div><p>Sampled pixels from Publisher preview gemini</p><small>Exact roles, contrast contracts, dark theme and source CSS are not inferred.</small>",
+  "by": "agent"
+}

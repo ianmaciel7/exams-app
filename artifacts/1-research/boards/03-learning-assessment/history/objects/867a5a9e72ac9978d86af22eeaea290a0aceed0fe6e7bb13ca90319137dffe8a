@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 8540,
+  "y": 17830,
+  "size": "large",
+  "wrap": 8000,
+  "text": "Official home screenshots; colors sampled from the published UI. Not official CSS tokens.",
+  "color": "ink",
+  "by": "agent"
+}

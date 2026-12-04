@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 3610,
+  "y": 15167,
+  "text": "status-bar-desktop",
+  "size": "body",
+  "color": "ink",
+  "wrap": 3380,
+  "by": "agent"
+}

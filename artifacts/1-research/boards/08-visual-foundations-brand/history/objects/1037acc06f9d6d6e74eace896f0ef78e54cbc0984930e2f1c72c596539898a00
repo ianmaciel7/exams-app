@@ -1,0 +1,11 @@
+{
+  "type": "note",
+  "x": 12702,
+  "y": 2080,
+  "w": 460,
+  "h": 696,
+  "color": "blue",
+  "size": "body",
+  "text": "**26. AI-Native Interface**\n\n- Agent Identity\n- Agent Presence\n- Agent Creation\n- Agent Customization\n- Agent Profile\n- Agent Navigation\n- Agent Status Indicators\n- Agent Activity Timeline\n- Agent Activity Preview\n- Agent Task Progress\n- Agent Notifications\n- Agent Memory Interface\n- Agent Routines\n- Agent Permissions\n- Agent Approval Requests\n- Tool Execution Feedback\n- Human-in-the-loop\n- Error and Retry Patterns\n- Cancellation Patterns\n- Multi-agent Interface\n- Group Conversations\n\nInvestigar a existência e a apresentação visual\nde cada padrão no produto real.",
+  "tilt": 0
+}

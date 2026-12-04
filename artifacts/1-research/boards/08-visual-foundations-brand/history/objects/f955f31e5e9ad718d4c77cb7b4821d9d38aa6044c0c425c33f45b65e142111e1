@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 17160,
+  "y": 17094,
+  "size": "body",
+  "color": "ink",
+  "text": "5 frames | 840 ms cycle | Anticipate, lift, settle",
+  "wrap": 1650,
+  "by": "agent"
+}
