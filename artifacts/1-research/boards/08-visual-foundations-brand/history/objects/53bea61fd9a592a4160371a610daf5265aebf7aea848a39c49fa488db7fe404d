@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 25370,
+  "y": 27828,
+  "w": 3200,
+  "h": 550,
+  "html": "<style>body{margin:24px;background:white;color:#222;font:24px system-ui}h1{font-size:38px;margin:0 0 10px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}b{display:block;font:22px monospace;margin-top:8px}p{font-size:22px}</style><h1>Excalidraw</h1><p>UI example</p><div class=\"grid\"><div><div style=\"height:96px;background:#FFFFFF;border:1px solid #aaa5;border-radius:8px\"></div><b>#FFFFFF</b></div><div><div style=\"height:96px;background:#0D0D0F;border:1px solid #aaa5;border-radius:8px\"></div><b>#0D0D0F</b></div><div><div style=\"height:96px;background:#ECE8E4;border:1px solid #aaa5;border-radius:8px\"></div><b>#ECE8E4</b></div><div><div style=\"height:96px;background:#CDDDE5;border:1px solid #aaa5;border-radius:8px\"></div><b>#CDDDE5</b></div><div><div style=\"height:96px;background:#C0F0FF;border:1px solid #aaa5;border-radius:8px\"></div><b>#C0F0FF</b></div><div><div style=\"height:96px;background:#616C74;border:1px solid #aaa5;border-radius:8px\"></div><b>#616C74</b></div><div><div style=\"height:96px;background:#2E3842;border:1px solid #aaa5;border-radius:8px\"></div><b>#2E3842</b></div></div><p>Source: virtual-whiteboard.png</p>",
+  "by": "agent"
+}

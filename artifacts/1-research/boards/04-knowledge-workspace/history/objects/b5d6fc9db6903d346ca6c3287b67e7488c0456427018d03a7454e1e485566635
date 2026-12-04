@@ -1,0 +1,14 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 15124,
+  "y": 29035,
+  "w": 490,
+  "h": 280,
+  "color": "white",
+  "stroke": "ink",
+  "text": "**App Shell and breadcrumbs**\nIndependent screenshot · version unknown\n\nHistorical screenshot of sidebar, page breadcrumb and table toolbar.\n\n[Open original screenshot](https://imagedelivery.net/8B08sdLvw783CQcaKhUoYw/bc8263ff-e52b-4f51-cb64-5087d2e9a400/public)\n[Source and context](https://notionchina.co/guide/new-to-notion/navigate-your-workspace)",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

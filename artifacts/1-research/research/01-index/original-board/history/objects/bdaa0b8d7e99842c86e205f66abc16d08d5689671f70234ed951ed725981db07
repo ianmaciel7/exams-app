@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 2040,
+  "y": 3460,
+  "w": 460,
+  "h": 1104,
+  "color": "purple",
+  "text": "**39. Research Completeness Audit**\n\nAntes de finalizar:\n\n1. Cruzar todos os cards com as fontes do Exams Archive.\n2. Recuperar todas as mídias relacionadas.\n3. Inspecionar as referências profissionais.\n4. Investigar as interfaces reais do Grok Bot.\n5. Investigar cores, fontes, espaçamentos e componentes.\n6. Recuperar todos os exemplos interativos históricos.\n7. Recuperar parâmetros e especificações de animação.\n8. Identificar informações que não foram confirmadas.\n9. Identificar referências adicionais.\n10. Remover duplicações sem perder informações.\n11. Verificar links e dependências.\n12. Apresentar relatório de cobertura da pesquisa.\n\nNão considerar a pesquisa concluída apenas porque\ntodos os cards foram criados.\n\nCada card precisa possuir conteúdo útil, evidência,\nexplicação e fonte identificável.\n\nPreservar a distinção entre:\n\n- Official Grok Bot\n- Professional Motion Studies\n- Independent Implementations\n- Historical Exams App Attempt 01\n- Unverified Hypotheses\n\nNão inventar especificações para preencher lacunas.",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

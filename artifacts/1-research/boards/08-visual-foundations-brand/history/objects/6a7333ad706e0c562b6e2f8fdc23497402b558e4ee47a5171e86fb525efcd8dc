@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 14510,
+  "y": 17094,
+  "size": "body",
+  "color": "ink",
+  "text": "4 frames | 700 ms cycle | Greeting / attention",
+  "wrap": 1650,
+  "by": "agent"
+}

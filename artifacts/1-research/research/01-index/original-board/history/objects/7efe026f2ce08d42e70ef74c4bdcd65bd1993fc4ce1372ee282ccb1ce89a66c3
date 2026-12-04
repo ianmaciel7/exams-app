@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 4865,
+  "y": 28050,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Quiz / flashcards",
+  "color": "green",
+  "textAlign": "center",
+  "by": "agent"
+}

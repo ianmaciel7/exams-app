@@ -1,0 +1,9 @@
+{
+  "type": "arrow",
+  "from": "e381",
+  "to": "e383",
+  "fromSide": "right",
+  "toSide": "left",
+  "color": "ink",
+  "by": "agent"
+}

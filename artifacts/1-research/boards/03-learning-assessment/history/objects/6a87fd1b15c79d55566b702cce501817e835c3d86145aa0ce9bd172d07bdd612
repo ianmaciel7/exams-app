@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 765,
+  "y": 13100,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Create notebook",
+  "color": "purple",
+  "textAlign": "center",
+  "by": "agent"
+}

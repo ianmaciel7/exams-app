@@ -1,0 +1,14 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 14604,
+  "y": 1105,
+  "w": 490,
+  "h": 280,
+  "color": "white",
+  "stroke": "ink",
+  "text": "**Sections and object dashboards**\nOfficial documentation\n\nNavigation pins, sections and dashboard tabs.\n\n[Source and context](https://docs.capacities.io/reference/sections)",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 2025,
+  "y": 29150,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Practice test",
+  "color": "blue",
+  "textAlign": "center",
+  "by": "agent"
+}

@@ -1,0 +1,107 @@
+[
+  [
+    "Gemini Study Notebooks",
+    []
+  ],
+  [
+    "NotebookLM",
+    [
+      {
+        "name": "NotebookLM",
+        "page": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-app-quizzes-flashcards/",
+        "asset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CreateFlashcardsQuizes_NotebookL.width-1200.format-webp.webp",
+        "alt": "NotebookLM select sources screen for creating flashcards and quizzes.",
+        "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\public-visual-references\\notebooklm\\source-01.png",
+        "width": 1200,
+        "height": 675
+      }
+    ]
+  ],
+  [
+    "RemNote",
+    [
+      {
+        "name": "RemNote",
+        "page": "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+        "asset": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2572918669/5943191216e558a5794491947974/Padding%2Bbackground%2Bimage%2B-do%2Bnot%2Btouch-.png?expires=1796330700&signature=5db535585f7124185fb739298def8523c5b9e4d8088ca9b29eaeecc19691080b&req=diUgFMB%2FlYdZUPMW1HO4zT4SjflpxW9Npf0kIwxUzPseM3JfaNf5pTcJ8y8h%0AUF1De35BjOr8olSeUmg%3D%0A",
+        "alt": "The Flashcard Home with Today's Goal cards for due reviews and the streak graph, above the Currently Studying document list.",
+        "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\public-visual-references\\remnote\\source-01.png",
+        "width": 1849,
+        "height": 1583
+      },
+      {
+        "name": "RemNote",
+        "page": "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+        "asset": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2563253132/6fc7f0e97e08db4fc173966714c9/CleanShot+2026-07-24+at+14_49_56%402x.png?expires=1796330700&signature=2a760cf88fed8fcae1d9a3b95350de0ebf9ed6fa814865e983363e77387f1395&req=diUhFct7noBcW%2FMW1HO4zem8PUNwiryucbcuhDhJHomf07s4hET5GkpAvGzG%0AFov7d2srfsakHv8PEFo%3D%0A",
+        "alt": "The weekly graph on the Flashcard Home, one bar per day with markers for the streak goal, daily goal, and stretch goal.",
+        "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\public-visual-references\\remnote\\source-02.png",
+        "width": 556,
+        "height": 480
+      },
+      {
+        "name": "RemNote",
+        "page": "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+        "asset": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2581217809/5d6f39892400bcc311c32872cae8/CleanShot+2026-08-02+at+12_10_19.gif?expires=1796330700&signature=b75d9b992b1674b6d619c4ffb53a89b44872cbf5c94b32d987bee9122aa12c95&req=diUvF8t%2FmolfUPMW1HO4zZdmyP3UFSLrM%2FyD1%2FBx%2Bp70FKnMgsOxhpvBqjLW%0A9WDu5HXXPN3%2FvnzK0%2Bc%3D%0A",
+        "alt": "",
+        "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\public-visual-references\\remnote\\source-03.png",
+        "width": 1200,
+        "height": 489
+      }
+    ]
+  ],
+  [
+    "Quizlet",
+    [],
+    "HTTP Error 403: Forbidden"
+  ],
+  [
+    "Obsidian",
+    []
+  ],
+  [
+    "Notion",
+    [
+      {
+        "name": "Notion",
+        "page": "https://www.notion.com/help/what-is-a-database",
+        "asset": "https://images.ctfassets.net/spoqsaf9291f/2KRCKUbMb1AYfqJUWafwSr/03dfbdd1149dfbc3525543d373925722/Group_158.png?w=3840&q=55&fm=webp",
+        "alt": "Switch between views",
+        "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\public-visual-references\\notion\\source-01.png",
+        "width": 3840,
+        "height": 2400
+      },
+      {
+        "name": "Notion",
+        "page": "https://www.notion.com/help/what-is-a-database",
+        "asset": "https://www.notion.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FNx114VWepoI%2Fmaxresdefault.jpg&w=3840&q=75",
+        "alt": "",
+        "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\public-visual-references\\notion\\source-02.png",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  ],
+  [
+    "TEC Concursos",
+    []
+  ],
+  [
+    "Grok Bot",
+    [
+      {
+        "name": "Grok Bot",
+        "page": "https://x.ai/news/designing-grok-bot",
+        "asset": "https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/custom/grok-marketing-site/images-news-covers-grok-grok-bot-accounting-d12b19cf-a8c63e78.png",
+        "alt": "Cash Applications Bot on its sheet of today\u2019s payments: two invoices matched, one short paid",
+        "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\public-visual-references\\grok-bot\\source-01.png",
+        "width": 2400,
+        "height": 1260
+      }
+    ]
+  ],
+  [
+    "Apple",
+    [],
+    "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  ]
+]

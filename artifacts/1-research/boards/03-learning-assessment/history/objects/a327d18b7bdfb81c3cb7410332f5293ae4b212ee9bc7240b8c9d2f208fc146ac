@@ -1,0 +1,14 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 84,
+  "y": 615,
+  "w": 490,
+  "h": 280,
+  "color": "white",
+  "stroke": "ink",
+  "text": "**Question reader**\nOfficial product screenshot\n\nOfficial example: question metadata, statement, alternatives and answer action.\n\n[Open original screenshot](https://www.qconcursos.com/cdn-cgi/image/width%3D720%2Cquality%3D85%2Cfit%3Dscale-down/https%3A/assets.qconcursos.com/skaldic/assets/home/questoes-objetivas.png)\n[Source and context](https://www.qconcursos.com/)",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

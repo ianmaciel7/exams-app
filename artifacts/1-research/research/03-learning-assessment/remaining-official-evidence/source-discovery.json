@@ -1,0 +1,812 @@
+{
+  "tec": {
+    "url": "https://www.tecconcursos.com.br/blog/noticias/novidades-home-do-tec/",
+    "rows": [
+      [
+        "meta",
+        {
+          "property": "og:image",
+          "content": "https://cdn.tecconcursos.com.br/blog/img/logo-coordenacao.png"
+        }
+      ],
+      [
+        "meta",
+        {
+          "property": "og:image:secure_url",
+          "content": "https://cdn.tecconcursos.com.br/blog/img/logo-coordenacao.png"
+        }
+      ],
+      [
+        "meta",
+        {
+          "property": "og:image:width",
+          "content": "250"
+        }
+      ],
+      [
+        "meta",
+        {
+          "property": "og:image:height",
+          "content": "250"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/img/logotipo_mobile.svg",
+          "alt": "Logotipo TEC Concursos"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/img/logotipo.svg",
+          "alt": "Logotipo TEC Concursos"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/blog/img/logo-coordenacao.png",
+          "alt": "logo tec"
+        }
+      ],
+      [
+        "img",
+        {
+          "alt": "Home do TEC",
+          "src": "https://cdn.tecconcursos.com.br/figuras/4e28107c-0aa6-4289-a6d2-63214050f194"
+        }
+      ],
+      [
+        "img",
+        {
+          "alt": "Home do TEC",
+          "src": "https://cdn.tecconcursos.com.br/figuras/13de653b-c0cc-4f43-a325-2d018d6eb7d2"
+        }
+      ],
+      [
+        "img",
+        {
+          "alt": "Home do TEC",
+          "src": "https://cdn.tecconcursos.com.br/figuras/519f34c0-3e22-487a-90f9-18566b8dbc21"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/figuras/777ad9fc-c3b9-4c7e-8927-b59f2ffc3748",
+          "alt": "foto autor"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/figuras/a8f3dfea-75d4-43be-9032-ba2a40982411",
+          "alt": "Pref Pains"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/figuras/31f88fa5-8d06-43f1-91e8-f8a5318e4e1a",
+          "alt": "Pref Jacutinga (MG)"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/figuras/4d027fe2-a7f6-4423-a1e2-0c5ec4dd434b",
+          "alt": "Pref Itueta"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/figuras/7acb09f1-5c3d-41b7-aa0e-53ba65a38e84",
+          "alt": "Pref Ita\u00fana"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/figuras/8d1c6ac1-e93b-4102-8628-4cb4964923ba",
+          "alt": "DPE RN"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/figuras/ac7d33fb-c877-434c-b16b-124fd095f7b4",
+          "alt": "COFFITO"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/figuras/2eb87920-8d4f-45e1-a3e5-2738b2d5b40b",
+          "alt": "CONFEF"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/figuras/b081f2f2-581e-4294-81fc-8d7a2045e578",
+          "alt": "CREFITO 12"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/img/produtos/pagarme.png",
+          "alt": ""
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/img/social/email20.png",
+          "alt": "envelope"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/img/social/facebook-2-20.png",
+          "alt": "Facebook"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/img/social/instagram20.png",
+          "alt": "Instagram"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://cdn.tecconcursos.com.br/img/social/youtube20.png",
+          "alt": "Youtube"
+        }
+      ]
+    ],
+    "media_urls": []
+  },
+  "tec-tutorial": {
+    "url": "https://promo.tecconcursos.com.br/tutoriais/",
+    "rows": [
+      [
+        "iframe",
+        {
+          "src": "https://www.googletagmanager.com/ns.html?id=GTM-TCNB2MFT"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://promo.tecconcursos.com.br/wp-content/uploads/2025/07/LOGO-AZUL-HORIZONTAL.png",
+          "alt": "TEC Concursos"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://promo.tecconcursos.com.br/wp-content/uploads/2026/10/estudantes-tec.webp",
+          "alt": "Concurseiros estudando com o TEC"
+        }
+      ]
+    ],
+    "media_urls": [
+      "https://www.youtube.com/embed/"
+    ]
+  },
+  "gemini": {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks/",
+    "rows": [
+      [
+        "meta",
+        {
+          "property": "og:image",
+          "content": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Study_notebooks_16x9_thumbnail.width-1300.png"
+        }
+      ],
+      [
+        "iframe",
+        {
+          "src": "https://www.googletagmanager.com/ns.html?id=GTM-TRV24V"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "/static/blogv2/images/super-g-aurora.svg?version=pr20261202-2024",
+          "alt": ""
+        }
+      ],
+      [
+        "source",
+        {
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/media/tts_audio_85441_umbriel_2026_06_25_16_01_28.mp3",
+          "type": "audio/mpeg"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.2e16d0ba.fill-300x300.format-webp.webp",
+          "alt": "",
+          "srcset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.2e16d0ba.fill-600x600.format-webp.webp 600w"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping.2e16d0ba.fill-300x300.format-webp.webp",
+          "alt": "",
+          "srcset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping.2e16d0ba.fill-600x600.format-webp.webp 600w"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.2e16d0ba.fill-300x300.format-webp.webp",
+          "alt": "",
+          "srcset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.2e16d0ba.fill-600x600.format-webp.webp 600w"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_hero_video_poster.2e16d0ba.fill-300x300.format-webp.webp",
+          "alt": "",
+          "srcset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_hero_video_poster.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_hero_video_poster.2e16d0ba.fill-600x600.format-webp.webp 600w"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Connected_apps_-_Soci.2e16d0ba.fill-300x300.format-webp.webp",
+          "alt": "",
+          "srcset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Connected_apps_-_Soci.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Connected_apps_-_Soci.2e16d0ba.fill-600x600.format-webp.webp 600w"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Transfer_socialshare.2e16d0ba.fill-300x300.format-webp.webp",
+          "alt": "",
+          "srcset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Transfer_socialshare.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Transfer_socialshare.2e16d0ba.fill-600x600.format-webp.webp 600w"
+        }
+      ]
+    ],
+    "media_urls": [
+      "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Study_notebooks_16x9_thumbnail.width-1300.png",
+      "https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks/",
+      "https://twitter.com/intent/tweet?text=5%20ways%20to%20learn%20with%20study%20notebooks%20in%20the%20Gemini%20app%20%40google&url=https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks/",
+      "https://www.facebook.com/sharer/sharer.php?caption=5%20ways%20to%20learn%20with%20study%20notebooks%20in%20the%20Gemini%20app&u=https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks/",
+      "https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks/&title=5%20ways%20to%20learn%20with%20study%20notebooks%20in%20the%20Gemini%20app",
+      "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Study_notebooks_blog_2096x1182_final.mp4"
+    ]
+  },
+  "gemini-walkthrough": {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
+    "rows": [
+      [
+        "meta",
+        {
+          "property": "og:image",
+          "content": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/study_notebooks_in_thumbnail.max-1440x810.png"
+        }
+      ],
+      [
+        "iframe",
+        {
+          "src": "https://www.googletagmanager.com/ns.html?id=GTM-TRV24V"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "/static/blogv2/images/super-g-aurora.svg?version=pr20261202-2024",
+          "alt": ""
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.2e16d0ba.fill-300x300.format-webp.webp",
+          "alt": "",
+          "srcset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.2e16d0ba.fill-600x600.format-webp.webp 600w"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping.2e16d0ba.fill-300x300.format-webp.webp",
+          "alt": "",
+          "srcset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping.2e16d0ba.fill-600x600.format-webp.webp 600w"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.2e16d0ba.fill-300x300.format-webp.webp",
+          "alt": "",
+          "srcset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.2e16d0ba.fill-600x600.format-webp.webp 600w"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_hero_video_poster.2e16d0ba.fill-300x300.format-webp.webp",
+          "alt": "",
+          "srcset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_hero_video_poster.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_hero_video_poster.2e16d0ba.fill-600x600.format-webp.webp 600w"
+        }
+      ]
+    ],
+    "media_urls": [
+      "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/study_notebooks_in_thumbnail.max-1440x810.png",
+      "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
+      "https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks/",
+      "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/sm-Horizontal_SN_CC_1.mp4"
+    ]
+  },
+  "quizlet": {
+    "url": "https://quizlet.com/blog/brand-refresh-quizlet",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "quizlet-designer": {
+    "url": "https://sarah-im.com/",
+    "rows": [
+      [
+        "meta",
+        {
+          "property": "og:image",
+          "content": "https://freight.cargo.site/i/6d23395967abeefe64643cf9072dee6b52eb34ff1dcbdf29c6e24a6bbbeaa042/Frame-01.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/e1da392f8da54e67d11091dad6ef5a3b63a2fbb94675c6a640251c916530fb9b/Design-Evolution-5.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/38b294407fb92e64a17f8f287ad3898f5bdc9b722ebecb5c602a2a620a5c27f8/Design-Evolution-7.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/f7d39108359851886d5b89d8b423aabd6d59683623ab1a531902ee1c09c3b2f9/CPS-2.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/5cff659c9a0091f2286005af7e7360e4bf129a935b75ca0b777549a8bd2c09e4/Animation-Panel.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/bd83f976995ee550134fbcb0bba98e7228d23abf27e31fe41a797653c12d7fd2/CPS-8.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/c033c559d795af4d3534703097e04e0f1ce8a179861eec9d0d727c0fa529f98e/CPS-1.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/4eb59d180815ba4443a5940b7fb4dfde0aefe39d4a2b6059e8b67c8d5261ac53/CPS-5.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/4b44c7ac463d4031af6c3bc248ea7a051edf4359b894bad659e835f7d4a91c0b/Image-6.jpeg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/40309362e4432bf48909e1d598d3c4087b35218472aae9ae5219263b54e72744/Offsite_Slide_Short.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/979feec5897cfbeb4a4c01049984fc0922bbd8d5f8282af531a6a9fd95bd36dc/Image-7.jpeg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/448f7f2f1c8281e0fa6911322bac7ce551eea93a4fc9d77386b8428639d8635b/Image-2.jpeg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/f72a51d408c8da839cb9cc16367c797f78cc57b0ec231292e627417186d1d1d1/Image-1.jpeg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/08f3e5bd3a611981a965b0e10ed8804704262159885787f030e933856447a834/Image-8.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/647dc17e6d3d6879b5e01b80dde080ee7a64f441d1ac47dc345a65d669661164/General-RSVP-2.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/b4127d5692ab96e87feb0dfec62827b0f26351bf1e654115be28767531f39fea/08-Outro2-EN-NoTransition.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/de680b32a136d185257cd693682625f84bd4c748f22867eb840441f9d34062ae/07-SG-for-email-small.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/468cea8dabe0c49514f233dedd7b6e494d67c6d7db1507fd75700c27e9e44942/AI_Expert_v02-3_1_1smaller.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/c8c6f2f5ac7ef9ad4948eddc0901d0485215473273d4383b0331359c4d9c9fc6/Q_Chat_v01-2.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/1336ad9bf01d10e4afec542cefe6a7a843d540960e48ba0f79d9e9e77f4ea89e/QuickSummary_v03-1-smaller.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/e129d4246792d85c138b5a2f77ec99b01b744d602199a9aa2d116ac19629e7bc/MagicNotes_600-smaller.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/aa11ceca6d5e58f497c7b9743c820e40219a1cbe3a2aafd1c4efd05c73a7be1c/AwardPasta.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/85c5558a0ac9f859d48926897b9282efee439b618ad003c0efd591f8ae2a0893/Blender.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/a05a84fdd3336d11243ac653d6d94eb43ed844d5a558172ecf6a266399721e64/Frames-02.jpeg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/83d72a31adeea2dac9cc0893da2bfe364d0729f4b94477840c38a18c5ee56057/Frames-03.jpeg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/29f65c31def53ff402f633c913aa200328bf715e0dc56192e8cb8c092c92b4a1/Frames-01.jpeg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/e0e037e235297aa9ee86deb290aa82106dee15338c1ea707d98dfd62fa26fa44/Frame-05.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/2000c474da88d5adaa10a42445b8b9bfd269662fb841f7431796cf19903fbab7/Frame-10.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/20abbc9e02d4e430f9f096e450d7d2c5f2808c4b81902dedfc9d3f46f68de561/Frame-11.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/691a5d5b88de4dcab47b81afb8cec6fad2aab940d70a9173b922eb8fd46f1f14/Frame-01.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/f23620acb1c023d2aed0ffecca3565e6275968438640a7bba6c6677e1581bf2c/Frame-05.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/a68e287fc2138a2800c98c1c2f99d901a4e198f246fa01914bea0f3795d3845b/Frame-06.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/65c12a6d7879e1c3493bb8b9dccac49767ef95ba2ac508af5b8b9dd90c8f9cbb/Frame-08.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/581f6d0239623a748155336743108dda0aab262cd80298b680624b02a6d072c1/0T4B1382-small.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/ab4a5abbfeef923bec2c8abd8c6aedd0243aaf0cd8f10cff2f26917dd6f88d32/Social-B-1.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/8ab1e808db0e58573fb6e0d576d1c66a585774a5f51d8d9d5583dd47abe9e84c/Social-B-2.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/35a11c10d2de1e0b4b304c3d35ab1b7e8ced7e3d96ff07b731210e420de82bfa/Social-B.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/f3ec4966b587ab6f2bd47db82570c6f23c8c515c916dfd5f971855df5841fe6f/Social-B-3.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/23771d301197e20614f48e8347bad4da3df327be6d9db7ae462a5c52da3d9673/OnthePodium-smaller.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/776142fdc9a2fc4e754e7c59e69d9aa936cf7227f94bbabcf9a7357c7592e57c/Story-smallest.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/6c136565188636205218ce90de98de665181ec0e84b74e44415dabaee62e4493/TempoTItleCards-small-03.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/2ad8d50520a5eab45401e3e25f2fde3d939bb276fa489348000b03b8226ffafe/TempoTItleCards-small-07.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/3210136c9ff546c1ca6b0356e66bd6d48b4d376e82696771eecef1885ef39fc0/frame_2651.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/7e55ee074426812d6e0354de751cb6bd349754e521e53aa40320b4b5db70c61f/WomensColorBlockLeggings_NavyRed_Colby_1_1296x.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/570f44b1c4d4ef9521e8b6f11b4f72278889bdb5f3b543bdbe0e6124c9b249e7/WomensPipingSportsBra_RedBlack_Melissa_6_1296x.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/f9519d45a4b70345a6805ac19f35d62a34c493cd766e3674ed09804834eeec05/WomensMuscleTank_Red_Melissa_4_1296x.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/5f5cc808291a21d74080b2c35819e78b471b39b4b64ade1d57bdbf9acc934fdb/UnisexHoodie_Grey_Jonathan_4_1296x.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/619ad5ee541407c99253746528011f5267474418dc66fcc704cd337c7433ec6c/121820_Giftbox-Access_Open.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/118483f65cd5fd9618d92ee13efdcb1b0773f813e2049faeeae0bb0f70d40f2b/121820_GiftBox-Access_Layout_Closed.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/a1e294cc9b50a62e12a6e250cdd5327973822e1ef61c7788becf7432dabcb08d/Frame-10919.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/7c9273d3255211438da523d4c4f8323e808982b317ece1526599c6e6f1100294/EmailNYNY.gif"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/8e2917b85f5a51deecbc4730ba98a8e911652c7e64c1c24675e75d6cbf8c460d/Email-3.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/dac25731c285585a3a9ea7a4805c9a351986427947fa86bf0c21c403bcdd56fc/Email-3.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/f668b80d5b865124a03cbdabd1e4971de944e92064f477faa32463814009f993/Email-01.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/fb4ab1611682a17b081653886b99af075d49a2b8f0a93d00cf411ff2ed8c7d6e/Final-Webpage-13.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/d37b3b563ecf9d3c36442f4bf03a3b80a2bdaa21a1d6cd29704584991891b3f5/IMG_8370.jpg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/5cdc0e0e34f2fbacd5b54c015c7226ddd3a9b17b81291df497b383a7338e07e7/KIC_357-9323-0579-900_model3.jpeg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/e3be617b7165fd92eb253c4e209c430af15d27ed6b403627a41001c073effafd/FinalWebpage-04.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/c65a8b72403279d08786cdfab41a2fcc4765d2026928d00054a9cfa93f243ac5/FinalWebpage-08.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/473409f09b871b56e086fbaa79871ae54f62c17b92a0180c1f0f1bf306037139/FinalWebpage-02.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/1d93da712f17537ee120240b46eb8dbe89c024a5829fd20f4dfb6deb7954f606/KIC_357-2015-0635-211_model2-copy.jpeg"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/3ebe26aac240eead9c88e5a610e9b4c23010dffa61c1017aee5042f2b08e56f5/FinalWebpage-07.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/a5e7a2bc27509b45975d869d17962617390d2ded682157e574129489df83c332/FinalWebpage-09.png"
+        }
+      ],
+      [
+        "img",
+        {
+          "data-src": "https://freight.cargo.site/t/original/i/b257fce13166df3d7052e5d21f0f566e49c708549b1233c7531fc0fbba992723/FinalWebpage-03.png"
+        }
+      ]
+    ],
+    "media_urls": []
+  },
+  "quizlet-independent": {
+    "url": "https://www.pixloop.ai/design-md/quizlet",
+    "rows": [
+      [
+        "img",
+        {
+          "src": "/design-md/quizlet/screenshot",
+          "alt": "Quizlet homepage design, full-page screenshot"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fquizlet.com&size=64",
+          "alt": ""
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "/design-md/11x/screenshot",
+          "alt": "11x"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "/design-md/14islands/screenshot",
+          "alt": "14islands"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "/design-md/acctual/screenshot",
+          "alt": "Acctual"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "/design-md/activetheory/screenshot",
+          "alt": "ActiveTheory"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "/design-md/adora/screenshot",
+          "alt": "Adora"
+        }
+      ],
+      [
+        "img",
+        {
+          "src": "/design-md/aembit/screenshot",
+          "alt": "Aembit"
+        }
+      ]
+    ],
+    "media_urls": []
+  }
+}

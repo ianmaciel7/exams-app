@@ -1,0 +1,37 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+# Local tool state
+.foundation-backups/
+.codegraph/
+.serena/cache/
+.serena/project.local.yml
+.engram/*.db
+.engram/*.db-*
+# Common local caches and dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.agents/local.json
+.agents/generated/
+.agents/agents.json.*.bak
+.agents/plugin-data/
+.agents/mcp_config.json
+.codex/
+.gemini/
+.mcp.json
+.vscode/mcp.json
+.cursor/
+.antigravity/
+.windsurf/
+.opencode/
+opencode.json
+.junie/mcp/
+.grok/config.toml
+.factory/mcp.json
+.devin/mcp_config.json
+.claude/skills
+.junie/skills
+.kilo/skills

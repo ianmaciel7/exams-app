@@ -1,0 +1,10 @@
+{
+  "type": "container",
+  "x": 60,
+  "y": 500,
+  "w": 3400,
+  "h": 1300,
+  "text": "Grok Bot | Foundations and source status",
+  "color": "white",
+  "by": "agent"
+}

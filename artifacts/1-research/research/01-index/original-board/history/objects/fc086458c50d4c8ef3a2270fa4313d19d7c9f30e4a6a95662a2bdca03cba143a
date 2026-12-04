@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 50,
+  "y": 39200,
+  "size": "large",
+  "wrap": 3300,
+  "text": "Quiz illustration - distinct from Study Notebooks | [Official source](https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/)",
+  "color": "ink",
+  "by": "agent"
+}

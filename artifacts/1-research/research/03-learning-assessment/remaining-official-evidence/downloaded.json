@@ -1,0 +1,94 @@
+[
+  {
+    "name": "TEC Concursos",
+    "label": "Home 1",
+    "page": "https://www.tecconcursos.com.br/blog/noticias/novidades-home-do-tec/",
+    "url": "https://cdn.tecconcursos.com.br/figuras/4e28107c-0aa6-4289-a6d2-63214050f194",
+    "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\TEC-Concursos-0.png",
+    "w": 494,
+    "h": 871,
+    "sha256": "1658e321d83461cceab0105d152263064b7660f8047a12f41c01197876472076"
+  },
+  {
+    "name": "TEC Concursos",
+    "label": "Home 2",
+    "url": "https://cdn.tecconcursos.com.br/figuras/13de653b-c0cc-4f43-a325-2d018d6eb7d2",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "name": "TEC Concursos",
+    "label": "Home 3",
+    "page": "https://www.tecconcursos.com.br/blog/noticias/novidades-home-do-tec/",
+    "url": "https://cdn.tecconcursos.com.br/figuras/519f34c0-3e22-487a-90f9-18566b8dbc21",
+    "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\TEC-Concursos-2.png",
+    "w": 777,
+    "h": 652,
+    "sha256": "36938b2fde784416712514b8c4057419cb11971e2234e11229fdea149413586d"
+  },
+  {
+    "name": "Gemini Study Notebooks",
+    "label": "Publisher preview gemini",
+    "page": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks/",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Study_notebooks_16x9_thumbnail.width-1300.png",
+    "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\Gemini-Study-Notebooks-3.png",
+    "w": 1300,
+    "h": 731,
+    "sha256": "efe740a0d03fc0cb29470becb7911442aa299961f3660a402cc19df0ce8612fe"
+  },
+  {
+    "name": "Gemini Study Notebooks",
+    "label": "Publisher preview gemini-walkthrough",
+    "page": "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/study_notebooks_in_thumbnail.max-1440x810.png",
+    "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\Gemini-Study-Notebooks-4.png",
+    "w": 1440,
+    "h": 810,
+    "sha256": "b2c9eac0fe64a4794c159ebf42e041e247622c382bdaee962bfebd4e9c7c72aa"
+  },
+  {
+    "name": "Quizlet",
+    "label": "Independent homepage capture",
+    "page": "https://www.pixloop.ai/design-md/quizlet",
+    "url": "https://www.pixloop.ai/design-md/quizlet/screenshot",
+    "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\Quizlet-5.png",
+    "w": 960,
+    "h": 600,
+    "sha256": "83f79b63ad9ade1d27525909fe3dd4c7d3cf4b57f30d5d4ff0bb03de8ba5b928"
+  },
+  {
+    "name": "Quizlet",
+    "label": "Brand designer portfolio Design-Evolution-5.png",
+    "page": "https://sarah-im.com/",
+    "url": "https://freight.cargo.site/t/original/i/e1da392f8da54e67d11091dad6ef5a3b63a2fbb94675c6a640251c916530fb9b/Design-Evolution-5.png",
+    "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\Quizlet-6.png",
+    "w": 1920,
+    "h": 1080,
+    "sha256": "3055f79c4dbd47fd1ecb8363dceb6c763d82615172bab4f03621129d2a2ac22a"
+  },
+  {
+    "name": "Quizlet",
+    "label": "Brand designer portfolio Design-Evolution-7.png",
+    "page": "https://sarah-im.com/",
+    "url": "https://freight.cargo.site/t/original/i/38b294407fb92e64a17f8f287ad3898f5bdc9b722ebecb5c602a2a620a5c27f8/Design-Evolution-7.png",
+    "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\Quizlet-7.png",
+    "w": 1920,
+    "h": 1080,
+    "sha256": "0ca9231c8ef7e48dce5842100b6650ff7de9a53945dbb952b30f5be405eb6410"
+  },
+  {
+    "name": "Quizlet",
+    "label": "Brand designer portfolio QuickSummary_v03-1-smaller.gif",
+    "url": "https://freight.cargo.site/t/original/i/1336ad9bf01d10e4afec542cefe6a7a843d540960e48ba0f79d9e9e77f4ea89e/QuickSummary_v03-1-smaller.gif",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "name": "Quizlet",
+    "label": "Brand designer portfolio MagicNotes_600-smaller.gif",
+    "page": "https://sarah-im.com/",
+    "url": "https://freight.cargo.site/t/original/i/e129d4246792d85c138b5a2f77ec99b01b744d602199a9aa2d116ac19629e7bc/MagicNotes_600-smaller.gif",
+    "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\Quizlet-9.png",
+    "w": 600,
+    "h": 338,
+    "sha256": "880b8ed56cc89db71303b9bbb91c697e295d7f534a446e0bfff4638966c817ab"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 2672,
+  "y": 9300,
+  "text": "Collaboration",
+  "size": "large",
+  "color": "ink",
+  "wrap": 780,
+  "by": "agent"
+}

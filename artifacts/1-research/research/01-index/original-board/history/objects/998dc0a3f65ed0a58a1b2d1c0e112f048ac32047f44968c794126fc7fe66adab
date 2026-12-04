@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 13685,
+  "y": 32920,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Open item page",
+  "color": "purple",
+  "textAlign": "center",
+  "by": "agent"
+}

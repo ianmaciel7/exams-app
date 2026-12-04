@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 33040,
+  "y": 77652,
+  "w": 10480,
+  "h": 1300,
+  "html": "<style>body{margin:28px;font:28px/1.4 system-ui;color:#222;background:#fff}h1{font-size:46px;margin:0 0 10px}h2{font-size:30px;margin:18px 0 8px}p{margin:10px 0}.swatches{display:flex;gap:10px}.sw{flex:1;font:23px monospace}.sw div{height:72px;border:1px solid #ddd;border-radius:5px}a{color:#295b93;font-size:21px}small{font-size:21px;color:#555}</style><h1>Radix Colors</h1><h2>Research coverage</h2><p>Official palette composition and scale guidance.</p><h2>Documented navigation / study path</h2><p>Choose neutral and accent families &gt; assign semantic steps &gt; verify contrast in both themes.</p><h2>Design observations</h2><p>12 steps: 1-2 backgrounds, 3-5 interactive surfaces, 6-8 borders, 9-10 solid fills, 11-12 text.</p><h2>Publisher sources</h2><p><a href=\"https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale\">Use cases – Radix Colors</a> | <a href=\"https://www.radix-ui.com/colors/docs/palette-composition/composing-a-palette\">Composing a color palette – Radix Colors</a></p><small>Publisher evidence, not authenticated runtime testing. Source snapshots, URLs and hashes saved locally. Research does not approve a feature or dependency.</small>",
+  "by": "agent"
+}

@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 18700,
+  "y": 18900,
+  "w": 3200,
+  "h": 550,
+  "html": "<style>body{margin:24px;background:white;color:#222;font:24px system-ui}h1{font-size:38px;margin:0 0 10px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}b{display:block;font:22px monospace;margin-top:8px}p{font-size:22px}</style><h1>Crucial Exams</h1><p>Historical screenshot sample; not official tokens</p><div class=\"grid\"><div><div style=\"height:96px;background:#FFFFFF;border:1px solid #aaa5;border-radius:8px\"></div><b>#FFFFFF</b></div><div><div style=\"height:96px;background:#9B9B9C;border:1px solid #aaa5;border-radius:8px\"></div><b>#9B9B9C</b></div><div><div style=\"height:96px;background:#BDBDBE;border:1px solid #aaa5;border-radius:8px\"></div><b>#BDBDBE</b></div><div><div style=\"height:96px;background:#E3E3E4;border:1px solid #aaa5;border-radius:8px\"></div><b>#E3E3E4</b></div><div><div style=\"height:96px;background:#91AF9D;border:1px solid #aaa5;border-radius:8px\"></div><b>#91AF9D</b></div></div><p>Source: 05-teste-questao.png</p>",
+  "by": "agent"
+}

@@ -1,0 +1,1151 @@
+{
+  "scope": "local historical reference; no publication",
+  "files": [
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/anki/README.md",
+      "sha256": "b9ae1a55375bc9193f27ff8bcac4a256185db2cec21baf8af4d4808f38f4bfb1"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/anki/algoritmo-repeticao.md",
+      "sha256": "18bc30bbb1b3220eb26c30dfa00b8957782d371315e251c584a4c5bbeb14adc1"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/anki/funcionalidades.md",
+      "sha256": "99f40c141baecddf1f2519211a7efa778985ea52761447d5709ca192d83dc687"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/anki/inventario-telas.md",
+      "sha256": "ab33d375f28319548acb9bd97f6887dbc5c3c546588d01b2ce7881bbf393ee9f"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/anki/jornada.md",
+      "sha256": "77a4714bc9940bbd2417d6b35b1ec8db0772c5ed389ce21aa5e7b18066cb85c6"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/anki/o-que-aprender.md",
+      "sha256": "37292592e529afffb8847bc7bf8c3badcd53ea1092af995112d0924b6dfbc63b"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/README.md",
+      "sha256": "04a7696daa2e0ae2b3fa2f4c2a613e55a42f1550abfd19268924ae258ebf38e9"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/fluxo.md",
+      "sha256": "ad77b523bd87a1e66ec4791f7a6034af9d63820eab2c7fd2f02ca12f9989946e"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/inventario-componentes.md",
+      "sha256": "98799ca845db4450eeb2e00cf49fc3161e89c10eb8d38a6b42aaf7f3ded0c1b4"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/inventario-telas.md",
+      "sha256": "50e1256b2642e6048e44d23060309eee564a07d75c0a02d9031e5cbe23fd2376"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/jornada.md",
+      "sha256": "e44dec734f6ef457a70ff33daea2b2a94adaa6dfeadb502cc520f0405a283df7"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/matriz-interacoes.md",
+      "sha256": "269209a2cf89ae6de27afea5e099fd70dc6907680791ca388f123c7ea18666fd"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/organizacao.md",
+      "sha256": "7251857bef7d4110d127d1f4ad7d737e351190b53a4397535084dbb73b12f4b6"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/visao-geral.md",
+      "sha256": "86384ce33e30c8eebc87da4888740399faa3fb429861669ec2d2fc5b0bcc7e8a"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/README.md",
+      "sha256": "709f88f5d015caf85d8b2907b7eaabf08a3b52078f22cbf98883545df64ead1e"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/fluxo.md",
+      "sha256": "5aefa1ef549397322776ba86de64186076c143132e90ae18a89a561d3016a978"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/inventario-componentes.md",
+      "sha256": "4c861a7d102ed1388609569cf557fa7d8ea69c5b9dcb787ed83ece38f66cae16"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/inventario-telas.md",
+      "sha256": "8a702cd39f578d38c86b7af51dfdc88424c2f95fa0d78dae41856a05f992cf0d"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/jornada.md",
+      "sha256": "0de1a6ad0d25db7ff5122abd61e35eefdaf9511fc5d1df18b83ceaba69244be1"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/matriz-interacoes.md",
+      "sha256": "c9150f9fe2da14772cd35fdcecfa3b503f873a5beb0a3057cd0e6beb2153b2d5"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/organizacao.md",
+      "sha256": "6531329eed683b32112e0a302a0d47d2a54c7ce57499fe5be8f6e045af43e3b9"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/visao-geral.md",
+      "sha256": "1949cf4f92827bdb4d85462ae2ef3bae4f37fc8afc2d156d7fa8ecf9b552fe18"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/linear/README.md",
+      "sha256": "915e636551c4411bdf1bf3fcc6827435ee7db7810afda36dc7d7d5b0aaf1ce67"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/linear/fluxo.md",
+      "sha256": "24e7c2593510fa1fe7bb5964a160e8ec465ce020050a0293c42b7164c13fa5ad"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/linear/inventario-componentes.md",
+      "sha256": "ea8f88a3442e20f2f825523aaed5eb56bf2eb1bebdf73087e6b6febe20a61ab8"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/linear/inventario-telas.md",
+      "sha256": "d6545370e862a2c664ffc4637b1b5bd54242a31d662edddb641992c9cc7e47b9"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/linear/jornada.md",
+      "sha256": "098a22c6d16d4361576126719f016ea2c8abe9473be6697831d3cee88eec8fc9"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/linear/matriz-interacoes.md",
+      "sha256": "411f52fb3687a65c32673973ef96b1013e8db1c969220412b15a48a9c8762639"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/linear/organizacao.md",
+      "sha256": "aac97af79761a3b88e0dd3ab524db7e1d6c2576f56068e12ef1e351e75224545"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/linear/visao-geral.md",
+      "sha256": "f521a3bb18f5aa06bff356c46050e49820306e809f1dfac8b422cbf72f4c95d4"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/examtopics/README.md",
+      "sha256": "3a1da72a181245112c04e7d4079855a4cc5e8dc605d8e0c665f6f8347563b797"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/examtopics/fluxo.md",
+      "sha256": "4f91bde426d42531bf3e414bcbdba030b410eb683f1047346ca60e018fef7d5f"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/examtopics/inventario-componentes.md",
+      "sha256": "da588a28f529da95de7cf538c0b926762d62c379eb925b766766c8b3ad9d328e"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/examtopics/inventario-telas.md",
+      "sha256": "f996189ccc66639a360cac83cc9999a99ac78b69e2cd220e30f8f605d57786f7"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/examtopics/matriz-interacoes.md",
+      "sha256": "845533f1da79d5efb862601a51c0b14e0d0333e2252a57a7e2efe92506ec13e3"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/examtopics/metodo-mapeamento.md",
+      "sha256": "19f05dc75ce0823d5971a456991135027d1830a659e645b8e172f85ecc98b0c4"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/qconcursos/README.md",
+      "sha256": "70b2f781e266bdca3c5d4e62d3701c72430a02bd97cbe8649f8fa2fc0f32b490"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/qconcursos/fluxo.md",
+      "sha256": "5c5158b0bbe950a1a95e6c85f68492c63ed99118216b1d74b6b5db6756924690"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/qconcursos/inventario-componentes.md",
+      "sha256": "3969b5fe13be699696269ab49b397d12e6e0eb687f06b34a3c5bcb88a64df9d8"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/qconcursos/inventario-telas.md",
+      "sha256": "9df73d56a5e9d319c46847ea23bb2c93ac2e62083956cf63cf36a5a57075eb17"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/qconcursos/jornada.md",
+      "sha256": "3392f12f9da6bf74667526c4766a49673e59355fd4d62b8893217b97144c308a"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/qconcursos/matriz-interacoes.md",
+      "sha256": "5d1bef6c4bdb77dfc9e3f98eb8c6b071859ba389c4c7ed844a6417ebb58a7c9d"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/qconcursos/organizacao.md",
+      "sha256": "3b1700833b07049a43e7df2102b4006b07b72d89b7eaa141f25dd672422f0bd6"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/qconcursos/visao-geral.md",
+      "sha256": "860589f4eecd58a9768f06e1dcb687adfee1e294c8794f4f03b924f7ff4dc553"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/readwise-reader/README.md",
+      "sha256": "e20738c3031ddcf727e230180aabec812cf8fb42303b55ddff18c3a63410cf6e"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/readwise-reader/fluxo.md",
+      "sha256": "d6dd7c4b64d7e9807c39dfdd74d8c3aa6bd050af792b56b8512f1d765ae5cc07"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/readwise-reader/inventario-componentes.md",
+      "sha256": "b21676bd4fb38e7991bf4ac43e8f68fe1c9bcc7dd10a9a24db7fe8cde9ad0c01"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/readwise-reader/inventario-telas.md",
+      "sha256": "323bf33c65ed315e948bba69f4d7aaf72793c0ae9e0fdb3dae92b1b3cf83749c"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/readwise-reader/jornada.md",
+      "sha256": "e18bf2b840993ff014f8d86c43101b0a4c4a04e6bfcc2d8e329043cadc8807ee"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/readwise-reader/matriz-interacoes.md",
+      "sha256": "eb04bf30733c1dfdb1385591b7488f11ecdda39ec81abc2a9100938279fd0f67"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/readwise-reader/organizacao.md",
+      "sha256": "e0c3f245ed24099ad8cc063b23f9d1031f229faa730159ca4eb5fa4f40d6511c"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/readwise-reader/visao-geral.md",
+      "sha256": "7255a1f07c467c454b927fabc3b52971c12321ab247eb88d6d936f9e0ed79f6a"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/insumos-design-system/flashcard-README.md",
+      "sha256": "a1f97ee34c0ab619aa328f53ea63bcfa0d1234b86b8eda23aa0af7868d97fed3"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/insumos-design-system/mapeamento-sidebars.md",
+      "sha256": "2bf5bf2379f5cd7ce284562fc1280e851c787f70cd58a4d7e921fa2aea50e7e1"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/insumos-design-system/origem-dos-componentes.md",
+      "sha256": "6dd4299b804d60059cafe974b474a0fda9d237dd1b04561c9716b602cdb614e9"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/insumos-design-system/questioncard-README.md",
+      "sha256": "322212913ec1e7008b493f09b977df5f0caecbcc7e6fe7d2489960c6c4f7dcc1"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/insumos-design-system/questionnavigator-README.md",
+      "sha256": "1d2745c394068ef08259951af6f10aee3029bd8e563bfa2b395ed6d719584c7f"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/insumos-design-system/ratingbuttons-README.md",
+      "sha256": "8d2920ab539eb3620b257e4af5f4937df4009656a5815a5d4cabeedf51c75e96"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/insumos-design-system/shortcuts-README-antigo.md",
+      "sha256": "bea3e823b3ca4685d7c4c0c38f2e42f33f19c1de9f1c10093e3364c47dd0dbfc"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/insumos-design-system/shortcuts-lista-README.md",
+      "sha256": "588897a7cd4e1fd1f22a322639f702d6837388044526abf8290394cde19dfb3f"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/insumos-design-system/sidebar-README-antigo.md",
+      "sha256": "bc19f72193c66460ffb32795c19b8e5f65b47973a18bc43e303fe3c1acebdb7b"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/insumos-design-system/tabbar-README-antigo.md",
+      "sha256": "0ec68ef1746bb3ccc3df48c43d7d78751e97abb311288c519cddbca77d183225"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/insumos-design-system/tabs-README-antigo.md",
+      "sha256": "1e4e434ad7d7dc6a96d1ab550633fc760026903c306d2d80c59d21138e8591f3"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/insumos-design-system/timer-README.md",
+      "sha256": "e26c55e445f3090a6b3ac2524551eba1ef4359ec019762b874790c42e5478af4"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/prototipo-sidebar.html",
+      "sha256": "cc0aa21907021c562df76aaced2036beafdf2d0bc12daa000916e227656618a9"
+    },
+    {
+      "repo": "exams-app.git",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/decisoes.md",
+      "sha256": "0316b13d4f3db6a56f20ae7e71b8f245b09c2afff71c4aa42778d003a1222db3"
+    },
+    {
+      "repo": "antigo-2.git",
+      "commit": "b6ece41f0568c94c6ccb7655e8e973f926801afc",
+      "path": "prototype/lowchrome_97_manifest.json",
+      "sha256": "afd72156689952c50ee20885b99a5dd313e581ced44e90c45132302e1f0d00d2"
+    },
+    {
+      "repo": "notes-old-4.git",
+      "commit": "2839f410e3f696cfcf1d92a48849275c1016776b",
+      "path": "docs/DESIGN.md",
+      "sha256": "78bd7b36fc1c2e91e24fae35c700c9f6578dbc5d6964cf6dee3e9553f48d854a"
+    },
+    {
+      "repo": "notes-old-4.git",
+      "commit": "2839f410e3f696cfcf1d92a48849275c1016776b",
+      "path": "docs/references/capacities-workspace-parity.md",
+      "sha256": "a5774926a17de56e0de968adc0626f46b6790e5fc4ad859a9280c1666a5be360"
+    },
+    {
+      "repo": "notes-old-4.git",
+      "commit": "2839f410e3f696cfcf1d92a48849275c1016776b",
+      "path": "docs/references/reference-evidence-workflow.md",
+      "sha256": "1923daf6bba64559559205ac01a865fc903f8acff31312d3ea6cf39c2507ba27"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/globals.css",
+      "sha256": "a523209fd4dd32d3e79d905390a8c5ca1614fed72ebfa5f10134985fb702c6eb"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/components/ui/shared-styles.ts",
+      "sha256": "eb5abbe5a729fea534e91dae93cb772ce59ade251aabb5d1184a3daa90fd3c5e"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/components/ui/compact-menu.tsx",
+      "sha256": "52f58b3494080437c68885b1a798eee57bca6070abc615df833dd725a6e9465e"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/objects/object-icons.tsx",
+      "sha256": "f13359667b6de7859a170d7c34b51c05c9b553b6954876513ed01b9705f22540"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "docs/ladle.md",
+      "sha256": "1ab1be63bdaa4ff8670020aa745967ef697aa838c3797be55a4127cf78967e00"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/objects/types/flashcard/flashcard-detail.tsx",
+      "sha256": "7e2ab4c7ed14285173dab3669d3a1a58ab7d13c9b2c82caf6a5b991dd974c5ac"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/objects/types/flashcard/flashcard-list.tsx",
+      "sha256": "064d66dc3b288c4d3e54b34097e69d13c07d872fdfa481768387691664611ea4"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/objects/types/flashcard/flashcard-review.tsx",
+      "sha256": "00ed60e0cfa5980648d3e51b523a78f24065be077656252fa938caec62a1c388"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-header-icons.stories.tsx",
+      "sha256": "ae30b8df5c79f251a82eee05fb3c1d15a5ef5620fd95c400478d8ae0c2430861"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-header-icons.tsx",
+      "sha256": "9104fa7367663c925cdeb48a5c6c18ef54ef8ae06cac45758749c4aa52856560"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-header-tabs.stories.tsx",
+      "sha256": "20fbd2aaabbdb6d84e4cb3e38b5ea13c9f81f478c8d05062bc6ae7c8e1302f2b"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-header-tabs.tsx",
+      "sha256": "fe322eb84f7969b66a654f22dfc8eece67dab07dfa5ae52c31ba7d3787dd3271"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-header.stories.tsx",
+      "sha256": "b3ac6aa48996284b90dff32e0d777725f3db6b965d57047f0ee092b3bfbf4bbe"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-header.tsx",
+      "sha256": "45dcb22c0d21abfc4a2db51fbf30245fb0ae83186dc3d846555234f550674b16"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-shell.stories.tsx",
+      "sha256": "a83098a6167e3e703d863611a09374d7f7a6cc1cee1e6fc9ab9eb5cf31e543f1"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-shell.tsx",
+      "sha256": "f6252110670a1e0554995e04bb577fd9e1daef52c096502f010ffb19939d8ac8"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-side-panel-header.stories.tsx",
+      "sha256": "a5d8a3bdd71e59cd63cc1c4d17b742525b08ba27fd434c8bf76a02d97a56c225"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-side-panel-header.tsx",
+      "sha256": "c78f0598a106db30db170746ed6c92a35274d62bf6458ddb7d9496c7319eaa1b"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-floating-nav.tsx",
+      "sha256": "70f5da44679108a935c8a54527f124649fab04bc9f661982ef2d70a7cadd0bab"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-icons.stories.tsx",
+      "sha256": "103b7154db61067f22e0c3acdf0d032c9483e28bb752969e99cf9c74319208b2"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-icons.tsx",
+      "sha256": "9dfba13de36ec034ba403299fb22a3c3c4dd97d7ea4d4c8c32cf64343108d069"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-object-type-studio.stories.tsx",
+      "sha256": "9eb3532df187d70737bfdc50551fbfcf7c5a99d7a605877fbfc136e801d03a87"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-object-type-studio.tsx",
+      "sha256": "cef2c4081550911d5615ef806e7c5febd0284a0223f45a1b747264f8d4722554"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-overview-parity.tsx",
+      "sha256": "c616d025ad88f03fe5b443efb05d94cbcf943a3acc79d61058fe98c8d0ea415e"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-overview.stories.tsx",
+      "sha256": "4bc8ca98121f787e779556f8eb45b6e289b3dfbfe1223842b2e5af506d6b38d7"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-overview.tsx",
+      "sha256": "78f66feb73ef8b190d614b9cf26a05942f69fca23199d205ba478ff7517c90cb"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-primary-actions-command-dialog.tsx",
+      "sha256": "37a59443df213e5eb9da8d2b67c6fbf35a38b3de342a7310b3b97e5564d0a872"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-primary-actions.stories.tsx",
+      "sha256": "c625ae864f7cba090fc5d48d739993d1005ee88128c38f1c693a45f6d55556f2"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-primary-actions.tsx",
+      "sha256": "b4e3fe28bdd6760fa0b5f32de5cdc1c4d4f632932229c03bb2e0730a04ea5b9b"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-sortable-dnd.tsx",
+      "sha256": "9750a23181ad2e2599a0dd6848196bd670cf23b08eaa0fd3f6b8395d431336d2"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-source-icon.stories.tsx",
+      "sha256": "4b1966868bc432f987466eba31fe7bd164ed243a34934cc42d190ce059525fa9"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar-source-icon.tsx",
+      "sha256": "33dae58cef6196009993bdf4154d949757f7545fef68a112ea136d43a4af29eb"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar.stories.tsx",
+      "sha256": "7369bf7c6622719e5bb525724ff57888fb0d793f9aa0584a2dad1401758f2c8d"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/app-sidebar.tsx",
+      "sha256": "a4015a2cc2c256dc0b5d4f9501a07acfa08681829b48d6c0171fbf52172abdf7"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/focus-mode-provider.tsx",
+      "sha256": "a681f27f7e3362e5a7490287bce9ddbc94b67ef362d650035c1ca1bf7c5efb03"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/space-controller.stories.tsx",
+      "sha256": "d32592dfc9a3ae8494fd16fe498aa6a5c823e3a024a9f08ee61d884f4d3f6535"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/space-controller.tsx",
+      "sha256": "83457181c038a10d840adb001c868926c71c88cc5a52c22da5c2a9a5831193a7"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/space-surface.stories.tsx",
+      "sha256": "339807fd2d0d1fab3863c9f809a599e95db927c7f255b2bfb2bce4a12bd6181a"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/space-surface.tsx",
+      "sha256": "0043d851b45b1342c96afccea853922145092ef5502b71ebaeb85d0a5f119f1d"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/timeline.tsx",
+      "sha256": "c69bc5128bf326a6ce9a2d982ab5d04fdfd88ad5e5fe130dbc3321a69194ea0c"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/use-space-data.ts",
+      "sha256": "2c398bc9123ee221648437aae647ddc4d4df39a5bba15f7e25dc74013afc1f33"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/workspace-list-renderer.stories.tsx",
+      "sha256": "7804b80fbef3770dbfbc0b661ae81dc49de722a7581ea5acf31405527ab07aa5"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/workspace-local-graph.tsx",
+      "sha256": "0626a3c4d113a5786bae73e63000b38ada0e6d4cedfe49423af33fb3e8a547a5"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/workspace-main-content.stories.tsx",
+      "sha256": "181478cc31fcbf5f4cc5b56ccc89c478f617940eed5a84877b73b4e8ebb42276"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/workspace-main-content.tsx",
+      "sha256": "3fe49389531738b846f9a2a496f33a98eeca0dbabe270816bf3db4e144e7e211"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/workspace-object-data-view.tsx",
+      "sha256": "edd94fca585f7d1f5d0704df3923af2bb41a0140fcc5486786c60ee84d37e371"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/workspace-object-menu-actions.ts",
+      "sha256": "c4fd0c55d1580f07b894aebe0eed73fc87d8906c9e0c7f28e8ee4c40ac3265c5"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/workspace-object-renderer.stories.tsx",
+      "sha256": "ab572a74e8fd921dcb5ddc7f62b83f07194dad64e03ede9253c94ea93d503467"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/workspace-object-renderer.tsx",
+      "sha256": "da9b2070d4f0874908dc36470cc2eb0b564d859b03659d0eba3af96b8fa88ea3"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/workspace-side-panel-content.stories.tsx",
+      "sha256": "7646a81947bcb4dff20aa30ab5df2e30b3bd42d26e8ef72091b51bf2bc411ecd"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/workspace-side-panel-content.tsx",
+      "sha256": "49e9c8a75870b539d33ee6bf5d68d6bc6a3f8305f4f9e5745303a7bd31f4de9e"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/workspace-side-panel-model.ts",
+      "sha256": "b560f19e0e6ba5ee23e4b9943dce13b8d8f0d0050d93ff351f9130bb215dd316"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/workspace-side-panel-renderer.tsx",
+      "sha256": "b6447a006e35b586815fbb356f9eae2300d6b60c58a73c074ecde8badec14294"
+    },
+    {
+      "repo": "notes-old-5.git",
+      "commit": "0857a9977d1f66f1ba2b26d46bb6084344d489c8",
+      "path": "src/app/_components/workspace/workspace-story-fixtures.ts",
+      "sha256": "928fc21db3033066fcb6d7199a8c757f0b65c3e1af4911ae7e1efcf20debb39d"
+    }
+  ],
+  "images": [
+    {
+      "group": 0,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/anki/imagens/01-apps-ankiweb-home.png",
+      "w": 2560,
+      "h": 1600,
+      "sha256": "60f41bdae6f11425c01ce52c9bf93c3417209561653eb30ebf5c59005cfc1cb5",
+      "src": "/_blob/60f41bdae6f11425c01ce52c9bf93c34"
+    },
+    {
+      "group": 0,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/anki/imagens/02-manual-estudo.png",
+      "w": 2560,
+      "h": 1600,
+      "sha256": "75782730431c89d4f71812d2a11e90a40ef8a8a62254628f83033ca7d450b7df",
+      "src": "/_blob/75782730431c89d4f71812d2a11e90a4"
+    },
+    {
+      "group": 0,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/anki/imagens/03-manual-introducao.png",
+      "w": 2560,
+      "h": 1600,
+      "sha256": "dd49b808ff8b6251e602d4930d10f92f6f51ac5fdde92691b42873497847934f",
+      "src": "/_blob/dd49b808ff8b6251e602d4930d10f92f"
+    },
+    {
+      "group": 0,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/anki/imagens/04-manual-opcoes-deck.png",
+      "w": 2560,
+      "h": 1600,
+      "sha256": "cac58f90acfabbfe9a310b37287ec0fa6654337f24f114e9584009e41bd63133",
+      "src": "/_blob/cac58f90acfabbfe9a310b37287ec0fa"
+    },
+    {
+      "group": 1,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/imagens/03-exame-az900.png",
+      "w": 1440,
+      "h": 900,
+      "sha256": "242520ff7ffbc3848c3d7a3086164f0ef5bca5bbdfe60ac533ed532b5795cd2a",
+      "src": "/_blob/242520ff7ffbc3848c3d7a3086164f0e"
+    },
+    {
+      "group": 1,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/imagens/04-teste-demo-inicio.png",
+      "w": 1440,
+      "h": 900,
+      "sha256": "3e72f25d3d6baf4fd32361498b7a0b7c9149cfff5c97d1d73d0b8e9453dc3d8f",
+      "src": "/_blob/3e72f25d3d6baf4fd32361498b7a0b7c"
+    },
+    {
+      "group": 1,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/imagens/05-teste-questao.png",
+      "w": 1440,
+      "h": 900,
+      "sha256": "659c788139498b8b5af7dd4aa2a97d60fa90bbd0e73c730086cd77035a8399a2",
+      "src": "/_blob/659c788139498b8b5af7dd4aa2a97d60"
+    },
+    {
+      "group": 1,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/imagens/06-teste-marcar-e-navegador.png",
+      "w": 1440,
+      "h": 900,
+      "sha256": "cd2e737bd4f2fa7c54f1c6969847e8e5da0b0e354f66fa62834638f0b9e4d3f7",
+      "src": "/_blob/cd2e737bd4f2fa7c54f1c6969847e8e5"
+    },
+    {
+      "group": 1,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/imagens/07-teste-salto-questao.png",
+      "w": 1440,
+      "h": 900,
+      "sha256": "25cbcf5722f780338f108e02edcce4d8f5de7b26c1134adbc538c31910275a47",
+      "src": "/_blob/25cbcf5722f780338f108e02edcce4d8"
+    },
+    {
+      "group": 1,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/crucial-exams/imagens/16-mobile-teste-demo.png",
+      "w": 390,
+      "h": 844,
+      "sha256": "37de887e9fa76d1032e501df48d289446245e1875cd7d075c01d35726b94bd3b",
+      "src": "/_blob/37de887e9fa76d1032e501df48d28944"
+    },
+    {
+      "group": 2,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/linear/imagens/01-home.png",
+      "w": 1440,
+      "h": 900,
+      "sha256": "e834c21d48ebb9e39430ce0853ded39ecbd802c6f6b5ae4969309d387ddc8c76",
+      "src": "/_blob/e834c21d48ebb9e39430ce0853ded39e"
+    },
+    {
+      "group": 2,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/linear/imagens/03-conceitos.png",
+      "w": 1440,
+      "h": 900,
+      "sha256": "8a7c435d46557fa6e34986ce95d79c31eece79b7e33bbbdcf2e2d99ac3c4f227",
+      "src": "/_blob/8a7c435d46557fa6e34986ce95d79c31"
+    },
+    {
+      "group": 2,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/linear/imagens/06-method.png",
+      "w": 1440,
+      "h": 900,
+      "sha256": "9fae62a6ed55a27e30c57692e816725c61a33dc77af831eebf78d2cc483928a2",
+      "src": "/_blob/9fae62a6ed55a27e30c57692e816725c"
+    },
+    {
+      "group": 2,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/linear/imagens/10-docs-display.png",
+      "w": 1440,
+      "h": 900,
+      "sha256": "b6186832addda4514e2b1d45f59e7c3991437b00071f5ec0a71ac14588b60bc7",
+      "src": "/_blob/b6186832addda4514e2b1d45f59e7c39"
+    },
+    {
+      "group": 3,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-global-new-open.png",
+      "w": 355,
+      "h": 363,
+      "sha256": "3d71ed3e09e5ed9ec48095241972cce8e7b34562d618181fa813c73524cd72f3",
+      "src": "/_blob/3d71ed3e09e5ed9ec48095241972cce8"
+    },
+    {
+      "group": 3,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-mobile-390-navigation-open.png",
+      "w": 288,
+      "h": 220,
+      "sha256": "8ad54c31326438b895336d55cd795c491dc1ffc6d35bbf0f5736b11b0c6c5bed",
+      "src": "/_blob/8ad54c31326438b895336d55cd795c49"
+    },
+    {
+      "group": 3,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-plus-hover-tooltip.png",
+      "w": 1282,
+      "h": 912,
+      "sha256": "dc7a4ef1e25c8b39ac6b9b871c3b7fb39221d87fb5b8fd5fff5a72488493af56",
+      "src": "/_blob/dc7a4ef1e25c8b39ac6b9b871c3b7fb3"
+    },
+    {
+      "group": 3,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-related-collapsed-604x910.png",
+      "w": 604,
+      "h": 910,
+      "sha256": "a52c9a5a31a6f6fdf33f647fd758415434c33573648ff7d9d934b02281bb82a3",
+      "src": "/_blob/a52c9a5a31a6f6fdf33f647fd7584154"
+    },
+    {
+      "group": 3,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-related-expanded-604x910.png",
+      "w": 604,
+      "h": 910,
+      "sha256": "804f0bad86a045bc44e22840daaffd68eae3653f45920836479c153a2a05afca",
+      "src": "/_blob/804f0bad86a045bc44e22840daaffd68"
+    },
+    {
+      "group": 3,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-settings-surface-open.png",
+      "w": 729,
+      "h": 783,
+      "sha256": "034d9a8c4e2e3181e23a14094c6705b9aee214fe384d9c7fd92d92f16978736f",
+      "src": "/_blob/034d9a8c4e2e3181e23a14094c6705b9"
+    },
+    {
+      "group": 3,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-space-switcher-open.png",
+      "w": 306,
+      "h": 480,
+      "sha256": "e2d10811a7f1102ead2f0b3e2b458d98985d19fd7286a16dbdb5848322e80589",
+      "src": "/_blob/e2d10811a7f1102ead2f0b3e2b458d98"
+    },
+    {
+      "group": 3,
+      "repo": "exams-app",
+      "commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-type-picker-open.png",
+      "w": 1282,
+      "h": 912,
+      "sha256": "60a6554cd4c46d619a0bb21fd134d0a13a526c9b0cfc4ca89363f2d320112a25",
+      "src": "/_blob/60a6554cd4c46d619a0bb21fd134d0a1"
+    },
+    {
+      "group": 4,
+      "repo": "exams-app",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/capturas/d-dark-8-peek.png",
+      "w": 1280,
+      "h": 800,
+      "sha256": "a7aaa252221ea1cba5ef52cc143af680315a1d24135752f9845aaf44c259cc67",
+      "src": "/_blob/a7aaa252221ea1cba5ef52cc143af680"
+    },
+    {
+      "group": 4,
+      "repo": "exams-app",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/capturas/d-estado-empty.png",
+      "w": 640,
+      "h": 500,
+      "sha256": "7e443fff5dced605174114f30e60b9d2db89ffdcb905ec72e80435ba7e21fd54",
+      "src": "/_blob/7e443fff5dced605174114f30e60b9d2"
+    },
+    {
+      "group": 4,
+      "repo": "exams-app",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/capturas/d-estado-error.png",
+      "w": 640,
+      "h": 500,
+      "sha256": "2f28dc4ab936bd9fd90555b3fff9730134a26c31345b40a136e196eced669414",
+      "src": "/_blob/2f28dc4ab936bd9fd90555b3fff97301"
+    },
+    {
+      "group": 4,
+      "repo": "exams-app",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/capturas/d-estado-loading.png",
+      "w": 640,
+      "h": 500,
+      "sha256": "ba2acf602f938001f8745da4e1f7d8cca375b213223bd69a5577359ba549c475",
+      "src": "/_blob/ba2acf602f938001f8745da4e1f7d8cc"
+    },
+    {
+      "group": 4,
+      "repo": "exams-app",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/capturas/d-light-1.png",
+      "w": 1280,
+      "h": 800,
+      "sha256": "9b847f086e454b44da20e73d6996b6ce97d0d9ec8af9b96f0ddb1628753b89cc",
+      "src": "/_blob/9b847f086e454b44da20e73d6996b6ce"
+    },
+    {
+      "group": 4,
+      "repo": "exams-app",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/capturas/d-light-2-menu-tipo.png",
+      "w": 1280,
+      "h": 800,
+      "sha256": "d7f0314fc81906a6634a6f55d8d7b75a905c786c37b12826eacc5063aecfe433",
+      "src": "/_blob/d7f0314fc81906a6634a6f55d8d7b75a"
+    },
+    {
+      "group": 4,
+      "repo": "exams-app",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/capturas/d-light-3-ctx.png",
+      "w": 1280,
+      "h": 800,
+      "sha256": "9837fa41bb9ae969855c235803e7d2a0d7887262c7276fec31ed7d57d7aec871",
+      "src": "/_blob/9837fa41bb9ae969855c235803e7d2a0"
+    },
+    {
+      "group": 4,
+      "repo": "exams-app",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/capturas/d-light-5-switcher.png",
+      "w": 1280,
+      "h": 800,
+      "sha256": "90a725800952d37382d8056b7b183dbc3cb90663c4b0ef8af2fd75a2dfa6bf32",
+      "src": "/_blob/90a725800952d37382d8056b7b183dbc"
+    },
+    {
+      "group": 4,
+      "repo": "exams-app",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/capturas/d-light-7-usuario.png",
+      "w": 1280,
+      "h": 800,
+      "sha256": "5b3db2328f96d16ea2c6d12bd5710bbb5dcc452d967e0c928c3feaa4a61e4aaa",
+      "src": "/_blob/5b3db2328f96d16ea2c6d12bd5710bbb"
+    },
+    {
+      "group": 4,
+      "repo": "exams-app",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/capturas/d-lixeira.png",
+      "w": 1280,
+      "h": 800,
+      "sha256": "7b594cdbc4bc4128f56c14dfb632c3b59900268d4880fc7a37f7aa6e48cdef93",
+      "src": "/_blob/7b594cdbc4bc4128f56c14dfb632c3b5"
+    },
+    {
+      "group": 4,
+      "repo": "exams-app",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/capturas/m-dark-3-menu.png",
+      "w": 390,
+      "h": 844,
+      "sha256": "6d61f00af13574529b29328f7b5007f9a4f17c9c0cc53a17f217f413c8a73133",
+      "src": "/_blob/6d61f00af13574529b29328f7b5007f9"
+    },
+    {
+      "group": 4,
+      "repo": "exams-app",
+      "commit": "f729fa7ecb227b3bb42592f6c2c6ed23db4fc9f0",
+      "path": "docs/Documentos/01-planejamento/revisao/sidebar-prototipo/capturas/m-light-2-gaveta.png",
+      "w": 390,
+      "h": 844,
+      "sha256": "235be449533da625b5f16e09614d35149160c06d538bdef50bc4a1ce1f9daee8",
+      "src": "/_blob/235be449533da625b5f16e09614d3514"
+    },
+    {
+      "group": 5,
+      "repo": "antigo-2",
+      "commit": "b6ece41f0568c94c6ccb7655e8e973f926801afc",
+      "path": "prototype/lowchrome_97_after_dark_1024_sideclosed_rightopen.png",
+      "w": 1024,
+      "h": 900,
+      "sha256": "ead5857c56876db28ce4cae11ecc9238e60ef8c515ba51e5117fa97fbd6ebb47",
+      "src": "/_blob/ead5857c56876db28ce4cae11ecc9238"
+    },
+    {
+      "group": 5,
+      "repo": "antigo-2",
+      "commit": "b6ece41f0568c94c6ccb7655e8e973f926801afc",
+      "path": "prototype/lowchrome_97_after_dark_1366_sideopen_rightclosed.png",
+      "w": 1366,
+      "h": 900,
+      "sha256": "1a55d498b694d5b8c8083cf453edbe6f23a8a6bf7960311fae0c807f22c58e5d",
+      "src": "/_blob/1a55d498b694d5b8c8083cf453edbe6f"
+    },
+    {
+      "group": 5,
+      "repo": "antigo-2",
+      "commit": "b6ece41f0568c94c6ccb7655e8e973f926801afc",
+      "path": "prototype/lowchrome_97_after_dark_768_sideclosed_rightclosed.png",
+      "w": 768,
+      "h": 900,
+      "sha256": "f4efcdd6a5810b2971783ff5bcbe61bdbe8730cd03e19566d80ccac87c070c2b",
+      "src": "/_blob/f4efcdd6a5810b2971783ff5bcbe61bd"
+    },
+    {
+      "group": 5,
+      "repo": "antigo-2",
+      "commit": "b6ece41f0568c94c6ccb7655e8e973f926801afc",
+      "path": "prototype/lowchrome_97_after_light_1024_sideopen_rightclosed.png",
+      "w": 1024,
+      "h": 900,
+      "sha256": "c0ef380e8f9258793751cf26e321d8d47f17896f92dc31dd4446740b1bec9247",
+      "src": "/_blob/c0ef380e8f9258793751cf26e321d8d4"
+    },
+    {
+      "group": 5,
+      "repo": "antigo-2",
+      "commit": "b6ece41f0568c94c6ccb7655e8e973f926801afc",
+      "path": "prototype/lowchrome_97_after_light_1366_sideclosed_rightopen.png",
+      "w": 1366,
+      "h": 900,
+      "sha256": "8718a6ee2aee466f34998cda57a00db299ef0b166013292b3afc8fe817898a41",
+      "src": "/_blob/8718a6ee2aee466f34998cda57a00db2"
+    },
+    {
+      "group": 5,
+      "repo": "antigo-2",
+      "commit": "b6ece41f0568c94c6ccb7655e8e973f926801afc",
+      "path": "prototype/lowchrome_97_after_light_768_sideopen_rightopen.png",
+      "w": 768,
+      "h": 900,
+      "sha256": "dd2d31535f14e0548c619627ea83b6391920223b302cfbab6600ba66aa56c9aa",
+      "src": "/_blob/dd2d31535f14e0548c619627ea83b639"
+    }
+  ]
+}

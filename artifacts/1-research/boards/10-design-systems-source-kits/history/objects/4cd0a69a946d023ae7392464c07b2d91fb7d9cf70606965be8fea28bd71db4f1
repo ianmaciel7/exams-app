@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 33040,
+  "y": 74971,
+  "size": "body",
+  "color": "ink",
+  "text": "Test widget, expanded, with accessibility checked",
+  "wrap": 3380,
+  "by": "agent"
+}

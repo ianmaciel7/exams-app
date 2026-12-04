@@ -1,0 +1,117 @@
+{
+  "selected": [
+    {
+      "video": "study-notebooks",
+      "time": 7.2,
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\video-frames\\study-notebooks-01.jpg",
+      "width": 2096,
+      "height": 1182,
+      "label": "Sidebar and notebook navigation",
+      "src": "/_blob/b11f92d29f420180ddc4ee5570d6363e"
+    },
+    {
+      "video": "study-notebooks",
+      "time": 21.6,
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\video-frames\\study-notebooks-03.jpg",
+      "width": 2096,
+      "height": 1182,
+      "label": "Source attachments and loading",
+      "src": "/_blob/823a114911cd7663e6ba776d506cdc8e"
+    },
+    {
+      "video": "study-notebooks",
+      "time": 28.8,
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\video-frames\\study-notebooks-04.jpg",
+      "width": 2096,
+      "height": 1182,
+      "label": "Source-based response and notebook workspace",
+      "src": "/_blob/adcf4d95b781b58885c397bb3cec39a4"
+    },
+    {
+      "video": "study-notebooks",
+      "time": 36,
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\video-frames\\study-notebooks-05.jpg",
+      "width": 2096,
+      "height": 1182,
+      "label": "Diagnostic question and feedback",
+      "src": "/_blob/47d1381b304e6de64445b3f86a056186"
+    },
+    {
+      "video": "study-notebooks",
+      "time": 43.2,
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\video-frames\\study-notebooks-06.jpg",
+      "width": 2096,
+      "height": 1182,
+      "label": "Initial skill progress and priorities",
+      "src": "/_blob/5879b03c2f72302b4f2b2d1cfcc15071"
+    },
+    {
+      "video": "study-notebooks",
+      "time": 50.4,
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\video-frames\\study-notebooks-07.jpg",
+      "width": 2096,
+      "height": 1182,
+      "label": "Targeted study lesson",
+      "src": "/_blob/1be8aa08d26b6d8ecca751fc377092d1"
+    },
+    {
+      "video": "study-notebooks",
+      "time": 64.8,
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\video-frames\\study-notebooks-09.jpg",
+      "width": 2096,
+      "height": 1182,
+      "label": "Updated progress after practice",
+      "src": "/_blob/61310dde58b6e522b621355abbfb2db2"
+    },
+    {
+      "video": "walkthrough",
+      "time": 14.039999,
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\video-frames\\walkthrough-03.jpg",
+      "width": 1920,
+      "height": 1080,
+      "label": "Multiple source types in prompt",
+      "src": "/_blob/2027aa0d50e3f3d1d218bd39895870a6"
+    },
+    {
+      "video": "walkthrough",
+      "time": 18.72,
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\video-frames\\walkthrough-04.jpg",
+      "width": 1920,
+      "height": 1080,
+      "label": "Diagnostic answer state",
+      "src": "/_blob/673e0e3b1ee9ff49e6cdd460cc8210d1"
+    },
+    {
+      "video": "walkthrough",
+      "time": 23.4,
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\video-frames\\walkthrough-05.jpg",
+      "width": 1920,
+      "height": 1080,
+      "label": "Skill dashboard and priority cards",
+      "src": "/_blob/27f15905dff410035f8ff4baaed2d66f"
+    },
+    {
+      "video": "walkthrough",
+      "time": 28.079999,
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\video-frames\\walkthrough-06.jpg",
+      "width": 1920,
+      "height": 1080,
+      "label": "Question explanation and review",
+      "src": "/_blob/88df572616821feb49d8026edfdcd4c9"
+    },
+    {
+      "video": "walkthrough",
+      "time": 37.44,
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\video-frames\\walkthrough-08.jpg",
+      "width": 1920,
+      "height": 1080,
+      "label": "Flashcard generation status",
+      "src": "/_blob/fd6528efcd0602c2a252f21469fb20e5"
+    }
+  ],
+  "original_videos": {
+    "study-notebooks": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Study_notebooks_blog_2096x1182_final.mp4",
+    "walkthrough": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/sm-Horizontal_SN_CC_1.mp4"
+  },
+  "scope": "local research only"
+}

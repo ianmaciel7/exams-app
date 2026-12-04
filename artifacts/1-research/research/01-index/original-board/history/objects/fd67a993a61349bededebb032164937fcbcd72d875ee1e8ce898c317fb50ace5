@@ -1,0 +1,11 @@
+{
+  "type": "note",
+  "x": 10152,
+  "y": 675,
+  "w": 500,
+  "h": 310,
+  "color": "blue",
+  "size": "body",
+  "tilt": 0,
+  "text": "**Linear · view and detail**\n\nDocumented: issue views can switch between board and list; project views can appear as tabs. A project details sidebar can be toggled.\n\nCompare against Notion's side peek: separate contexts and tradeoffs need hands-on testing.\n\nhttps://linear.app/docs/display-options\nhttps://linear.app/docs/projects"
+}

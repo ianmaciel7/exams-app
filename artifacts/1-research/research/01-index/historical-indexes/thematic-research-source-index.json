@@ -1,0 +1,250 @@
+{
+  "archive_commit": "e965636819a475cba81bc0351d2743d12bea4ee8",
+  "records": [
+    {
+      "path": "docs/references/ui-ux-research-sources/chatgpt-space-views-and-composable-pages-2026-11-26.md",
+      "local": "docs\\references\\ui-ux-research-sources\\chatgpt-space-views-and-composable-pages-2026-11-26.md",
+      "bytes": 12766,
+      "sha256": "6b3f07d5485bdd730e8844a4c1b0fa0ba9eb47d59cb287e2329de8bf456eeb81",
+      "git_blob_sha": "360d6ea9e2f73268b0db501c760a614b3f3b4aa7"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/ai-product-views-and-artifacts-2026-11-26.md",
+      "local": "docs\\references\\ui-ux-research-sources\\ai-product-views-and-artifacts-2026-11-26.md",
+      "bytes": 19831,
+      "sha256": "3297bc0f58cffa2922e49b6754a4e9f1f48e95735c017afa19cf02171dadbe9b",
+      "git_blob_sha": "3225742ea524c147965c539dfb6df3bef7aa4cf9"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/ai-product-editor-contracts-2026-11-26.md",
+      "local": "docs\\references\\ui-ux-research-sources\\ai-product-editor-contracts-2026-11-26.md",
+      "bytes": 8766,
+      "sha256": "a80e2b282a63ad74941075c7a9baaf08114ea56038fcd1bd25e4e791a3cff59b",
+      "git_blob_sha": "5cbad39ca9ee67968f08b185944b81c6a11de0c6"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md",
+      "local": "docs\\references\\ui-ux-research-sources\\app-shell-selection-guide-2026-11-27.md",
+      "bytes": 11351,
+      "sha256": "4b079924cf6c62d3e603ab22d35cd782fac25dc4332d735d2ee577b8d03e92e9",
+      "git_blob_sha": "8a3fbb3a698536d6cea573dd25273dc3e348d9f5"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/component-interaction-behavior-patterns.md",
+      "local": "docs\\references\\ui-ux-research-sources\\component-interaction-behavior-patterns.md",
+      "bytes": 19612,
+      "sha256": "a2c9709b1eb1de6ca32f21515c3a91bae003e912370c707d7eeca134412af147",
+      "git_blob_sha": "c0fe4c15065dbc604fbec83f5cb56adce930a768"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/microinteraction-state-and-polish.md",
+      "local": "docs\\references\\ui-ux-research-sources\\microinteraction-state-and-polish.md",
+      "bytes": 15980,
+      "sha256": "6712f98d5743c8b4862d4cef3e78409b66e32105e6d824acc2521184ef828a9c",
+      "git_blob_sha": "9863eb3c27c19f0d7dc7e2758c52fe19ac26928a"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/design-foundations-and-state-transitions-2026-11-25.md",
+      "local": "docs\\references\\ui-ux-research-sources\\design-foundations-and-state-transitions-2026-11-25.md",
+      "bytes": 13014,
+      "sha256": "6958498a599e8b932b4e42101b302c1ca3bb7ef1304f6bcd1e2db948b6a873e7",
+      "git_blob_sha": "52f90c821ff546699a760dc7bdd8347d02751f80"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/award-backed-art-direction-2025-2026.md",
+      "local": "docs\\references\\ui-ux-research-sources\\award-backed-art-direction-2025-2026.md",
+      "bytes": 22506,
+      "sha256": "2948e5c5b371bfb790c9139d9045efa3dcaeecfdbbeefaa29bf343fe7b12d665",
+      "git_blob_sha": "fa2a236f314f1d9b5fc86d4cf84bcb4259795722"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/identity-direction-before-palette-2026-11-29.md",
+      "local": "docs\\references\\ui-ux-research-sources\\identity-direction-before-palette-2026-11-29.md",
+      "bytes": 4152,
+      "sha256": "11bb1a325d187e213e059156034fef7ce4b04908f3725d7b92a14f9e4c20fe6a",
+      "git_blob_sha": "5e00ef637f1da31a4038dd626d993c580d7aadc3"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/agent-ready-design-system-completeness.md",
+      "local": "docs\\references\\ui-ux-research-sources\\agent-ready-design-system-completeness.md",
+      "bytes": 22006,
+      "sha256": "7bdc3a47f25158bf86ff9955a7e556618a5ab9e0dbabf1306c1fc86e75bb8fba",
+      "git_blob_sha": "c7cb171fbf8888e71f2322a2a401d9bdc62d984b"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/question-platform-comparison-2026-11-26.md",
+      "local": "docs\\references\\ui-ux-research-sources\\question-platform-comparison-2026-11-26.md",
+      "bytes": 3500,
+      "sha256": "24d666c986625909fee8dd309d503fd27d0fc898bbe80e48c05ae04ae690fd0c",
+      "git_blob_sha": "f745cb7a2fbbbfaa30d6dd2d08ae37b1f73092fd"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/laws-of-ux-2026-11-27.md",
+      "local": "docs\\references\\ui-ux-research-sources\\laws-of-ux-2026-11-27.md",
+      "bytes": 20129,
+      "sha256": "4c079ea0a61c75117a5b7531d8fcbfb0ba79c6189837c99453d054f88219e811",
+      "git_blob_sha": "432a6eb68ae40225c49eb114d3a1040d3e8174c5"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/interaction-evidence-lab-2026-11-26.html",
+      "local": "docs\\references\\ui-ux-research-sources\\interaction-evidence-lab-2026-11-26.html",
+      "bytes": 11713,
+      "sha256": "c2da35443f134a80e020ffbe609271ddec823bc6150671a7aac4a7685887d2d4",
+      "git_blob_sha": "8d8bca65f7ac9e6cca9746fbaf07fae593df1f70"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/state-transition-example-2026-11-26.html",
+      "local": "docs\\references\\ui-ux-research-sources\\state-transition-example-2026-11-26.html",
+      "bytes": 3350,
+      "sha256": "b7d02542ba6a4347dbf14f955a4aff5ca026a6ed8845067fa564de68c0e0fab7",
+      "git_blob_sha": "d4c3d6c037c63371d5114659f445b8da46c593de"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/clickup/visual-system-2026-11-27.md",
+      "local": "docs\\references\\ui-ux-research-sources\\clickup\\visual-system-2026-11-27.md",
+      "bytes": 13372,
+      "sha256": "122ed59710883472e9ed4ebd872348d421858ec1b3c5231d7c670efd3a2f6cf0",
+      "git_blob_sha": "519f477a6dac9d141d092183aa723da72fa3458c"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/clickup/component-states-2026-11-27.md",
+      "local": "docs\\references\\ui-ux-research-sources\\clickup\\component-states-2026-11-27.md",
+      "bytes": 10566,
+      "sha256": "08c4885f282b8a1cc0741f7e6abf186947af929937847d34e67f911e283195ca",
+      "git_blob_sha": "d89627b7e829f89b53f30c140c63d11d84ffa348"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/clickup/flows-motion-2026-11-27.md",
+      "local": "docs\\references\\ui-ux-research-sources\\clickup\\flows-motion-2026-11-27.md",
+      "bytes": 8731,
+      "sha256": "627477f15f12a0ff0aa7ad1c456940889176a28dd85c8c66ae65c35cd8da20f2",
+      "git_blob_sha": "f541e4aefe4b384c24666c75c9d6e3037b990328"
+    },
+    {
+      "path": "docs/references/ui-ux-research-sources/clickup/accessibility-source-evidence-2026-11-27.md",
+      "local": "docs\\references\\ui-ux-research-sources\\clickup\\accessibility-source-evidence-2026-11-27.md",
+      "bytes": 10627,
+      "sha256": "ee22ac35fdcbdb314d79db9e08bdc7933737a5dd9c7c4d121c98c0efbf589578",
+      "git_blob_sha": "85d43453e6248a4d81c26c2d8aa871336f8342e3"
+    },
+    {
+      "path": "docs/references/grok-bot/full-application-alternatives-2026-12-02.md",
+      "local": "docs\\references\\grok-bot\\full-application-alternatives-2026-12-02.md",
+      "bytes": 1883,
+      "sha256": "c3b0e3dc8feeca1bd9c068939c0f427ad498f604b3bfea9dcbd2783c64310bfa",
+      "git_blob_sha": "4b3382ce5ba48b701fbb8492115c0b315398d073"
+    },
+    {
+      "path": "docs/references/grok-bot/open-source-alternatives-2026-12-02.md",
+      "local": "docs\\references\\grok-bot\\open-source-alternatives-2026-12-02.md",
+      "bytes": 2295,
+      "sha256": "560f619bca76d42c611050ec9a105399c078f73cc2c1854295cc07f42e130c6c",
+      "git_blob_sha": "36b6adb5b0ccff390ae5cd7a975833e0bf7543dd"
+    },
+    {
+      "path": "docs/references/grok-bot/security-review-2026-12-02.md",
+      "local": "docs\\references\\grok-bot\\security-review-2026-12-02.md",
+      "bytes": 2558,
+      "sha256": "794c16eec1e3fc98a386f505502b1c474f1814d844de382f92a884d32ce7d1f2",
+      "git_blob_sha": "fc6fba76ca990bd02b093c798c197d0d617e5727"
+    },
+    {
+      "path": "docs/references/grok-bot/motion.md",
+      "local": "docs\\references\\grok-bot\\motion.md",
+      "bytes": 2547,
+      "sha256": "9c0c5419e412c8d43f60422c5c6bf8be4ed4a0e2c091c1a1c9acbe8b6a317308",
+      "git_blob_sha": "f3c86bd0dea2ebb5ba8614b13fbe2eacc138725a"
+    },
+    {
+      "path": "docs/references/visual-library/storybook.json",
+      "local": "docs\\references\\visual-library\\storybook.json",
+      "bytes": 3283,
+      "sha256": "e439a13a56c2db08cda516631b2b1bebb53edc4cd5187fdd821beedc07161a2c",
+      "git_blob_sha": "5b4197d9435a527a28b7ab7ca4211145292c55f8"
+    },
+    {
+      "path": "docs/references/ui-ux-patterns-2026-11-25/motion-source/README.md",
+      "local": "docs\\references\\ui-ux-patterns-2026-11-25\\motion-source\\README.md",
+      "bytes": 420,
+      "sha256": "ea6a7a17f747018c308f41af64e678e6c45deca050be3fe5265e0b8e0aa08404",
+      "git_blob_sha": "975fc58d1c54d139e13a2d07a3589859d6a91401"
+    },
+    {
+      "path": "docs/references/ui-ux-patterns-2026-11-25/motion-source/LICENSE.md",
+      "local": "docs\\references\\ui-ux-patterns-2026-11-25\\motion-source\\LICENSE.md",
+      "bytes": 1100,
+      "sha256": "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1",
+      "git_blob_sha": "81110442c72270dd317667cc52181522647401f2"
+    },
+    {
+      "path": "docs/references/ui-ux-patterns-2026-11-25/motion-source/AnimatePresence-image-gallery.tsx",
+      "local": "docs\\references\\ui-ux-patterns-2026-11-25\\motion-source\\AnimatePresence-image-gallery.tsx",
+      "bytes": 3172,
+      "sha256": "5aac78f20cfed7818e116367be2c17b269c7f655cecde52ff4d33df61522954c",
+      "git_blob_sha": "5b8a55d2370d6cc530b43b4c9f6c7b5533e1ffe6"
+    },
+    {
+      "path": "docs/references/ui-ux-patterns-2026-11-25/motion-source/AnimatePresence-notifications-list.tsx",
+      "local": "docs\\references\\ui-ux-patterns-2026-11-25\\motion-source\\AnimatePresence-notifications-list.tsx",
+      "bytes": 2976,
+      "sha256": "3eb1bd8c09173bfbc643b7daff5807ee8baf9f2a218e1000f7e4b485e3a93029",
+      "git_blob_sha": "43c40db6c4b4c51cce517d7ddab2eb1e230cde6d"
+    },
+    {
+      "path": "docs/references/ui-ux-patterns-2026-11-25/motion-source/Animation-layout-size.tsx",
+      "local": "docs\\references\\ui-ux-patterns-2026-11-25\\motion-source\\Animation-layout-size.tsx",
+      "bytes": 918,
+      "sha256": "3c9c01cc25640002b50724954534847f7106b5689647e3deac7e9372d632b25a",
+      "git_blob_sha": "9f77b3dbc86cfc18ae0c1dee91e4c45d9d389ed1"
+    },
+    {
+      "path": "docs/references/ui-ux-patterns-2026-11-25/motion-source/Drag-to-reorder.tsx",
+      "local": "docs\\references\\ui-ux-patterns-2026-11-25\\motion-source\\Drag-to-reorder.tsx",
+      "bytes": 4501,
+      "sha256": "72ddf26056b4122522d3ff91ef70f8375563cabbd7837fed4dadf5dfc426d89c",
+      "git_blob_sha": "5e021a598ce40470b3c2e5bb18a7165c4954821c"
+    },
+    {
+      "path": "docs/references/ui-ux-patterns-2026-11-25/motion-source/Events-whileHover.tsx",
+      "local": "docs\\references\\ui-ux-patterns-2026-11-25\\motion-source\\Events-whileHover.tsx",
+      "bytes": 609,
+      "sha256": "c242bbd173ec58f2ae9c7ea0b5d3082881d64410d23d2d262c101d9769513780",
+      "git_blob_sha": "74f2947b691defaffaa4f2f8038203b86204e043"
+    },
+    {
+      "path": "docs/references/ui-ux-patterns-2026-11-25/motion-source/Events-whileTap.tsx",
+      "local": "docs\\references\\ui-ux-patterns-2026-11-25\\motion-source\\Events-whileTap.tsx",
+      "bytes": 634,
+      "sha256": "3132ad2c43da712c3e0e502485acdbf2b61ca5e8b068bd01b93093f23bce56cd",
+      "git_blob_sha": "88ab596563fc433379e698c08a9c6f729b60bb2a"
+    },
+    {
+      "path": "docs/references/ui-ux-patterns-2026-11-25/motion-source/Reorder-grid.tsx",
+      "local": "docs\\references\\ui-ux-patterns-2026-11-25\\motion-source\\Reorder-grid.tsx",
+      "bytes": 2282,
+      "sha256": "c9a3a330d494db7de81a3eddf592237e5faad8df72832d840e5745e04e9d96ff",
+      "git_blob_sha": "7f8e7cd6bb2b2062d9e1ebc3ff8dbc7e7c0c30c5"
+    },
+    {
+      "path": "docs/references/ui-ux-patterns-2026-11-25/motion-source/Shared-layout-lightbox.tsx",
+      "local": "docs\\references\\ui-ux-patterns-2026-11-25\\motion-source\\Shared-layout-lightbox.tsx",
+      "bytes": 4740,
+      "sha256": "97181ea3411acbd1ddc61068c4a7dd4fa8dbe18c4d25f205412110a7d4c6f111",
+      "git_blob_sha": "528c64c8686fd91448d8fd6682afdad606f5302a"
+    },
+    {
+      "path": "docs/references/ui-ux-patterns-2026-11-25/motion-source/Shared-layout-reparenting.tsx",
+      "local": "docs\\references\\ui-ux-patterns-2026-11-25\\motion-source\\Shared-layout-reparenting.tsx",
+      "bytes": 834,
+      "sha256": "ebdee5168ee21c11a052db33787dfc37f0e069a6153c95b9f14f32f5e8edf75e",
+      "git_blob_sha": "c44513816643531b9a943defec42c39d036eb319"
+    },
+    {
+      "path": "docs/references/ui-ux-patterns-2026-11-25/motion-source/Shared-layout-toggle-details.tsx",
+      "local": "docs\\references\\ui-ux-patterns-2026-11-25\\motion-source\\Shared-layout-toggle-details.tsx",
+      "bytes": 3272,
+      "sha256": "838c65295980c76ce466bdb02f611462fc924418de03f84ce48fdbcc16dd2fd5",
+      "git_blob_sha": "40096b193d733500670901be406ffaffdfbb9fed"
+    }
+  ]
+}

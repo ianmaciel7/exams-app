@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 27640,
+  "y": 1380,
+  "size": "large",
+  "wrap": 3300,
+  "color": "ink",
+  "text": "[Primary source / official documentation](https://docs.capacities.io/)",
+  "by": "agent"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 32,
+  "y": 9300,
+  "text": "Dashboard Dark",
+  "size": "large",
+  "color": "ink",
+  "wrap": 780,
+  "by": "agent"
+}

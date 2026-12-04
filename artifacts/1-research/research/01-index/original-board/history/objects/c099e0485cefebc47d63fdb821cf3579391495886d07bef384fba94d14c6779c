@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 40,
+  "y": 19200,
+  "size": "large",
+  "wrap": 3300,
+  "color": "ink",
+  "text": "[Primary source / official documentation](https://crucialexams.com/)",
+  "by": "agent"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 27418,
+  "y": 3475,
+  "w": 490,
+  "h": 280,
+  "color": "white",
+  "stroke": "ink",
+  "text": "**Desktop — multiple agents**\nCommunity screenshot\n\nDark mode, sidebar, agent identities, conversation and usage limit.\n\n[Open original screenshot](https://us1.discourse-cdn.com/cursor1/original/3X/4/e/4ef26eb651ebf1ff1c4aa9847de7594278a3bc94.png)\n[Source and context](https://forum.cursor.com/t/grok-bot-weekly-usage-hits-100-after-bot-to-bot-reviews-the-user-asked-to-stop/170271)",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

@@ -1,0 +1,455 @@
+{
+  "date": "2026-12-03",
+  "assets": [
+    {
+      "name": "dots-cover",
+      "alt": "Official launch cover",
+      "url": "https://images.ctfassets.net/kftzwdyauwt9/3SQQ9jqSm3aytzUPKuNS3X/e30d9ff756987b178e2b141de5c64a35/Art_Card___Landscape___16_9___1920_1080.png?w=1600&h=900&fit=fill",
+      "source": "https://openai.com/index/introducing-dots/",
+      "file": "dots-cover.png",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "95a479a5008e4f73325ac2611433f3cfc45577b3565744711742bf4ea0ae8537",
+      "classification": "official publisher artwork/UI illustration; local research only",
+      "board_blob": "/_blob/95a479a5008e4f73325ac2611433f3cf"
+    },
+    {
+      "name": "introducing-dots-carousel-feedback",
+      "alt": "Pink dot Iggy prepares an iOS beta checklist fix beside a release workspace.",
+      "url": "https://images.ctfassets.net/kftzwdyauwt9/1xROyxcQu9wVqdHbbOjetz/4598e195e1e8acb11b66dd7f340fde12/introducing-dots-carousel-feedback.png?w=1920&q=90&fm=webp",
+      "source": "https://openai.com/index/introducing-dots/",
+      "file": "introducing-dots-carousel-feedback.webp",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "60a7d185a8fd49b0a3adc5761192e85d5fc07637d989c38c274b2711976be10a",
+      "classification": "official publisher artwork/UI illustration; local research only",
+      "board_blob": "/_blob/60a7d185a8fd49b0a3adc5761192e85d"
+    },
+    {
+      "name": "introducing-dots-carousel-launch",
+      "alt": "Blue dot Felipe revises launch materials beside two email and social design options.",
+      "url": "https://images.ctfassets.net/kftzwdyauwt9/1NZB4F7BL01EyZAiEQdj12/40b5d5cc58214ea082c25d136fb08ebf/introducing-dots-carousel-launch.png?w=1920&q=90&fm=webp",
+      "source": "https://openai.com/index/introducing-dots/",
+      "file": "introducing-dots-carousel-launch.webp",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "8444c8e416d9d301b6f3d5f1c8acfc8552d54b605c367168db5441b2fe4f0d6d",
+      "classification": "official publisher artwork/UI illustration; local research only",
+      "board_blob": "/_blob/8444c8e416d9d301b6f3d5f1c8acfc85"
+    },
+    {
+      "name": "introducing-dots-carousel-analysis",
+      "alt": "Green dot Todd discusses repeat test findings beside an email draft and comparison chart.",
+      "url": "https://images.ctfassets.net/kftzwdyauwt9/2ADI0hAjbA1bMau54PP90I/449d54baf7746f6f73a3c5fdfe5fecb3/introducing-dots-carousel-analysis.png?w=1920&q=90&fm=webp",
+      "source": "https://openai.com/index/introducing-dots/",
+      "file": "introducing-dots-carousel-analysis.webp",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "067a7f8a7431a22dffd09ddc10af2bd9c17eacd39351c39853fa8630bc309d13",
+      "classification": "official publisher artwork/UI illustration; local research only",
+      "board_blob": "/_blob/067a7f8a7431a22dffd09ddc10af2bd9"
+    },
+    {
+      "name": "introducing-dots-carousel-proposal",
+      "alt": "Yellow dot Alfred discusses an enterprise proposal beside a document listing steps to close the deal.",
+      "url": "https://images.ctfassets.net/kftzwdyauwt9/6FLrjxbFjTxYrhc6wKch43/85e34bf667a7837764568873e39a21b7/introducing-dots-carousel-proposal.png?w=1920&q=90&fm=webp",
+      "source": "https://openai.com/index/introducing-dots/",
+      "file": "introducing-dots-carousel-proposal.webp",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "ecdb7d58c6a3428f7c660595da845ed021c896332532aefc5a8758842f871384",
+      "classification": "official publisher artwork/UI illustration; local research only",
+      "board_blob": "/_blob/ecdb7d58c6a3428f7c660595da845ed0"
+    },
+    {
+      "name": "introducing-dots-carousel-content",
+      "alt": "Purple dot Jojo helps a creator prepare an interview post beside a social image.",
+      "url": "https://images.ctfassets.net/kftzwdyauwt9/2Fkq1Gdj9qCPROo9D0OcYV/b0f10d9782bad4c8fe13545441a38a30/introducing-dots-carousel-content.png?w=1920&q=90&fm=webp",
+      "source": "https://openai.com/index/introducing-dots/",
+      "file": "introducing-dots-carousel-content.webp",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "3c7d0885757c012abe9d271ffb7b34629067ee3b83095800dff412c0a032c195",
+      "classification": "official publisher artwork/UI illustration; local research only",
+      "board_blob": "/_blob/3c7d0885757c012abe9d271ffb7b3462"
+    }
+  ],
+  "sources": [
+    "https://openai.com/index/introducing-dots/",
+    "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+    "https://learn.chatgpt.com/docs/pets",
+    "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus",
+    "https://github.com/openai/skills/blob/main/skills/.curated/hatch-pet/SKILL.md"
+  ],
+  "video_leads": [
+    "https://www.youtube.com/OpenAI",
+    "https://player.vimeo.com/video/1231177365?h=bc1cde7d20",
+    "https://player.vimeo.com/video/1231113706?h=9e51d5dd78",
+    "https://player.vimeo.com/video/1231093676?h=f34d33b0cb",
+    "https://player.vimeo.com/video/1230606080?h=ae5fad6134"
+  ],
+  "pets_sprite": {
+    "url": "https://learn.chatgpt.com/images/codex/app/pets/codex-spritesheet.webp",
+    "source": "https://learn.chatgpt.com/docs/pets",
+    "file": "codey-spritesheet.webp",
+    "size": [
+      1536,
+      1872
+    ],
+    "sha256": "431a9680d6480c394a143db33bc3d47a9d90b55da04b7761d28ac7f2a000b203",
+    "classification": "official documentation asset; local research only"
+  },
+  "documentation": [
+    {
+      "name": "pets-doc",
+      "url": "https://learn.chatgpt.com/docs/pets",
+      "file": "pets-doc.html",
+      "sha256": "9d2c5e7c5c8389af0d76a511d96776523d4051aaba2dabbb378ff8c2f89f92d0",
+      "bytes": 456818,
+      "asset_leads": [
+        "background-image:url(/images/codex/app/pets/codex-spritesheet.webp)"
+      ]
+    },
+    {
+      "name": "dots-launch",
+      "url": "https://openai.com/index/introducing-dots/",
+      "file": "dots-launch.html",
+      "sha256": "66ef11e5f68a60b297d4cae47b050870d156aed36c0fc5555db96927a5086640",
+      "bytes": 474995,
+      "asset_leads": [
+        "//videos.ctfassets.net/kftzwdyauwt9/6uzdRgJTUrxfMVNLKLtBie/284aabbc7cb186d0c351b574e6a25bdb/dots-intro-updated-o-light.mp4",
+        "dots-intro-updated-o-light.mp4",
+        "//videos.ctfassets.net/kftzwdyauwt9/20c1aQM5YLlTfHmIImCGFL/164c75a1f759ef39141f3788b2de72b1/dots-intro-updated-o-dark.mp4",
+        "dots-intro-updated-o-dark.mp4",
+        "//videos.ctfassets.net/kftzwdyauwt9/3gUCHuGrFbDzJPWMIlK6lE/d14bca0ebacc350a8cc98e88932e5394/dots_to_plus_art_card_motion_-_3MB.mp4",
+        "3MB.mp4"
+      ]
+    },
+    {
+      "name": "animation-rows",
+      "url": "https://raw.githubusercontent.com/openai/skills/main/skills/.curated/hatch-pet/references/animation-rows.md",
+      "file": "animation-rows.md",
+      "sha256": "5bdbb5693334a447128ed74af41981212d746bcbc21452671c21bdae8a39492f",
+      "bytes": 1787,
+      "asset_leads": []
+    },
+    {
+      "name": "codex-pet-contract",
+      "url": "https://raw.githubusercontent.com/openai/skills/main/skills/.curated/hatch-pet/references/codex-pet-contract.md",
+      "file": "codex-pet-contract.md",
+      "sha256": "ce9a9d2cef4d9cdb16c3ae53c106681d98b8ae3919a56fe74323f6f88a06f90d",
+      "bytes": 788,
+      "asset_leads": []
+    },
+    {
+      "name": "qa-rubric",
+      "url": "https://raw.githubusercontent.com/openai/skills/main/skills/.curated/hatch-pet/references/qa-rubric.md",
+      "file": "qa-rubric.md",
+      "sha256": "f2eab6f7fb85dcde5c9d7ba1a7a4b0e371ab95aa61ca8cd7783cca67275a5cc7",
+      "bytes": 4156,
+      "asset_leads": []
+    }
+  ],
+  "motion_assets": [
+    {
+      "file": "dots-intro-light.mp4",
+      "url": "https://videos.ctfassets.net/kftzwdyauwt9/6uzdRgJTUrxfMVNLKLtBie/284aabbc7cb186d0c351b574e6a25bdb/dots-intro-updated-o-light.mp4",
+      "bytes": 332964,
+      "sha256": "3748f20cb2d89530519918f31e90f8484bd2c6cf4624796c15b40585a5ae0345",
+      "source": "https://openai.com/index/introducing-dots/",
+      "classification": "official launch motion asset; local research only",
+      "preview": {
+        "file": "dots-intro-light-preview.gif",
+        "size": [
+          720,
+          547
+        ],
+        "frames": 46,
+        "sha256": "ee40c9985f9ebdf48893db9250aa0ac762c3f69156473da9f518063e83a90110",
+        "method": "12 fps GIF transcode of official MP4, scaled to 720 px width; source timing preserved at sampled frame cadence",
+        "board_blob": "/_blob/ee40c9985f9ebdf48893db9250aa0ac7"
+      },
+      "contact_sheet": {
+        "file": "dots-intro-light-contact-sheet.jpg",
+        "board_blob": "/_blob/ac1f7769919901d27a5229116a91e31c",
+        "visual_review": "inspected contact sheet"
+      }
+    },
+    {
+      "file": "dots-intro-dark.mp4",
+      "url": "https://videos.ctfassets.net/kftzwdyauwt9/20c1aQM5YLlTfHmIImCGFL/164c75a1f759ef39141f3788b2de72b1/dots-intro-updated-o-dark.mp4",
+      "bytes": 413976,
+      "sha256": "bb9f3535deb3a272cdbe517a67b42a4d34aee095f43fda1770ee1cb85fcd9cac",
+      "source": "https://openai.com/index/introducing-dots/",
+      "classification": "official launch motion asset; local research only",
+      "preview": {
+        "file": "dots-intro-dark-preview.gif",
+        "size": [
+          720,
+          547
+        ],
+        "frames": 46,
+        "sha256": "e74b67a9ab4c10c28ff92cd9cf1d9f36b1d616babd4000ec0dd0afbd27718a8b",
+        "method": "12 fps GIF transcode of official MP4, scaled to 720 px width; source timing preserved at sampled frame cadence",
+        "board_blob": "/_blob/e74b67a9ab4c10c28ff92cd9cf1d9f36"
+      },
+      "contact_sheet": {
+        "file": "dots-intro-dark-contact-sheet.jpg",
+        "board_blob": "/_blob/fda6c8e0d2bc72f09bfe7a7652a30966",
+        "visual_review": "inspected contact sheet"
+      }
+    },
+    {
+      "file": "dots-plus-motion.mp4",
+      "url": "https://videos.ctfassets.net/kftzwdyauwt9/3gUCHuGrFbDzJPWMIlK6lE/d14bca0ebacc350a8cc98e88932e5394/dots_to_plus_art_card_motion_-_3MB.mp4",
+      "bytes": 2910124,
+      "sha256": "7a47ce75d37b98d80e7aeae8ae741038ee7dffeb031b47ff4eaf3c5a044e6016",
+      "source": "https://openai.com/index/introducing-dots/",
+      "classification": "official launch motion asset; local research only",
+      "preview": {
+        "file": "dots-plus-motion-preview.gif",
+        "size": [
+          720,
+          720
+        ],
+        "frames": 120,
+        "sha256": "6d0082b7088cee7734011b521e05aacd39ebdeb0a0e8e07089b0fa2ab1934b6f",
+        "method": "12 fps GIF transcode of official MP4, scaled to 720 px width; source timing preserved at sampled frame cadence",
+        "board_blob": "/_blob/6d0082b7088cee7734011b521e05aacd"
+      },
+      "contact_sheet": {
+        "file": "dots-plus-motion-contact-sheet.jpg",
+        "board_blob": "/_blob/e8b5e12390b76e31ac6d87aa8b752865",
+        "visual_review": "inspected contact sheet"
+      }
+    }
+  ],
+  "sprite_study": {
+    "source": "https://github.com/openai/skills/blob/main/skills/.curated/hatch-pet/references/animation-rows.md",
+    "classification": "GIF derivatives of the official Codey sprite cells using documented row timings; neutral background and scale added",
+    "states": [
+      {
+        "state": "idle",
+        "row": 0,
+        "frames": 6,
+        "durations_ms": [
+          280,
+          110,
+          110,
+          140,
+          140,
+          320
+        ],
+        "file": "codey-idle.gif",
+        "sha256": "9db90a437a53953b8cd520413fe24075f963392822f700e74b3b5d35452c51ea",
+        "meaning": "Quiet blinking / breathing",
+        "board_blob": "/_blob/9db90a437a53953b8cd520413fe24075"
+      },
+      {
+        "state": "running-right",
+        "row": 1,
+        "frames": 8,
+        "durations_ms": [
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          220
+        ],
+        "file": "codey-running-right.gif",
+        "sha256": "5d6ace46adb4fdc45c88f1d7b80d08bd547a098fa9816366d9b8347d641aa452",
+        "meaning": "Rightward locomotion",
+        "board_blob": "/_blob/5d6ace46adb4fdc45c88f1d7b80d08bd"
+      },
+      {
+        "state": "running-left",
+        "row": 2,
+        "frames": 8,
+        "durations_ms": [
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          220
+        ],
+        "file": "codey-running-left.gif",
+        "sha256": "5d6ace46adb4fdc45c88f1d7b80d08bd547a098fa9816366d9b8347d641aa452",
+        "meaning": "Leftward locomotion",
+        "board_blob": "/_blob/5d6ace46adb4fdc45c88f1d7b80d08bd"
+      },
+      {
+        "state": "waving",
+        "row": 3,
+        "frames": 4,
+        "durations_ms": [
+          140,
+          140,
+          140,
+          280
+        ],
+        "file": "codey-waving.gif",
+        "sha256": "45dcdc30f4db7bceb1a99c37d99a51637a7e6d51383c1423660f417dc9d5892e",
+        "meaning": "Greeting / attention",
+        "board_blob": "/_blob/45dcdc30f4db7bceb1a99c37d99a5163"
+      },
+      {
+        "state": "jumping",
+        "row": 4,
+        "frames": 5,
+        "durations_ms": [
+          140,
+          140,
+          140,
+          140,
+          280
+        ],
+        "file": "codey-jumping.gif",
+        "sha256": "3da0f41ed56474db4f4fa9dfa42a44a512dd300c08bef965a19d25e87a192189",
+        "meaning": "Anticipate, lift, settle",
+        "board_blob": "/_blob/3da0f41ed56474db4f4fa9dfa42a44a5"
+      },
+      {
+        "state": "failed",
+        "row": 5,
+        "frames": 8,
+        "durations_ms": [
+          140,
+          140,
+          140,
+          140,
+          140,
+          140,
+          140,
+          240
+        ],
+        "file": "codey-failed.gif",
+        "sha256": "b8b4c0bf83e168c8082a78b4dd2c30b18b3d2f88828bbb67376a55bfac140fce",
+        "meaning": "Failure reaction",
+        "board_blob": "/_blob/b8b4c0bf83e168c8082a78b4dd2c30b1"
+      },
+      {
+        "state": "waiting",
+        "row": 6,
+        "frames": 6,
+        "durations_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          260
+        ],
+        "file": "codey-waiting.gif",
+        "sha256": "3e494f0c0afd16632aae15c3da835defbe37ee2c23ca645f6c2eeb7f526774d9",
+        "meaning": "Needs user input",
+        "board_blob": "/_blob/3e494f0c0afd16632aae15c3da835def"
+      },
+      {
+        "state": "running",
+        "row": 7,
+        "frames": 6,
+        "durations_ms": [
+          120,
+          120,
+          120,
+          120,
+          120,
+          220
+        ],
+        "file": "codey-running.gif",
+        "sha256": "f43e59f57b1940f040858b2fd11694c354a93cf8e6c484476197ff06a2cb9dd1",
+        "meaning": "Active task work",
+        "board_blob": "/_blob/f43e59f57b1940f040858b2fd11694c3"
+      },
+      {
+        "state": "review",
+        "row": 8,
+        "frames": 6,
+        "durations_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          280
+        ],
+        "file": "codey-review.gif",
+        "sha256": "c89fe7ad6c241c48eef2bf8c873507a10f9e56a2bebf2bdef9c881cfab91870a",
+        "meaning": "Inspection / review",
+        "board_blob": "/_blob/c89fe7ad6c241c48eef2bf8c873507a1"
+      }
+    ]
+  },
+  "compact_navigation": [
+    {
+      "name": "dot-menu-official",
+      "url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_KtnVbpFFnyeJcTZIAFtSmQF6bfBKB6Uye7Kcn_5OgSg/9a52bbb530ce7dd3fc9866c8b64129bc/lbas_img_KtnVbpFFnyeJcTZIAFtSmQF6bfBKB6Uye7Kcn_5OgSg.png",
+      "file": "dot-menu-official.png",
+      "size": [
+        402,
+        89
+      ],
+      "original_sha256": "c7b749abf82d9c5c8cb6469ea8bce02d3cfe7bd312da5ddfff7cb113842975d2",
+      "source": "https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app",
+      "classification": "publisher screenshot, local research only",
+      "board_blob": "/_blob/755d1e6988c0c9db166892564a4b1716"
+    },
+    {
+      "name": "dot-home-tab",
+      "url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_xPaHE5CtJsFb6yUjzwfRyIJl9S7e3rulnRz9KnZl4mw/97511689ffe8e6f04c473e36d129f52d/lbas-12ee7d9d530d533d5aab8696e4b1924c8407beba61b7705116b3bc3783e03d07.png",
+      "file": "dot-home-tab.png",
+      "size": [
+        1344,
+        1344
+      ],
+      "original_sha256": "12ee7d9d530d533d5aab8696e4b1924c8407beba61b7705116b3bc3783e03d07",
+      "source": "https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app",
+      "classification": "publisher screenshot, local research only",
+      "board_blob": "/_blob/bba84aa466dcdfdf27491b2c117e25be"
+    },
+    {
+      "name": "dot-more-tab",
+      "url": "https://images.ctfassets.net/j22is2dtoxu1/5U3QkKw5FU2qv3rXX3KJfW/f28e7e047ee55042e2523f97c3ec4527/lbas-ddd8e745a2d1075720c7b306391175f96ca6ca0a86d37af299908c4759a2f019.png",
+      "file": "dot-more-tab.png",
+      "size": [
+        1344,
+        1344
+      ],
+      "original_sha256": "ddd8e745a2d1075720c7b306391175f96ca6ca0a86d37af299908c4759a2f019",
+      "source": "https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app",
+      "classification": "publisher screenshot, local research only",
+      "board_blob": "/_blob/9d66be71469feb04d244161b98987fe7"
+    },
+    {
+      "name": "dot-activity-mobile",
+      "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png",
+      "file": "dot-activity-mobile.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "original_sha256": "beda5f603616ec6f565cdc2d734f6cfa2f3e68328da347aaf687d568746fe00c",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "classification": "publisher screenshot, local research only",
+      "board_blob": "/_blob/3abee8e8e9e2244f160b00db3bb89385"
+    }
+  ]
+}

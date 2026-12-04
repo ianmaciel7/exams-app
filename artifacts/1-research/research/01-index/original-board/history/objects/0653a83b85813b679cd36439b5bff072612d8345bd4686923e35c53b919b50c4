@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 33040,
+  "y": 81872,
+  "w": 10480,
+  "h": 1300,
+  "html": "<style>body{margin:28px;font:28px/1.4 system-ui;color:#222;background:#fff}h1{font-size:46px;margin:0 0 10px}h2{font-size:30px;margin:18px 0 8px}p{margin:10px 0}.swatches{display:flex;gap:10px}.sw{flex:1;font:23px monospace}.sw div{height:72px;border:1px solid #ddd;border-radius:5px}a{color:#295b93;font-size:21px}small{font-size:21px;color:#555}</style><h1>TEC Concursos</h1><h2>Research coverage</h2><p>Official tutorial hub accessible. Detailed help endpoint blocked.</p><h2>Documented navigation / study path</h2><p>Existing question controls, notebook and study flow references.</p><h2>Design observations</h2><p>New source access only; no new UI images retrieved.</p><h2>Publisher sources</h2><p><a href=\"https://www.tecconcursos.com.br/ajuda/tutoriais-tec-concursos\">Tec Concursos - As Melhores Questões de Concursos Públicos!</a></p><small>Publisher evidence, not authenticated runtime testing. Source snapshots, URLs and hashes saved locally. Research does not approve a feature or dependency.</small>",
+  "by": "agent"
+}

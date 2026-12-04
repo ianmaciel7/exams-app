@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 30750,
+  "y": 83048,
+  "size": "body",
+  "color": "ink",
+  "text": "8 frames | 1060 ms cycle | Leftward locomotion",
+  "wrap": 1650,
+  "by": "agent"
+}

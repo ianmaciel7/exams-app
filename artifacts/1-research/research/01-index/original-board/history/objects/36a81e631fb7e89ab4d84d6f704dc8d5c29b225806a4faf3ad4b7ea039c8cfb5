@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 40,
+  "y": 44110,
+  "w": 10480,
+  "h": 720,
+  "html": "<style>body{font:24px system-ui;margin:20px;color:#222;background:#fff}h2{font-size:30px}.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:16px}.sw{height:84px;border:1px solid #aaa;border-radius:7px}b{display:block;font:21px monospace;margin-top:7px}small{color:#555;font-size:18px}</style><h2>Color references</h2><div class=\"grid\"><div><div class=\"sw\" style=\"background:#FFFFFF\"></div><b>#FFFFFF</b></div><div><div class=\"sw\" style=\"background:#DFE2E5\"></div><b>#DFE2E5</b></div><div><div class=\"sw\" style=\"background:#000000\"></div><b>#000000</b></div><div><div class=\"sw\" style=\"background:#ACD4E9\"></div><b>#ACD4E9</b></div><div><div class=\"sw\" style=\"background:#2FCC71\"></div><b>#2FCC71</b></div><div><div class=\"sw\" style=\"background:#208CCC\"></div><b>#208CCC</b></div><div><div class=\"sw\" style=\"background:#ED1B24\"></div><b>#ED1B24</b></div><div><div class=\"sw\" style=\"background:#81BFE8\"></div><b>#81BFE8</b></div></div><p>Sampled pixels from Home 1</p><small>Exact roles, contrast contracts, dark theme and source CSS are not inferred.</small>",
+  "by": "agent"
+}

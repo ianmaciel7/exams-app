@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 11100,
+  "y": 26414,
+  "size": "body",
+  "color": "ink",
+  "text": "Research observation: preserve the same recognizable silhouette at small sizes; separate visual identity from navigation state. Do not copy OpenAI brand geometry into Exams App.",
+  "wrap": 10400,
+  "by": "agent"
+}

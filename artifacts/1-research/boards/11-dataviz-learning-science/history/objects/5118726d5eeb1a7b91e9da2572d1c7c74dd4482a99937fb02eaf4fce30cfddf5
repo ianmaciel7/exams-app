@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 24685,
+  "y": 30098,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Track progress",
+  "color": "purple",
+  "textAlign": "center",
+  "by": "agent"
+}

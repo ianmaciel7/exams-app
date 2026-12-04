@@ -1,0 +1,2407 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-11-27",
+  "scope": "general UI/UX",
+  "patterns": [
+    {
+      "id": "liquid-glass",
+      "family": "visual",
+      "name": "Liquid Glass",
+      "kind": "Platform visual language",
+      "definition": "A translucent, dynamic functional layer separates controls from content.",
+      "guardrail": "Use sparingly for toolbars or navigation; provide opaque fallback and test contrast.",
+      "source_ids": [
+        "apple"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "expressive-material",
+      "family": "visual",
+      "name": "Material 3 Expressive",
+      "kind": "Platform design language",
+      "definition": "Shape, scale, color, containment and motion reinforce hierarchy.",
+      "guardrail": "Use meaningful emphasis, not arbitrary saturated colors.",
+      "source_ids": [
+        "material",
+        "wear"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "progressive-blur",
+      "family": "visual",
+      "name": "Progressive blur",
+      "kind": "Visual technique",
+      "definition": "Gradually reduce detail behind a control or edge rather than blur every surface.",
+      "guardrail": "Test readable content and contrast; opaque fallback.",
+      "source_ids": [
+        "waves",
+        "apple"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "content-first",
+      "family": "visual",
+      "name": "Content-first / calm UI",
+      "kind": "Design principle",
+      "definition": "Reduce permanent chrome and show secondary actions on demand.",
+      "guardrail": "Keep frequent actions discoverable; do not hide critical status.",
+      "source_ids": [
+        "noise",
+        "envato"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "variable-type",
+      "family": "visual",
+      "name": "Variable typography",
+      "kind": "Visual technique",
+      "definition": "Adjust type axes or styles for hierarchy and expressive emphasis.",
+      "guardrail": "Maintain readability, zoom and predictable layout.",
+      "source_ids": [
+        "wear",
+        "material"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "semantic-tokens",
+      "family": "visual",
+      "name": "Semantic tokens and modes",
+      "kind": "Design system architecture",
+      "definition": "Map design intent to tokens that change across themes or contexts.",
+      "guardrail": "Avoid per-component hardcoded values; test contrast per mode.",
+      "source_ids": [
+        "tokens",
+        "figmodes"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "anchored-popover",
+      "family": "navigation",
+      "name": "Anchored popover",
+      "kind": "Interaction pattern",
+      "definition": "A transient nonmodal surface opens adjacent to its invoker.",
+      "guardrail": "Use fallback positioning and appropriate keyboard/focus semantics.",
+      "source_ids": [
+        "popover",
+        "modern"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "responsive-overflow",
+      "family": "navigation",
+      "name": "Responsive overflow toolbar",
+      "kind": "Interaction pattern",
+      "definition": "Move secondary commands into an overflow control as space shrinks.",
+      "guardrail": "Preserve accessible command names and shortcuts; don't hide primary tasks.",
+      "source_ids": [
+        "modern",
+        "noise"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "origin-transition",
+      "family": "navigation",
+      "name": "Origin-aware transitions",
+      "kind": "Motion/navigation pattern",
+      "definition": "Open from a visible source to communicate where the destination came from.",
+      "guardrail": "Do not delay navigation or use motion as the sole cue.",
+      "source_ids": [
+        "natural",
+        "motion"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "contextual-hint",
+      "family": "navigation",
+      "name": "Contextual hint / hover card",
+      "kind": "Interaction pattern",
+      "definition": "Expose explanatory preview linked to an object without leaving the page.",
+      "guardrail": "Also support focus or explicit activation; dismiss without trapping input.",
+      "source_ids": [
+        "modern",
+        "apg"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "state-preserving-reparent",
+      "family": "navigation",
+      "name": "State-preserving reparenting",
+      "kind": "Implementation capability",
+      "definition": "Move a component between surfaces while preserving interaction state when supported.",
+      "guardrail": "Check browser support; test focused inputs, scroll and media.",
+      "source_ids": [
+        "modern"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "bottom-sheet",
+      "family": "navigation",
+      "name": "Gesture-enabled bottom sheet",
+      "kind": "Interaction pattern",
+      "definition": "A surface slides up from the bottom; optionally drag to resize or dismiss.",
+      "guardrail": "Provide explicit close, focus management and keyboard operation.",
+      "source_ids": [
+        "sheet",
+        "apg"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "inline-edit",
+      "family": "editing",
+      "name": "Inline editing",
+      "kind": "Interaction pattern",
+      "definition": "Switch a displayed value to an editor in the same place.",
+      "guardrail": "Save/cancel and validation; preserve focus and handle conflicts.",
+      "source_ids": [
+        "inline"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "expandable-row",
+      "family": "editing",
+      "name": "Expandable row",
+      "kind": "Interaction pattern",
+      "definition": "Reveal related details directly below an item.",
+      "guardrail": "Use explicit expand control and accessible expanded state.",
+      "source_ids": [
+        "table"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "batch-selection",
+      "family": "editing",
+      "name": "Contextual batch actions",
+      "kind": "Interaction pattern",
+      "definition": "Reveal relevant actions when one or more items are selected.",
+      "guardrail": "Show selection count and clear selection; confirm risky operations.",
+      "source_ids": [
+        "table"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "instant-filters",
+      "family": "editing",
+      "name": "Instant filtering",
+      "kind": "Interaction pattern",
+      "definition": "Apply each filter immediately while the user explores.",
+      "guardrail": "Keep results stable and announce change without overwhelming screen readers.",
+      "source_ids": [
+        "filters"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "batch-filters",
+      "family": "editing",
+      "name": "Apply-to-filter",
+      "kind": "Interaction pattern",
+      "definition": "Stage filter choices and apply them together.",
+      "guardrail": "Show unsaved changes and active filters; provide reset.",
+      "source_ids": [
+        "filters"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "editable-combobox",
+      "family": "editing",
+      "name": "Editable combobox",
+      "kind": "Widget pattern",
+      "definition": "Text entry and selectable suggestions share one control.",
+      "guardrail": "Follow APG focus and keyboard contract; don't use arbitrary menu roles.",
+      "source_ids": [
+        "apg"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "treegrid",
+      "family": "editing",
+      "name": "Treegrid",
+      "kind": "Widget pattern",
+      "definition": "Tabular properties combined with expandable hierarchy.",
+      "guardrail": "Use only when hierarchy and columns are both essential; test keyboard traversal.",
+      "source_ids": [
+        "apg"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "stateful-empty",
+      "family": "editing",
+      "name": "Actionable empty state",
+      "kind": "Interaction pattern",
+      "definition": "Differentiate no items, no matches and unavailable data.",
+      "guardrail": "Offer relevant recovery, reset or creation action; no fake data.",
+      "source_ids": [
+        "empty",
+        "carbon"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "skeleton",
+      "family": "editing",
+      "name": "Skeleton loading",
+      "kind": "Feedback pattern",
+      "definition": "Reserve expected content geometry while data loads.",
+      "guardrail": "Use busy/status semantics and timeout; static alternative.",
+      "source_ids": [
+        "table"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "shared-element",
+      "family": "motion",
+      "name": "Shared-element transition",
+      "kind": "Motion pattern",
+      "definition": "Preserve object identity across layouts with coordinated geometry.",
+      "guardrail": "Use stable identity; preserve focus independently of visual snapshots.",
+      "source_ids": [
+        "motion",
+        "chrome"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "element-scoped",
+      "family": "motion",
+      "name": "Element-scoped view transition",
+      "kind": "Implementation capability",
+      "definition": "Limit snapshot transitions to a region instead of the entire page.",
+      "guardrail": "Use fallback; browser support is not universally verified.",
+      "source_ids": [
+        "chrome"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "spring",
+      "family": "motion",
+      "name": "Physics-based spring",
+      "kind": "Motion technique",
+      "definition": "Motion responds to stiffness, damping and interruption.",
+      "guardrail": "Avoid excess oscillation; match semantic urgency and reduced-motion settings.",
+      "source_ids": [
+        "motion",
+        "motionex"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "morph",
+      "family": "motion",
+      "name": "Shape morphing",
+      "kind": "Motion technique",
+      "definition": "Interpolate compatible geometry to communicate transformation.",
+      "guardrail": "Maintain recognizable identity; avoid motion-only status signals.",
+      "source_ids": [
+        "wear",
+        "grok"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "scroll-timeline",
+      "family": "motion",
+      "name": "Scroll-linked animation",
+      "kind": "Motion technique",
+      "definition": "Animation progress follows scroll or visibility rather than elapsed time.",
+      "guardrail": "No essential content hidden by animation; reduced motion and support fallback.",
+      "source_ids": [
+        "scroll",
+        "chrome"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "scroll-triggered",
+      "family": "motion",
+      "name": "Scroll-triggered animation",
+      "kind": "Motion technique",
+      "definition": "A visibility/scroll threshold triggers a time-based sequence.",
+      "guardrail": "Distinguish from scroll-linked motion; check implementation support.",
+      "source_ids": [
+        "chrome"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "stagger",
+      "family": "motion",
+      "name": "Staggered reveal",
+      "kind": "Motion technique",
+      "definition": "Offset the entrance of related elements to establish sequence.",
+      "guardrail": "Keep total delay small; avoid delaying access to controls.",
+      "source_ids": [
+        "sheet",
+        "motionex"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "drag-spring",
+      "family": "motion",
+      "name": "Gesture-driven motion",
+      "kind": "Motion technique",
+      "definition": "Coordinate drag movement and spring return or settle.",
+      "guardrail": "Add keyboard and non-drag pointer alternative; support cancel.",
+      "source_ids": [
+        "sheet",
+        "natural"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "discrete-entry-exit",
+      "family": "motion",
+      "name": "Discrete entry/exit transitions",
+      "kind": "Implementation capability",
+      "definition": "Animate entering and leaving top-layer or display states with suitable CSS.",
+      "guardrail": "Check @starting-style and transition-behavior support and fallback.",
+      "source_ids": [
+        "chrome",
+        "modern"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "agent-mascot",
+      "family": "motion",
+      "name": "Stateful animated mascot",
+      "kind": "Feedback pattern",
+      "definition": "Avatar communicates lifecycle through expression, pose and text.",
+      "guardrail": "Don't infer completion from animation; pause and reduced motion.",
+      "source_ids": [
+        "grok"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "agent-entry",
+      "family": "ai",
+      "name": "Agent entry point",
+      "kind": "Interaction pattern",
+      "definition": "Expose an agent in the context of a task, capability or workspace.",
+      "guardrail": "Clearly communicate scope and limitations.",
+      "source_ids": [
+        "ms",
+        "pair"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "approval-gate",
+      "family": "ai",
+      "name": "Human approval gate",
+      "kind": "Interaction pattern",
+      "definition": "Pause before a consequential action and show an understandable request.",
+      "guardrail": "Show scope and consequence; allow reject or edit; never treat silence as consent.",
+      "source_ids": [
+        "msapproval",
+        "agentcat"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "explainability",
+      "family": "ai",
+      "name": "Progressive AI explanation",
+      "kind": "Interaction pattern",
+      "definition": "Provide concise explanation and deeper evidence on demand.",
+      "guardrail": "Separate verified sources from model estimates; don't fabricate rationale.",
+      "source_ids": [
+        "pair",
+        "paircases"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "confidence",
+      "family": "ai",
+      "name": "Calibrated uncertainty display",
+      "kind": "Interaction pattern",
+      "definition": "Communicate limitations or uncertainty when it helps the user decide.",
+      "guardrail": "Avoid arbitrary percentages or unwarranted precision.",
+      "source_ids": [
+        "pair"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "feedback",
+      "family": "ai",
+      "name": "AI feedback and correction",
+      "kind": "Interaction pattern",
+      "definition": "Users can correct, reject or refine an output.",
+      "guardrail": "Explain what feedback affects; make correction actionable.",
+      "source_ids": [
+        "pair"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "graceful-failure",
+      "family": "ai",
+      "name": "Graceful AI failure / handoff",
+      "kind": "Interaction pattern",
+      "definition": "Return control when automation cannot complete the task.",
+      "guardrail": "Show what failed and what remains; preserve user work.",
+      "source_ids": [
+        "paircases",
+        "ms"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "declarative-genui",
+      "family": "ai",
+      "name": "Declarative generative UI",
+      "kind": "Architecture pattern",
+      "definition": "Agent emits structured UI intent for a trusted host component catalog.",
+      "guardrail": "Validate schema; restrict actions and keep host permissions authoritative.",
+      "source_ids": [
+        "a2ui"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "scoped-permission",
+      "family": "ai",
+      "name": "Scoped agent permissions",
+      "kind": "Interaction pattern",
+      "definition": "Grant access to a specific action or resource instead of unrestricted authority.",
+      "guardrail": "Make duration and revocation clear; reapprove scope changes.",
+      "source_ids": [
+        "msapproval",
+        "agentcat"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "streaming-status",
+      "family": "ai",
+      "name": "Streaming response and activity",
+      "kind": "Feedback pattern",
+      "definition": "Show incremental results and meaningful activity as work progresses.",
+      "guardrail": "Don't invent internal thought or progress; support interruption and recovery.",
+      "source_ids": [
+        "ms",
+        "agentcat"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "linked-views",
+      "family": "data",
+      "name": "Brushing and linking",
+      "kind": "Data interaction pattern",
+      "definition": "Selecting a range or marks in one view highlights related items in another.",
+      "guardrail": "Make linked effects visible and reversible; provide non-drag alternatives.",
+      "source_ids": [
+        "dash"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "cross-filtering",
+      "family": "data",
+      "name": "Cross-filtering",
+      "kind": "Data interaction pattern",
+      "definition": "Selection in one chart filters another representation.",
+      "guardrail": "Show active filters and reset; distinguish filtering from highlighting.",
+      "source_ids": [
+        "dash",
+        "filters"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "details-on-demand",
+      "family": "data",
+      "name": "Details on demand",
+      "kind": "Data interaction pattern",
+      "definition": "Reveal exact values or record-level details when requested.",
+      "guardrail": "Support keyboard/touch and a structured data alternative.",
+      "source_ids": [
+        "dash"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "overview-focus",
+      "family": "data",
+      "name": "Overview + focus",
+      "kind": "Data interaction pattern",
+      "definition": "Show global context while enabling a focused subset or detail.",
+      "guardrail": "Preserve navigation back to overview and current context.",
+      "source_ids": [
+        "dash"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "small-multiples",
+      "family": "data",
+      "name": "Small multiples",
+      "kind": "Data composition pattern",
+      "definition": "Repeat the same chart design for comparable categories.",
+      "guardrail": "Use comparable scales and labels; avoid excessive panels.",
+      "source_ids": [
+        "dash"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "dashboard-multipage",
+      "family": "data",
+      "name": "Multi-page dashboard",
+      "kind": "Data composition pattern",
+      "definition": "Partition questions into coordinated dashboard surfaces.",
+      "guardrail": "Avoid duplicating inconsistent filters and preserve contextual state.",
+      "source_ids": [
+        "dash"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "dashboard-density",
+      "family": "data",
+      "name": "Dashboard density management",
+      "kind": "Data composition principle",
+      "definition": "Choose information amount and grouping for the user's decision.",
+      "guardrail": "Avoid sacrificing important context for empty space; test task time.",
+      "source_ids": [
+        "dash",
+        "noise"
+      ],
+      "classification": "documented concept or applied synthesis; not measured 2026 adoption"
+    },
+    {
+      "id": "chatgpt-space-space-vs-project",
+      "family": "ai-product-observation",
+      "name": "Separate organizational contexts",
+      "kind": "Product-specific documented behavior",
+      "definition": "Group related objects without conflating a shared content space and a conversation project.",
+      "guardrail": "Test membership, access and movement independently.",
+      "source_ids": [
+        "openai-space-help"
+      ],
+      "classification": "product evidence / derived acceptance tests",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "chatgpt-space-object-views",
+      "family": "ai-product-observation",
+      "name": "Object collections and facets",
+      "kind": "Product-specific documented behavior",
+      "definition": "Separate ownership, access, object type, origin and activity from hierarchy.",
+      "guardrail": "Test shared-space indirect access, empty results, filters and permissions.",
+      "source_ids": [
+        "openai-space-help"
+      ],
+      "classification": "product evidence / derived acceptance tests",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "chatgpt-space-block-editor",
+      "family": "ai-product-observation",
+      "name": "Composable page / block editor",
+      "kind": "Product-specific documented behavior",
+      "definition": "Use searchable slash menu for content, references and interactive tools; create nested page or link existing page.",
+      "guardrail": "Test keyboard, touch, focus, insert/reorder, deletion and reference identity.",
+      "source_ids": [
+        "openai-space-pages"
+      ],
+      "classification": "product evidence / derived acceptance tests",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "chatgpt-space-width-controls",
+      "family": "ai-product-observation",
+      "name": "Per-block table width and fit",
+      "kind": "Product-specific documented behavior",
+      "definition": "Normal, Flexible, Full width and readability/equal columns. Do not infer exact sizes.",
+      "guardrail": "Test narrow viewport, overflow, fit and screen reader headers.",
+      "source_ids": [
+        "openai-space-pages"
+      ],
+      "classification": "product evidence / derived acceptance tests",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "chatgpt-space-contextual-ai",
+      "family": "ai-product-observation",
+      "name": "Contextual AI and scoped edits",
+      "kind": "Product-specific documented behavior",
+      "definition": "Side chat for broad work; selected text, inline mentions and comments for scoped work. Review proposals before acceptance.",
+      "guardrail": "Test scope, undo/review, permission, cancellation, errors, keyboard.",
+      "source_ids": [
+        "openai-space-agents"
+      ],
+      "classification": "product evidence / derived acceptance tests",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "chatgpt-space-recurring-work",
+      "family": "ai-product-observation",
+      "name": "Verified recurring updates",
+      "kind": "Product-specific documented behavior",
+      "definition": "Distinguish a generated tracker from actual scheduled execution; verify saved task and run. Keep Updated unavailable at launch per guide.",
+      "guardrail": "Test task enablement, next run, freshness, source and failure.",
+      "source_ids": [
+        "openai-space-agents"
+      ],
+      "classification": "product evidence / derived acceptance tests",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "chatgpt-space-adaptive-ui",
+      "family": "ai-product-observation",
+      "name": "Intelligent UI / generated interface",
+      "kind": "Product-specific documented behavior",
+      "definition": "Choose text, cards, forms, charts or interactive output based on need; state persistence varies by experience and chat.",
+      "guardrail": "Test fallback text, state reload, control semantics, contrast and reduced motion.",
+      "source_ids": [
+        "openai-intelligent-ui"
+      ],
+      "classification": "product evidence / derived acceptance tests",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "chatgpt-space-visualization-lifecycle",
+      "family": "ai-product-observation",
+      "name": "Interactive visualization vs persistent app",
+      "kind": "Product-specific documented behavior",
+      "definition": "Visualization is generally snapshot; sites are a distinct option. Show data context, labels, accessibility and simpler fallback on failure.",
+      "guardrail": "Test keyboard, data table, units, blank/loading/error and export.",
+      "source_ids": [
+        "openai-visualizations"
+      ],
+      "classification": "product evidence / derived acceptance tests",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "chatgpt-space-search",
+      "family": "ai-product-observation",
+      "name": "Unified content search",
+      "kind": "Product-specific documented behavior",
+      "definition": "Search existing objects by type, with permission boundaries; Ctrl/Cmd+K. Not web search.",
+      "guardrail": "Test keyboard, archived vs deleted/locked, access and filter reset.",
+      "source_ids": [
+        "openai-global-search"
+      ],
+      "classification": "product evidence / derived acceptance tests",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "chatgpt-space-mobile-navigation",
+      "family": "ai-product-observation",
+      "name": "Customizable mobile navigation",
+      "kind": "Product-specific documented behavior",
+      "definition": "Home and Explore separate frequent work from discovery; pin/unpin/replace shortcuts.",
+      "guardrail": "Test touch, focus, available destinations, full tab bar and responsive behavior.",
+      "source_ids": [
+        "openai-mobile"
+      ],
+      "classification": "product evidence / derived acceptance tests",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "chatgpt-space-collaboration",
+      "family": "ai-product-observation",
+      "name": "Contextual collaboration",
+      "kind": "Product-specific documented behavior",
+      "definition": "Shared page editing, comments anchored to content, review attribution and sharing controls when offered.",
+      "guardrail": "Test permissions and simultaneous edits; do not infer implementation.",
+      "source_ids": [
+        "openai-space-collaboration"
+      ],
+      "classification": "product evidence / derived acceptance tests",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "claude-artifact-lifecycle",
+      "family": "ai-product-observation",
+      "name": "artifact lifecycle",
+      "kind": "Product-specific documented behavior",
+      "definition": "Reusable artifact separate from conversation; create, edit, revisit, share; legacy artifacts before 2026-09-16 are distinct.",
+      "guardrail": "Test reopening, editing, share permissions, plan restrictions.",
+      "source_ids": [
+        "claude-artifacts"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-fine-grained-design",
+      "family": "ai-product-observation",
+      "name": "fine grained design",
+      "kind": "Product-specific documented behavior",
+      "definition": "Direct text edits, element comments and generated adjustment controls for spacing/colors/layout; design system context; handoff bundle.",
+      "guardrail": "Verify scope of edits, controls via keyboard, review and export.",
+      "source_ids": [
+        "claude-design-launch"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-project-context",
+      "family": "ai-product-observation",
+      "name": "project context",
+      "kind": "Product-specific documented behavior",
+      "definition": "Project-level knowledge and instructions organize related conversations; not equivalent to artifact.",
+      "guardrail": "Test project boundaries and file access.",
+      "source_ids": [
+        "component-claude-projects"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-installable-artifact",
+      "family": "ai-product-observation",
+      "name": "installable artifact",
+      "kind": "Product-specific documented behavior",
+      "definition": "Desktop installation gives app a separate entry point.",
+      "guardrail": "Test installation availability, reopening, permissions, uninstall.",
+      "source_ids": [
+        "claude-install"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-interactive-connectors",
+      "family": "ai-product-observation",
+      "name": "interactive connectors",
+      "kind": "Product-specific documented behavior",
+      "definition": "Connected service UI can appear inside chat; distinguish provider actions from generated app.",
+      "guardrail": "Review tools and permission before actions.",
+      "source_ids": [
+        "claude-connectors"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Claude"
+    },
+    {
+      "id": "grok-bot-persistent-agent",
+      "family": "ai-product-observation",
+      "name": "persistent agent",
+      "kind": "Product-specific documented behavior",
+      "definition": "Agent has durable identity, job and working context; chat is one entry point.",
+      "guardrail": "Test agent selection and context boundaries.",
+      "source_ids": [
+        "grok-bot-bots"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "grok-bot-avatar-states",
+      "family": "ai-product-observation",
+      "name": "avatar states",
+      "kind": "Product-specific documented behavior",
+      "definition": "Idle, Thinking, Working, Waiting, Blocked, Done; motion communicates state, distinguish identity from progress.",
+      "guardrail": "Provide readable text state and reduced motion; measure timing only from recordings.",
+      "source_ids": [
+        "grok"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "grok-bot-execution-visibility",
+      "family": "ai-product-observation",
+      "name": "execution visibility",
+      "kind": "Product-specific documented behavior",
+      "definition": "Show meaningful task execution rather than undifferentiated loading dots.",
+      "guardrail": "Test blocked/approval/error and actual progress without fake percentages.",
+      "source_ids": [
+        "grok"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "grok-bot-pages",
+      "family": "ai-product-observation",
+      "name": "pages",
+      "kind": "Product-specific documented behavior",
+      "definition": "Pages reside in Bot Library; open via chat card; primary page beside smaller chat panel; controls and sharing; gradual rollout, Enterprise excluded per guide.",
+      "guardrail": "Verify plan, permission, state persistence, loading and export.",
+      "source_ids": [
+        "grok-bot-files"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "grok-bot-recurring",
+      "family": "ai-product-observation",
+      "name": "recurring",
+      "kind": "Product-specific documented behavior",
+      "definition": "Routines run on schedule; can update pages; distinguish saved routine from generated tracker.",
+      "guardrail": "Verify cadence, run status, review and failure.",
+      "source_ids": [
+        "grok-bot-overview"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "gemini-canvas-edit",
+      "family": "ai-product-observation",
+      "name": "canvas edit",
+      "kind": "Product-specific documented behavior",
+      "definition": "Chat beside editable canvas; Select & ask for scoped edits; previous/next versions; export.",
+      "guardrail": "Test selection precision, version changes, autosave, keyboard and export.",
+      "source_ids": [
+        "gemini-canvas"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Gemini"
+    },
+    {
+      "id": "gemini-adaptive-generative-ui",
+      "family": "ai-product-observation",
+      "name": "adaptive generative ui",
+      "kind": "Product-specific documented behavior",
+      "definition": "Visual Layout and Dynamic View were introduced as generative-interface experiments; do not assume universal availability.",
+      "guardrail": "Test semantic fallback and responsive layout.",
+      "source_ids": [
+        "gemini-dynamic"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Gemini"
+    },
+    {
+      "id": "gemini-simulation",
+      "family": "ai-product-observation",
+      "name": "simulation",
+      "kind": "Product-specific documented behavior",
+      "definition": "Interactive 3D models and charts for learning.",
+      "guardrail": "Provide labels, units, keyboard controls and static fallback.",
+      "source_ids": [
+        "gemini-simulations"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Gemini"
+    },
+    {
+      "id": "gemini-document-transform",
+      "family": "ai-product-observation",
+      "name": "document transform",
+      "kind": "Product-specific documented behavior",
+      "definition": "Create quiz, infographic, web page, audio or slides from a document.",
+      "guardrail": "Check source traceability and distinguish generated results from original content.",
+      "source_ids": [
+        "gemini-canvas"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Gemini"
+    },
+    {
+      "id": "gemini-study-space",
+      "family": "ai-product-observation",
+      "name": "study space",
+      "kind": "Product-specific documented behavior",
+      "definition": "Study notebooks synchronize sources across Gemini and Gemini Notebook.",
+      "guardrail": "Test source selection and cross-app identity.",
+      "source_ids": [
+        "gemini-study"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Gemini"
+    },
+    {
+      "id": "gemini-notebook-three-region-shell",
+      "family": "ai-product-observation",
+      "name": "three region shell",
+      "kind": "Product-specific documented behavior",
+      "definition": "Separate evidence sources, interaction and generated outputs; select sources and label categories.",
+      "guardrail": "Test independent selection, focus and reflow.",
+      "source_ids": [
+        "gemini-notebook-create"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-source-grounding",
+      "family": "ai-product-observation",
+      "name": "source grounding",
+      "kind": "Product-specific documented behavior",
+      "definition": "Sources can be selected for chat or outputs; changes/deletion do not automatically update already generated outputs.",
+      "guardrail": "Show provenance, generation date and stale outputs.",
+      "source_ids": [
+        "gemini-notebook-sources"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-study-loop",
+      "family": "ai-product-observation",
+      "name": "study loop",
+      "kind": "Product-specific documented behavior",
+      "definition": "Difficulty, number, explain, previous/next, Got it/Missed it, review/retake, missed-only, shuffle, resume, full screen, restart and CSV when permitted.",
+      "guardrail": "Test answer feedback, progress resume and missed-only filtering.",
+      "source_ids": [
+        "gemini-notebook-quiz"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-question-formats",
+      "family": "ai-product-observation",
+      "name": "question formats",
+      "kind": "Product-specific documented behavior",
+      "definition": "Short answer, multi-select and fill-in-the-blank in addition to quizzes; Learning Overview combines summaries and studio outputs.",
+      "guardrail": "Test multiple answer validation, accessibility and source-based explanation.",
+      "source_ids": [
+        "gemini-notebook-study"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-async-output",
+      "family": "ai-product-observation",
+      "name": "async output",
+      "kind": "Product-specific documented behavior",
+      "definition": "Studio generation runs while user continues working; completion can notify and mark unread.",
+      "guardrail": "Test generation pending, unread persistence, failure and notification preferences.",
+      "source_ids": [
+        "gemini-notebook-create"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-review-before-render",
+      "family": "ai-product-observation",
+      "name": "review before render",
+      "kind": "Product-specific documented behavior",
+      "definition": "Optional Review toggle for slide outlines or video producer notes; refine before Proceed.",
+      "guardrail": "Test editable plan, confirmation, cancellation and skip review.",
+      "source_ids": [
+        "gemini-notebook-review"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-interactive-site-state",
+      "family": "ai-product-observation",
+      "name": "interactive site state",
+      "kind": "Product-specific documented behavior",
+      "definition": "Sites built from sources can save checkbox/field selections; web rollout 18+; mobile coming soon at announcement.",
+      "guardrail": "Test persisted input and sharing separately; no assumption of collaborative state.",
+      "source_ids": [
+        "gemini-notebook-sites"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-mobile-constraints",
+      "family": "ai-product-observation",
+      "name": "mobile constraints",
+      "kind": "Product-specific documented behavior",
+      "definition": "Mobile support differs; notes, mind maps, reports and data table generation restricted per guide.",
+      "guardrail": "Test platform-specific capability availability.",
+      "source_ids": [
+        "gemini-notebook-mobile"
+      ],
+      "classification": "documented product behavior / derived acceptance criteria",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "chatgpt-space-page-trash",
+      "family": "ai-product-observation",
+      "name": "Hierarchical deletion",
+      "kind": "Product-specific documented behavior",
+      "definition": "Deleting a page sends descendants to Trash, including descendants owned by others.",
+      "guardrail": "Test warning, child ownership, restoration scope and irreversible deletion.",
+      "source_ids": [
+        "openai-space-help"
+      ],
+      "classification": "official search excerpt; acceptance criteria not executed",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "claude-data-refresh",
+      "family": "ai-product-observation",
+      "name": "Dashboard refresh and connector access",
+      "kind": "Product-specific documented behavior",
+      "definition": "Dashboards refresh on open when due; live sharing can use the sharer's connector access, subject to admin policy.",
+      "guardrail": "Check stale/fresh/error, last refreshed, data provenance and revoked access.",
+      "source_ids": [
+        "claude-data"
+      ],
+      "classification": "official search excerpt; acceptance criteria not executed",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-docs-history",
+      "family": "ai-product-observation",
+      "name": "Responsive version history",
+      "kind": "Product-specific documented behavior",
+      "definition": "Claude Docs history overlays text when the artifact panel is too narrow; guide notes a keyboard navigation limitation.",
+      "guardrail": "Test overlay/side-by-side widths, focus and version restore.",
+      "source_ids": [
+        "claude-docs"
+      ],
+      "classification": "official search excerpt; acceptance criteria not executed",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-share-access",
+      "family": "ai-product-observation",
+      "name": "Artifact sharing and storage lifecycle",
+      "kind": "Product-specific documented behavior",
+      "definition": "Artifact access can include view, comment or edit depending on role and type. Unpublishing a legacy artifact permanently deletes its stored data; do not generalize that rule to current artifacts.",
+      "guardrail": "Test permission matrix, warning and irreversible removal.",
+      "source_ids": [
+        "claude-share",
+        "claude-artifacts"
+      ],
+      "classification": "corrected using official help articles 2026-11-26; runtime not tested",
+      "product": "Claude"
+    },
+    {
+      "id": "grok-bot-approval-card",
+      "family": "ai-product-observation",
+      "name": "Approval gate",
+      "kind": "Product-specific documented behavior",
+      "definition": "Bot shows an approval card and waits; approvals for work started without the user can expire after about 30 minutes.",
+      "guardrail": "Test pending, approve, deny, expiry, notification and retry.",
+      "source_ids": [
+        "grok-bot-troubleshooting"
+      ],
+      "classification": "official search excerpt; acceptance criteria not executed",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "grok-bot-event-routine",
+      "family": "ai-product-observation",
+      "name": "Event-triggered routine",
+      "kind": "Product-specific documented behavior",
+      "definition": "Slack triggers can start routines as well as schedules; trigger and app access are distinct.",
+      "guardrail": "Test setup, trigger, pause, failed run and approval boundary.",
+      "source_ids": [
+        "grok-bot-routines"
+      ],
+      "classification": "official search excerpt; acceptance criteria not executed",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "gemini-persistent-canvas",
+      "family": "ai-product-observation",
+      "name": "Persistent Canvas app data",
+      "kind": "Product-specific documented behavior",
+      "definition": "Canvas creates a Firestore instance when persistence is required; shared-user data can be visible via a public shared link.",
+      "guardrail": "Test private/shared data, reload, public-link warning and failure.",
+      "source_ids": [
+        "gemini-canvas-security"
+      ],
+      "classification": "official search excerpt; acceptance criteria not executed",
+      "product": "Gemini"
+    },
+    {
+      "id": "gemini-notebook-note-source",
+      "family": "ai-product-observation",
+      "name": "Note to source",
+      "kind": "Product-specific documented behavior",
+      "definition": "Convert notes to sources for Q&A, generated artifacts and citations; mobile note editing is unsupported per guide.",
+      "guardrail": "Test conversion, duplication, deletion, source selection and mobile.",
+      "source_ids": [
+        "gemini-notebook-notes"
+      ],
+      "classification": "official search excerpt; acceptance criteria not executed",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-citation-navigation",
+      "family": "ai-product-observation",
+      "name": "Source citation navigation",
+      "kind": "Product-specific documented behavior",
+      "definition": "Selecting a citation navigates to quoted source context; saving chat as note retains inline citations.",
+      "guardrail": "Test exact anchor, unavailable source, keyboard and return.",
+      "source_ids": [
+        "gemini-notebook-chat"
+      ],
+      "classification": "official search excerpt; acceptance criteria not executed",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "chatgpt-space-embedded-vs-linked-files",
+      "family": "ai-product-observation",
+      "name": "Embedded file permission vs reference",
+      "kind": "Product-specific documented behavior",
+      "definition": "Uploaded files inherit page access; a link to a separately stored file does not itself grant access. Copied summaries on the page become visible to page readers.",
+      "guardrail": "Check view/edit roles, embedded files, external access and revoke behavior.",
+      "source_ids": [
+        "openai-space-sharing"
+      ],
+      "classification": "official documented behavior; acceptance checks not executed",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "claude-personal-shared-storage",
+      "family": "ai-product-observation",
+      "name": "Personal vs shared artifact state",
+      "kind": "Product-specific documented behavior",
+      "definition": "Artifacts can store private per-user data or common shared data. First shared-storage use shows a confirmation. New artifacts can store before publishing; legacy artifacts require publication.",
+      "guardrail": "Test two accounts, save/reload and visibility; distinguish current and legacy artifacts.",
+      "source_ids": [
+        "claude-artifacts"
+      ],
+      "classification": "official documented behavior; acceptance checks not executed",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-invitation-lifecycle",
+      "family": "ai-product-observation",
+      "name": "Invitation expiry and revocation",
+      "kind": "Product-specific documented behavior",
+      "definition": "Pending email invitations expire in 30 days; accepted invitations do not expire automatically. Removing a person revokes access immediately. Organization settings and plan affect invitations.",
+      "guardrail": "Test pending, expired, accepted, revoked and disabled external sharing.",
+      "source_ids": [
+        "claude-share"
+      ],
+      "classification": "official documented behavior; acceptance checks not executed",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-sharing-role-boundaries",
+      "family": "ai-product-observation",
+      "name": "Artifact permission roles",
+      "kind": "Product-specific documented behavior",
+      "definition": "Viewer reads artifact/comments; commenter adds comments and downloads offered files; editor can change content. External commenters and editors have limitations; editors cannot delete artifact.",
+      "guardrail": "Test each role and artifact type, including disabled comments and connectors.",
+      "source_ids": [
+        "claude-share"
+      ],
+      "classification": "official documented behavior; acceptance checks not executed",
+      "product": "Claude"
+    },
+    {
+      "id": "grok-bot-library-facets",
+      "family": "ai-product-observation",
+      "name": "Library content facets and pinned items",
+      "kind": "Product-specific documented behavior",
+      "definition": "Desktop Library filters All, Pages, Media, Links, Files, Apps and Pinned. Team Bot separates private-to-user and bot files; pin treatment differs.",
+      "guardrail": "Test filter results, pin/unpin and private/team visibility.",
+      "source_ids": [
+        "grok-bot-files"
+      ],
+      "classification": "official documented behavior; acceptance checks not executed",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "grok-bot-page-rename-stable-link",
+      "family": "ai-product-observation",
+      "name": "Stable page address and rename",
+      "kind": "Product-specific documented behavior",
+      "definition": "Rename commits with Enter or cancels with Escape; a public page address remains unchanged after renaming. Custom addresses are not supported per guide.",
+      "guardrail": "Test cancel, rename, stable link and access revoke.",
+      "source_ids": [
+        "grok-bot-files"
+      ],
+      "classification": "official documented behavior; acceptance checks not executed",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "grok-bot-share-conflict-retry",
+      "family": "ai-product-observation",
+      "name": "Sharing conflict and retry",
+      "kind": "Product-specific documented behavior",
+      "definition": "Share menu explains unavailable audiences, failed access changes and concurrent access updates; failed saves offer Retry.",
+      "guardrail": "Exercise conflict, failed request, retry and inaccessible audience; no silent success.",
+      "source_ids": [
+        "grok-bot-files"
+      ],
+      "classification": "official documented behavior; acceptance checks not executed",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "gemini-canvas-copy-versus-edit",
+      "family": "ai-product-observation",
+      "name": "Copy shared Canvas content",
+      "kind": "Product-specific documented behavior",
+      "definition": "A public shared Canvas result can be copied into a user's own editable Canvas; shared app data is a separate concept. Copy/edit shared content requires age 18+, and links open in web.",
+      "guardrail": "Test new object identity, original unchanged, shared data boundary and mobile limitation.",
+      "source_ids": [
+        "gemini-canvas"
+      ],
+      "classification": "official documented behavior; acceptance checks not executed",
+      "product": "Gemini"
+    },
+    {
+      "id": "gemini-notebook-site-isolated-inputs",
+      "family": "ai-product-observation",
+      "name": "Shared site with private inputs",
+      "kind": "Product-specific documented behavior",
+      "definition": "Every user of a shared site, including owner, sees only their own saved inputs. Site viewers require access to the full notebook; public sharing requires consumer owner/editor.",
+      "guardrail": "Test two users, saved selections, notebook permissions and no cross-user input leakage.",
+      "source_ids": [
+        "gemini-notebook-sites"
+      ],
+      "classification": "official documented behavior; acceptance checks not executed",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-site-revoke-delete",
+      "family": "ai-product-observation",
+      "name": "Site revocation and deletion",
+      "kind": "Product-specific documented behavior",
+      "definition": "Turning off site sharing or deleting the site invalidates previously generated share links; sites can also be downloaded from Studio.",
+      "guardrail": "Test old links, role checks, export and deletion confirmation.",
+      "source_ids": [
+        "gemini-notebook-sites"
+      ],
+      "classification": "official documented behavior; acceptance checks not executed",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "claude-editor-region-navigation",
+      "family": "ai-product-observation",
+      "name": "Editor region navigation",
+      "kind": "Product-specific documented behavior",
+      "definition": "F6 and Shift+F6 move among top bar, canvas/slide and properties area; Tab and Escape handle the conversation/artifact boundary.",
+      "guardrail": "Test forward/backward navigation, focus restoration and nested edit mode.",
+      "source_ids": [
+        "claude-artifact-keyboard"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-hierarchical-canvas-focus",
+      "family": "ai-product-observation",
+      "name": "Hierarchical canvas focus",
+      "kind": "Product-specific documented behavior",
+      "definition": "Enter/Return moves into selected artboards or nested groups; Tab navigates peers; Shift+Return moves up one level. Escape exits artboard then clears selection.",
+      "guardrail": "Test parent/child navigation, keyboard text editing and visible selection.",
+      "source_ids": [
+        "claude-design"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-selection-toolbar-condition",
+      "family": "ai-product-observation",
+      "name": "Selection toolbar conditional visibility",
+      "kind": "Product-specific documented behavior",
+      "definition": "A floating selection toolbar is available when properties panel is closed; F6 can reach it and arrows navigate its controls. Escape returns to the canvas preserving selection.",
+      "guardrail": "Test selection, inspector open/closed, arrow navigation and restored focus.",
+      "source_ids": [
+        "claude-design"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-design-edit-channel",
+      "family": "ai-product-observation",
+      "name": "Scope-specific editing channel",
+      "kind": "Product-specific documented behavior",
+      "definition": "Comments target component changes; chat is used for broader structure; direct manipulation adjusts geometry and alignment.",
+      "guardrail": "Compare selected element, comment and broader request; do not infer exact pixel behavior.",
+      "source_ids": [
+        "claude-design"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-design-keyboard-limit",
+      "family": "ai-product-observation",
+      "name": "Documented keyboard limitations",
+      "kind": "Product-specific documented behavior",
+      "definition": "Placing new design text, shapes, notes or artboards requires pointer input per guide. Noninteractive generated web artifacts may be skipped by Tab and may not scroll with arrows.",
+      "guardrail": "Verify keyboard-only creation and scroll fallback; do not label entire editor accessible.",
+      "source_ids": [
+        "claude-artifact-keyboard"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-motion-code-output",
+      "family": "ai-product-observation",
+      "name": "Code-based motion artifact",
+      "kind": "Product-specific documented behavior",
+      "definition": "Motion animates existing content as code rather than generating realistic footage. Edit timing or content through chat or editor; export MP4.",
+      "guardrail": "Verify local change scope, playback, export and timing; no runtime measurement.",
+      "source_ids": [
+        "claude-motion"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-design-system-sync",
+      "family": "ai-product-observation",
+      "name": "Design-system artifact and handoff",
+      "kind": "Product-specific documented behavior",
+      "definition": "Design systems are reusable artifacts sourced from design references or code; documented /design-sync workflow can connect real components to design and implementation.",
+      "guardrail": "Verify source ownership, import, handoff and fidelity without assuming perfect parity.",
+      "source_ids": [
+        "claude-design-systems"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Claude"
+    },
+    {
+      "id": "gemini-direct-file-edit",
+      "family": "ai-product-observation",
+      "name": "Direct document editing in chat",
+      "kind": "Product-specific documented behavior",
+      "definition": "Expand generated files to edit or select content for AI changes; PDF editing supported on web/mobile, other listed file formats web-only per announcement.",
+      "guardrail": "Verify actual route and file type support; direct file editor is not necessarily Canvas.",
+      "source_ids": [
+        "gemini-direct-file-editor"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Gemini"
+    },
+    {
+      "id": "gemini-notebook-deck-pending-delete",
+      "family": "ai-product-observation",
+      "name": "Staged slide deletion and restore",
+      "kind": "Product-specific documented behavior",
+      "definition": "In revision mode, slides marked for removal are dimmed with a trash icon and can be restored before generating the revised deck.",
+      "guardrail": "Test mark, restore, apply and cancel; capture actual states.",
+      "source_ids": [
+        "gemini-notebook-deck-editor"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-deck-revision-new-object",
+      "family": "ai-product-observation",
+      "name": "Deck revision creates new output",
+      "kind": "Product-specific documented behavior",
+      "definition": "Revisions generate a new slide deck and consume revision quota; thumbnails can be dragged to reorder in the revision preview.",
+      "guardrail": "Check original unchanged, new identity, ordering, quota and recovery.",
+      "source_ids": [
+        "gemini-notebook-deck-editor"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-deck-outline-review",
+      "family": "ai-product-observation",
+      "name": "Outline approval boundary",
+      "kind": "Product-specific documented behavior",
+      "definition": "Optional outline review allows feedback before final slide rendering; Proceed ends refinement of that outline. Generation is nonblocking.",
+      "guardrail": "Verify review, proceed, feedback limits, failure and ready notification.",
+      "source_ids": [
+        "gemini-notebook-deck-editor"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-video-producer-review",
+      "family": "ai-product-observation",
+      "name": "Producer-note approval and scheduling",
+      "kind": "Product-specific documented behavior",
+      "definition": "Video generation can use optional producer-note review before rendering. Generate later schedules without producer notes; after Proceed that plan cannot be further refined.",
+      "guardrail": "Test review vs schedule, render progress, error and cancellation if available.",
+      "source_ids": [
+        "gemini-notebook-video"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-report-type-choice",
+      "family": "ai-product-observation",
+      "name": "Interactive versus document report",
+      "kind": "Product-specific documented behavior",
+      "definition": "Studio Reports offers interactive Learning Overview and document report generation as distinct options.",
+      "guardrail": "Test template discovery, generation and persistent output behavior.",
+      "source_ids": [
+        "gemini-notebook-reports"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-audio-formats-playback",
+      "family": "ai-product-observation",
+      "name": "Audio formats and background playback",
+      "kind": "Product-specific documented behavior",
+      "definition": "Audio offers Deep Dive, Brief, Critique and Debate, plus language, length and focus options. Playback speed and background listening are documented.",
+      "guardrail": "Test speed, background playback, loading saved audio and source grounding.",
+      "source_ids": [
+        "gemini-notebook-audio"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-infographic-export",
+      "family": "ai-product-observation",
+      "name": "Infographic object actions",
+      "kind": "Product-specific documented behavior",
+      "definition": "Generated infographics can be renamed, downloaded as PNG, shared or deleted from the artifact menu.",
+      "guardrail": "Test menu visibility, download rights, sharing and deletion.",
+      "source_ids": [
+        "gemini-notebook-infographic"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "grok-bot-team-page-sharing-policy",
+      "family": "ai-product-observation",
+      "name": "Administrator page-sharing policy",
+      "kind": "Product-specific documented behavior",
+      "definition": "Team admins can configure team-wide, specific-teammate or disabled page sharing as feature rollout reaches their team.",
+      "guardrail": "Test disabled audience messaging and admin scope; not a live permission test.",
+      "source_ids": [
+        "grok-bot-team-policy"
+      ],
+      "classification": "official documentation or announcement; runtime untested",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "grok-bot-sidebar-by-roster-size",
+      "family": "ai-product-observation",
+      "name": "Roster-dependent sidebar",
+      "kind": "Product-specific documented behavior",
+      "definition": "A changelog entry documents a hidden/toggle sidebar for one Bot, a narrow rail for two to four, and full sidebar for five or more. These are roster-count rules, not viewport breakpoints.",
+      "guardrail": "Test counts 1, 2, 4, 5; resizing, manual override and keyboard access.",
+      "source_ids": [
+        "grok-bot-changelog"
+      ],
+      "classification": "official dated documentation; runtime untested",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "grok-bot-library-focus-preview",
+      "family": "ai-product-observation",
+      "name": "Library preview and pinned sync",
+      "kind": "Product-specific documented behavior",
+      "definition": "Library row hover or keyboard focus reveals sender, date and Page visibility; pinned pages, links and files sync across devices per v0.75.2.",
+      "guardrail": "Test hover/focus parity, touch, pin sync and revoked access.",
+      "source_ids": [
+        "grok-bot-changelog"
+      ],
+      "classification": "official dated documentation; runtime untested",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "grok-bot-composer-reorder-keyboard",
+      "family": "ai-product-observation",
+      "name": "Keyboard attachment reorder",
+      "kind": "Product-specific documented behavior",
+      "definition": "The v0.75.2 changelog documents both drag reordering and Alt with arrow keys for composer attachments.",
+      "guardrail": "Verify announced order, focus, drag parity and cancel.",
+      "source_ids": [
+        "grok-bot-changelog"
+      ],
+      "classification": "official dated documentation; runtime untested",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "grok-bot-computer-access-levels",
+      "family": "ai-product-observation",
+      "name": "Three-level agent computer access",
+      "kind": "Product-specific documented behavior",
+      "definition": "The design article documents active title-bar status, pinned preview and full-screen takeover/handback. The article compares floating, side-by-side, modal and full-screen alternatives.",
+      "guardrail": "Test preview, manual takeover, return of control, connection failure and visible ownership.",
+      "source_ids": [
+        "grok"
+      ],
+      "classification": "official dated documentation; runtime untested",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "grok-bot-connector-recovery",
+      "family": "ai-product-observation",
+      "name": "Reconnect card and suspended routine",
+      "kind": "Product-specific documented behavior",
+      "definition": "The changelog describes reconnect cards and a routine skipping scheduled runs until connector sign-in is restored. It also distinguishes unavailable history from a routine that never ran.",
+      "guardrail": "Verify sign-out, reconnect, skipped runs, history unavailable and safe resumption; no fake success.",
+      "source_ids": [
+        "grok-bot-changelog"
+      ],
+      "classification": "official dated documentation; runtime untested",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "grok-bot-chat-card-semantics",
+      "family": "ai-product-observation",
+      "name": "Typed chat cards and numeric tables",
+      "kind": "Product-specific documented behavior",
+      "definition": "The v0.75.2 changelog documents approval, question, file, link and table cards; approval summaries and sensitive-change flags; source citation chips; file type/name/size and decimal-aligned number columns.",
+      "guardrail": "Verify semantic labels, focus, safe action review, numeric alignment and narrow viewport.",
+      "source_ids": [
+        "grok-bot-changelog"
+      ],
+      "classification": "official dated documentation; runtime untested",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "gemini-diagnostic-learning-loop",
+      "family": "ai-product-observation",
+      "name": "Diagnostic-to-practice learning loop",
+      "kind": "Product-specific documented behavior",
+      "definition": "At June 2026 launch, Study Notebooks used uploaded material and a diagnostic quiz to identify gaps, then tailored short lessons with follow-up quizzes.",
+      "guardrail": "Test diagnostic skip/retry, source grounding, lesson navigation and progress changes; do not claim learning efficacy.",
+      "source_ids": [
+        "gemini-study"
+      ],
+      "classification": "official dated documentation; runtime untested",
+      "product": "Gemini"
+    },
+    {
+      "id": "gemini-skill-progress-dashboard",
+      "family": "ai-product-observation",
+      "name": "Skill-based progress dashboard",
+      "kind": "Product-specific documented behavior",
+      "definition": "The announcement describes objectives grouped by topic, Strengths / Focus areas / Not started status labels, automatic updates from quizzes, priority lesson recommendations and filters.",
+      "guardrail": "Check status change, incomplete quiz, filter reset and reason for priority; no inferred mastery scoring formula.",
+      "source_ids": [
+        "gemini-study"
+      ],
+      "classification": "official dated documentation; runtime untested",
+      "product": "Gemini"
+    },
+    {
+      "id": "gemini-notebook-expandable-source-notes",
+      "family": "ai-product-observation",
+      "name": "Expandable three-region shell",
+      "kind": "Product-specific documented behavior",
+      "definition": "The December 2024 redesign describes expanding the source viewer alongside notes and using chat while audio plays; this is historical documented behavior, not a 2026 pixel audit.",
+      "guardrail": "Verify current panel widths, collapse, focus, audio continuity and mobile reflow.",
+      "source_ids": [
+        "gemini-notebook-shell-history"
+      ],
+      "classification": "official dated documentation; runtime untested",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-mindmap-node-explore",
+      "family": "ai-product-observation",
+      "name": "Mind map node exploration",
+      "kind": "Product-specific documented behavior",
+      "definition": "The 2025 announcement documents zooming into sections and selecting concepts to obtain summaries.",
+      "guardrail": "Test zoom, pan, keyboard node navigation, summary grounding and return focus.",
+      "source_ids": [
+        "gemini-notebook-mindmap-history"
+      ],
+      "classification": "official dated documentation; runtime untested",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-discover-source-review",
+      "family": "ai-product-observation",
+      "name": "Source discovery and import review",
+      "kind": "Product-specific documented behavior",
+      "definition": "The April 2025 launch describes a query, a ranked set of up to ten annotated source recommendations, then explicit import. This is a dated historical contract, not a current quota claim.",
+      "guardrail": "Verify selection, relevance notes, import errors, duplicate and empty results.",
+      "source_ids": [
+        "gemini-notebook-discover"
+      ],
+      "classification": "official dated documentation; runtime untested",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-source-grounded-answer-explain",
+      "family": "ai-product-observation",
+      "name": "Explain with source citations",
+      "kind": "Product-specific documented behavior",
+      "definition": "The September 2025 announcement connects quiz/flashcard explanations to citations in original learning material.",
+      "guardrail": "Verify wrong-answer explanation, source anchor, unavailable source and clear distinction from generated reasoning.",
+      "source_ids": [
+        "gemini-notebook-active-learning"
+      ],
+      "classification": "official dated documentation; runtime untested",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-textbook-source-catalog",
+      "family": "ai-product-observation",
+      "name": "Textbook catalog as source type",
+      "kind": "Product-specific documented behavior",
+      "definition": "The October 2026 announcement documents Add sources → Textbooks for available U.S./India provider titles and inline citations. Do not infer Brazilian catalog availability.",
+      "guardrail": "Verify catalog eligibility, import, citation, reading rights and unsupported geography.",
+      "source_ids": [
+        "gemini-notebook-textbooks"
+      ],
+      "classification": "official dated documentation; runtime untested",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "chatgpt-space-task-vs-prompt-checklist",
+      "family": "ai-product-observation",
+      "name": "Action, reusable prompt and checklist",
+      "kind": "Product-specific documented behavior",
+      "definition": "Task is an action for Codex; Prompt stores a request that a reader can open in chat; Checklist represents checkable items. Do not equate a generated tracker with a scheduled task.",
+      "guardrail": "Verify execution confirmation, stored state and manual completion separately.",
+      "source_ids": [
+        "openai-space-pages"
+      ],
+      "classification": "official documentation; acceptance not executed",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "chatgpt-space-inherited-access-reparent",
+      "family": "ai-product-observation",
+      "name": "Inherited access and reparenting",
+      "kind": "Product-specific documented behavior",
+      "definition": "A subpage inherits access from its parent or space. Removing a direct invitation does not remove inherited access. Moving a page requires edit access to both and can alter readers.",
+      "guardrail": "Verify direct/inherited access, preview before move and revocation.",
+      "source_ids": [
+        "openai-space-help"
+      ],
+      "classification": "official documentation; acceptance not executed",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "chatgpt-space-locked-chat-file-visibility",
+      "family": "ai-product-observation",
+      "name": "Locked chat file visibility",
+      "kind": "Product-specific documented behavior",
+      "definition": "Files saved from locked chats are hidden from Space and available only in their originating chat until unlocked; separately linked files retain original access.",
+      "guardrail": "Check source access without surfacing protected content in search.",
+      "source_ids": [
+        "openai-space-help"
+      ],
+      "classification": "official documentation; acceptance not executed",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "claude-template-editor-vs-generic-artifact",
+      "family": "ai-product-observation",
+      "name": "Typed template versus generic artifact",
+      "kind": "Product-specific documented behavior",
+      "definition": "Seven named templates correspond to purpose-specific editors. Generic interactive tools can also be created from chat, but are not a separately named eighth template in the guide.",
+      "guardrail": "Test creation path, editor identity, availability and export per type.",
+      "source_ids": [
+        "claude-artifacts"
+      ],
+      "classification": "official documentation; acceptance not executed",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-batch-scoped-file-edit",
+      "family": "ai-product-observation",
+      "name": "Batched edit requests across Markdown files",
+      "kind": "Product-specific documented behavior",
+      "definition": "When Claude drafts multiple Markdown files, edit requests can be queued across files; the file list indicates waiting requests, then one message applies the batch.",
+      "guardrail": "Test per-file pending requests, submit, errors, partial application and undo.",
+      "source_ids": [
+        "claude-artifacts"
+      ],
+      "classification": "official documentation; acceptance not executed",
+      "product": "Claude"
+    },
+    {
+      "id": "grok-bot-agent-template-copy-identity",
+      "family": "ai-product-observation",
+      "name": "Agent template creates separate copy",
+      "kind": "Product-specific documented behavior",
+      "definition": "A template shares reusable configuration rather than conversations, computer state or logins. Publishing and updating template, importing a new copy and sharing one live Bot are distinct.",
+      "guardrail": "Test copied identity, permission, update and unpublish semantics.",
+      "source_ids": [
+        "grok-bot-bots"
+      ],
+      "classification": "official documentation; acceptance not executed",
+      "product": "Grok Bot"
+    },
+    {
+      "id": "gemini-notebook-source-label-auto-group",
+      "family": "ai-product-observation",
+      "name": "Source labels and grouping",
+      "kind": "Product-specific documented behavior",
+      "definition": "With five or more sources, automatic labeling may organize them by topic; users may rename, add, remove labels and move sources.",
+      "guardrail": "Test threshold, manual relabel, selection and unchanged source identity.",
+      "source_ids": [
+        "gemini-notebook-create"
+      ],
+      "classification": "official documentation; acceptance not executed",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-generation-prompt-provenance",
+      "family": "ai-product-observation",
+      "name": "View saved generation prompt",
+      "kind": "Product-specific documented behavior",
+      "definition": "Artifact menu exposes customization prompts for supported types, with viewer shortcut for some study outputs.",
+      "guardrail": "Verify original prompt, permissions, reuse and distinction from current output.",
+      "source_ids": [
+        "gemini-notebook-create"
+      ],
+      "classification": "official documentation; acceptance not executed",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-export-snapshot-boundary",
+      "family": "ai-product-observation",
+      "name": "Export snapshot and citation sheets",
+      "kind": "Product-specific documented behavior",
+      "definition": "Data table exports use separate data and citation tabs in Sheets; report tables may use individual tabs. Exported changes do not sync back and notebook permissions are not carried over.",
+      "guardrail": "Test export, source attribution, new identity, independent permissions and edits.",
+      "source_ids": [
+        "gemini-notebook-create"
+      ],
+      "classification": "official documentation; acceptance not executed",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "chatgpt-space-visualization-control-and-recovery",
+      "family": "ai-product-observation",
+      "name": "Generated visualization recovery and replacement",
+      "kind": "Product-specific documented behavior",
+      "definition": "The Visualize guide distinguishes controls such as adjustable inputs, pause/restart and step navigation from the generated result itself. Follow-up can replace the visualization; blank output recovery includes one reload, retry or simplifying the dataset. A durable hosted application is a Site.",
+      "guardrail": "Verify control semantics, keyboard, state reset, failure fallback and replacement identity; no claim of uniform controls.",
+      "source_ids": [
+        "openai-visualizations"
+      ],
+      "classification": "official help documentation; acceptance checks not executed",
+      "product": "ChatGPT Space"
+    },
+    {
+      "id": "claude-chart-query-lineage",
+      "family": "ai-product-observation",
+      "name": "Chart query lineage and data freshness",
+      "kind": "Product-specific documented behavior",
+      "definition": "A chart can expose its underlying query and last refresh time; title, caption and chart are directly editable. This is an inspectable metric provenance pattern rather than an assurance that a query is correct.",
+      "guardrail": "Verify query access, data definition, units, last refresh, editor controls and unauthorized access.",
+      "source_ids": [
+        "claude-data"
+      ],
+      "classification": "official help documentation; acceptance checks not executed",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-certified-query-lifecycle",
+      "family": "ai-product-observation",
+      "name": "Certified metric queries",
+      "kind": "Product-specific documented behavior",
+      "definition": "The beta query workflow has a certification toggle, additional context, Test and Publish; certification appears after a check. Non-certifying edits lose the badge; removing certification removes the badge from dependent dashboards.",
+      "guardrail": "Test pending verification, failed query, publish authorization, uncertified edit and dependent badge revocation.",
+      "source_ids": [
+        "claude-data"
+      ],
+      "classification": "official help documentation; acceptance checks not executed",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-dashboard-readonly-history",
+      "family": "ai-product-observation",
+      "name": "Read-only version preview and shared restore",
+      "kind": "Product-specific documented behavior",
+      "definition": "Dashboard version history includes direct edits; preview is read-only, restore creates its own history entry and changes the shared dashboard for readers.",
+      "guardrail": "Test preview vs restore, edit authorization, concurrent viewers, invalid versions and recovery.",
+      "source_ids": [
+        "claude-data"
+      ],
+      "classification": "official help documentation; acceptance checks not executed",
+      "product": "Claude"
+    },
+    {
+      "id": "claude-dashboard-live-sharing-query-scope",
+      "family": "ai-product-observation",
+      "name": "Scoped live data sharing",
+      "kind": "Product-specific documented behavior",
+      "definition": "By default viewers use their own connector access. Live sharing lets organization readers see results under the sharer's access, limited to dashboard queries; changing queries requires editor approval. This is separate from scheduled refresh, which the guide does not promise.",
+      "guardrail": "Verify query scope, approval, revocation, stale saved results and scheduled-vs-on-open distinction.",
+      "source_ids": [
+        "claude-data"
+      ],
+      "classification": "official help documentation; acceptance checks not executed",
+      "product": "Claude"
+    },
+    {
+      "id": "gemini-notebook-mindmap-branch-controls",
+      "family": "ai-product-observation",
+      "name": "Mind map branch disclosure and contextual chat",
+      "kind": "Product-specific documented behavior",
+      "definition": "Current Mind Maps help documents zoom, scroll, expand/collapse branches and node selection to ask a scoped chat question, along with full-view and download controls. The mobile app is not supported in this guide.",
+      "guardrail": "Test keyboard node traversal, collapse state, zoom limits, chat focus, download restriction and mobile availability.",
+      "source_ids": [
+        "gemini-notebook-mindmap"
+      ],
+      "classification": "official help documentation; acceptance checks not executed",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-data-table-configuration",
+      "family": "ai-product-observation",
+      "name": "Schema-directed data table generation",
+      "kind": "Product-specific documented behavior",
+      "definition": "Customization allows specifying language and desired rows/columns through a prompt. The generated table is source-grounded and can be exported; the examples are not fixed schema templates.",
+      "guardrail": "Verify source selection, custom columns, citations, empty/missing data, long cells, export and accessibility.",
+      "source_ids": [
+        "gemini-notebook-create"
+      ],
+      "classification": "official help documentation; acceptance checks not executed",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-chat-view-not-access-control",
+      "family": "ai-product-observation",
+      "name": "Focused chat view versus security boundary",
+      "kind": "Product-specific documented behavior",
+      "definition": "Chat View hides source/artifact surfaces for a focused experience, but does not revoke underlying notebook access. Public artifact links have different sign-in behavior from whole notebook links.",
+      "guardrail": "Test hidden vs denied resources, direct links, role changes and sharing warning.",
+      "source_ids": [
+        "gemini-notebook-create"
+      ],
+      "classification": "official help documentation; acceptance checks not executed",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-agentic-chat-source-boundary",
+      "family": "ai-product-observation",
+      "name": "Source Q&A versus experimental agentic chat",
+      "kind": "Product-specific documented behavior",
+      "definition": "The chat guide describes source-grounded answers and citation navigation, but separately lists experimental agentic capabilities with or without sources (research, code and file/chart outputs). Do not equate these modes or promise all answers are source-only.",
+      "guardrail": "Test explicit source mode, external sources, tool action review and unsupported export; distinguish generated claims and citations.",
+      "source_ids": [
+        "gemini-notebook-chat"
+      ],
+      "classification": "official help documentation; acceptance checks not executed",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "gemini-notebook-first-source-suggested-output",
+      "family": "ai-product-observation",
+      "name": "Initial automatic artifact generation",
+      "kind": "Product-specific documented behavior",
+      "definition": "The notebook creation guide says some first-source sessions can generate an initial report, study aid or media artifact automatically once, outside normal generation limits.",
+      "guardrail": "Check user visibility, cancel/disable if available, unwanted output cleanup and quota; do not infer universal trigger.",
+      "source_ids": [
+        "gemini-notebook-create"
+      ],
+      "classification": "official help documentation; acceptance checks not executed",
+      "product": "Gemini Notebook (formerly NotebookLM)"
+    },
+    {
+      "id": "shell.holy-grail",
+      "family": "app-shell-taxonomy",
+      "name": "Holy Grail Layout",
+      "kind": "geometry",
+      "definition": "Header, footer, central main content and two side regions.",
+      "guardrail": "Test narrow-screen reflow and landmark order.",
+      "aliases": [
+        "holy grail",
+        "layout santo graal"
+      ],
+      "source_ids": [
+        "app-shell-s1"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.header-first",
+      "family": "app-shell-taxonomy",
+      "name": "Header-first Shell",
+      "kind": "geometry subtype",
+      "definition": "Header spans the full shell width above side regions.",
+      "guardrail": "Verify header navigation remains discoverable on small screens.",
+      "aliases": [
+        "header first",
+        "cabeçalho primeiro"
+      ],
+      "source_ids": [
+        "app-shell-s2"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.sidebar-first",
+      "family": "app-shell-taxonomy",
+      "name": "Sidebar-first Shell",
+      "kind": "geometry subtype",
+      "definition": "Sidebar spans the shell height alongside the header and main region.",
+      "guardrail": "Check sidebar collapse and header width.",
+      "aliases": [
+        "sidebar first",
+        "barra lateral primeiro"
+      ],
+      "source_ids": [
+        "app-shell-s2"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.horizontal-split",
+      "family": "app-shell-taxonomy",
+      "name": "Horizontal Split Shell",
+      "kind": "orientation subtype",
+      "definition": "Stacked independent upper and lower panes separated by a horizontal divider.",
+      "guardrail": "Provide keyboard resizing and minimum pane heights.",
+      "aliases": [
+        "horizontal split",
+        "split horizontal"
+      ],
+      "source_ids": [
+        "app-shell-s3",
+        "app-shell-s4a",
+        "app-shell-s4b"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.mixed-split",
+      "family": "app-shell-taxonomy",
+      "name": "Mixed Split Shell",
+      "kind": "multi-pane subtype",
+      "definition": "Combines stacked and side-by-side panes in one workspace.",
+      "guardrail": "Verify minimum sizes, focus and nested resize behavior.",
+      "aliases": [
+        "mixed split",
+        "divisão mista"
+      ],
+      "source_ids": [
+        "app-shell-s3",
+        "app-shell-s4a",
+        "app-shell-s4b"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.list-detail-detail",
+      "family": "app-shell-taxonomy",
+      "name": "List–Detail–Detail Shell",
+      "kind": "hierarchical pane relationship",
+      "definition": "Three related levels of navigation or detail, not a contextual inspector by default.",
+      "guardrail": "Preserve selection and hierarchical back navigation on narrow screens.",
+      "aliases": [
+        "list detail detail",
+        "lista detalhe detalhe"
+      ],
+      "source_ids": [
+        "app-shell-s5",
+        "app-shell-s6"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.supporting-pane",
+      "family": "app-shell-taxonomy",
+      "name": "Supporting Pane Layout",
+      "kind": "complementary pane relationship",
+      "definition": "Primary content alongside supporting information or tools.",
+      "guardrail": "Keep primary task visible and make pane controls accessible.",
+      "aliases": [
+        "supporting pane",
+        "painel auxiliar",
+        "contextual inspector"
+      ],
+      "source_ids": [
+        "app-shell-s7",
+        "app-shell-s8"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.feed",
+      "family": "app-shell-taxonomy",
+      "name": "Feed Shell",
+      "kind": "content composition",
+      "definition": "A stream of content arranged in one or more adaptive columns.",
+      "guardrail": "Preserve reading order and scroll position.",
+      "aliases": [
+        "feed layout",
+        "fluxo de conteúdo"
+      ],
+      "source_ids": [
+        "app-shell-s7"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.flexible-column",
+      "family": "app-shell-taxonomy",
+      "name": "Flexible Column Layout",
+      "kind": "adaptive multi-pane subtype",
+      "definition": "Columns expand, collapse or change proportion with navigation and space.",
+      "guardrail": "Test back navigation, selection and responsive column transitions.",
+      "aliases": [
+        "flexible columns",
+        "colunas flexíveis"
+      ],
+      "source_ids": [
+        "app-shell-s5"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.constrained-width",
+      "family": "app-shell-taxonomy",
+      "name": "Constrained Content Shell",
+      "kind": "sizing modifier",
+      "definition": "Main content occupies a constrained readable width inside the shell.",
+      "guardrail": "Test zoom, long content and narrow width; not a separate shell family.",
+      "aliases": [
+        "constrained width",
+        "largura máxima"
+      ],
+      "source_ids": [
+        "app-shell-s9"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.drawer-first",
+      "family": "app-shell-taxonomy",
+      "name": "Drawer-first Shell",
+      "kind": "navigation composition",
+      "definition": "Primary navigation is revealed in an off-canvas drawer rather than a permanent sidebar.",
+      "guardrail": "Provide visible trigger, focus return and keyboard dismissal.",
+      "aliases": [
+        "drawer first",
+        "gaveta de navegação"
+      ],
+      "source_ids": [
+        "app-shell-s10"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.workbench",
+      "family": "app-shell-taxonomy",
+      "name": "Workbench Shell",
+      "kind": "IDE-like composition",
+      "definition": "Editors, navigation, inspectors and optional lower tools/status surfaces form a workspace.",
+      "guardrail": "Verify tab ownership and panel visibility; cross-index IDE shell rather than count independently.",
+      "aliases": [
+        "workbench",
+        "IDE shell",
+        "bancada de trabalho"
+      ],
+      "source_ids": [
+        "app-shell-s3"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.dockable",
+      "family": "app-shell-taxonomy",
+      "name": "Dockable / Tiling Workspace",
+      "kind": "workspace arrangement",
+      "definition": "Panels may be arranged or docked into configurable regions.",
+      "guardrail": "Provide non-drag alternatives, restore defaults and preserve work.",
+      "aliases": [
+        "docking",
+        "tiling",
+        "painéis acopláveis"
+      ],
+      "source_ids": [
+        "app-shell-s4a",
+        "app-shell-s4b"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.multi-window",
+      "family": "app-shell-taxonomy",
+      "name": "Multi-window / Popout Shell",
+      "kind": "window management",
+      "definition": "Workspace content can open in separate windows.",
+      "guardrail": "Test focus, closing, recovery and unsaved changes.",
+      "aliases": [
+        "popout",
+        "multi window",
+        "múltiplas janelas"
+      ],
+      "source_ids": [
+        "app-shell-s4a",
+        "app-shell-s4b",
+        "app-shell-s11"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.console",
+      "family": "app-shell-taxonomy",
+      "name": "Console Workspace",
+      "kind": "workspace composition",
+      "definition": "Workspace tabs and subtabs organize related records with utility surfaces.",
+      "guardrail": "Test tab hierarchy, closing and context retention.",
+      "aliases": [
+        "console workspace",
+        "subtabs",
+        "utility bar"
+      ],
+      "source_ids": [
+        "app-shell-s12"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.hub-spoke",
+      "family": "app-shell-taxonomy",
+      "name": "Hub-and-Spoke",
+      "kind": "navigation topology",
+      "definition": "A central hub leads to distinct destinations or task flows.",
+      "guardrail": "Make return paths clear; topology is not a unique geometry.",
+      "aliases": [
+        "hub and spoke",
+        "central de navegação"
+      ],
+      "source_ids": [
+        "app-shell-s13a",
+        "app-shell-s13b"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.drill-down",
+      "family": "app-shell-taxonomy",
+      "name": "Hierarchical Drill-Down",
+      "kind": "navigation topology",
+      "definition": "Users move progressively through related levels of information.",
+      "guardrail": "Preserve back behavior, breadcrumbs where useful and selected state.",
+      "aliases": [
+        "drill down",
+        "navegação hierárquica"
+      ],
+      "source_ids": [
+        "app-shell-s6",
+        "app-shell-s13a"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.suite",
+      "family": "app-shell-taxonomy",
+      "name": "Suite Navigation Shell",
+      "kind": "navigation scope",
+      "definition": "Global product or suite navigation combines with local product navigation.",
+      "guardrail": "Distinguish global and local scope; avoid redundant destinations.",
+      "aliases": [
+        "suite navigation",
+        "global local navigation",
+        "navegação global local"
+      ],
+      "source_ids": [
+        "app-shell-s14"
+      ],
+      "classification": "Dated documentary synthesis and search-excerpt evidence; not universal taxonomy, measured benefit, or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+    },
+    {
+      "id": "shell.sdi",
+      "family": "app-shell-taxonomy",
+      "name": "Single Document Interface (SDI)",
+      "kind": "document management",
+      "definition": "One document per top-level window; choose when independent document windows match the task.",
+      "guardrail": "Compare with tabbed workspace when frequent document switching would increase window-management effort.",
+      "aliases": [
+        "SDI",
+        "single document interface",
+        "interface de documento único"
+      ],
+      "source_ids": [
+        "shell-selection-sdi"
+      ],
+      "classification": "Applied documentary synthesis; related dimension or subtype, not universal independent geometry or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md"
+    },
+    {
+      "id": "shell.mdi",
+      "family": "app-shell-taxonomy",
+      "name": "Multiple Document Interface (MDI)",
+      "kind": "document management",
+      "definition": "Multiple child document windows within one parent window; consider when internal overlapping windows serve a demonstrated expert task.",
+      "guardrail": "Do not confuse with separate top-level windows or peer split; test focus, z-order, keyboard and restore.",
+      "aliases": [
+        "MDI",
+        "multiple document interface",
+        "interface de múltiplos documentos"
+      ],
+      "source_ids": [
+        "shell-selection-sdi"
+      ],
+      "classification": "Applied documentary synthesis; related dimension or subtype, not universal independent geometry or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md"
+    },
+    {
+      "id": "shell.tdi",
+      "family": "app-shell-taxonomy",
+      "name": "Tabbed Document Interface (TDI)",
+      "kind": "document management subtype",
+      "definition": "Independent documents are organized into tabs; specialization of tabbed workspace, not a new geometric family.",
+      "guardrail": "Distinguish document tabs from navigation sections and command ribbon tabs; preserve unsaved work and tab state.",
+      "aliases": [
+        "TDI",
+        "tabbed document interface",
+        "interface de documentos em abas"
+      ],
+      "source_ids": [
+        "app-shell-s3",
+        "app-shell-s13a"
+      ],
+      "classification": "Applied documentary synthesis; related dimension or subtype, not universal independent geometry or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md"
+    },
+    {
+      "id": "shell.ribbon",
+      "family": "app-shell-taxonomy",
+      "name": "Ribbon-Based Shell",
+      "kind": "command-centric composition",
+      "definition": "Categorized command tabs and groups expose extensive document operations.",
+      "guardrail": "Prefer simpler toolbars for limited commands; verify command discovery, keyboard and narrow viewport.",
+      "aliases": [
+        "ribbon",
+        "ribbon shell",
+        "faixa de opções"
+      ],
+      "source_ids": [
+        "shell-selection-ribbon"
+      ],
+      "classification": "Applied documentary synthesis; related dimension or subtype, not universal independent geometry or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md"
+    },
+    {
+      "id": "shell.map-list",
+      "family": "app-shell-taxonomy",
+      "name": "Map + List / Detail Workspace",
+      "kind": "spatial content composition",
+      "definition": "Synchronize map selection and list or details for location-driven discovery.",
+      "guardrail": "Not a unique geometry; provide text and keyboard alternatives and preserve selection.",
+      "aliases": [
+        "map list",
+        "map detail",
+        "mapa e lista"
+      ],
+      "source_ids": [
+        "shell-selection-map-list"
+      ],
+      "classification": "Applied documentary synthesis; related dimension or subtype, not universal independent geometry or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md"
+    },
+    {
+      "id": "shell.resource-detail-hub",
+      "family": "app-shell-taxonomy",
+      "name": "Resource Detail Hub",
+      "kind": "resource page template",
+      "definition": "Dedicated resource overview with properties, actions and related resources when detail exceeds a transient preview.",
+      "guardrail": "Keep primary action clear; do not count as independent shell geometry.",
+      "aliases": [
+        "resource hub",
+        "resource detail page",
+        "central de detalhes"
+      ],
+      "source_ids": [
+        "shell-selection-resource-details"
+      ],
+      "classification": "Applied documentary synthesis; related dimension or subtype, not universal independent geometry or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md"
+    },
+    {
+      "id": "shell.region-roles",
+      "family": "app-shell-taxonomy",
+      "name": "Shell Region Responsibilities",
+      "kind": "architecture decision dimension",
+      "definition": "Distinguish global/local navigation, document tabs, primary content, supporting context, inspector, action and status bars from physical position.",
+      "guardrail": "Specify ownership, landmarks, scroll and RTL leading/trailing behavior; right placement does not imply inspector.",
+      "aliases": [
+        "shell region",
+        "chrome ownership",
+        "responsabilidade das regiões"
+      ],
+      "source_ids": [
+        "shell-selection-carbon-global-header",
+        "shell-selection-carbon-shell-header",
+        "shell-selection-atlassian-layout"
+      ],
+      "classification": "Applied documentary synthesis; related dimension or subtype, not universal independent geometry or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md"
+    },
+    {
+      "id": "shell.responsive-transition",
+      "family": "app-shell-taxonomy",
+      "name": "Responsive Shell Transition Policy",
+      "kind": "behavior and architecture decision",
+      "definition": "Choose navigation and pane adaptations from task and available window width while preserving destination identity and context.",
+      "guardrail": "Test focus, back, selection, unsaved work, resize and reflow; use measured content needs instead of universal breakpoints.",
+      "aliases": [
+        "responsive shell",
+        "adaptive shell",
+        "transição responsiva"
+      ],
+      "source_ids": [
+        "shell-selection-adaptive-nav",
+        "shell-selection-adaptive-dos",
+        "shell-selection-apple-sidebars",
+        "shell-selection-apple-tab-bars"
+      ],
+      "classification": "Applied documentary synthesis; related dimension or subtype, not universal independent geometry or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md"
+    },
+    {
+      "id": "shell.selection-method",
+      "family": "app-shell-taxonomy",
+      "name": "App Shell Selection Method",
+      "kind": "applied decision framework",
+      "definition": "Choose topology, placement, pane semantics, chrome ownership, domain composition and behavior independently from task, IA, switching frequency and simultaneous context.",
+      "guardrail": "Compare alternatives using representative tasks, completion, errors, context switches, state loss and accessibility; no fabricated scores.",
+      "aliases": [
+        "app shell decision",
+        "shell selection",
+        "como escolher app shell",
+        "critérios de escolha"
+      ],
+      "source_ids": [
+        "shell-selection-nng-ia",
+        "shell-selection-nng-vertical",
+        "shell-selection-nng-hamburger",
+        "app-shell-s7",
+        "app-shell-s8"
+      ],
+      "classification": "Applied documentary synthesis; related dimension or subtype, not universal independent geometry or runtime validation",
+      "related_catalog": "docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md"
+    }
+  ]
+}

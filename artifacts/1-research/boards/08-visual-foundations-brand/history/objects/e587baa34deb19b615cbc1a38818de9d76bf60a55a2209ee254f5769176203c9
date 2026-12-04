@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 2080,
+  "y": 11618,
+  "w": 1900,
+  "h": 550,
+  "size": "large",
+  "color": "yellow",
+  "textAlign": "left",
+  "text": "**Quizlet**\nHTTP 403\n[Official source](https://quizlet.com/ca/features/studymodes)\nNo color values invented.",
+  "by": "agent"
+}

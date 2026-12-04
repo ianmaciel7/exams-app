@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 22040,
+  "y": 64878,
+  "w": 10480,
+  "h": 2400,
+  "html": "<style>body{margin:24px;font:24px system-ui;background:#fff;color:#222}h1{font-size:40px;margin:0 0 12px}h2{font-size:30px}.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:12px}.sw{height:55px;border:1px solid #bbb;border-radius:6px}small,b{display:block;font:18px system-ui;margin-top:4px}p{line-height:1.4}td{padding:6px 12px;border-bottom:1px solid #ddd}</style><h1>Grid layout playground</h1><p>Native editable Penpot community source; not a verified official Figma export. Original file and asset terms retained for local research.</p><p>Pages: Introduction guide | Playground</p><p>Component records: 0 | Color records: 5 | Typography records: 0 | Token files: 0</p><h2>Named source colors</h2><div class=\"grid\"><div><div class=\"sw\" style=\"background:#ffffff\"></div><b>White</b><small>#ffffff</small></div><div><div class=\"sw\" style=\"background:#151035\"></div><b>Dark Blue Bg</b><small>#151035</small></div><div><div class=\"sw\" style=\"background:#4defb8\"></div><b>#4defb8</b><small>#4defb8</small></div><div><div class=\"sw\" style=\"background:#b5b5b9\"></div><b>#b5b5b9</b><small>#b5b5b9</small></div></div>",
+  "by": "agent"
+}

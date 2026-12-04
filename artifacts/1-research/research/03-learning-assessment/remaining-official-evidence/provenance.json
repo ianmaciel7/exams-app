@@ -1,0 +1,119 @@
+{
+  "scope": "local visual research only",
+  "selected": [
+    {
+      "name": "TEC Concursos",
+      "label": "Home 1",
+      "page": "https://www.tecconcursos.com.br/blog/noticias/novidades-home-do-tec/",
+      "url": "https://cdn.tecconcursos.com.br/figuras/4e28107c-0aa6-4289-a6d2-63214050f194",
+      "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\TEC-Concursos-0.png",
+      "w": 494,
+      "h": 871,
+      "sha256": "1658e321d83461cceab0105d152263064b7660f8047a12f41c01197876472076",
+      "src": "/_blob/bf30484e5ced5ecbcca55a75a8043304"
+    },
+    {
+      "name": "TEC Concursos",
+      "label": "Home 3",
+      "page": "https://www.tecconcursos.com.br/blog/noticias/novidades-home-do-tec/",
+      "url": "https://cdn.tecconcursos.com.br/figuras/519f34c0-3e22-487a-90f9-18566b8dbc21",
+      "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\TEC-Concursos-2.png",
+      "w": 777,
+      "h": 652,
+      "sha256": "36938b2fde784416712514b8c4057419cb11971e2234e11229fdea149413586d",
+      "src": "/_blob/64f9e00b826b68c0429bd8a677e49a6b"
+    },
+    {
+      "name": "Gemini Study Notebooks",
+      "label": "Publisher preview gemini",
+      "page": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks/",
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Study_notebooks_16x9_thumbnail.width-1300.png",
+      "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\Gemini-Study-Notebooks-3.png",
+      "w": 1300,
+      "h": 731,
+      "sha256": "efe740a0d03fc0cb29470becb7911442aa299961f3660a402cc19df0ce8612fe",
+      "src": "/_blob/3e78b8d447bc6e473ecf5e85633ed2ab"
+    },
+    {
+      "name": "Quizlet",
+      "label": "Independent homepage capture",
+      "page": "https://www.pixloop.ai/design-md/quizlet",
+      "url": "https://www.pixloop.ai/design-md/quizlet/screenshot",
+      "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\Quizlet-5.png",
+      "w": 960,
+      "h": 600,
+      "sha256": "83f79b63ad9ade1d27525909fe3dd4c7d3cf4b57f30d5d4ff0bb03de8ba5b928",
+      "src": "/_blob/00583c40a776d117805662b29ee5e927"
+    },
+    {
+      "name": "Quizlet",
+      "label": "Brand designer portfolio Design-Evolution-5.png",
+      "page": "https://sarah-im.com/",
+      "url": "https://freight.cargo.site/t/original/i/e1da392f8da54e67d11091dad6ef5a3b63a2fbb94675c6a640251c916530fb9b/Design-Evolution-5.png",
+      "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\Quizlet-6.png",
+      "w": 1920,
+      "h": 1080,
+      "sha256": "3055f79c4dbd47fd1ecb8363dceb6c763d82615172bab4f03621129d2a2ac22a",
+      "src": "/_blob/711e59668df09e538fe3a342123980c5"
+    },
+    {
+      "name": "Quizlet",
+      "label": "Brand designer portfolio Design-Evolution-7.png",
+      "page": "https://sarah-im.com/",
+      "url": "https://freight.cargo.site/t/original/i/38b294407fb92e64a17f8f287ad3898f5bdc9b722ebecb5c602a2a620a5c27f8/Design-Evolution-7.png",
+      "path": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\remaining-official-evidence\\Quizlet-7.png",
+      "w": 1920,
+      "h": 1080,
+      "sha256": "0ca9231c8ef7e48dce5842100b6650ff7de9a53945dbb952b30f5be405eb6410",
+      "src": "/_blob/c0aa6fe94d1944c5e344b062ddea5fbd"
+    }
+  ],
+  "palettes": {
+    "TEC Concursos": {
+      "colors": [
+        "#FFFFFF",
+        "#DFE2E5",
+        "#000000",
+        "#ACD4E9",
+        "#2FCC71",
+        "#208CCC",
+        "#ED1B24",
+        "#81BFE8"
+      ],
+      "status": "Sampled pixels from Home 1"
+    },
+    "Quizlet": {
+      "colors": [
+        "#4255FF",
+        "#423ED8",
+        "#1F1C8B",
+        "#DBDFFF",
+        "#EDEFFF",
+        "#FFFFFF"
+      ],
+      "status": "Twilight from designer portfolio; remaining colors from independent Pixloop measured palette."
+    },
+    "Gemini Study Notebooks": {
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#D1EAFE",
+        "#C0C0C0",
+        "#3186FF",
+        "#FFACC2",
+        "#84B6FF",
+        "#B1D1FF"
+      ],
+      "status": "Sampled pixels from Publisher preview gemini"
+    }
+  },
+  "video_links": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Study_notebooks_blog_2096x1182_final.mp4",
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/sm-Horizontal_SN_CC_1.mp4"
+  ],
+  "limitations": [
+    "Quizlet official page blocked by HTTP 403",
+    "TEC Home 2 not retrieved",
+    "Gemini video frames not decoded; original video linked"
+  ]
+}

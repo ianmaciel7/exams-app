@@ -1,0 +1,12 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 23252,
+  "y": 32098,
+  "w": 570,
+  "h": 330,
+  "color": "green",
+  "textAlign": "left",
+  "text": "**Apple · adaptive layout**\n\nVerified guidance: use alignment, grouping, and progressive disclosure to express hierarchy.\n\nOpportunity: test hierarchy across constrained window sizes.\n\n[Apple HIG: Layout](https://developer.apple.com/design/human-interface-guidelines/layout)",
+  "by": "agent"
+}

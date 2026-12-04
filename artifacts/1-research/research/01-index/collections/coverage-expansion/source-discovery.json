@@ -1,0 +1,3263 @@
+[
+  {
+    "product": "Notion",
+    "url": "https://www.notion.com/help/intro-to-workspaces",
+    "actual": "https://www.notion.com/help/intro-to-workspaces",
+    "title": "Intro to workspaces in Notion | Notion Help",
+    "file": "notion\\source-0.html",
+    "sha256": "7a8dbd695af25e42a52ccfc70180452d0232737beadfc258847dc6991c732209",
+    "headings": [
+      "Intro to workspaces",
+      "Everything you do in Notion takes place in a workspace. It's your virtual home to organize information and create exactly the way you want — as just one person, together as a team, or across a whole company. Expand, edit, and mold it to fit your needs.",
+      "Workspace basics",
+      "Sidebar",
+      "Editor",
+      "Sidebar tools",
+      "Tabs",
+      "Sidebar sections",
+      "Favorites",
+      "Settings, templates, and trash",
+      "Create a new page",
+      "Hover options",
+      "Editor tools",
+      "Breadcrumb navigation",
+      "Collaborators",
+      "Share menu",
+      "••• menu",
+      "Team vs. personal workspaces",
+      "FAQs",
+      "Contents",
+      "Was this resource helpful?",
+      "What is a block?"
+    ],
+    "paragraphs": [
+      "Uh-oh! It looks like your ad blocker is preventing the video from playing.",
+      "Your Notion app interface is split into two sections: the sidebar and the editor.",
+      "The sidebar is organized into tabs. You can reorder and customize what's inside each one.",
+      "You can nest pages inside each other for infinite levels of organization.",
+      "Control menus are at the top (we'll go through those in more detail), but otherwise, Notion's editor is a blank canvas for you to write, plan, brainstorm, and more.",
+      "You'll notice that as soon as you start typing in this space, those top menus fade into the background, leaving you with your thoughts in a spacious zone of focus.",
+      "Your sidebar is organized into tabs. Each tab is made of buttons that create or open something and sections that list your content. Here are the tools you'll use most:",
+      "Workspace switcher: Click your workspace name at the bottom of your sidebar to switch between the workspaces you belong to, create a new one, join another one, or log out. You can also open your settings from here. Learn more about switching workspaces here →",
+      "Search: Click to open Notion's search window, where you can either type in what you're looking for or quickly jump to a recently visited page. Learn more about Search here →",
+      "Home: Click to see the pages and tasks that need your attention. Learn more about Home here →",
+      "Meetings: Click to see upcoming meetings and notes so you can quickly prep for a meeting, or review what happened after.",
+      "Notion AI: Click to search and research with Notion AI. Learn more about Notion AI here →",
+      "Inbox: Click the inbox icon in the top-right corner of your sidebar to see all your notifications in one place. This menu combines revisions that were made on pages you follow, mentions of you across your workspace, and new work assignments. A red notification badge will appear here when you have unread notifications. Learn more about your inbox here →",
+      "Library: Click to browse and manage all content across your workspace. Learn more about Library here →",
+      "Every tab comes set up for you, and you can change what's in it, add and remove tabs, and reset any tab to how it started. Learn how to customize your sidebar →",
+      "Your sidebar contains various sections to keep your workspace’s content organized:",
+      "Teamspace: This section is accessible for users on paid plans to manage the various teams or groups that may be working in Notion. Learn more about teamspaces here →",
+      "Shared: This section contains pages that you and select others in your workspace have access to."
+    ],
+    "candidates": [
+      {
+        "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Ftip-illustration-v4.png&w=96&q=75",
+        "alt": "",
+        "w": "48",
+        "h": "48"
+      },
+      {
+        "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Fnote-illustration.png&w=96&q=75",
+        "alt": "",
+        "w": "48",
+        "h": "48"
+      },
+      {
+        "url": "https://www.notion.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FtefoC3wP8n0%2Fmaxresdefault.jpg&w=3840&q=75",
+        "alt": "",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "Notion",
+    "url": "https://www.notion.com/help/navigate-with-the-sidebar",
+    "actual": "https://www.notion.com/help/navigate-with-the-sidebar",
+    "title": "Navigate Notion with the sidebar | Notion Help",
+    "file": "notion\\source-1.html",
+    "sha256": "b8472e3c921fa33fff5a87a85da3b47a8a87ff5a163f2028b8ab71593c47baaf",
+    "headings": [
+      "Navigate with the sidebar",
+      "Notion's sidebar makes it easy to structure all the content in your workspace. Here's everything you need to know on how to organize, rearrange, and find your pages within the sidebar.",
+      "Sidebar basics",
+      "Navigating the sidebar",
+      "Top-level tabs",
+      "Home",
+      "Chats with Notion AI",
+      "Meetings",
+      "Inbox",
+      "Search",
+      "Quick entry points",
+      "Sidebar sections",
+      "Private pages",
+      "Shared pages",
+      "Teamspace pages",
+      "Favorites",
+      "Nested pages",
+      "Settings, templates, and trash",
+      "Create pages in your sidebar",
+      "Edit your sidebar",
+      "Resize or hide your sidebar",
+      "Move pages to the trash",
+      "FAQs",
+      "Contents",
+      "Was this resource helpful?",
+      "Manage your Library"
+    ],
+    "paragraphs": [
+      "Uh-oh! It looks like your ad blocker is preventing the video from playing.",
+      "Organize your work on infinite levels — you can nest pages inside other pages with no limit.",
+      "See where everything is and how it’s organized with toggles you can open and close.",
+      "Tip: Open and close your sidebar by clicking the >> and << buttons. Or, use the keyboard shortcut cmd/ctrl + \\!",
+      "Shortcuts that make or open something, like New page or My Tasks .",
+      "Sections that list your content, like Recents, Favorites, and Teamspaces.",
+      "Every tab comes set up for you. Some tabs are set up by Notion, and your workspace can set up tabs for you too. These are called presets. To learn how your workspace sets these up, see Manage sidebar presets for your workspace →",
+      "If you want a different setup, you can show, hide, and reorder what's in a tab, add and remove tabs, and put any tab back the way it started. Learn how to customize your sidebar →",
+      "Two things stay in one spot. Your inbox sits in the top-right corner, and your workspace name sits at the bottom. Everything in between is yours to arrange.",
+      "In your sidebar, you'll see several features and menu options. Here's an overview of each of these.",
+      "Search: Click to open Notion's search window, where you can either type what you're looking for or jump to a recently visited page. The shortcut cmd/ctrl + K also brings it up.",
+      "Home: Click to see the pages and tasks that need your attention. Learn more about Home here →",
+      "Chats with Notion AI: Click to search and research with Notion AI. Learn more about Notion AI here →",
+      "Meetings: Click to see upcoming meetings and notes so you can quickly prep for a meeting, or review what happened after.",
+      "Inbox: Click the inbox icon in the top-right corner of your sidebar to see all your notifications in one place. This menu combines revisions that were made on pages you have created, new mentions of you across your workspace, and new work assignments. A red notification badge will appear here when you have unread notifications. The Inbox always stays in this corner, so you can't hide it or move it. Learn more about inbox notifications →",
+      "New item menu: Next to the Inbox in the top-right corner, use this menu to start something new, like a page, a chat with Notion AI, or a meeting note with Notion Notetaker.",
+      "Library: Click to browse and manage all content across your workspace. Learn more about Library here →",
+      "Workspace switcher: Click on your current workspace's name to switch between the workspaces you belong to, create a new one, add another account, or log out. You can also access your settings from inside the workspace switcher."
+    ],
+    "candidates": [
+      {
+        "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Ftip-illustration-v4.png&w=96&q=75",
+        "alt": "",
+        "w": "48",
+        "h": "48"
+      },
+      {
+        "url": "https://images.ctfassets.net/spoqsaf9291f/2tpJheiXLOwBH9ZdZGnQt3/514bd06e33972f166580fa5c50bcdbdf/Group_61.png?w=3840&q=55&fm=webp",
+        "alt": "hc: sidebar section settings",
+        "w": "3840",
+        "h": "2395"
+      },
+      {
+        "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Fnote-illustration.png&w=96&q=75",
+        "alt": "",
+        "w": "48",
+        "h": "48"
+      },
+      {
+        "url": "https://images.ctfassets.net/spoqsaf9291f/7uyAupp0Q6w9tivfcSme0y/fdac27a956edbd1fd5ff22049eff0450/Group_62__1_.png?w=3840&q=55&fm=webp",
+        "alt": "hc: private pane",
+        "w": "3840",
+        "h": "2394"
+      },
+      {
+        "url": "https://images.ctfassets.net/spoqsaf9291f/6YfU0tKFUybgZdCYZ1ws43/b71239eff7723d6f64fde108e999bd7d/library_book.png?w=3840&q=55&fm=webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "Notion",
+    "url": "https://www.notion.com/help/database-properties",
+    "actual": "https://www.notion.com/help/database-properties",
+    "title": "Database properties in Notion | Notion Help",
+    "file": "notion\\source-2.html",
+    "sha256": "f429de4d671b7679d5214da0cadeb47284cce389d99015b81306d08c05ea3535",
+    "headings": [
+      "Database properties",
+      "Database properties add all kinds of context to your database items, like due dates, task owners, relevant URLs, last edited timestamps, and more. Use these properties to filter, sort, and search your data.",
+      "Types of database properties",
+      "Create a property",
+      "Edit properties",
+      "Hide or show properties",
+      "Edit property values",
+      "Property count limit",
+      "Conditional color",
+      "How conditional color can be applied",
+      "Delete a color setting",
+      "Comment in properties",
+      "Assign permissions to people mentioned in person properties",
+      "Contents",
+      "Was this resource helpful?",
+      "Relations & rollups"
+    ],
+    "paragraphs": [
+      "Add text that can be formatted. Great for summaries, notes, and descriptions!",
+      "Accepts numbers. These can also be formatted as currency or progress bars. Useful for tracking counts, prices, or completion.",
+      "Choose one option from a list of tags. Useful for categorization.",
+      "Track this item’s progress using status tags categorized by To-do, In Progress, or Complete.",
+      "Choose one or more options from a list of tags. Useful for tagging items across multiple categories.",
+      "Accepts a date or a date range (time optional). Useful for deadlines, especially with calendar and timeline views.",
+      "Perform calculations based on other properties using Notion’s formula language. Learn more here →",
+      "Connect databases and mention database pages. Useful for connecting items across your workspace. Learn more here →",
+      "View and aggregate information about properties from relation properties. Useful for summarizing interconnected data. Learn more here →",
+      "Tag a person or group from your Notion workspace. Useful for assigning tasks or referencing relevant team members.",
+      "Upload files and images for easy retrieval. Useful for storing documents and photos.",
+      "Use a checkbox to indicate whether a condition is true or false. Useful for lightweight task tracking.",
+      "Accepts a link to a website and opens the link in a new tab when clicked.",
+      "Accepts an email address and launches your mail client when clicked.",
+      "Accepts a phone number and prompts your device to call it when clicked.",
+      "Records the timestamp of an item's creation. Auto-generated and not editable.",
+      "Automatically records the person who created the item. Auto-generated and not editable.",
+      "Records the timestamp of an item's last edit. Auto-updated and not editable."
+    ],
+    "candidates": [
+      {
+        "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Ftip-illustration-v4.png&w=96&q=75",
+        "alt": "",
+        "w": "48",
+        "h": "48"
+      },
+      {
+        "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Fnote-illustration.png&w=96&q=75",
+        "alt": "",
+        "w": "48",
+        "h": "48"
+      },
+      {
+        "url": "https://www.notion.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FmWQyAkOFA_A%2Fmaxresdefault.jpg&w=3840&q=75",
+        "alt": "",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "Notion",
+    "url": "https://www.notion.com/help/views-filters-and-sorts",
+    "actual": "https://www.notion.com/help/views-filters-and-sorts",
+    "title": "Database views, filters, sorts & groups | Notion Help",
+    "file": "notion\\source-3.html",
+    "sha256": "84ee4f543185826b6223262deafdacce9820738a04e5ede06d674b06b4695337",
+    "headings": [
+      "Views, filters, sorts & groups",
+      "You can view the same database in multiple ways, and switch back and forth between them depending on your needs. Within a view, you can add filters and sorts to easily categorize your content.",
+      "Types of database views",
+      "Create and switch between views",
+      "View settings",
+      "Open pages in",
+      "Filters",
+      "Add a filter",
+      "Add an advanced filter",
+      "Delete a filter",
+      "Sorts",
+      "Delete a sort",
+      "Groups",
+      "Remove grouping",
+      "Search your database",
+      "Freeze column",
+      "Contents",
+      "Was this resource helpful?",
+      "Table view"
+    ],
+    "paragraphs": [
+      "Uh-oh! It looks like your ad blocker is preventing the video from playing.",
+      "In addition to creating a new view of your database, you can link a view of another database from your workspace to your current database. For example, you can link a view of your task database from your projects database to manage all the work you’re doing in one place! Learn more here →",
+      "There are many different ways to visualize your content within a database. Here's a high level overview of each layout:",
+      "Table: Tables allow you to see your database pages as rows, with every property represented by a column.",
+      "Board: This view groups your items by property. For example, you could use it as a Kanban board to move tasks from one status to another as you make progress on them.",
+      "Timeline: Use your database to plot project milestones on a timeline so you can see when they’re happening and how long they’ll take to complete.",
+      "Calendar: Calendar view displays your items based on their Date property.",
+      "List: Lists are a very clean, minimal layout of your database items.",
+      "Gallery: This view is useful for highlighting images. You can edit your gallery to show images contained in the Files & media property — otherwise, the gallery will show any content that the database page contains.",
+      "Chart: This view visualizes your database items in a bar, line, or donut chart so you can easily analyze and report on the data.",
+      "You can also create, share, and gather information using forms, which are connected to databases.",
+      "New databases are created as tables. After this, you can create a new view by selecting + next to your database name or your existing database views. Depending on your screen size, you may have to click on the name of your current view and select New view.",
+      "In the menu that appears, select a type of view. Then, give your view a name. You can click through your views to see your data in different ways.",
+      "You can customize how your database tabs look — choose to show only the view’s name, only its icon, or both. Click a view tab within the database, select Display as, choose Icon only, Text only, or both.",
+      "Only you will see this change. It won’t affect other people’s views, and it only applies to the database where you made the update.",
+      "You can reorder your views by dragging them. If you have a lot of views, you can select {#} more... next to your views to do this.",
+      "In your sidebar, views show up as nested items inside any full page database. You can tell they are views because they'll have a • to their left. Click on any view in your sidebar to jump right to it.",
+      "Note: Each database view has its own settings. Settings applied to one database view won’t be applied across all other database views automatically."
+    ],
+    "candidates": [
+      {
+        "url": "https://images.ctfassets.net/spoqsaf9291f/nfJxbTGWexijW7BSAEPZL/a39afeb87300553e7fb97fc7006d320d/layouts.png?w=3840&q=55&fm=webp",
+        "alt": "View Layout",
+        "w": "960",
+        "h": "600"
+      },
+      {
+        "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Ftip-illustration-v4.png&w=96&q=75",
+        "alt": "",
+        "w": "48",
+        "h": "48"
+      },
+      {
+        "url": "https://images.ctfassets.net/spoqsaf9291f/2KRCKUbMb1AYfqJUWafwSr/03dfbdd1149dfbc3525543d373925722/Group_158.png?w=3840&q=55&fm=webp",
+        "alt": "Switch between views",
+        "w": "960",
+        "h": "600"
+      },
+      {
+        "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Fnote-illustration.png&w=96&q=75",
+        "alt": "",
+        "w": "48",
+        "h": "48"
+      },
+      {
+        "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Fresources-illustration-v3.png&w=96&q=75",
+        "alt": "",
+        "w": "48",
+        "h": "48"
+      },
+      {
+        "url": "https://www.notion.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F-izAC1eour4%2Fmaxresdefault.jpg&w=3840&q=75",
+        "alt": "",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "Notion",
+    "url": "https://www.notion.com/help/customize-your-page",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "product": "Notion",
+    "url": "https://www.notion.com/help/relations-and-rollups",
+    "actual": "https://www.notion.com/help/relations-and-rollups",
+    "title": "Database relations & rollups in Notion | Notion Help",
+    "file": "notion\\source-5.html",
+    "sha256": "080d146c935fdd13bf32de744d75461545389e14e08624995ed2447012026a35",
+    "headings": [
+      "Relations & rollups",
+      "Have you ever wanted to connect the data between two tables? You're in luck! Notion's relation property is designed to help you express useful relationships between items in different databases.",
+      "What is a database relation?",
+      "Example use cases",
+      "Create a relation",
+      "Two-way relations",
+      "View and remove related pages",
+      "Display options for relations",
+      "Customize displayed properties for relations",
+      "Relate a database to itself",
+      "Rollups",
+      "Rollup types",
+      "Aggregate rollups",
+      "FAQs",
+      "Contents",
+      "Was this resource helpful?",
+      "Database settings"
+    ],
+    "paragraphs": [
+      "Uh-oh! It looks like your ad blocker is preventing the video from playing.",
+      "Want to see multiple sets of data within the same database? Add a new data source or link an existing one to a database you’re already using. Learn more here →",
+      "Let's say you have two databases for your theoretical business 😉",
+      "You want to know both which customers bought which items, as well as which items were purchased by which customers. This is a job for relations!",
+      "In the two tables above, the columns labeled ↗ Items Purchased and ↗ Customers are relation properties, which can be added like any other database property.",
+      "Here, when you add an item bought into the Customers database, the customers who bought them automatically appear in the ↗ Customers column in the Items database.",
+      "Connect your database of restaurants with your database of neighborhoods so you can see which restaurants are in which neighborhoods at a glance.",
+      "Connect your database of meeting notes with your database of clients to provide quick access to the notes relevant to each client.",
+      "Connect your database of tasks with your database of bigger projects to understand how projects are broken down into tasks, and how tasks contribute to projects.",
+      "Connect your database of candidates with your database of interviewers to keep track of who interviewed whom.",
+      "To relate two databases, you need two databases. So let's assume you've made the Customers and Items databases above for the purpose of this walkthrough.",
+      "Add a new column/property to your Customers database and give it a name, like Items Purchased.",
+      "Then, search for the database you want to create the relation with.",
+      "You'll see a preview of the relation. In this case, we've created a relation from the Customer database to the Items database.",
+      "Click the blue Add relation button to finalize the creation of the new relation property.",
+      "Now when you click in a cell in this relation column, you'll bring up a menu where you can search for and choose items from the other database to add.",
+      "For example, this is how you can add which clothes each customer bought.",
+      "To add an item, click the name in the list. To delete an item, hover over and then click the – button on the right."
+    ],
+    "candidates": [
+      {
+        "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Ftip-illustration-v4.png&w=96&q=75",
+        "alt": "",
+        "w": "48",
+        "h": "48"
+      },
+      {
+        "url": "https://images.ctfassets.net/spoqsaf9291f/2ZxBndJzurrMDC8TGewWRu/6d9f33c3cb998233bda8fa3d3d525ab4/two_database_relation.png?w=3840&q=55&fm=webp",
+        "alt": "Relation setup",
+        "w": "960",
+        "h": "600"
+      },
+      {
+        "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Fnote-illustration.png&w=96&q=75",
+        "alt": "",
+        "w": "48",
+        "h": "48"
+      },
+      {
+        "url": "https://images.ctfassets.net/spoqsaf9291f/3tW6M9iul7rd1kZOFwArh2/e463b72de22cc09f9fa47c1cd09c0ffe/Group_90.png?w=3840&q=55&fm=webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "Claude",
+    "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+    "actual": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+    "title": "What are artifacts and how do I use them? | Claude Help Center",
+    "file": "claude\\source-0.html",
+    "sha256": "e342788a79864f20536599df3d513ce2e8c8dab63185810d60e63119a2d05d3c",
+    "headings": [
+      "What are artifacts and how do I use them?",
+      "What is an artifact?",
+      "Where you can use artifacts",
+      "Start from a template",
+      "Find your artifacts",
+      "Work with artifacts",
+      "Edit and iterate",
+      "View and export",
+      "Build on a published artifact",
+      "Fix errors",
+      "Use Claude Slides with a keyboard",
+      "Move between the editor's areas",
+      "Edit a slide",
+      "Move between slides",
+      "Present a deck",
+      "Comment on a slide",
+      "Get an overview of a deck",
+      "Claude Slides keyboard shortcuts",
+      "Artifacts that use Claude",
+      "Connect your apps to an artifact",
+      "Store data in an artifact",
+      "Artifacts in Claude Code",
+      "Live artifacts from Claude Cowork",
+      "Share an artifact",
+      "Related Articles"
+    ],
+    "paragraphs": [
+      "An artifact is anything Claude makes for you that you'd put in front of someone: a design, a deck, a document, a dashboard, or a small interactive tool. It opens beside your conversation, and you can edit it, come back to it, and share it with others. Ask for one in any conversation with Claude, including in Claude Code, or start from a template in the “Artifacts” tab.",
+      "Artifacts are available on Free, Pro, Max, Ultra, Team, and Enterprise plans, and in Claude Code on every plan that includes Claude Code. The Docs, Slides, and Design templates are available on all plans and are on by default. On Enterprise plans, they turn on by default on October 15, 2026, and owners can turn them on before then.",
+      "The Data template is available on Pro, Max, Ultra, Team, and Enterprise plans. On Enterprise plans, it turns on by default on November 20, 2026, unless an owner has already saved a setting.",
+      "The Sheets and Whiteboards templates are in beta on Pro, Max, Ultra, Team, and Enterprise plans. They’re on by default on Team plans and off on Enterprise plans until an owner turns them on. The Motion template is in beta on Team and Enterprise plans. It's on by default on Team plans and off on Enterprise plans until an owner turns it on.",
+      "Important: Artifacts require Cloud code execution and file creation (called Create and edit files in the updated Settings layout) to be turned on in Settings > Capabilities (Free, Pro, Max, Ultra) or Organization settings > Capabilities (Team, Enterprise).",
+      "Note: Legacy artifacts are artifacts made in a chat before September 16, 2026. They keep working, and you can still publish and share them, but you can't make new ones.",
+      "Claude creates an artifact when the content it's sharing meets these criteria:",
+      "It's significant and self-contained, typically over 15 lines.",
+      "It's something you're likely to want to edit, iterate on, or reuse outside the conversation.",
+      "It stands on its own without needing extra context from the conversation.",
+      "Claude can make an artifact out of almost anything, including documents, code snippets, single-page websites, images, diagrams and flowcharts, dashboards, and small interactive tools.",
+      "Claude on the web and Claude Desktop: Create, edit, and share artifacts, and start from a template.",
+      "Claude Code: Publish session output as an artifact, or make designs and docs. See Artifacts in Claude Code below.",
+      "Claude for iOS and Claude for Android: Ask for a design, deck, or doc in any chat, view the result in the Artifacts tab, and edit the artifact. To change sharing settings, use Claude on the web or Claude Desktop.",
+      "Templates are starting points for work you'll share with others. Ask for one in any chat, select \"Output\" in the message box and choose a template, or pick one in the Artifacts tab.",
+      "Docs: Living documents you write with Claude and your team in real time. Learn more in Get started with Claude Docs.",
+      "Slides: Presentations built from your notes, reports, or the work already in your chat. Edit any slide directly, present without leaving Claude, and export to PowerPoint or PDF. To edit and present with a keyboard or screen reader, see Use Claude Slides with a keyboard below.",
+      "Design: Visuals, mockups, prototypes, one-pagers, and landing pages, built with your design system. Learn more in Get started with Claude Design."
+    ],
+    "candidates": [
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/lupk8zyo/943325/c8d14176c0425c5008e74ab6f0ec/e857ae2291773374591d56c72f73f35e.png",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/487548/17213f6a445c8e6e874b1f4b/fad85208982e639d11b9108df895a293.png",
+        "alt": "Claude Help Center",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "Claude",
+    "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
+    "actual": "https://support.claude.com/en/articles/9517075-what-are-projects",
+    "title": "What are projects? | Claude Help Center",
+    "file": "claude\\source-1.html",
+    "sha256": "a20fdc6e3d9166fd57fbaaebfb589e2da883d87d3b88bead5019a0634b295645",
+    "headings": [
+      "What are projects?",
+      "The new version of projects (beta)",
+      "Who has it",
+      "Your existing projects",
+      "Usage",
+      "Project knowledge",
+      "Enhanced project knowledge with RAG",
+      "Collaboration and sharing (Team and Enterprise plans only)",
+      "Related Articles"
+    ],
+    "paragraphs": [
+      "Note: A new version of projects is now available in beta, rolling out in stages. We've started moving existing projects for some Pro, Max, and Ultra users to the new version. See The new version of projects (beta) below.",
+      "Projects allow you to create self-contained workspaces with their own chat histories and knowledge bases. Within each project, you can upload documents, provide context, and have focused chats with Claude.",
+      "Projects are available to all users, including those with free Claude accounts. Free users can create a maximum of five projects.",
+      "We're rolling out a new version of projects in stages. In the new version, a project is one conversation: you say what you need as it comes to you, and Claude breaks the work into parallel threads that run in the cloud. Claude tells you what's done and what's waiting on you, and if you close your laptop, the threads keep going. Every thread starts with the project's instructions, cloud threads also start with its files, repositories, and memory, and Context collects the files you add and the files Claude produces.",
+      "The new version of projects is rolling out in beta on Pro, Max, and Ultra plans in chat, Cowork, and Claude Code. If you don't have access yet, you can join the waitlist.",
+      "The new version is also in beta on Team and Enterprise plans, where owners control whether it's on. If you have it, you'll see a Project coordinator switch if you click \"New project\" in chat or Cowork. Learn more about turning on the new version of projects for your organization.",
+      "We’ve started moving existing projects for some Pro, Max, and Ultra users to the new version. Nothing is lost or deleted in the move. Everything in your project comes with it: your instructions, files, full chat history, and scheduled tasks. You’ll pick up right where you left off.  If you've used an existing project within the last 30 days, we’ll email you before we move your projects. Other existing projects in chat and Cowork stay on the current version for now, and we’ll move them as the rollout expands.",
+      "On Team and Enterprise plans, existing projects stay on the current version unless their creator upgrades them.",
+      "Projects draw from your plan's usage like any other use of Claude, and running several threads at once uses it faster.​",
+      "For more on the new version, see Projects in the Claude Code docs. The rest of this article describes the classic version of projects.",
+      "A key benefit of projects is the ability to provide context for your chats with Claude. You can upload relevant documents, text, code, or other files to a project's knowledge base, which Claude will use to better understand the context and background for your individual chats within that project.",
+      "In addition, you can define project instructions for each project to further tailor Claude's responses. For example, instructing Claude to use a more formal tone or answer questions from the perspective of a specific role or industry.",
+      "Enhanced project knowledge with RAG is only available to users with paid Claude plans (Pro, Max, Ultra, Team, or Enterprise).",
+      "When using a paid plan, your projects automatically scale to handle large amounts of content through Retrieval Augmented Generation (RAG). When your project knowledge approaches context limits, Claude seamlessly enables RAG mode to expand capacity by up to 10x while maintaining response quality.",
+      "For more information on leveraging expanded project knowledge capacity, see Retrieval augmented generation (RAG) for projects.",
+      "For users on Team and Enterprise plans, classic projects can be shared with other members of your organization, enabling powerful collaboration and knowledge sharing capabilities. Projects on the new version (beta) can't be shared with other members. The sharing system in classic projects includes:",
+      "Can view: Members can see project contents, knowledge, and instructions, and chat within the project, but cannot edit it.",
+      "Can edit: Members can modify project instructions and knowledge, add/remove members, update member settings, and actively contribute to the project."
+    ],
+    "candidates": [
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/lupk8zyo/943325/c8d14176c0425c5008e74ab6f0ec/e857ae2291773374591d56c72f73f35e.png",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/487548/17213f6a445c8e6e874b1f4b/fad85208982e639d11b9108df895a293.png",
+        "alt": "Claude Help Center",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "Claude",
+    "url": "https://www.anthropic.com/news/artifacts",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "product": "Claude",
+    "url": "https://www.anthropic.com/news/projects",
+    "actual": "https://www.anthropic.com/news/projects",
+    "title": "Collaborate with Claude on Projects \\ Anthropic",
+    "file": "claude\\source-3.html",
+    "sha256": "8aec248d3848a329218f38aaf17e96357ee43d01398894e7410b7303535feb69",
+    "headings": [
+      "Collaborate with Claude on Projects",
+      "Avoid the cold start problem",
+      "Create side-by-side with Claude",
+      "Spark inspiration through sharing",
+      "Customer spotlight: North Highland",
+      "The future of work with Claude",
+      "Research",
+      "Policy",
+      "Commitments",
+      "Company",
+      "Products",
+      "Models",
+      "Solutions",
+      "Help and security",
+      "Terms and policies",
+      "Our mission",
+      "Log in"
+    ],
+    "paragraphs": [
+      "Our vision for Claude has always been to create AI systems that work alongside people and meaningfully enhance their workflows. As a step in this direction, Claude.ai Pro and Team users can now organize their chats into Projects, bringing together curated sets of knowledge and chat activity in one place—with the ability to make their best chats with Claude viewable by teammates. With this new functionality, Claude can enable idea generation, more strategic decision-making, and exceptional results.",
+      "Projects are available on Claude.ai for all Pro and Team customers, and can be powered by Claude 3.5 Sonnet, our latest release which outperforms its peers on a wide variety of benchmarks. Each project includes a 200K context window, the equivalent of a 500-page book, so users can add all of the relevant documents, code, and insights to enhance Claude’s effectiveness.",
+      "Projects allow you to ground Claude’s outputs in your internal knowledge—be it style guides, codebases, interview transcripts, or past work. This added context enables Claude to provide expert assistance across tasks, from writing emails like your marketing team to writing SQL queries like a data analyst.",
+      "In addition, you can define custom instructions for each Project to further tailor Claude’s responses, including instructing Claude to use a more formal tone or answer questions from the perspective of a specific role or industry. With Projects, you can get started much faster and extend your skills further for any task.",
+      "Artifacts help you better work with Claude by helping you see, edit, and build with Claude. Simply ask Claude to generate content like code snippets, text documents, graphics, diagrams, or website designs, and Artifacts appear in a dedicated window alongside your conversation.",
+      "Artifacts especially enhance Claude’s coding capabilities for developers, offering a larger code window and live previews for frontends that streamline reviews. Join the feature preview for Artifacts in Claude.ai via the account menu on the left-side panel.",
+      "Claude Team users can also share snapshots of their best conversations with Claude into your team’s shared project activity feed. Activity feeds help each teammate get inspired around different ways to work with Claude, and helps the entire team uplevel their skills working with AI.",
+      "Sharing work products that were co-created with Claude can improve innovation in areas like product development and research, where bringing together organizational knowledge from across the company can produce higher-quality outputs.",
+      "At North Highland, a leading change and transformation consultancy, hundreds of employees across consulting, business development, and marketing teams use Claude to work better. From writing proposals to analyzing complex documents like 10-Ks, teams use Claude to enhance and scale their expert services.",
+      "Luka Anic, Senior Director of Technical AI Program and Product Manager at North Highland",
+      "These latest features around shared knowledge and collaboration integrate Claude into your existing team processes, enabling you to save time and elevate your work. By harnessing Claude’s accuracy and advanced coding and writing capabilities, Projects can amplify your team’s potential. Additionally, as part of our commitment to user privacy, any data or chats shared within Projects will not be used to train our generative models without a user’s explicit consent.",
+      "In the coming months, we’ll continue making Claude easier to use while expanding the types of project knowledge you can bring to Claude via native integrations with popular applications and tools. We’re excited to see how your team works with Claude.",
+      "Anthropic is a Public Benefit Corporation. Our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity."
+    ],
+    "candidates": [
+      {
+        "url": "https://assets.claude.com/b7230b4cb617c18619ef32614b21667801d83a83.png?w=2560&q=70&fm=webp&fit=max",
+        "alt": "App screen showing a user uploading docs to Claude.ai",
+        "w": "1920",
+        "h": "1080"
+      },
+      {
+        "url": "https://assets.claude.com/cc93fb25eee286dd473f00325a800275a9725a1b.png?w=2560&q=70&fm=webp&fit=max",
+        "alt": "App screen showing custom instructions",
+        "w": "1920",
+        "h": "1080"
+      },
+      {
+        "url": "https://assets.claude.com/95ecd50cd239a837a8c381db2fa55438f196d897.png?w=2560&q=70&fm=webp&fit=max",
+        "alt": "App screen that shows the Artifacts panel alongside the user chat",
+        "w": "1920",
+        "h": "1080"
+      },
+      {
+        "url": "https://assets.claude.com/959ca5d0dff9fc11136bf188399c3e03e68579d9.png?w=2560&q=70&fm=webp&fit=max",
+        "alt": "App screen showing shared chats within a Project",
+        "w": "1920",
+        "h": "1080"
+      },
+      {
+        "url": "https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FnbG2DO6Xsek%2Fmaxresdefault.jpg&w=2560&q=75",
+        "alt": "Video thumbnail",
+        "w": "1280",
+        "h": "720"
+      }
+    ]
+  },
+  {
+    "product": "Claude",
+    "url": "https://www.anthropic.com/news/claude-design",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "product": "ChatGPT",
+    "url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+    "actual": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+    "title": "Projects in ChatGPT | OpenAI Help Center",
+    "file": "chatgpt\\source-0.html",
+    "sha256": "aa33d2821b8d60419469c7978d8cc398287788b7b12be96dd596d7fa7ab544f6",
+    "headings": [
+      "Projects in ChatGPT",
+      "Overview",
+      "Get started with projects",
+      "Benefits of using a project",
+      "Example projects",
+      "Open your projects",
+      "Create a project",
+      "Add context to guide responses",
+      "Add files",
+      "Add project instructions",
+      "Add links from apps",
+      "Save a chat response to your project",
+      "Use connected apps in projects",
+      "Project memory",
+      "Move an existing chat into your project",
+      "Use tools in projects",
+      "Share a project",
+      "Share a project with others",
+      "Invite individuals or groups",
+      "Share a project with a link",
+      "Collaboration limits",
+      "Access control",
+      "Collaboration in shared projects",
+      "Branch a chat",
+      "Leave a shared project",
+      "Share a single chat from your project",
+      "Delete a project",
+      "How shared project data is used to improve models",
+      "Memory in projects",
+      "Change a project’s memory setting",
+      "Project-only memory",
+      "Settings requirements",
+      "Default memory",
+      "Enterprise and Edu",
+      "Other plans, including Business",
+      "Plans and limits",
+      "Admin controls, data, and compliance API",
+      "Workspace-level feature controls",
+      "Compliance API",
+      "Data retention and residency",
+      "Projects FAQ",
+      "Does using projects change how my data is handled?",
+      "Do projects cost extra?",
+      "What happens if I hit my file limit?",
+      "Are apps supported in projects?"
+    ],
+    "paragraphs": [
+      "Learn how to organize chats, files, and instructions in projects and understand how privacy and memory settings apply.",
+      "Projects keep related chats, files, and instructions together. ChatGPT can use that context to support ongoing work, such as writing, research, or planning.",
+      "Projects and project sharing are available to signed-in ChatGPT users, subject to plan availability and workspace settings.",
+      "Keep related chats, files, and instructions together so ChatGPT can use the same context.",
+      "Reuse a project for recurring tasks, such as weekly research or content drafts.",
+      "School: Add class materials and ask ChatGPT to create a study guide or practice questions.",
+      "Work: Collect project details and use ChatGPT to draft briefs, plans, or other materials.",
+      "Personal: Track vendors, budgets, and timelines for an event or other personal project.",
+      "If you see Explore (the four-circle icon) on iPhone or Android, open it and select Projects to browse your project list. If you’re on the Apps screen on Android, look for Projects under More from ChatGPT. In the classic experience, open Projects from the sidebar.",
+      "On the web, hover over Projects in the sidebar and select the plus icon (+) for New project.",
+      "Enter a project name. If you want, choose an icon and color. Select Create project.",
+      "Add reference material to your project by uploading PDFs, spreadsheets, docs, images, or by pasting text. ChatGPT can use what you add to provide more informed answers.",
+      "The number of files you can upload depends on your plan. For details, see: Plans and limits.",
+      "After a file is added to a project, you can open it from the project sources list to preview, download, or delete it. In a shared project, deleting a file removes it from the project for everyone, but it can be added again later.",
+      "If you upload a file that has the same name as an existing project file, choose Upload anyway to add it or Skip to skip that file. In a multi-file upload, Skip only skips the conflicting file and the remaining files continue uploading.",
+      "Open the project, select the more options menu (•••) in the upper-right corner, and select Project settings. Enter your instructions in the Instructions field. For example:“Act like my marketing mentor. Be concise. Use bullet points. Ask clarifying questions.”",
+      "Project instructions apply only within that project and override your global custom instructions.",
+      "You can paste links from supported apps to add them as project sources. ChatGPT can use these sources as context for project chats."
+    ],
+    "candidates": [
+      {
+        "url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_eQt1S_25rF6KxOjjPKOwJr8vgg824mYCyLKOnoxgngo/0387c30189cfc6077fdde12a142f4c45/lbas_img_eQt1S_25rF6KxOjjPKOwJr8vgg824mYCyLKOnoxgngo.png?q=80&fm=webp&w=1344",
+        "alt": "In the open project, the menu beside Share shows Project settings.",
+        "w": "1380",
+        "h": "476"
+      },
+      {
+        "url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_9St4D35kjFCZ3dpQ-Gy9C01dg9GdE4UGUrxPGTdcrkQ/6d967bfa2b4fb50f18782ebecfb6bac4/lbas_img_9St4D35kjFCZ3dpQ-Gy9C01dg9GdE4UGUrxPGTdcrkQ.gif",
+        "alt": "The user drags Neighborhood garden picnic from Recents into the Garden picnic project. The chat appears in the project’s Chats tab.",
+        "w": "1920",
+        "h": "894"
+      },
+      {
+        "url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_UyKUguos4i6eQYIXAkvMpYplJvZh1KEQcVX_85mqVkg/7df239dc522df78d192198d8eaa5e679/lbas_img_UyKUguos4i6eQYIXAkvMpYplJvZh1KEQcVX_85mqVkg.png?q=80&fm=webp&w=514",
+        "alt": "The menu next to a shared project in the sidebar shows Leave project.",
+        "w": "514",
+        "h": "289"
+      },
+      {
+        "url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_evZVle54dd7Op-wx8r6jxEPCKdBKMOHI6z4WOk06xsE/6b8a22ed647fab69a15513cd740b33eb/lbas_img_evZVle54dd7Op-wx8r6jxEPCKdBKMOHI6z4WOk06xsE.png?q=80&fm=webp&w=871",
+        "alt": "Create and manage projects is turned on under Projects in the role’s permissions.",
+        "w": "871",
+        "h": "180"
+      }
+    ]
+  },
+  {
+    "product": "ChatGPT",
+    "url": "https://openai.com/index/introducing-canvas/",
+    "actual": "https://openai.com/index/introducing-canvas/",
+    "title": "Introducing canvas | OpenAI",
+    "file": "chatgpt\\source-1.html",
+    "sha256": "fe7aa2ff118ff51f7c62b11c7073f044e8984bfb0fcd1b18b7723f9b3ac1e7a3",
+    "headings": [
+      "Introducing canvas",
+      "This post covers the Canvas launch.",
+      "Better collaboration with ChatGPT",
+      "Coding in canvas",
+      "Training the model to become a collaborator",
+      "What’s next",
+      "Author",
+      "Research Lead",
+      "Core Research",
+      "Core Engineering, Product, Design",
+      "Contributors",
+      "Supporting Leadership"
+    ],
+    "paragraphs": [
+      "We’re introducing canvas, a new interface for working with ChatGPT on writing and coding projects that go beyond simple chat. Canvas opens in a separate window, allowing you and ChatGPT to collaborate on a project. This early beta introduces a new way of working together—not just through conversation, but by creating and refining ideas side by side.",
+      "Canvas was built with GPT‑4o and can be manually selected in the model picker while in beta. Starting today we’re rolling out canvas to ChatGPT Plus and Team users globally. Enterprise and Edu users will get access next week. We also plan to make canvas available to all ChatGPT Free users when it’s out of beta.",
+      "People use ChatGPT every day for help with writing and code. Although the chat interface is easy to use and works well for many tasks, it’s limited when you want to work on projects that require editing and revisions. Canvas offers a new interface for this kind of work.",
+      "With canvas, ChatGPT can better understand the context of what you’re trying to accomplish. You can highlight specific sections to indicate exactly what you want ChatGPT to focus on. Like a copy editor or code reviewer, it can give inline feedback and suggestions with the entire project in mind.",
+      "You control the project in canvas. You can directly edit text or code. There’s a menu of shortcuts for you to ask ChatGPT to adjust writing length, debug your code, and quickly perform other useful actions. You can also restore previous versions of your work by using the back button in canvas.",
+      "Canvas opens automatically when ChatGPT detects a scenario in which it could be helpful. You can also include “use canvas” in your prompt to open canvas and use it to work on an existing project.",
+      "Suggest edits: ChatGPT offers inline suggestions and feedback.",
+      "Adjust the length: Edits the document length to be shorter or longer.",
+      "Change reading level: Adjusts the reading level, from Kindergarten to Graduate School.",
+      "Add final polish: Checks for grammar, clarity, and consistency.",
+      "Coding is an iterative process, and it can be hard to follow all the revisions to your code in chat. Canvas makes it easier to track and understand ChatGPT’s changes, and we plan to continue improving transparency into these kinds of edits. Coding shortcuts include:",
+      "Review code: ChatGPT provides inline suggestions to improve your code.",
+      "Add logs: Inserts print statements to help you debug and understand your code.",
+      "Add comments: Adds comments to the code to make it easier to understand.",
+      "Fix bugs: Detects and rewrites problematic code to resolve errors.",
+      "Port to a language: Translates your code into JavaScript, TypeScript, Python, Java, C++, or PHP.",
+      "We trained GPT‑4o to collaborate as a creative partner. The model knows when to open a canvas, make targeted edits, and fully rewrite. It also understands broader context to provide precise feedback and suggestions.",
+      "To support this, our research team developed the following core behaviors:"
+    ],
+    "candidates": []
+  },
+  {
+    "product": "ChatGPT",
+    "url": "https://openai.com/index/introducing-chatgpt-work/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "product": "ChatGPT",
+    "url": "https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app",
+    "actual": "https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app",
+    "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center",
+    "file": "chatgpt\\source-3.html",
+    "sha256": "171b61c65eb530d781cdea6d4ba7ccee2fd80b325cc12b0a01df999721086c41",
+    "headings": [
+      "Using the new experience in the ChatGPT mobile app",
+      "Overview",
+      "Availability",
+      "Find and manage chats and projects",
+      "Find your projects in More",
+      "Pin other tools to the tab bar",
+      "Remove a shortcut",
+      "Open your chat history",
+      "Choose Chat or Work for a new chat",
+      "Delete a conversation",
+      "Adjust app settings",
+      "Check your app version",
+      "Turn haptic feedback on or off",
+      "Set custom instructions",
+      "Install the app and sign in",
+      "Access and manage your subscription",
+      "Restore an Apple App Store purchase",
+      "Upgrade, cancel, or request a refund",
+      "Manage your account and privacy",
+      "Delete your account",
+      "Select text on Android",
+      "Troubleshoot the app",
+      "I’m eligible. Why don’t I see Home and More?",
+      "Was this article helpful?"
+    ],
+    "paragraphs": [
+      "Learn how to use Home and More in the new ChatGPT mobile experience on iPhone and Android to find chats, open projects, and pin shortcuts.",
+      "The new experience is rolling out gradually to ChatGPT Plus, Pro, and Business users. If you see Home (a house) and More (four circles) at the bottom of the app, you are in the new experience. If you don’t see Home and More, check the troubleshooting steps at the end of this article. For help using the layout you have now, see the guide to the classic experience.",
+      "The mobile app has been redesigned to make it easier to discover tools in ChatGPT and keep your favorites a tap away.",
+      "Open Home to start a chat or return to a previous conversation. Open More to find tools like Projects and Images.",
+      "If you use Projects often, you can pin it to the tab bar and open your project list from there. Dots are available to eligible users aged 18 or older. If you have a dot, select its tab to open your conversation. For setup and availability, see: Getting started with your dot.",
+      "Availability depends on your region, device, and app version.",
+      "To use the new experience, update ChatGPT to the latest version from the App Store or Google Play.The new experience works on iPhone Duo. It is not available on iPhone SE or iPad yet. If you use one of these devices, follow the guide to the classic experience.",
+      "If you use the classic experience, you can still open Dots from the sidebar if your account has access.",
+      "To browse the projects you used to open from the sidebar, select More (the four-circle icon), then Projects. Open a project to see its chats together. A project chat can also appear in your recent chats.",
+      "To keep your project list in the tab bar, touch and hold Projects in More, then select Pin to tab bar. Select the folder icon to open the list.",
+      "If Projects is missing or your list won’t open, follow the mobile troubleshooting steps. If one project is missing from the list, check your account, workspace, and search filters.",
+      "You can pin other tools from More the same way. Touch and hold a tool, then select Pin to tab bar. If the bar is full, choose a shortcut to replace.",
+      "Touch and hold the pinned icon in the tab bar, then select Unpin from tab bar. You can still open the feature from More.",
+      "Select the menu icon (two horizontal lines) to open the sidebar. Your recent chats appear with the newest first.",
+      "Your chat history syncs across devices where you’re signed in to the same account. If a chat is missing:",
+      "Open Search in the sidebar and enter words from the chat’s title or messages. An older chat missing from the sidebar hasn’t necessarily been deleted.",
+      "Locked chats are hidden from regular history and search. To open a locked chat, go to More > Projects, then select Locked chats.",
+      "For search filters and other missing-result checks, see: Finding your chats, projects, and files in ChatGPT."
+    ],
+    "candidates": [
+      {
+        "url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_xPaHE5CtJsFb6yUjzwfRyIJl9S7e3rulnRz9KnZl4mw/97511689ffe8e6f04c473e36d129f52d/lbas-12ee7d9d530d533d5aab8696e4b1924c8407beba61b7705116b3bc3783e03d07.png?q=80&fm=webp&w=1344",
+        "alt": "Home is selected in the bottom tab bar. Below “Good morning 👋” are suggestions to follow up on Alex’s email, update slides, and arrange school pickup.",
+        "w": "1344",
+        "h": "1344"
+      },
+      {
+        "url": "https://images.ctfassets.net/j22is2dtoxu1/5U3QkKw5FU2qv3rXX3KJfW/f28e7e047ee55042e2523f97c3ec4527/lbas-ddd8e745a2d1075720c7b306391175f96ca6ca0a86d37af299908c4759a2f019.png?q=80&fm=webp&w=1344",
+        "alt": "More is selected in the bottom tab bar. Projects is the top-right tile, and Images is below Space.",
+        "w": "1344",
+        "h": "1344"
+      },
+      {
+        "url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_KtnVbpFFnyeJcTZIAFtSmQF6bfBKB6Uye7Kcn_5OgSg/9a52bbb530ce7dd3fc9866c8b64129bc/lbas_img_KtnVbpFFnyeJcTZIAFtSmQF6bfBKB6Uye7Kcn_5OgSg.png?q=80&fm=webp&w=402",
+        "alt": "The Projects folder is selected in the bottom tab bar, between Dot and More.",
+        "w": "402",
+        "h": "89"
+      },
+      {
+        "url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_SCupyIVVPWlVJHq2YibXujZYxWPzRwOFeQWUFAiZKgM/18eeb08d2ce85911a01778a9796504d0/lbas_img_SCupyIVVPWlVJHq2YibXujZYxWPzRwOFeQWUFAiZKgM.png?q=80&fm=webp&w=282",
+        "alt": "The expanded message box shows the current model, GPT-6.2 Instant in this example, next to the plus button.",
+        "w": "282",
+        "h": "168"
+      }
+    ]
+  },
+  {
+    "product": "ClickUp",
+    "url": "https://clickup.com/features/docs",
+    "actual": "https://clickup.com/features/docs",
+    "title": "Docs in ClickUp | ClickUp",
+    "file": "clickup\\source-0.html",
+    "sha256": "386cc76224f7a08bbc8ecf8b703852d2b134ec78ae4b4f867b89b7320a04bddd",
+    "headings": [
+      "Beautiful, collaborative docs right where you work",
+      "What changes when docs and work live together",
+      "Without ClickUp Docs",
+      "With ClickUp Docs",
+      "Docs that actually work the way your team does",
+      "Docs that live next to the work",
+      "Write together, decide faster",
+      "Nothing gets lost. Nothing gets outdated.",
+      "Your knowledge should live where your work does",
+      "AI that knows your docs as well as your team does",
+      "AI that searches every doc to answer your questions",
+      "Your docs, updated without manual effort",
+      "Plus, everything you need to lead with confidence",
+      "Nested pages",
+      "Version history",
+      "Docs hub",
+      "Rich media",
+      "Permissions",
+      "Templates",
+      "Docs is just the beginning",
+      "Tasks",
+      "Board view",
+      "Gantt",
+      "Chat",
+      "SyncUp",
+      "Inbox",
+      "Clips",
+      "Dashboards",
+      "Whiteboards",
+      "Wiki",
+      "Forms",
+      "Calendar",
+      "Scheduling",
+      "Automations",
+      "Time tracking",
+      "All features",
+      "SecurityEverywhere",
+      "Never lose context again"
+    ],
+    "paragraphs": [],
+    "candidates": [
+      {
+        "url": "https://clickup.com/assets/v5/navigation-sprite.svg",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/T09wEzXa7rBqtA7ESV3B4/7eafd2fd27bb2eb1c079a6b06abc8f96/stars.png",
+        "alt": "4.6 stars",
+        "w": "97",
+        "h": "20"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4Mngzh8w1yNoFljPs5wbuX/ce691e1ba01bd1dc558c1061628a16e1/docs_hero_may_26.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4Mngzh8w1yNoFljPs5wbuX/ce691e1ba01bd1dc558c1061628a16e1/docs_hero_may_26.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4Mngzh8w1yNoFljPs5wbuX/ce691e1ba01bd1dc558c1061628a16e1/docs_hero_may_26.png",
+        "alt": "docs hero may 26",
+        "w": "1062",
+        "h": "580"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/3A7vUI9bZ7PxhKTZxJpGHs/edeaa396c29e5eabe774817ba90158dd/Docs_that_live_next_to_the_work.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/3A7vUI9bZ7PxhKTZxJpGHs/edeaa396c29e5eabe774817ba90158dd/Docs_that_live_next_to_the_work.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/3A7vUI9bZ7PxhKTZxJpGHs/edeaa396c29e5eabe774817ba90158dd/Docs_that_live_next_to_the_work.png",
+        "alt": "Docs that live next to the work",
+        "w": "1080",
+        "h": "850"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4L4l3nZLeuMqSWAwD85ah6/162b14cf63da42b31bd0dc406199d053/Write_together__decide_faster.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4L4l3nZLeuMqSWAwD85ah6/162b14cf63da42b31bd0dc406199d053/Write_together__decide_faster.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4L4l3nZLeuMqSWAwD85ah6/162b14cf63da42b31bd0dc406199d053/Write_together__decide_faster.png",
+        "alt": "Write together, decide faster",
+        "w": "1082",
+        "h": "850"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/18rfEoPIAuKWC8KUX9cl9b/ad3ed822e5e3b446e102ebc478e930cd/Knowledge_that_grows_with_your_team.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/18rfEoPIAuKWC8KUX9cl9b/ad3ed822e5e3b446e102ebc478e930cd/Knowledge_that_grows_with_your_team.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/18rfEoPIAuKWC8KUX9cl9b/ad3ed822e5e3b446e102ebc478e930cd/Knowledge_that_grows_with_your_team.png",
+        "alt": "Knowledge that grows with your team",
+        "w": "1080",
+        "h": "850"
+      },
+      {
+        "url": "https://clickup.com/assets/glows/glow-vector.png",
+        "alt": "Accent",
+        "w": "727",
+        "h": "464"
+      },
+      {
+        "url": "https://clickup.com/assets/glows/warm-vector.png",
+        "alt": "Accent",
+        "w": "627",
+        "h": "464"
+      },
+      {
+        "url": "https://clickup.com/assets/glows/glow-vector-mobile.png",
+        "alt": "Accent",
+        "w": "727",
+        "h": "464"
+      },
+      {
+        "url": "https://clickup.com/assets/glows/warm-vector-mobile.png",
+        "alt": "Accent",
+        "w": "627",
+        "h": "464"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/1rKg6R26l2I6OxxwCgI602/2bdaabf4fbdc590bad36ad8d36f55013/AI_that_searches_every_doc_to_answer_your_questions.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/1rKg6R26l2I6OxxwCgI602/2bdaabf4fbdc590bad36ad8d36f55013/AI_that_searches_every_doc_to_answer_your_questions.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/1rKg6R26l2I6OxxwCgI602/2bdaabf4fbdc590bad36ad8d36f55013/AI_that_searches_every_doc_to_answer_your_questions.png",
+        "alt": "AI that searches every doc to answer your questions",
+        "w": "1080",
+        "h": "850"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4VNC4Uz1DVMwwKKyZhREKk/573fb8d6a549cc4b318b964003d10e70/Your_docs__updated_without_manual_effort.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4VNC4Uz1DVMwwKKyZhREKk/573fb8d6a549cc4b318b964003d10e70/Your_docs__updated_without_manual_effort.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4VNC4Uz1DVMwwKKyZhREKk/573fb8d6a549cc4b318b964003d10e70/Your_docs__updated_without_manual_effort.png",
+        "alt": "Your docs, updated without manual effort",
+        "w": "1082",
+        "h": "850"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/34vzg78cVKXVlwZlOkqSGa/d3f6d7f3fad4e0e727271210f30e9211/teams_-_cta_footer.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/34vzg78cVKXVlwZlOkqSGa/d3f6d7f3fad4e0e727271210f30e9211/teams_-_cta_footer.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/34vzg78cVKXVlwZlOkqSGa/d3f6d7f3fad4e0e727271210f30e9211/teams_-_cta_footer.png",
+        "alt": "teams - cta footer",
+        "w": "1143",
+        "h": "463"
+      }
+    ]
+  },
+  {
+    "product": "ClickUp",
+    "url": "https://clickup.com/features/whiteboards",
+    "actual": "https://clickup.com/features/whiteboards",
+    "title": "Online Whiteboard Software | ClickUp Whiteboards",
+    "file": "clickup\\source-1.html",
+    "sha256": "7317576b7ec60be6fa379ecb450fd8f0bd3c049d78ce62136edf74b0c8079a7e",
+    "headings": [
+      "The whiteboard that ships your plan",
+      "The canvas that thinks with you",
+      "Flowcharts generated from your actual work",
+      "Every shape becomes a tracked deliverable",
+      "Artifacts your team iterates on together",
+      "Plan and build from the same board",
+      "AI built on your system of record",
+      "Generate flowcharts from project data, not scratch",
+      "Visual documentation that maintains itself",
+      "Plus, everything you need to move from plan to delivery",
+      "Flowcharts and process maps",
+      "Connected tasks and docs",
+      "AI diagram generation",
+      "Real-time collaboration",
+      "Templates and quick-start",
+      "Presentation mode",
+      "Whiteboards is just the beginning",
+      "Dashboards",
+      "Board view",
+      "Gantt",
+      "Chat",
+      "SyncUp",
+      "Inbox",
+      "Clips",
+      "Docs",
+      "Wiki",
+      "Forms",
+      "Calendar",
+      "Scheduling",
+      "Automations",
+      "Time tracking",
+      "All features",
+      "Portfolios",
+      "Enterprise Grade SecurityEverywhere",
+      "Frequently asked questions",
+      "Bring your planning and work together"
+    ],
+    "paragraphs": [],
+    "candidates": [
+      {
+        "url": "https://clickup.com/assets/v5/navigation-sprite.svg",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/T09wEzXa7rBqtA7ESV3B4/7eafd2fd27bb2eb1c079a6b06abc8f96/stars.png",
+        "alt": "4.6 stars",
+        "w": "97",
+        "h": "20"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6dcpgoy0PfrJwvwYYXDUEv/272c394a092439c9368b6e74e7dfd267/whiteboards-hero.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6dcpgoy0PfrJwvwYYXDUEv/272c394a092439c9368b6e74e7dfd267/whiteboards-hero.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6dcpgoy0PfrJwvwYYXDUEv/272c394a092439c9368b6e74e7dfd267/whiteboards-hero.png",
+        "alt": "whiteboards-hero",
+        "w": "2464",
+        "h": "1344"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/2AsopfPAMWLqtiQ6XvFdhp/088478ff3474c8c4d5080cca71b20f75/ai-flowcharts.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/2AsopfPAMWLqtiQ6XvFdhp/088478ff3474c8c4d5080cca71b20f75/ai-flowcharts.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/2AsopfPAMWLqtiQ6XvFdhp/088478ff3474c8c4d5080cca71b20f75/ai-flowcharts.png",
+        "alt": "ai-flowcharts",
+        "w": "1080",
+        "h": "850"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/5TqdUtbPPM49OcgnWVCJKh/ab59ba732166d07b1e86d9cf9e487e2d/shape-to-task.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/5TqdUtbPPM49OcgnWVCJKh/ab59ba732166d07b1e86d9cf9e487e2d/shape-to-task.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/5TqdUtbPPM49OcgnWVCJKh/ab59ba732166d07b1e86d9cf9e487e2d/shape-to-task.png",
+        "alt": "shape-to-task",
+        "w": "1082",
+        "h": "850"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/1FHl2NTSVaIcf78ZoTs0yn/8dafbbc5f1da6f7e868b404400fa80c6/team-artifacts.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/1FHl2NTSVaIcf78ZoTs0yn/8dafbbc5f1da6f7e868b404400fa80c6/team-artifacts.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/1FHl2NTSVaIcf78ZoTs0yn/8dafbbc5f1da6f7e868b404400fa80c6/team-artifacts.png",
+        "alt": "team-artifacts",
+        "w": "1080",
+        "h": "850"
+      },
+      {
+        "url": "https://clickup.com/assets/glows/glow-vector.png",
+        "alt": "Accent",
+        "w": "727",
+        "h": "464"
+      },
+      {
+        "url": "https://clickup.com/assets/glows/warm-vector.png",
+        "alt": "Accent",
+        "w": "627",
+        "h": "464"
+      },
+      {
+        "url": "https://clickup.com/assets/glows/glow-vector-mobile.png",
+        "alt": "Accent",
+        "w": "727",
+        "h": "464"
+      },
+      {
+        "url": "https://clickup.com/assets/glows/warm-vector-mobile.png",
+        "alt": "Accent",
+        "w": "627",
+        "h": "464"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6bEmKWdHfShNDeYau2HE8z/96c8f3d219d3fcf35c1f0f40858f3705/whiteboards-cta.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6bEmKWdHfShNDeYau2HE8z/96c8f3d219d3fcf35c1f0f40858f3705/whiteboards-cta.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6bEmKWdHfShNDeYau2HE8z/96c8f3d219d3fcf35c1f0f40858f3705/whiteboards-cta.png",
+        "alt": "whiteboards-callout",
+        "w": "1086",
+        "h": "587"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/3OaCKEbT6APRC6TgZHjnq9/53c179f2fce35bd46fbefd0aee4c17fc/project-flowcharts.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/3OaCKEbT6APRC6TgZHjnq9/53c179f2fce35bd46fbefd0aee4c17fc/project-flowcharts.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/3OaCKEbT6APRC6TgZHjnq9/53c179f2fce35bd46fbefd0aee4c17fc/project-flowcharts.png",
+        "alt": "project-flowcharts",
+        "w": "1080",
+        "h": "850"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/2IECXmtOdFCs2fOEhuDe5b/1da6e635965873cb98f3f98df747945f/visual-docs.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/2IECXmtOdFCs2fOEhuDe5b/1da6e635965873cb98f3f98df747945f/visual-docs.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/2IECXmtOdFCs2fOEhuDe5b/1da6e635965873cb98f3f98df747945f/visual-docs.png",
+        "alt": "visual-docs",
+        "w": "1082",
+        "h": "850"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/7f3oh63MFnoXmoehlU9R6G/abde9da1e767d562e742f463ace7ebff/whiteboards-footer.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/7f3oh63MFnoXmoehlU9R6G/abde9da1e767d562e742f463ace7ebff/whiteboards-footer.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/7f3oh63MFnoXmoehlU9R6G/abde9da1e767d562e742f463ace7ebff/whiteboards-footer.png",
+        "alt": "whiteboards-footer",
+        "w": "2400",
+        "h": "800"
+      }
+    ]
+  },
+  {
+    "product": "ClickUp",
+    "url": "https://clickup.com/features/views",
+    "actual": "https://clickup.com/features/views",
+    "title": "ClickUp™ - View your work, your way.",
+    "file": "clickup\\source-2.html",
+    "sha256": "4d3c59b9206e95fed23f212ae772922b40e32a719a0df62616c049cbd9c45956",
+    "headings": [
+      "View your work, your way.",
+      "Simple yet powerful views for managing work",
+      "Seamlessly collaborate on any project",
+      "Docs",
+      "Chat",
+      "Whiteboards",
+      "Forms",
+      "Embed",
+      "Get deeper insights with Advanced views",
+      "Table",
+      "Timeline",
+      "Workload",
+      "Box",
+      "Activity",
+      "Mind Map",
+      "Map",
+      "Why teams love ClickUp views",
+      "Anna A, Founder/Consultant",
+      "Marc P, Senior Bioinformatician",
+      "Komi B.A, Big Data Analyst",
+      "Related Articles",
+      "20 Simple Gantt Chart Examples for Everyone",
+      "A Beginner’s Guide to Dashboards in ClickUp (With 15 Use Case Examples)",
+      "20 Kick-Ass Kanban Board Examples",
+      "Get all the Views you need"
+    ],
+    "paragraphs": [
+      "Understand where all your work stands at a glance by organizing tasks with flexible sorting, filtering, and grouping options.",
+      "Create beautiful Docs, wikis, and more—then connect them to workflows to execute on ideas with your team. Collaborate in real time with comments, and convert text into trackable tasks to stay on top of ideas.",
+      "Work smarter as a team with real-time chat. Tag individuals or groups, assign comments for action items, and link tasks to get more done together.",
+      "Turn your team's ideas into coordinated actions with a virtual Whiteboard. Collaborate in real time, visualize processes and relationships, draw freehand, and more—all in ClickUp.",
+      "Streamline how your team collects information from customers, prospects, and internal stakeholders. Automatically turn custom forms and surveys into actionable, easy-to-manage tasks.",
+      "Save time from jumping between apps by adding spreadsheets, docs, videos, and more alongside tasks, projects, and workflows."
+    ],
+    "candidates": [
+      {
+        "url": "https://clickup.com/assets/v5/navigation-sprite.svg",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/T09wEzXa7rBqtA7ESV3B4/7eafd2fd27bb2eb1c079a6b06abc8f96/stars.png",
+        "alt": "4.6 stars",
+        "w": "97",
+        "h": "20"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/ghc7VtwMThl3pGM4Utk1F/45711e3bb45b07f4f6835ee3a235caea/views-list.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/ghc7VtwMThl3pGM4Utk1F/45711e3bb45b07f4f6835ee3a235caea/views-list.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/ghc7VtwMThl3pGM4Utk1F/45711e3bb45b07f4f6835ee3a235caea/views-list.png",
+        "alt": "views-list.png",
+        "w": "1720",
+        "h": "1142"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4ihgauPOY215YXUB6ewRdu/53ff3303c8c5a9133aa921f5c8c76849/Software_Teams_LP_Tab_IMage_1__Plan__Docs.avif?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4ihgauPOY215YXUB6ewRdu/53ff3303c8c5a9133aa921f5c8c76849/Software_Teams_LP_Tab_IMage_1__Plan__Docs.avif?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4ihgauPOY215YXUB6ewRdu/53ff3303c8c5a9133aa921f5c8c76849/Software_Teams_LP_Tab_IMage_1__Plan__Docs.avif",
+        "alt": "Software Teams LP Tab IMage 1 Plan Docs",
+        "w": "1720",
+        "h": "1142"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/2fX0E5PtQWea3EmVgxR5os/000b2ba1e46f780fc75abf2de05c29f6/v5_Chat.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/2fX0E5PtQWea3EmVgxR5os/000b2ba1e46f780fc75abf2de05c29f6/v5_Chat.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/2fX0E5PtQWea3EmVgxR5os/000b2ba1e46f780fc75abf2de05c29f6/v5_Chat.png",
+        "alt": "v5 Chat",
+        "w": "1920",
+        "h": "1362"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/52ck9zmuQAgIYEEzjYIeoG/c18852f78beff3299da0e66ee8162fb2/views-whiteboards.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/52ck9zmuQAgIYEEzjYIeoG/c18852f78beff3299da0e66ee8162fb2/views-whiteboards.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/52ck9zmuQAgIYEEzjYIeoG/c18852f78beff3299da0e66ee8162fb2/views-whiteboards.png",
+        "alt": "views-whiteboards.png",
+        "w": "2300",
+        "h": "1480"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6skgA9s0Zpebu0FENHu4Hz/be02d0d1ae4a04c0d055396ed636703f/form.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6skgA9s0Zpebu0FENHu4Hz/be02d0d1ae4a04c0d055396ed636703f/form.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6skgA9s0Zpebu0FENHu4Hz/be02d0d1ae4a04c0d055396ed636703f/form.png",
+        "alt": "form.png",
+        "w": "714",
+        "h": "626"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/bpY8NBDA2Dibbjc2tzS7Y/be5a7fea4f974bb165e6d9f48b17912d/embed__1_.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/bpY8NBDA2Dibbjc2tzS7Y/be5a7fea4f974bb165e6d9f48b17912d/embed__1_.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/bpY8NBDA2Dibbjc2tzS7Y/be5a7fea4f974bb165e6d9f48b17912d/embed__1_.png",
+        "alt": "Embed View.",
+        "w": "1275",
+        "h": "846"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/72fKfZDieJ17rU0cHAAJeZ/2ba274e6ecbacf1481097de5507bbd4e/gantt.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/72fKfZDieJ17rU0cHAAJeZ/2ba274e6ecbacf1481097de5507bbd4e/gantt.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/72fKfZDieJ17rU0cHAAJeZ/2ba274e6ecbacf1481097de5507bbd4e/gantt.png",
+        "alt": "teams-real-estate-gantt",
+        "w": "1274",
+        "h": "846"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/cJ7fgVmMZrAEAxkV5KohY/a7b9268dba1c28170929df52b866ed61/views-table.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/cJ7fgVmMZrAEAxkV5KohY/a7b9268dba1c28170929df52b866ed61/views-table.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/cJ7fgVmMZrAEAxkV5KohY/a7b9268dba1c28170929df52b866ed61/views-table.png",
+        "alt": "views-table.png",
+        "w": "1274",
+        "h": "846"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6M7ClA9UV1Hn3Obw82Ik2u/7632b15e5217963a54a2b170ec0515dd/embed__1_.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6M7ClA9UV1Hn3Obw82Ik2u/7632b15e5217963a54a2b170ec0515dd/embed__1_.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6M7ClA9UV1Hn3Obw82Ik2u/7632b15e5217963a54a2b170ec0515dd/embed__1_.png",
+        "alt": "Timeline view (Agile Teams)",
+        "w": "1360",
+        "h": "903"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/3bi404LMNMqWsdnO8DOzm1/b1dd1cc25d66f3b7d378dc75de11f7c8/Workload_Design_View.avif?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/3bi404LMNMqWsdnO8DOzm1/b1dd1cc25d66f3b7d378dc75de11f7c8/Workload_Design_View.avif?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/3bi404LMNMqWsdnO8DOzm1/b1dd1cc25d66f3b7d378dc75de11f7c8/Workload_Design_View.avif",
+        "alt": "Workload Design View",
+        "w": "1274",
+        "h": "846"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/78swQvNWwzUjZgVYbIvRla/e5e3794271560b7005033daf79caf05c/box-view.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/78swQvNWwzUjZgVYbIvRla/e5e3794271560b7005033daf79caf05c/box-view.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/78swQvNWwzUjZgVYbIvRla/e5e3794271560b7005033daf79caf05c/box-view.png",
+        "alt": "box-view",
+        "w": "1300",
+        "h": "884"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/2FMYgLQu97ipVpRP23bbzZ/bb9085431ab5a9c4c29fc69e7241f4e3/views-activity.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/2FMYgLQu97ipVpRP23bbzZ/bb9085431ab5a9c4c29fc69e7241f4e3/views-activity.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/2FMYgLQu97ipVpRP23bbzZ/bb9085431ab5a9c4c29fc69e7241f4e3/views-activity.png",
+        "alt": "views-activity.png",
+        "w": "1274",
+        "h": "845"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/59tuyPHl4X2Vsm8rZCe10n/68bbf134da656b181fe2b8a5369df905/views-mind-map.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/59tuyPHl4X2Vsm8rZCe10n/68bbf134da656b181fe2b8a5369df905/views-mind-map.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "ClickUp",
+    "url": "https://clickup.com/features/dashboards",
+    "actual": "https://clickup.com/features/dashboards",
+    "title": "Dashboards: Build custom reports you can actually work from | ClickUp",
+    "file": "clickup\\source-3.html",
+    "sha256": "ef2891f0d6863dde984a52e93f7f1588f157063136cdbb426c95b4b8717a4f8a",
+    "headings": [
+      "Build custom reports you can actually work from",
+      "Dashboards you work from, not just look at",
+      "Without ClickUp Dashboards",
+      "With ClickUp Dashboards",
+      "Reporting that actually works like your team does",
+      "See a problem. Fix it. Same screen.",
+      "One dashboard per team, project, or client",
+      "Share dashboards without sharing your workspace",
+      "Your reports shouldn't need a translator",
+      "AI that turns data into decisions",
+      "Instant answers from every dashboard you have",
+      "Your status reports, built and sent automatically",
+      "Plus, everything you need to lead with confidence",
+      "Actionable dashboards",
+      "Team projects overview",
+      "Pre-built templates",
+      "Advanced filtering",
+      "Shareable client portals",
+      "Real-time live data",
+      "Dashboards is just the beginning",
+      "Tasks",
+      "Board view",
+      "Gantt",
+      "Chat",
+      "SyncUp",
+      "Inbox",
+      "Clips",
+      "Docs",
+      "Whiteboards",
+      "Wiki",
+      "Forms",
+      "Calendar",
+      "Scheduling",
+      "Automations",
+      "Time tracking",
+      "All features",
+      "SecurityEverywhere",
+      "Frequently asked questions about ClickUp Dashboards",
+      "Build custom reports you can actually work from"
+    ],
+    "paragraphs": [
+      "Your Monday morning status report? Already sent. Super Agents capture what changed and deliver reports on your schedule."
+    ],
+    "candidates": [
+      {
+        "url": "https://clickup.com/assets/v5/navigation-sprite.svg",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/T09wEzXa7rBqtA7ESV3B4/7eafd2fd27bb2eb1c079a6b06abc8f96/stars.png",
+        "alt": "4.6 stars",
+        "w": "97",
+        "h": "20"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4u2ajoafzPu1C0sDI95ohS/9361d57b4c40a431bdbbb9ae367cd50a/dashboard_hero_may_26.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4u2ajoafzPu1C0sDI95ohS/9361d57b4c40a431bdbbb9ae367cd50a/dashboard_hero_may_26.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/4u2ajoafzPu1C0sDI95ohS/9361d57b4c40a431bdbbb9ae367cd50a/dashboard_hero_may_26.png",
+        "alt": "dashboard hero may 26",
+        "w": "1232",
+        "h": "620"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/3zrwTZM2rceoWsRnWZyM4U/231bb13f1c7428e5d739ab9ac2ae8e33/illustration.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/3zrwTZM2rceoWsRnWZyM4U/231bb13f1c7428e5d739ab9ac2ae8e33/illustration.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/3zrwTZM2rceoWsRnWZyM4U/231bb13f1c7428e5d739ab9ac2ae8e33/illustration.png",
+        "alt": "Dashboards you can work from",
+        "w": "1080",
+        "h": "850"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/1UxgBH60ZcrYpeWhRxNEN5/417f4a1001dbc967f910dcecbdcf5f42/illustration-1.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/1UxgBH60ZcrYpeWhRxNEN5/417f4a1001dbc967f910dcecbdcf5f42/illustration-1.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/1UxgBH60ZcrYpeWhRxNEN5/417f4a1001dbc967f910dcecbdcf5f42/illustration-1.png",
+        "alt": "60+ cards for every team",
+        "w": "1082",
+        "h": "850"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/1Zm8eotDZBerFlrTsuJVwc/37b09bbd38b1ca2497993a51c5789ec5/illustration.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/1Zm8eotDZBerFlrTsuJVwc/37b09bbd38b1ca2497993a51c5789ec5/illustration.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/1Zm8eotDZBerFlrTsuJVwc/37b09bbd38b1ca2497993a51c5789ec5/illustration.png",
+        "alt": "dashboard - Share dashboards without sharing your workspace",
+        "w": "540",
+        "h": "425"
+      },
+      {
+        "url": "https://clickup.com/assets/glows/glow-vector.png",
+        "alt": "Accent",
+        "w": "727",
+        "h": "464"
+      },
+      {
+        "url": "https://clickup.com/assets/glows/warm-vector.png",
+        "alt": "Accent",
+        "w": "627",
+        "h": "464"
+      },
+      {
+        "url": "https://clickup.com/assets/glows/glow-vector-mobile.png",
+        "alt": "Accent",
+        "w": "727",
+        "h": "464"
+      },
+      {
+        "url": "https://clickup.com/assets/glows/warm-vector-mobile.png",
+        "alt": "Accent",
+        "w": "627",
+        "h": "464"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6xr2gsBgsr54btIvDOqHF6/c180bd68750802e6be04a2a5127e01b2/dashboard_-_hero.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6xr2gsBgsr54btIvDOqHF6/c180bd68750802e6be04a2a5127e01b2/dashboard_-_hero.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6xr2gsBgsr54btIvDOqHF6/c180bd68750802e6be04a2a5127e01b2/dashboard_-_hero.png",
+        "alt": "dashboard - hero",
+        "w": "2400",
+        "h": "1600"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/33PSeTNYRHkOLDQgxp9n8C/b5246cf34379e94a4a98b15b768a126b/illustration-1.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/33PSeTNYRHkOLDQgxp9n8C/b5246cf34379e94a4a98b15b768a126b/illustration-1.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/33PSeTNYRHkOLDQgxp9n8C/b5246cf34379e94a4a98b15b768a126b/illustration-1.png",
+        "alt": "Dashboards - Instant answers from every dashboard you have",
+        "w": "1080",
+        "h": "850"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6ANWiSto9BRCDgwNREURkF/d9915503a8ca1d664755f749c355a569/illustration-3.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6ANWiSto9BRCDgwNREURkF/d9915503a8ca1d664755f749c355a569/illustration-3.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/6ANWiSto9BRCDgwNREURkF/d9915503a8ca1d664755f749c355a569/illustration-3.png",
+        "alt": "SUPER AGENTS Your status reports, built and sent automatically",
+        "w": "1082",
+        "h": "850"
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/34vzg78cVKXVlwZlOkqSGa/d3f6d7f3fad4e0e727271210f30e9211/teams_-_cta_footer.png?fm=avif&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/34vzg78cVKXVlwZlOkqSGa/d3f6d7f3fad4e0e727271210f30e9211/teams_-_cta_footer.png?fm=webp&q=50&w=500",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://images.ctfassets.net/w8fc6tgspyjz/34vzg78cVKXVlwZlOkqSGa/d3f6d7f3fad4e0e727271210f30e9211/teams_-_cta_footer.png",
+        "alt": "teams - cta footer",
+        "w": "1143",
+        "h": "463"
+      }
+    ]
+  },
+  {
+    "product": "ClickUp",
+    "url": "https://clickup.com/features/tasks",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "product": "RemNote",
+    "url": "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+    "actual": "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+    "title": "The Flashcard Home | RemNote Help Center",
+    "file": "remnote\\source-0.html",
+    "sha256": "5c4e138d87c6d241c71f49b79b67d20cbe7e0c26ec4b28798c4ffd012f1a64ba",
+    "headings": [
+      "The Flashcard Home",
+      "Starting your daily practice",
+      "Documents section",
+      "Studying for an exam",
+      "Related Articles"
+    ],
+    "paragraphs": [
+      "Your practice for the day, your progress over the week, and every document you're studying, all in one place.",
+      "The Flashcard Home is a central location designed to help you understand your learning progress and prioritize your studies. You can get to it by clicking Flashcards in the left sidebar.",
+      "At the top of the Home tab, is an overview (Due Reviews) of what you're aiming for today. To jump into the global practice queue and start studying everything that’s currently due in all topics, click the blue Practice [X] Cards button located inside the Today's Goal box.",
+      "If you'd rather skip the page entirely and get straight to practicing, press Shift+Ctrl+L (Shift+Cmd+L on a Mac), or click the number of due cards in the sidebar instead of the Flashcards entry itself.",
+      "On the right of the overview, a graph shows how many cards you've studied on each day of the past week.",
+      "RemNote tracks two separate targets here, a daily goal and a streak goal. The streak goal is the one to hit first, and it's what keeps your streak alive on a day when you don't have much time. Once you've got that momentum, you can keep going until you reach your full daily goal. To change either target or to look at your practice history, read Goals and Streaks.",
+      "Tip: For more detailed statistics (your weekly history graph, total time spent, and a breakdown of your answer choices), click the Stats tab at the top of the Flashcards page.",
+      "Below the summary, you’ll find a list of all your documents and folders, sorted by priority, along with any upcoming exams. If a folder or document contains subfolders or subdocuments, you can display them by clicking the small grey icon to its left.",
+      "You can change a document’s priority by clicking the … button on the right and choosing Priority. See Setting Priorities and Disabling Flashcards for what the priority levels actually do.To study just that document, click its Practice button; the (…) button holds the rest of its options.",
+      "If you are preparing for an upcoming exam using the Exam Scheduler, the Flashcard Home changes to keep that deadline in view. For more information about using the exam scheduler in RemNote, read Preparing for an Exam.",
+      "Exams Tab & Prioritization: Your upcoming exams take priority in the global queue and sit at the top of the documents list. Click the Exams tab for a summary of all your test dates and the daily workload each one projects.",
+      "Learning new content: Any new cards you need to learn - whether imported, AI-generated, or manually created and spread out in the exam scheduler - can be found in the Learn New Content section under Today's Goal. This dedicated space keeps your new material separate from your due reviews, ensuring that fresh cards sit neatly on top of your regular queue.",
+      "Learn warnings & catch-up periods: If you fall behind schedule, or if you add a large batch of new cards to an exam, the Flashcard Home will display a warning banner. It will automatically suggest an adjusted daily goal or a temporary Catch-Up Period to safely guide you back on track before introducing new concepts.​",
+      "The Study Plan: Clicking a scheduled exam from the Flashcard Home opens its study plan, a timeline of everything between now and exam day and how far along you are."
+    ],
+    "candidates": [
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/967681/7b11e0225b6d04480e5c1ea9f0b0/0bc71968331cb9f1d87d6d383798f29f.png",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2572918669/5943191216e558a5794491947974/Padding%2Bbackground%2Bimage%2B-do%2Bnot%2Btouch-.png?expires=1796335200&signature=dd8954bf422f4aaab07b46606fbe20279f9f05adc92be43eed16815fd689bf77&req=diUgFMB%2FlYdZUPMW1HO4zT4SjflpxWpIpf0kIwxUzPuFPGZ%2FI6lwkcXPjXSa%0AqyfIRVCWRiM1QAjF6hs%3D%0A",
+        "alt": "The Flashcard Home with Today's Goal cards for due reviews and the streak graph, above the Currently Studying document list.",
+        "w": "526",
+        "h": "450"
+      },
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2558628767/8f35cafca884de92e4b514d93be5/image.png?expires=1796335200&signature=d3062a2ce6e951fd8308deaff8baaf273af85d45ab97527fc357473fdee13f33&req=diUiHs98lYZZXvMW1HO4zbp%2BQhVJuMePRtUyuf073Vl1S1Rf14wBaqiprnoP%0AMvvg98dagLrJV9%2FVyuM%3D%0A",
+        "alt": "The left sidebar with the Flashcards entry, showing the streak flame and the count of due cards beside it.",
+        "w": "233",
+        "h": "160"
+      },
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2563253132/6fc7f0e97e08db4fc173966714c9/CleanShot+2026-07-24+at+14_49_56%402x.png?expires=1796335200&signature=6c727755a110eabb954a9be94294d91beba99a3a5781a15bde5f693d6b6802e6&req=diUhFct7noBcW%2FMW1HO4zem8PUNwirmrcbcuhDhJHolCFODGmjiz5CoT1VYa%0AaPucRU716xmNwz7LPa4%3D%0A",
+        "alt": "The weekly graph on the Flashcard Home, one bar per day with markers for the streak goal, daily goal, and stretch goal.",
+        "w": "290",
+        "h": "250"
+      },
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2581217809/5d6f39892400bcc311c32872cae8/CleanShot+2026-08-02+at+12_10_19.gif?expires=1796335200&signature=83164c650b2a7ff5b9b752a5df8ea746c7e7bb797918ab51f2b56807d75589f4&req=diUvF8t%2FmolfUPMW1HO4zZdmyP3UFSfuM%2FyD1%2FBx%2Bp5Gj4dGqz5vcleZ4%2BDf%0AikUQU5fe28T7ioq7E74%3D%0A",
+        "alt": "",
+        "w": "1200",
+        "h": "489"
+      },
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2578302805/358857c06f2ea3c25e371e351a02/image.png?expires=1796335200&signature=3bd7ac9a6d92a683b24aaec082610ef5be7c2d9f21412a579f4dffdccc5c3d53&req=diUgHsp%2Bn4lfXPMW1HO4zQ781ifoTlPFYgtX3mHTmEcd9lbvYfmtIkb9hf%2FF%0AgXAKI75VCDeBW1l6CTQ%3D%0A",
+        "alt": "The documents list grouped into Exams, Currently Studying, and No Priority, with each document's due count and a per-document menu on the right.",
+        "w": "2000",
+        "h": "1346"
+      },
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2581468584/7b172d8a2f8b43793ffd0bf57cfa/file-5a9a79df7aa4b752148618d236d7e866.png?expires=1796335200&signature=195f078dcce63b09549251cbc66beec02822dd9edee6d494683044a5ba5302e2&req=diUvF814lYRXXfMW1HO4zWrikVacdDtalPL%2BR7XiBupLDNrmLzxsQpr2xIUj%0AvLuE%0A",
+        "alt": "The Exams section at the top of the documents list, showing each exam's days remaining, an on-track status, a progress bar, and a cards-for-today button.",
+        "w": "1726",
+        "h": "1176"
+      },
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2581470556/c371541561f9818f7a25fef0547b/image.png?expires=1796335200&signature=775512b2a49c195a6fa8e6724cd3f7f9d051a374dc91aee67ce94f3dad525ea3&req=diUvF815nYRaX%2FMW1HO4zS4KdL6GDhmcfZxs5xowQHgFQOIK0xzdOn8zD5wx%0A3yIQ%0A",
+        "alt": "Today's Goal split into Due Reviews, broken down by exam and category, and a Learn New Exam Content card listing the sources of new cards.",
+        "w": "1686",
+        "h": "1144"
+      },
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2581225832/52d39dbbc6fa3cd196d59187363a/file-070481aefec24e3e753a43bfac58331d.png?expires=1796335200&signature=5d2eccde30537098fbac5fb11cf859498786d92f483a2183d8e669c7dfe7a340&req=diUvF8t8mIlcW%2FMW1HO4zaKII87IBOGzCvOBqMO39BeyCnlkVHiEKH0k1cjf%0Ad6a9%0A",
+        "alt": "A Catch Up warning banner on the Flashcard Home showing how many cards behind you are, the previous and suggested daily goals, and buttons to accept or open other catch-up options.",
+        "w": "1485",
+        "h": "741"
+      },
+      {
+        "url": "https://downloads.intercomcdn.com/i/o/399810/47764548eb68672c46ab9b72/0f4fceeeabbfb2224a6cbd997cf95b9c.png",
+        "alt": "RemNote Help Center",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "RemNote",
+    "url": "https://help.remnote.com/en/articles/6751976-the-pdf-annotator",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "product": "RemNote",
+    "url": "https://www.remnote.com/flashcards",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "product": "RemNote",
+    "url": "https://www.remnote.com/",
+    "actual": "https://www.remnote.com/",
+    "title": "Study Faster with AI Flashcards, Quizzes & Summaries",
+    "file": "remnote\\source-3.html",
+    "sha256": "bfbf0667acf02a2a75e99605ab9bf290e37510a12680e0a4f07ff4d7b7859f9d",
+    "headings": [
+      "The AI note taking tool that actually helps you learn.",
+      "Notes that Build Understanding",
+      "Flashcards for Exam-Day Success",
+      "Your Personal AI Tutor",
+      "A Knowledge-Base for Life",
+      "Join 1,000,000+ students getting higher grades in less time!",
+      "Frequently Asked Questions",
+      "What makes RemNote different from other flashcard tools?",
+      "Do I have to make flashcards manually?",
+      "How does RemNote help me remember more in less time?",
+      "Can I study offline or on mobile?",
+      "Is RemNote free to use?",
+      "AI Study Tools for Every Class",
+      "Join 1,000,000+ students getting higher grades!",
+      "AI Flashcard Maker with cards that stick",
+      "From any PDF or slides",
+      "Image occlusion",
+      "Cards inside your notes",
+      "Quizzes that find your weak spots",
+      "Questions from your material",
+      "AI grading, even by voice",
+      "Review your weak spots",
+      "Exam Prep for every exam",
+      "Build your exam plan",
+      "Practice with your own questions",
+      "Improve your score",
+      "Your personal AI Tutor",
+      "Chat with your PDF",
+      "Explanations on your cards",
+      "Interactive lessons",
+      "Record lectures. Get AI Notes.",
+      "Live recording and transcription",
+      "AI-generated notes",
+      "Lectures to flashcards",
+      "AI study tools built for students",
+      "What students say about RemNote",
+      "Every AI study feature you need in one subscription",
+      "AI note tools for students",
+      "Free PDF annotator",
+      "AI lecture note taker",
+      "Free AI study tools",
+      "Frequently Asked Questions",
+      "What is the best AI study tool for students?",
+      "Is RemNote free?",
+      "Can RemNote make flashcards from my PDF or slides?"
+    ],
+    "paragraphs": [
+      "Make powerful, rich notes that build understanding. Add flashcards, drawings, references, and more directly in your notes.",
+      "Write freely with our powerful outlining editor. Structure your thoughts and connect ideas.",
+      "Take handwritten notes in lecture on your tablet. Add sketches, and convert to text instantly.",
+      "Upload PDFs and slides. Annotate with highlights, drawings, and shapes alongside your notes.",
+      "Use our powerful flashcard maker to memorize anything and get higher grades. You'll get a personalized practice schedule each day, tailored to your exam date.",
+      "Set your exam date and we'll tell you exactly what to study each day.",
+      "Cards resurface at the optimal time for retention. Study less, remember more.",
+      "Every kind of flashcard you need: image occlusion, question/answer, fill in the blank, lists, clusters, and more.",
+      "Instant help whenever you need it. Ask questions, generate study materials, and learn faster.",
+      "Use our built-in AI quiz generator to create study material in one click from notes, PDFs, or any source.",
+      "Every card includes an AI explanation to deepen understanding.",
+      "Ask questions about your notes, get explanations, and learn concepts faster.",
+      "RemNote scales with you throughout your studies and career. Build a life-long knowledge base that you can rely on for academic and professional success.",
+      "Organize projects, notes, and flashcards with customizable tables.",
+      "Study and take notes anywhere. Your notes sync seamlessly across all devices.",
+      "No internet? No problem. Take notes offline and sync when you reconnect.",
+      "RemNote combines note-taking, PDF annotation, and flashcard creation in one app, so you don't need to switch between tools like Notion, Anki, or Quizlet. You can write notes and generate flashcards instantly, then study them using a built-in spaced repetition algorithm to retain information long-term.",
+      "No. RemNote's AI can automatically generate flashcards from your notes, PDFs, or even lecture transcripts. You can also refine or customize them with tags, images, and formatting to suit your learning style."
+    ],
+    "candidates": [
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/page_bg.jpg",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/quizlet.svg",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/anki.svg",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/notion.svg",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/goodnotes.webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/word.svg",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/acrobat.svg",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/obsidian.svg",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/evernote.svg",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/roam.png",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/logseq.svg",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/homepage-editor-sample.webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/onboarding/v2/paywall/drawing.webp",
+        "alt": "Handwritten Notes",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/onboarding/v2/paywall/pdf.webp",
+        "alt": "PDF & Slide Annotation",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/onboarding/v2/paywall/exam-scheduler.webp",
+        "alt": "Exam Scheduler",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/spaced_repetition_retention.webp",
+        "alt": "Spaced Repetition",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/onboarding/v2/paywall/occlusion.webp",
+        "alt": "Image Occlusion & More",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/onboarding/v2/paywall/ai-cards.webp",
+        "alt": "AI Flashcards & Quizzes",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/flashcard-insights.webp",
+        "alt": "Explanations on Your Cards",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/ai-chat.webp",
+        "alt": "AI Tutor Chat",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/onboarding/v2/paywall/tables.webp",
+        "alt": "Tables & Databases",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/desktop_offline.webp",
+        "alt": "Desktop & Mobile Apps",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/page_bg_alt.webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/study_tools/knowledge-cards.webp",
+        "alt": "Knowledge cards added from a kidney lesson",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/study_tools/lesson-question.webp",
+        "alt": "A multiple-choice question with the correct answer explained",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/homepage/images/study_tools/exam-next-steps.webp",
+        "alt": "Next steps: add your lecture schedule and upload your slides",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://www.remnote.com/assets/onboarding_emails/remy-mascot.png",
+        "alt": "",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "NotebookLM",
+    "url": "https://notebooklm.google/",
+    "actual": "https://notebook.google/",
+    "title": "Gemini Notebook | AI Research Tool & Thinking Partner",
+    "file": "notebooklm\\source-0.html",
+    "sha256": "7e23b93d06cdd709506fcdc14b586e9326ced3907efe17a7d89d9cd4193ef1a8",
+    "headings": [],
+    "paragraphs": [],
+    "candidates": []
+  },
+  {
+    "product": "NotebookLM",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-app-quizzes-flashcards/",
+    "actual": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-app-quizzes-flashcards/",
+    "title": "NotebookLM app now lets you build flashcards and quizzes",
+    "file": "notebooklm\\source-1.html",
+    "sha256": "2e3643adbcfb11dac3e65fd54ad314d69f1657a9a4d2b1d3e04074a6b296b70f",
+    "headings": [
+      "Innovation & AI",
+      "Products & platforms",
+      "Company news",
+      "Innovation & AI",
+      "Products & platforms",
+      "Company news",
+      "Create flashcards and quizzes in the NotebookLM app.",
+      "Related stories",
+      "Try Pillowfort, an experimental game creation tool built with game creators",
+      "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "See what 14 builders are making with Gemini 4 models",
+      "How agents are reshaping software engineering"
+    ],
+    "paragraphs": [
+      "We’re rolling out a big update to the NotebookLM app this week to make learning everywhere you go even easier. Here’s what you can do:",
+      "We’re also bringing major improvements to chat to mobile, with 50% better quality, a 4x larger context window and 6x longer conversation memory — all powered by the latest Gemini models.",
+      "Memorize key terms, important dates and core concepts from your sources with flashcards.",
+      "Temporarily select and unselect sources while chatting or creating outputs in the Studio tab, so the response is only based on the sources you care about right now."
+    ],
+    "candidates": [
+      {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CreateFlashcardsQuizes_NotebookL.width-1200.format-webp.webp",
+        "alt": "NotebookLM select sources screen for creating flashcards and quizzes.",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_.2e16d0ba.fill-300x300.format-webp.webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blo.2e16d0ba.fill-300x300.format-webp.webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/14_builders_hero.2e16d0ba.fill-300x300.format-webp.webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Her.2e16d0ba.fill-300x300.format-webp.webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "NotebookLM",
+    "url": "https://blog.google/technology/google-labs/notebooklm-new-features-december-2024/",
+    "actual": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-new-features-december-2024/",
+    "title": "NotebookLM announces NotebookLM Plus and other new features",
+    "file": "notebooklm\\source-2.html",
+    "sha256": "5c93353bd0b58a5c43ce32cc237a04f20cf89b43b116462382cab36ec38c0742",
+    "headings": [
+      "Innovation & AI",
+      "Products & platforms",
+      "Company news",
+      "Innovation & AI",
+      "Products & platforms",
+      "Company news",
+      "NotebookLM gets a new look, audio interactivity and a premium version",
+      "Manage and generate content in a new, intuitive way",
+      "Join and interact with the AI hosts in Audio Overviews",
+      "Try NotebookLM Plus for your organization",
+      "Related stories",
+      "Try Pillowfort, an experimental game creation tool built with game creators",
+      "Independent filmmakers in India bring big-screen stories to life with Google Flow.",
+      "See some of the work from Google Flow and Flow Music Sessions artists",
+      "Genie 4 is now available",
+      "Introducing Stitch Loop: A new way to build and evolve products",
+      "Put Gemini to work for you"
+    ],
+    "paragraphs": [
+      "NotebookLM gets a new look, audio interactivity and a premium version",
+      "We’re rolling out a new product interface, letting you “join” Audio Overviews to speak to the hosts and introducing NotebookLM Plus, our subscription product.",
+      "NotebookLM, the AI-powered research assistant, has a new look and features. You can now interact with AI hosts during Audio Overviews and manage content in a more intuitive way.  NotebookLM Plus, a premium version with more features and usage limits, is now available for organizations and individuals.",
+      "NotebookLM is the ultimate tool for understanding the information that matters most to you. Globally, millions of people and tens of thousands of organizations are using our AI-powered research assistant. They’re studying smarter, making informed decisions faster and listening on the go with Audio Overviews.",
+      "Today, we’re starting to roll out the experimental version of Gemini 2.0 Flash in NotebookLM and more updates:",
+      "From the start, we wanted NotebookLM to be a tool that would let you move effortlessly from asking questions to reading your sources to capturing your own ideas. Today, we’re rolling out a new design that makes it easier than ever to switch between those different activities in a single, unified interface.",
+      "The redesign organizes NotebookLM into three areas. The \"Sources\" panel manages all the information that’s central to your project. The \"Chat\" panel lets you discuss your sources through a conversational AI interface with citations. The \"Studio\" panel lets you create new things from your sources with a single click, like Study Guides, Briefing Docs and Audio Overviews.",
+      "This design also fluidly adapts to your needs. For example, you can expand the source viewer and notes editor side by side if you want to take notes on an important document, or you can ask questions in the chat while listening to an Audio Overview.",
+      "NotebookLM's new interface simplifies switching between managing, reading and generating content from your sources, all in one place",
+      "Over the last three months, people have generated more than 350 years worth of Audio Overviews. Today, we’re starting to roll out the ability to “join” the conversation. Using your voice, you can ask the hosts for more details or to explain a concept differently. It’s like having a personal tutor or guide who listens attentively, and then responds directly, drawing from the knowledge in your sources.",
+      "This is an experimental feature and only works on new Audio Overviews. Hosts may also pause awkwardly before responding and may occasionally introduce inaccuracies. We're gradually rolling this out so you can try it early and give us feedback on Discord. Try it out and let us know what you think.",
+      "We’re launching a subscription plan for NotebookLM, and it’s called NotebookLM Plus. Subscribers will receive a number of benefits, including more than five times more Audio Overviews, notebooks and sources per notebook; the ability to customize the style and length of your notebook responses; shared team notebooks with usage analytics; and additional privacy and security.",
+      "Starting today, NotebookLM Plus will be available with enterprise-grade protection for businesses, schools and universities, organizations and enterprise customers via Google Workspace or can be purchased separately via Google Cloud. It will also be included in Google One AI Premium starting in early 2025. Explore all of the benefits and pricing on our website.",
+      "NotebookLM Plus comes with a new set of features and higher usage limits, including five times more Audio Overviews, notebooks, and sources per notebook",
+      "We hope you enjoy these updates and follow us on X for the latest product updates and behind-the-scenes stories from the team."
+    ],
+    "candidates": [
+      {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/3_panel_ui_keyword_final_7_sources.gif",
+        "alt": "Animation of new three panel layout in NotebookLM",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL_FOR_BLOG.width-1200.format-webp.webp",
+        "alt": "Side by side comparison of NotebookLM and NotebookLM Plus",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_.2e16d0ba.fill-300x300.format-webp.webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_WIF_x_Google_.2e16d0ba.fill-300x300.format-webp.webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ss_Seagull_st.2e16d0ba.fill-300x300.format-webp.webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ProjectGenie_.2e16d0ba.fill-300x300.format-webp.webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/frame_zjQlth4.2e16d0ba.fill-300x300.format-webp.webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.2e16d0ba.fill-300x300.format-webp.webp",
+        "alt": "",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "TEC Concursos",
+    "url": "https://www.tecconcursos.com.br/ajuda/tutoriais-tec-concursos",
+    "actual": "https://www.tecconcursos.com.br/ajuda/tutoriais-tec-concursos",
+    "title": "Tec Concursos - As Melhores Questões de Concursos Públicos!",
+    "file": "tec-concursos\\source-0.html",
+    "sha256": "3e6cdfc7ea13cf56c0eba764162169747ea2707e22306bf3d62f3d5592dec8b7",
+    "headings": [
+      "Tutoriais Tec Concursos"
+    ],
+    "paragraphs": [
+      "Usamos cookies essenciais para o funcionamento do site e, com sua permissão, cookies de análise\n\t\t\t\t\t\te marketing conforme a\n\t\t\t\t\t\tPolítica de Privacidade\n\t\t\t\t\t\te a LGPD.",
+      "Necessários para o funcionamento do site (sessão, login, segurança). Não podem ser desativados.",
+      "Permitem medir o desempenho do site e entender como os usuários navegam (Google Analytics via GTM).",
+      "Usados para exibir anúncios relevantes e medir campanhas (Remarketing, Active Campaign)."
+    ],
+    "candidates": [
+      {
+        "url": "https://cdn.tecconcursos.com.br/img/spinner.gif",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://cdn.tecconcursos.com.br/img/produtos/pagarme.png",
+        "alt": "",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "TEC Concursos",
+    "url": "https://tecconcursos.zendesk.com/hc/pt-br/articles/48231250314523-Principais-ferramentas-do-Tec-Concursos",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "product": "Obsidian",
+    "url": "https://obsidian.md/",
+    "actual": "https://obsidian.md/",
+    "title": "Obsidian - Sharpen your thinking",
+    "file": "obsidian\\source-0.html",
+    "sha256": "187f87aced80f72dcad7152f37024a1d7f684111b67f2f3841a68171ec70724e",
+    "headings": [
+      "Sharpen your thinking.",
+      "Spark ideas.",
+      "Sync securely.",
+      "Publish instantly.",
+      "It’s your time to shine."
+    ],
+    "paragraphs": [
+      "Ideas can travel through time and space without being uttered out loud. The process of telepathy requires two places:",
+      "From personal notes to journaling, knowledge bases, and project management, Obsidian gives you the tools to come up with ideas and organize them.",
+      "In Meditations on First Philosophy the philosopher René Descartes describes a series of doubts about the nature of reality, arriving at the famous phrase:",
+      "He argues that doubting requires thinking, and therefore, the act of thinking confirms his existence.",
+      "In Meditations on First Philosophy the philosopher René Descartes describes a series of doubts about the nature of reality, arriving at the famous phrase:",
+      "He argues that doubting requires thinking, and therefore, the act of thinking confirms his existence.",
+      "Access your notes on any device, secured with end-to-end encryption. Learn more.",
+      "Turn your notes into an online wiki, knowledge base, documentation, or digital garden. Learn more."
+    ],
+    "candidates": [
+      {
+        "url": "https://obsidian.md/images/home-descartes.jpg",
+        "alt": "Image of Rene Descartes embedded in Obsidian Canvas",
+        "w": "68",
+        "h": "83"
+      },
+      {
+        "url": "https://obsidian.md/images/home-spinoza.png",
+        "alt": "Image of Baruch Spinoza embedded in Obsidian Canvas",
+        "w": "68",
+        "h": "83"
+      },
+      {
+        "url": "https://obsidian.md/images/home-wiki-hume.png",
+        "alt": "Wikipedia page about David Hume embedded in Obsidian Canvas",
+        "w": "120",
+        "h": "200"
+      },
+      {
+        "url": "https://obsidian.md/images/publish-example-dark.png",
+        "alt": "Example of Obsidian Help site powered by Obsidian Publish",
+        "w": "2899",
+        "h": "1757"
+      }
+    ]
+  },
+  {
+    "product": "Obsidian",
+    "url": "https://obsidian.md/canvas",
+    "actual": "https://obsidian.md/canvas",
+    "title": "Obsidian Canvas - Visualize your ideas",
+    "file": "obsidian\\source-1.html",
+    "sha256": "9cf490cea619bf3e7b9ed2c3cfe83cec304106bdadc48f2764b878144de4232f",
+    "headings": [
+      "Visualize your ideas.",
+      "A playground for thought",
+      "A new way to think",
+      "Flexible and intuitive",
+      "Community demos"
+    ],
+    "paragraphs": [
+      "Infinite space to research, brainstorm, diagram, and lay out your ideas. Canvas comes free with Obsidian.",
+      "Canvas allows you to organize notes visually — an infinite space to research, brainstorm, diagram and lay out your ideas.",
+      "Embed your notes alongside images, PDFs, videos, audio, and even fully interactive web pages.",
+      "Effortlessly add existing notes and media from your vault, and edit them within a Canvas view.",
+      "Canvas views can be embedded in notes, and even nested within another Canvas.",
+      "Like everything else in Obsidian, Canvas is extensible and designed to be durable. Our API makes it easy to create plugins that add new capabilities to Canvas.",
+      "Your Canvas files are stored locally using the open JSON Canvas file format that we designed to work with other tools. Apps, scripts, and plugins can easily enhance Canvas by adding or modifying cards and connections.",
+      "Canvas is packed with functionality. This collection of tips will help you discover how you can use Canvas to its fullest.",
+      "Explore how members of the Obsidian community are using Canvas for the personal life and at work."
+    ],
+    "candidates": [
+      {
+        "url": "https://obsidian.md/images/canvas/obsidian-canvas-cookies.png",
+        "alt": "Obsidian 1.0 for desktop and mobile",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://obsidian.md/images/canvas/demo-help-vault.png",
+        "alt": "Obsidian 1.0 for desktop and mobile",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://obsidian.md/images/canvas/canvas-hero.png",
+        "alt": "Obsidian 1.0 for desktop and mobile",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "Obsidian",
+    "url": "https://help.obsidian.md/bases",
+    "actual": "https://obsidian.md/help/bases",
+    "title": "Introduction to Bases - Obsidian Help",
+    "file": "obsidian\\source-2.html",
+    "sha256": "0fd1fcb4ca59c2d27be6ba7835cb6df92901053089bf881cc4710dffabdde62f",
+    "headings": [],
+    "paragraphs": [],
+    "candidates": []
+  },
+  {
+    "product": "Obsidian",
+    "url": "https://help.obsidian.md/plugins/graph",
+    "actual": "https://obsidian.md/help/plugins/graph",
+    "title": "Graph view - Obsidian Help",
+    "file": "obsidian\\source-3.html",
+    "sha256": "d830c822a7b3d2e9529a558eec593657b9ef72cd7859c528d5cb037cfc646fa3",
+    "headings": [],
+    "paragraphs": [],
+    "candidates": []
+  },
+  {
+    "product": "Geist",
+    "url": "https://vercel.com/geist/colors",
+    "actual": "https://vercel.com/geist/colors",
+    "title": "Colors",
+    "file": "geist\\source-0.html",
+    "sha256": "254601c5d4592542b66c83794a9577d9b8f31ba1d0250188e9f21b71ae0d586c",
+    "headings": [
+      "Colors",
+      "Scales",
+      "Choose gray or gray-alpha",
+      "Draw each border once",
+      "Keep material shadows translucent",
+      "Backgrounds",
+      "Colors 1–3: Component Backgrounds",
+      "Colors 4-6: Borders",
+      "Colors 7-8: High Contrast Backgrounds",
+      "Colors 9-10: Text and Icons"
+    ],
+    "paragraphs": [
+      "Learn how to work with our color system. Right click to copy raw values.",
+      "There are 10 color scales in the system. P3 colors are used on supported browsers and displays.",
+      "There are two background colors for pages and UI components. In most instances, you should use Background 1—especially when color is being placed on top of the background. Background 2 should be used sparingly when a subtle background differentiation is needed.",
+      "These three colors are designed for UI component backgrounds.",
+      "If your UI component’s default background is Background 1, you can used Color 1 as your hover background and Color 2 as your active background. On smaller UI elements like badges, you can use Color 2 or Color 3 as the background.",
+      "These three colors define default, hover, and active border strength. Use solid gray by default. Use the matching gray-alpha step only when the edge needs to blend with its surface.",
+      "These two colors are designed for high contrast UI component backgrounds.",
+      "Build, scale, and secure a faster, personalized web with Vercel."
+    ],
+    "candidates": [
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/v-zero-light.00akwxgv7tmaw.svg",
+        "alt": "VZero",
+        "w": "21",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/v-zero-dark.2g_p0xognt1l9.svg",
+        "alt": "VZero",
+        "w": "21",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/eve-light.1e3bxs4ejw62x.svg",
+        "alt": "Eve",
+        "w": "32",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/eve-dark.2l_s1mlvozam3.svg",
+        "alt": "Eve",
+        "w": "32",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/ai-sdk-light.0erzs785g_x_g.svg",
+        "alt": "AiSdk",
+        "w": "37",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/ai-sdk-dark.099u31fw9_kk8.svg",
+        "alt": "AiSdk",
+        "w": "37",
+        "h": "10"
+      }
+    ]
+  },
+  {
+    "product": "Geist",
+    "url": "https://vercel.com/geist/typography",
+    "actual": "https://vercel.com/geist/typography",
+    "title": "Typography",
+    "file": "geist\\source-1.html",
+    "sha256": "9c645439c536d19cb8da0a1905b4553903aa2cf7dc13cc5152d6884f5311df73",
+    "headings": [
+      "Typography",
+      "Usage",
+      "Headings",
+      "Buttons",
+      "Label",
+      "Copy"
+    ],
+    "paragraphs": [
+      "Our typography styles can be consumed as  Tailwind classes. The classes below pre-set a combination of font-size, line-height, letter-spacing, and font-weight for you based on the Geist Core Figma system.",
+      "To make use of the Subtle and Strong modifiers, all you have to do is use the <strong> element nested as the descendant of a given typography class:",
+      "Designed for single-lines, and given ample line-height for highlighting & marrying up with icons.",
+      "Designed for multiple lines of text, having a higher line height than Label."
+    ],
+    "candidates": [
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/v-zero-light.00akwxgv7tmaw.svg",
+        "alt": "VZero",
+        "w": "21",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/v-zero-dark.2g_p0xognt1l9.svg",
+        "alt": "VZero",
+        "w": "21",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/eve-light.1e3bxs4ejw62x.svg",
+        "alt": "Eve",
+        "w": "32",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/eve-dark.2l_s1mlvozam3.svg",
+        "alt": "Eve",
+        "w": "32",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/ai-sdk-light.0erzs785g_x_g.svg",
+        "alt": "AiSdk",
+        "w": "37",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/ai-sdk-dark.099u31fw9_kk8.svg",
+        "alt": "AiSdk",
+        "w": "37",
+        "h": "10"
+      }
+    ]
+  },
+  {
+    "product": "Geist",
+    "url": "https://vercel.com/geist/button",
+    "actual": "https://vercel.com/geist/button",
+    "title": "Button",
+    "file": "geist\\source-2.html",
+    "sha256": "92d3e3b2db6366774202e4c99dce6affe7f077619bdd743e384ff1e32eda64ba",
+    "headings": [
+      "Button",
+      "Sizes",
+      "All Types and Sizes in comparison",
+      "Shapes",
+      "Prefix and suffix",
+      "Rounded",
+      "Loading",
+      "Disabled",
+      "Disabled variants",
+      "Link",
+      "Custom",
+      "Best Practices"
+    ],
+    "paragraphs": [
+      "Trigger an action or event, such as submitting a form or displaying a dialog.",
+      "Icon-only buttons should include the svgOnly prop and an aria-label.",
+      "Combination of shape=\"rounded\" and the shadow prop, often used on marketing pages.",
+      "Use CustomButton to override colors for foreground, background, and border across normal, hover, and active states."
+    ],
+    "candidates": [
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/v-zero-light.00akwxgv7tmaw.svg",
+        "alt": "VZero",
+        "w": "21",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/v-zero-dark.2g_p0xognt1l9.svg",
+        "alt": "VZero",
+        "w": "21",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/eve-light.1e3bxs4ejw62x.svg",
+        "alt": "Eve",
+        "w": "32",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/eve-dark.2l_s1mlvozam3.svg",
+        "alt": "Eve",
+        "w": "32",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/ai-sdk-light.0erzs785g_x_g.svg",
+        "alt": "AiSdk",
+        "w": "37",
+        "h": "10"
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/ai-sdk-dark.099u31fw9_kk8.svg",
+        "alt": "AiSdk",
+        "w": "37",
+        "h": "10"
+      }
+    ]
+  },
+  {
+    "product": "Radix Colors",
+    "url": "https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale",
+    "actual": "https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale",
+    "title": "Use cases – Radix Colors",
+    "file": "radix-colors\\source-0.html",
+    "sha256": "e223e6b277e19514ef76366fbd5bd566fbc6fe54501d97ae7d43eab3ef343438",
+    "headings": [
+      "Understanding the scale",
+      "Use cases",
+      "Steps 1–2: Backgrounds",
+      "Steps 3–5: Component backgrounds",
+      "Steps 6–8: Borders",
+      "Steps 9–10: Solid backgrounds",
+      "Steps 11–12: Text"
+    ],
+    "paragraphs": [
+      "Learn which scale step is the most appropriate for each use case.",
+      "There are 12 steps in each scale. Each step was designed for at least one specific use case.",
+      "This table is a simple overview of the most common use case for each step. However, there are many exceptions and caveats to factor in, which are covered in further detail below.",
+      "Steps 1 and 2 are designed for app backgrounds and subtle component backgrounds. You can use them interchangeably, depending on the vibe you're going for.",
+      "You may want to use white for your app background in light mode, and Step 1\nor 2 from a gray or coloured scale in dark mode. In this case, set up a\nmutable alias for AppBg\nand map it to a different color for each color mode.",
+      "If your component has a transparent background in its default state, you can use Step 3 for its hover state.",
+      "Steps 11 and 12—which are designed for text—are guaranteed to Lc 60 and Lc\n90 APCA contrast ratio on top of a step 2 background from the same scale.",
+      "Step 9 has the highest chroma of all steps in the scale. In other words, it's the purest step, the step mixed with the least amount of white or black. Because 9 is the purest step, it has a wide range of applications:",
+      "Step 10 is designed for component hover states, where step 9 is the component's normal state background.",
+      "Most step 9 colors are designed for white foreground text. Sky, Mint,\nLime, Yellow, and Amber are designed for dark foreground text and steps\n9 and 10."
+    ],
+    "candidates": []
+  },
+  {
+    "product": "Radix Colors",
+    "url": "https://www.radix-ui.com/colors/docs/palette-composition/composing-a-palette",
+    "actual": "https://www.radix-ui.com/colors/docs/palette-composition/composing-a-palette",
+    "title": "Composing a color palette – Radix Colors",
+    "file": "radix-colors\\source-1.html",
+    "sha256": "330e85710423a87a781ec95d186fc0b53f3c713a1ccb15caaff95df2e32e5eec",
+    "headings": [
+      "Composing a color palette",
+      "Choosing a brand scale",
+      "Custom brand colors",
+      "Choosing a gray scale",
+      "Neutral pairing",
+      "Natural pairing",
+      "Choosing semantic scales",
+      "Choosing text scales"
+    ],
+    "paragraphs": [
+      "Radix provides a number of scales you could use for your brand or accent color.",
+      "Radix Colors are not intended to be customised. They’re designed to be accessible, well-balanced, and harmonious. Any customisation would likely break these features.",
+      "If you need custom brand colors, we recommend adding custom scales alongside Radix scales.",
+      "For example, you could use Radix Colors for your gray scale and your semantic scales, then add custom brand/accent colors.",
+      "Radix Colors provides a pure gray and a few tinted gray scales.",
+      "If you want a neutral vibe, or you want to keep things simple, gray will work well with any hue or palette.",
+      "Alternatively, choose the gray scale which is saturated with the hue closest to your accent hue. The difference is subtle, but this will create a more colorful and harmonius vibe.",
+      "Note: If your project uses a lot of colorful UI components like Badge, be\ncareful when using saturated grays for your app background, especially in dark\nmode. Colorful UI components may clash with your saturated gray background\ncolor.",
+      "For most projects, you will need colors to communicate semantic meaning. Here are some common pairings that work well in Western culture.",
+      "In many cases, you might eventually need most of the scales, for one reason or another. Your app may support multiplayer mode, where you assign a color to each user. Your app may have a labelling feature, where your users assign a color to a task. Your app may use badges to communicate “pending” or “rejected” states.",
+      "Radix Colors are well-balanced, and designed to work in harmony. So for product communication, most color pairings will work.",
+      "Steps 11 and 12 are designed for low-contrast text and high-contrast text respectively. Depending on the vibe you want, you can use your accent scale or your gray scale.",
+      "The difference may seem subtle, but it can make a huge difference with a whole page of text.",
+      "You may want to experiment with using your accent scale for text in your marketing sites, and your gray scale for text in your apps."
+    ],
+    "candidates": []
+  },
+  {
+    "product": "Apple",
+    "url": "https://developer.apple.com/design/resources/",
+    "actual": "https://developer.apple.com/design/resources/",
+    "title": "Apple Design Resources - Apple Developer",
+    "file": "apple\\source-0.html",
+    "sha256": "bb9775912e23e209eec23d6d58a5378c853628bd8a2515c921b686c6061b763d",
+    "headings": [
+      "Explore Get Started",
+      "Stay Updated",
+      "Explore Platforms",
+      "Featured",
+      "Explore Technologies",
+      "Featured",
+      "Explore Community",
+      "Featured",
+      "Explore Documentation",
+      "Release Notes",
+      "Explore Downloads",
+      "Featured",
+      "Explore Support",
+      "Featured",
+      "Quick Links",
+      "Design",
+      "Apple Design Resources",
+      "iOS and iPadOS",
+      "macOS",
+      "tvOS",
+      "watchOS",
+      "visionOS",
+      "Technologies",
+      "Fonts",
+      "SF Symbols",
+      "Icon Composer",
+      "Parallax image tools",
+      "Product Bezels",
+      "Badges and Logos",
+      "Developer Footer",
+      "Platforms",
+      "Tools",
+      "Technologies",
+      "Resources",
+      "Support",
+      "Account",
+      "Programs",
+      "Events"
+    ],
+    "paragraphs": [
+      "Design apps accurately and quickly using official Apple design templates, icon production templates, color guides, and more.",
+      "System font for watchOS, optimized for small sizes and narrow columns.",
+      "Used in Xcode, enables alignment between rows and columns of text.",
+      "Performs as a traditional reading face at small sizes and a graphic display face at larger sizes.",
+      "Designed with proportions that have been adjusted for a better visual balance in multilingual typesetting.",
+      "Supports modern Georgian, Mkhedruli, and Mtavruli uppercase forms.",
+      "SF Symbols is a library of over 7,000 symbols designed to integrate seamlessly with San Francisco, the system font for Apple platforms. Symbols come in nine weights and three scales, automatically align with text, and can be exported and edited using vector graphics tools to create custom symbols with shared design characteristics and accessibility features. Symbols feature multi-layer drawings designed for motion, enabling a range of expressive animations. Crafted for a global audience, symbols automatically adapt to a user’s reading direction and feature localized designs for over 20 international scripts.",
+      "Icon Composer lets you create layered icons out of Liquid Glass from a single design for iPhone, iPad, Mac, and Apple Watch. A multi-layer icon format allows you to craft your icon and annotate it across appearance modes. Icon Composer is designed to work seamlessly with Xcode and provides the option to export a flattened version of your icon for marketing and communication needs.",
+      "Use Parallax Previewer to deliver parallax visual effects that transform static images into dynamic and immersive experiences on tvOS and visionOS.",
+      "When using product bezels in your marketing materials, be sure to review these Marketing Resources and Identity Guidelines.",
+      "Find badges and logos for Apple technologies, such as Apple Health, Apple Wallet, Apple Music, and Apple Pay, that can be used in your app’s marketing material."
+    ],
+    "candidates": [
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-UIKit-iOS27_2x.png?3",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-UIKit-macOS27_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/tvOS14-Sketch-Library-small_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/tvOS18-Design-Templates_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/tvOS14-Production-Templates-small_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/watchOS8-Sketch-Library-small_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-UIKit-visionS26_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/visionOS-2-Design-Templates_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/visionOS-Design-Templates-small_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Tech-Add-Apple-Watch-Face_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Tech-AirPlay_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Tech-App-Clips_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Tech-Apple-Pay_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Tech-Camera-Control_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Tech-Games-and-Game-Center_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Tech-Live-Activities_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Tech-Message-Template_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Tech-SIWA-Buttons_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Tech-Siri-and-App-Shortcuts_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Tech-Tap-to-Pay_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Tech-TipKit_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Tech-Wallet_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Font-SF-Pro_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Font-SF-Compact_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Font-SF-Mono_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Font-NY_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Font-SF-Arabic_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Font-SF-Armenian_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Font-SF-Georgian_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Font-SF-Hebrew_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/sf-symbols-7-light_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/sf-symbols-7-dark_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/tvOS-Parallax-Previewer-App-small_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Bezel-AppleTV_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Bezel-AW-Ultra4_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Bezel-AW-Series11_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Bezel-Studio-Displays_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Bezel-iMac_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Bezel-iPad_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      },
+      {
+        "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-Bezel-iPad-Air_2x.png",
+        "alt": "",
+        "w": "100%",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "Apple",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/sidebars",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "product": "Apple",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/tab-bars",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "product": "Storybook",
+    "url": "https://storybook.js.org/docs/get-started/whats-a-story",
+    "actual": "https://storybook.js.org/docs/get-started/whats-a-story",
+    "title": "What's a story? | Storybook docsChromatic",
+    "file": "storybook\\source-0.html",
+    "sha256": "e24b08cf814b057d8bcb8d336c7aa476bee6485a758e2048dd50da70a8668ebb",
+    "headings": [
+      "What's a story?",
+      "Working with stories",
+      "Create a new story",
+      "Edit a story"
+    ],
+    "paragraphs": [
+      "A story captures the rendered state of a UI component. Developers write multiple stories per component that describe all the “interesting” states a component can support.",
+      "When you installed Storybook, the CLI created example components that demonstrate the types of components you can build with Storybook: Button, Header, and Page.",
+      "Each example component has a set of stories that show the states it supports. You can browse the stories in the UI and see the code behind them in files that end with .stories.js|ts. The stories are written in Component Story Format (CSF), an ES6 modules-based standard for writing component examples.",
+      "Let’s start with the Button component. A story is an object that describes how to render the component in question. Here’s how to render Button in the “primary” state and export a story called Primary.",
+      "View the rendered Button by clicking on it in the Storybook sidebar. Note how the values specified in args are used to render the component and match those represented in the Controls panel. Using args in your stories has additional benefits:",
+      "Storybook makes it easy to work on one component in one state (aka a story) at a time. When you edit a component's code or its stories, Storybook will instantly re-render in the browser. No need to refresh manually.",
+      "If you're working on a component that does not yet have any stories, you can create a story file for your component with a new story. We recommend copy/pasting an existing story file next to the component source file, then adjusting it for your component.",
+      "If you're working on a component that already has other stories, you can use the Controls panel to adjust the value of a control and then save those changes as a new story.",
+      "Or, if you prefer, edit the story file's code to add a new named export for your story:",
+      "Using the Controls panel, update a control's value for a story. You can then save the changes to the story and the story file's code will be updated for you.",
+      "Of course, you can always update the story's code directly too:",
+      "Stories are also helpful for checking that the UI continues to look correct as you make changes. The Button component has four stories that show it in different use cases. View those stories now to confirm that your change to Primary didn’t introduce unintentional bugs in the other stories.",
+      "Checking component’s stories as you develop helps prevent accidental regressions. Tools that integrate with Storybook can automate this for you.",
+      "Now that we’ve seen the basic anatomy of a story let’s see how we use Storybook’s UI to develop stories."
+    ],
+    "candidates": [
+      {
+        "url": "https://storybook.js.org/bubbles.png",
+        "alt": "Storybook Docs",
+        "w": "1800",
+        "h": "339"
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/get-started/example-button-args.png",
+        "alt": "Button story with args",
+        "w": "1282",
+        "h": "890"
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/get-started/new-component-story-in-code-optimized.mp4",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/get-started/new-story-from-controls-optimized.mp4",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/get-started/new-story-in-code-optimized.mp4",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/get-started/edit-story-from-controls-optimized.mp4",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/get-started/edit-story-in-code-optimized.mp4",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/get-started/example-button-browse-stories-optimized.mp4",
+        "alt": "",
+        "w": "",
+        "h": ""
+      }
+    ]
+  },
+  {
+    "product": "Storybook",
+    "url": "https://storybook.js.org/docs/writing-stories",
+    "actual": "https://storybook.js.org/docs/writing-stories",
+    "title": "How to write stories | Storybook docsChromatic",
+    "file": "storybook\\source-1.html",
+    "sha256": "b32199ab4f075cea905fac5866202161bdfbf1aeac4f00a66d5208c542981425",
+    "headings": [
+      "How to write stories",
+      "Where to put stories",
+      "Component Story Format",
+      "Meta",
+      "Defining stories",
+      "Rename stories",
+      "How to write stories",
+      "Using the play function",
+      "Using parameters",
+      "Using decorators",
+      "Stories for two or more components"
+    ],
+    "paragraphs": [
+      "A story captures the rendered state of a UI component. It's an object with annotations that describe the component's behavior and appearance given a set of arguments.",
+      "Storybook uses the generic term arguments (args for short) when talking about React’s props, Vue’s props, Angular’s @Input, and other similar concepts.",
+      "A component’s stories are defined in a story file that lives alongside the component file. The story file is for development-only, and it won't be included in your production bundle. In your filesystem, it looks something like this:",
+      "We define stories according to the Component Story Format (CSF), an ES6 module-based standard that is easy to write and portable between tools.",
+      "The key ingredients are the meta (or default export) that describes the component, and named exports that describe the stories.",
+      "The meta controls how Storybook lists your stories and provides information used by addons. For example, here’s the meta (or default export) for a story file Button.stories.js|ts:",
+      "Use the named exports of a CSF file to define your component’s stories. We recommend you use UpperCamelCase for your story exports. Here’s how to render Button in the “primary” state and export a story called Primary.",
+      "By default, stories will render the component defined in the meta (or default export), with the args passed to it. If you need to render something else, you can provide a function to the render property that returns the desired output.",
+      "For example, if you want to render a Button inside an Alert, you can define a custom render function like this:",
+      "Note how the render function spreads args onto the Button component. This ensures that features like Controls will work as expected, allowing you to dynamically change the Button's properties in the Storybook UI.",
+      "You can re-use the same render function across stories by applying it at the meta level:",
+      "Whatever you define at the meta level can be overridden at the story level, so you can still customize the rendering of individual stories if needed.",
+      "Finally, render functions receive a second context argument, which contains all other details for the story, including parameters, globals, and more.",
+      "React Hooks are convenient helper methods to create components using a more streamlined approach. You can use them while creating your component's stories if you need them, although you should treat them as an advanced use case. We recommend args as much as possible when writing your own stories. As an example, here’s a story that uses React Hooks to change the button's state:",
+      "By default, Storybook uses the name of the story export as the basis for the story name. However, you can customize the name of your story by adding a name property to the story object. This is useful when you want to provide a more descriptive or user-friendly name for your story.",
+      "Your story will now be shown in the sidebar with the given text.",
+      "A story is an object that describes how to render a component. You can have multiple stories per component, and those stories can build upon one another. For example, we can add Secondary and Tertiary stories based on our Primary story from above.",
+      "What’s more, you can import args to reuse when writing stories for other components, and it's helpful when you’re building composite components. For example, if we make a ButtonGroup story, we might remix two stories from its child component Button."
+    ],
+    "candidates": [
+      {
+        "url": "https://storybook.js.org/bubbles.png",
+        "alt": "Storybook Docs",
+        "w": "1800",
+        "h": "339"
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/writing-stories/addon-controls-demo-optimized.mp4",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/get-started/edit-story-from-controls-optimized.mp4",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/writing-stories/addon-actions-demo-optimized.mp4",
+        "alt": "",
+        "w": "",
+        "h": ""
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/writing-stories/parameters-background-colors.png",
+        "alt": "Parameters background color",
+        "w": "1282",
+        "h": "890"
+      }
+    ]
+  },
+  {
+    "product": "Storybook",
+    "url": "https://storybook.js.org/docs/writing-tests/accessibility-testing",
+    "actual": "https://storybook.js.org/docs/writing-tests/accessibility-testing",
+    "title": "Accessibility tests | Storybook docsChromatic",
+    "file": "storybook\\source-2.html",
+    "sha256": "0f9259922afb4b8568c77e84bbd0cb45a174c1474bb77b3b6d39fb7361a88e9d",
+    "headings": [
+      "Accessibility tests",
+      "Install the addon",
+      "Integration with Vitest addon",
+      "Check for violations",
+      "Configure",
+      "Rulesets",
+      "Individual rules",
+      "Test behavior",
+      "Excluded elements",
+      "Disable automated checks",
+      "Run accessibility tests",
+      "With the Vitest addon",
+      "Debug accessibility violations",
+      "Automate with CI",
+      "Recommended workflow",
+      "FAQ",
+      "What’s the difference between browser-based and linter-based accessibility tests?",
+      "Why are my tests failing in different environments?",
+      "Why do my accessibility tests show limited result types in the CLI or CI?",
+      "The addon panel does not show expected violations"
+    ],
+    "paragraphs": [
+      "Web accessibility is the practice of making websites and apps accessible and inclusive to all people, regardless of ability or the technology they’re using. That means supporting requirements such as keyboard navigation, screen reader support, sufficient color contrast, etc.",
+      "Accessibility is not only the right thing to do, but it is increasingly mandated. For example, the European Accessibility Act imposes specific accessibility requirements. Similarly in the US, laws like the Americans with Disabilities Act (ADA) and Section 508 of the Rehabilitation Act apply to many public-facing services. Many of these laws are based on WCAG, a standardized guideline for making web content accessible.",
+      "Accessibility tests audit the rendered DOM against a set of heuristics based on WCAG rules and other industry-accepted best practices. They act as the first line of QA to catch blatant accessibility violations.",
+      "Storybook provides an Accessibility (a11y) addon to help ensure the accessibility of your components. It is built on top of Deque’s axe-core library, which automatically catches up to 57% of WCAG issues.",
+      "Run this command to install and configure the addon in your project:",
+      "Storybook's add command automates the addon's installation and setup. To install it manually, see our documentation on how to install addons.",
+      "Your Storybook will now include some features to check the accessibility of your components, including a button in the toolbar to simulate different vision impairments and an Accessibility addon panel to check for violations.",
+      "The accessibility addon is designed to integrate with the Vitest addon, so that you can run accessibility tests alongside your component tests.",
+      "To get started, run this command, which will install and configure the Vitest addon and Vitest:",
+      "The full installation instructions, including project requirements, are available in the Vitest addon documentation.",
+      "When you navigate to a story, automated accessibility checks are run and the results are reported in the Accessibility addon panel.",
+      "Because the addon is built on top of axe-core, much of the configuration available maps to its available options:",
+      "By default, Storybook disables the region rule, which does not typically apply to components in stories and can lead to false negatives.",
+      "We’ll share examples to show how to use some of these configuration properties.",
+      "Here, they are applied to all stories in a project, in .storybook/preview.*:",
+      "You can also apply the configuration for all stories in a file (in the meta) or an individual story:",
+      "The addon uses the axe-core library to run accessibility checks. By default, it runs a set of rules that are based on the WCAG 2.0 and 2.1 guidelines, as well as some best practices:",
+      "You can find a breakdown of these rulesets, as well as the other rulesets available in axe-core’s documentation."
+    ],
+    "candidates": [
+      {
+        "url": "https://storybook.js.org/bubbles.png",
+        "alt": "Storybook Docs",
+        "w": "1800",
+        "h": "339"
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/writing-tests/addon-a11y-annotated.png",
+        "alt": "Storybook UI with accessibility features annotated",
+        "w": "1282",
+        "h": "890"
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/writing-tests/test-widget-a11y-enabled.png",
+        "alt": "Test widget, expanded, with accessibility checked",
+        "w": "490",
+        "h": "252"
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/writing-tests/test-a11y-overview.png",
+        "alt": "Storybook showing a failing accessibility test in both the sidebar story menu and the Accessibility panel",
+        "w": "1282",
+        "h": "890"
+      },
+      {
+        "url": "https://storybook.js.org/docs-assets/11.0/writing-tests/addon-a11y-debug-violations.png",
+        "alt": "Storybook UI with a highlighted element with a popover menu showing accessbility violation details",
+        "w": "1282",
+        "h": "890"
+      }
+    ]
+  }
+]

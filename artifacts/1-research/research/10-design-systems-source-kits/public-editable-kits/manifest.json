@@ -1,0 +1,120 @@
+{
+  "repository": "https://github.com/penpot/penpot-files",
+  "commit": "11917c9349bc75ba6231a2cc629823eee3250e3f",
+  "repository_license": "CC BY 4.0; individual asset terms may differ",
+  "scope": "local research only; not redistribution or claim of Figma fidelity",
+  "files": [
+    {
+      "name": "@shadcn_ui - Design System (Community).penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/%40shadcn_ui%20-%20Design%20System%20%28Community%29.penpot",
+      "size": 13601606,
+      "sha256": "97e0856e4b70ac965f7685104b76a4dba6e053c9c268428decde0c89d2690d35",
+      "members": 7513,
+      "sample": [
+        "manifest.json",
+        "files/1f271761-786b-80de-8007-86cd6aed1931.json",
+        "files/1f271761-786b-80de-8007-86cd6aed1931/pages/1f271761-786b-80de-8007-86cd6b275ef1.json",
+        "files/1f271761-786b-80de-8007-86cd6aed1931/pages/1f271761-786b-80de-8007-86cd6b275ef1/6963b066-cd92-580c-9d4e-ec35bc113c70.json",
+        "files/1f271761-786b-80de-8007-86cd6aed1931/pages/1f271761-786b-80de-8007-86cd6b275ef1/8d31a5ad-8bb0-5917-826e-cd91ab66475a.json",
+        "files/1f271761-786b-80de-8007-86cd6aed1931/pages/1f271761-786b-80de-8007-86cd6b275ef1/0cd45077-6cb6-5c37-8a6f-bb04a21582d4.json",
+        "files/1f271761-786b-80de-8007-86cd6aed1931/pages/1f271761-786b-80de-8007-86cd6b275ef1/b134a1d7-d32e-5f91-9862-5833b393884c.json",
+        "files/1f271761-786b-80de-8007-86cd6aed1931/pages/1f271761-786b-80de-8007-86cd6b275ef1/a883fc7e-fe64-5ef5-9019-210e13801abc.json"
+      ]
+    },
+    {
+      "name": "shadcn_ui for Penpot.penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/shadcn_ui%20for%20Penpot.penpot",
+      "size": 11405358,
+      "sha256": "22e6be7b19f5aa088afd958959b69b0accb5430e913177320a7f5c3baf0c0a5e",
+      "members": 10134,
+      "sample": [
+        "files/08b470c5-dda4-812a-8008-e10d2ae185be.json",
+        "files/08b470c5-dda4-812a-8008-e10d2ae185be/pages/221416bf-9f32-8092-8008-ecab8283c2b6.json",
+        "files/08b470c5-dda4-812a-8008-e10d2ae185be/pages/221416bf-9f32-8092-8008-ecab8283c2b6/00000000-0000-0000-0000-000000000000.json",
+        "files/08b470c5-dda4-812a-8008-e10d2ae185be/pages/221416bf-9f32-8092-8008-ecab8283c2b6/968e5f72-123f-808e-8008-ed00f8d2e3dc.json",
+        "files/08b470c5-dda4-812a-8008-e10d2ae185be/pages/221416bf-9f32-8092-8008-ecab8283c2b6/968e5f72-123f-808e-8008-ecffa63d3663.json",
+        "files/08b470c5-dda4-812a-8008-e10d2ae185be/pages/221416bf-9f32-8092-8008-ecab8283c2b6/221416bf-9f32-8092-8008-ecabeaf64b66.json",
+        "files/08b470c5-dda4-812a-8008-e10d2ae185be/pages/221416bf-9f32-8092-8008-ecab8283c2b6/221416bf-9f32-8092-8008-ecabeb071cc6.json",
+        "files/08b470c5-dda4-812a-8008-e10d2ae185be/pages/221416bf-9f32-8092-8008-ecab8283c2b6/968e5f72-123f-808e-8008-ed009e60bddc.json"
+      ]
+    },
+    {
+      "name": "Material Design 3.penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Material%20Design%203.penpot",
+      "size": 17142266,
+      "sha256": "ffe7049cc256a96cca972d2bc8dde7acf645ec0e08aab0e0d43cd418885fe4d1",
+      "members": 12581,
+      "sample": [
+        "files/cec80257-5021-8137-8005-ed4bff01963c.json",
+        "files/cec80257-5021-8137-8005-ed4bff01963c/pages/4fa12080-0d58-80a3-8002-3a1f7e5ab26d.json",
+        "files/cec80257-5021-8137-8005-ed4bff01963c/pages/4fa12080-0d58-80a3-8002-3a1f7e5ab26d/00000000-0000-0000-0000-000000000000.json",
+        "files/cec80257-5021-8137-8005-ed4bff01963c/pages/4fa12080-0d58-80a3-8002-3a1f7e5ab26d/d9a61226-8431-8080-8002-5ae95e1928af.json",
+        "files/cec80257-5021-8137-8005-ed4bff01963c/pages/4fa12080-0d58-80a3-8002-3a1f7e5ab26d/def7c09e-aad8-805a-8005-e82e7c8771ea.json",
+        "files/cec80257-5021-8137-8005-ed4bff01963c/pages/4fa12080-0d58-80a3-8002-3a1f7e5ab26d/d9a61226-8431-8080-8002-5ae996e609cf.json",
+        "files/cec80257-5021-8137-8005-ed4bff01963c/pages/4fa12080-0d58-80a3-8002-3a1f7e5ab26d/def7c09e-aad8-805a-8005-e82e7c88312a.json",
+        "files/cec80257-5021-8137-8005-ed4bff01963c/pages/4fa12080-0d58-80a3-8002-3a1f7e5ab26d/d9a61226-8431-8080-8002-5ae9e8485a0f.json"
+      ]
+    },
+    {
+      "name": "Dashboard UI Starter Kit.penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Dashboard%20UI%20Starter%20Kit.penpot",
+      "size": 1774511,
+      "sha256": "a8d4823c6e736c8f2ae5430de8f6f80361af52eeeb3bf304afad788f31c42ef8",
+      "members": 1393,
+      "sample": [
+        "files/312984a9-e817-8099-8005-93119acf922e.json",
+        "files/312984a9-e817-8099-8005-93119acf922e/pages/c77eab98-5363-80bd-8001-dbb8ed3c3134.json",
+        "files/312984a9-e817-8099-8005-93119acf922e/pages/c77eab98-5363-80bd-8001-dbb8ed3c3134/00000000-0000-0000-0000-000000000000.json",
+        "files/312984a9-e817-8099-8005-93119acf922e/pages/c77eab98-5363-80bd-8001-dbb8ed3c3134/c77eab98-5363-80bd-8001-dbbf8ae688ba.json",
+        "files/312984a9-e817-8099-8005-93119acf922e/pages/c77eab98-5363-80bd-8001-dbb8ed3c3134/c77eab98-5363-80bd-8001-dbbba1ddfcde.json",
+        "files/312984a9-e817-8099-8005-93119acf922e/pages/c77eab98-5363-80bd-8001-dbb8ed3c3134/c77eab98-5363-80bd-8001-dbb9e846adfc.json",
+        "files/312984a9-e817-8099-8005-93119acf922e/pages/c77eab98-5363-80bd-8001-dbb8ed3c3134/c77eab98-5363-80bd-8001-dbbec4d599fb.json",
+        "files/312984a9-e817-8099-8005-93119acf922e/pages/c77eab98-5363-80bd-8001-dbb8ed3c3134/c77eab98-5363-80bd-8001-dbb9e846c11c.json"
+      ]
+    },
+    {
+      "name": "Data Visualization Graphs _ Charts Kit (Community).penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Data%20Visualization%20Graphs%20_%20Charts%20Kit%20%28Community%29.penpot",
+      "size": 4669996,
+      "sha256": "f3029c7849f93e477e7763a26a7dd7172b9eb904dfa7d4a0463cae5de7b4ceaf",
+      "members": 713,
+      "sample": [
+        "manifest.json",
+        "files/7eff313c-995b-8056-8007-87f5fdb1ecfd.json",
+        "files/7eff313c-995b-8056-8007-87f5fdb1ecfd/pages/7eff313c-995b-8056-8007-87f5fec3d79e.json",
+        "files/7eff313c-995b-8056-8007-87f5fdb1ecfd/pages/7eff313c-995b-8056-8007-87f5fec3d79e/9cc5d150-608a-517e-9515-214842043d1f.json",
+        "files/7eff313c-995b-8056-8007-87f5fdb1ecfd/pages/7eff313c-995b-8056-8007-87f5fec3d79e/40026661-fe35-5ba3-9ba3-27c0f9ac10b4.json",
+        "files/7eff313c-995b-8056-8007-87f5fdb1ecfd/pages/7eff313c-995b-8056-8007-87f5fec3d79e/259de274-ec87-5cf0-a2aa-f1374ca996a9.json",
+        "files/7eff313c-995b-8056-8007-87f5fdb1ecfd/pages/7eff313c-995b-8056-8007-87f5fec3d79e/e09dc404-7143-5c21-bc45-48380b27cc39.json",
+        "files/7eff313c-995b-8056-8007-87f5fdb1ecfd/pages/7eff313c-995b-8056-8007-87f5fec3d79e/be779e44-c9f6-57b4-9328-861273261f3e.json"
+      ]
+    },
+    {
+      "name": "Color palette kit - design tokens v1.penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Color%20palette%20kit%20-%20design%20tokens%20v1.penpot",
+      "size": 3229464,
+      "sha256": "146f2dae6b3aa167c8ced3fb3017e3651ef51c5a7063665f2b9a93bfeadd53bb",
+      "members": 1031,
+      "sample": [
+        "files/87795101-e4ce-8012-8007-44ff2818fa47.json",
+        "files/87795101-e4ce-8012-8007-44ff2818fa47/pages/b12d6372-969f-802b-8007-4795f6e7f471.json",
+        "files/87795101-e4ce-8012-8007-44ff2818fa47/pages/b12d6372-969f-802b-8007-4795f6e7f471/00000000-0000-0000-0000-000000000000.json",
+        "files/87795101-e4ce-8012-8007-44ff2818fa47/pages/b12d6372-969f-802b-8007-4795f6e7f471/5af8b455-c57b-802e-8007-48ccd60af437.json",
+        "files/87795101-e4ce-8012-8007-44ff2818fa47/pages/b12d6372-969f-802b-8007-4795f6e7f471/5af8b455-c57b-802e-8007-48ccd60af457.json",
+        "files/87795101-e4ce-8012-8007-44ff2818fa47/pages/b12d6372-969f-802b-8007-4795f6e7f471/5af8b455-c57b-802e-8007-48ccd60af456.json",
+        "files/87795101-e4ce-8012-8007-44ff2818fa47/pages/b12d6372-969f-802b-8007-4795f6e7f471/5af8b455-c57b-802e-8007-48ccd60af435.json",
+        "files/87795101-e4ce-8012-8007-44ff2818fa47/pages/b12d6372-969f-802b-8007-4795f6e7f471/5af8b455-c57b-802e-8007-48ccd60af455.json"
+      ]
+    },
+    {
+      "name": "Heroicons.penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Heroicons.penpot",
+      "error": "File is not a zip file"
+    },
+    {
+      "name": "Basic layouts template.penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Basic%20layouts%20template.penpot",
+      "error": "File is not a zip file"
+    }
+  ]
+}

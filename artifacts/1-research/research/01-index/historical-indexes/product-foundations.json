@@ -1,0 +1,337 @@
+{
+  "status": "source grounded; samples not official tokens; no Figma native import",
+  "palette_rows": {
+    "Capacities": [
+      {
+        "label": "Light",
+        "colors": [
+          "#FFFFFF",
+          "#E1E0DE",
+          "#8C8C8C",
+          "#B0B0B0"
+        ],
+        "source": "capacities/01-capacities-workspace-baseline.png",
+        "status": "Observed image pixels"
+      },
+      {
+        "label": "Dark",
+        "colors": [
+          "#151518",
+          "#FFFFFF",
+          "#3C3B3E",
+          "#C2C1C1",
+          "#265237",
+          "#632C67",
+          "#573030",
+          "#4853B8"
+        ],
+        "source": "capacities/capacities_live_3pane_explorar_grid.png",
+        "status": "Observed image pixels"
+      }
+    ],
+    "QConcursos": [
+      {
+        "label": "Light",
+        "colors": [
+          "#FFFFFF",
+          "#8B8B8B",
+          "#FECCB2",
+          "#C5C5C5",
+          "#FEB088",
+          "#FE6112",
+          "#274995",
+          "#FDDFA0"
+        ],
+        "source": "qconcursos/qconcursos_alternative_scissors_struck.png",
+        "status": "Observed image pixels"
+      },
+      {
+        "label": "Controls",
+        "colors": [
+          "#FFFFFF",
+          "#DCDCDC",
+          "#8B8B8B",
+          "#ABABAB",
+          "#FE6112",
+          "#FEAB81",
+          "#FE8A50",
+          "#FEDAB0"
+        ],
+        "source": "qconcursos/qconcursos_dock_cronometro_open.png",
+        "status": "Observed image pixels"
+      }
+    ],
+    "ExamTopics": [
+      {
+        "label": "Light",
+        "colors": [
+          "#FFFFFF",
+          "#111111",
+          "#6C757D",
+          "#DFE0E2",
+          "#007BFF",
+          "#AAD3FF",
+          "#D9B289",
+          "#5C6198"
+        ],
+        "source": "examtopics/examtopics_az104_question_card.png",
+        "status": "Observed image pixels"
+      }
+    ],
+    "Readwise Reader": [
+      {
+        "label": "Dark",
+        "colors": [
+          "#10161D",
+          "#313A43",
+          "#F0F1F2",
+          "#B8BABC",
+          "#1C3963",
+          "#2D75E5",
+          "#6DA4DA",
+          "#106B8E"
+        ],
+        "source": "readwise-reader/readwise_reader_3pane_reading.png",
+        "status": "Observed image pixels"
+      }
+    ],
+    "Anki": [
+      {
+        "label": "Manual / light",
+        "colors": [
+          "#FFFFFF",
+          "#404345",
+          "#727476",
+          "#101828",
+          "#4B94D8",
+          "#7EBBE5"
+        ],
+        "source": "anki/04-manual-opcoes-deck.png",
+        "status": "Observed image pixels"
+      },
+      {
+        "label": "Study manual",
+        "colors": [
+          "#FFFFFF",
+          "#404345",
+          "#101828",
+          "#DDDDDD",
+          "#4B94D8",
+          "#7EBBE5"
+        ],
+        "source": "anki/02-manual-estudo.png",
+        "status": "Observed image pixels"
+      }
+    ],
+    "Crucial Exams": [
+      {
+        "label": "Light",
+        "colors": [
+          "#FFFFFF",
+          "#000000",
+          "#444444",
+          "#9D9D9D",
+          "#22C55E",
+          "#33354D",
+          "#7BDC9F"
+        ],
+        "source": "crucial-exams/05-teste-questao.png",
+        "status": "Observed image pixels"
+      }
+    ],
+    "Linear": [
+      {
+        "label": "Dark / docs",
+        "colors": [
+          "#08090A",
+          "#292C33",
+          "#F7F8F8",
+          "#8A8F98",
+          "#22244A",
+          "#562D4B",
+          "#5D6AD3"
+        ],
+        "source": "linear/10-docs-display.png",
+        "status": "Observed image pixels"
+      },
+      {
+        "label": "Public brand page",
+        "colors": [
+          "#08090A",
+          "#F7F8F8",
+          "#262728",
+          "#8A8F98",
+          "#F3CC00"
+        ],
+        "source": "linear/01-home.png",
+        "status": "Observed image pixels"
+      }
+    ],
+    "NotebookLM": [
+      {
+        "label": "Publisher illustration",
+        "colors": [
+          "#FFFFFF",
+          "#3D3D3D",
+          "#E2E2E2",
+          "#929292",
+          "#4259FF",
+          "#6071D0",
+          "#A3B2FF",
+          "#7483F7"
+        ],
+        "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-app-quizzes-flashcards/",
+        "status": "Observed image pixels"
+      }
+    ],
+    "RemNote": [
+      {
+        "label": "Publisher illustration",
+        "colors": [
+          "#FFFFFF",
+          "#D7D7E1",
+          "#AAB3C3",
+          "#2A2833",
+          "#556DF3",
+          "#1F58D9",
+          "#97CBFB",
+          "#646E8D"
+        ],
+        "source": "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+        "status": "Observed image pixels"
+      }
+    ],
+    "Notion": [
+      {
+        "label": "Publisher illustration",
+        "colors": [
+          "#FFFFFF",
+          "#E0EBDE",
+          "#30302E",
+          "#F9C6CC",
+          "#4182DE",
+          "#538162",
+          "#61C44C",
+          "#ED6B5C"
+        ],
+        "source": "https://www.notion.com/help/what-is-a-database",
+        "status": "Observed image pixels"
+      }
+    ],
+    "Grok Bot": [
+      {
+        "label": "Publisher illustration",
+        "colors": [
+          "#FDFDFC",
+          "#0A0A0A",
+          "#6B6B6B",
+          "#E3E1E0",
+          "#00C972",
+          "#107BFE",
+          "#2ED28B",
+          "#9FEAC8"
+        ],
+        "source": "https://x.ai/news/designing-grok-bot",
+        "status": "Observed image pixels"
+      }
+    ],
+    "Obsidian": [
+      {
+        "label": "Official default light",
+        "colors": [
+          "#FFFFFF",
+          "#FCFCFC",
+          "#FAFAFA",
+          "#F6F6F6",
+          "#EFEFEF",
+          "#E4E4E4",
+          "#707070",
+          "#222222"
+        ],
+        "source": "https://docs.obsidian.md/Reference/CSS%20variables/Foundations/Colors",
+        "status": "Official CSS base tokens 00,05,10,20,25,30,60,100"
+      },
+      {
+        "label": "Official default dark",
+        "colors": [
+          "#1C1C1C",
+          "#212121",
+          "#232323",
+          "#282828",
+          "#2E2E2E",
+          "#333333",
+          "#999999",
+          "#DADADA"
+        ],
+        "source": "https://docs.obsidian.md/Reference/CSS%20variables/Foundations/Colors",
+        "status": "Official CSS base tokens 00,05,10,20,25,30,60,100"
+      }
+    ]
+  },
+  "sources": {
+    "Grok Bot": [
+      "https://x.ai/news/designing-grok-bot",
+      "Character silhouettes and eyes; identity exploration; stateful motion; typography and exact UI tokens not published in reviewed case study."
+    ],
+    "Capacities": [
+      "https://docs.capacities.io/",
+      "Workspace, object-type icons, inspector, menus, tabs and responsive views. No official editable kit verified."
+    ],
+    "Notion": [
+      "https://www.notion.com/help/views-filters-and-sorts",
+      "Database views, property badges and page patterns; official UI typography/tokens not verified."
+    ],
+    "Linear": [
+      "https://linear.app/brand",
+      "Official brand guidelines; interface tokens and editable kit not verified."
+    ],
+    "QConcursos": [
+      "https://www.qconcursos.com/",
+      "Question anatomy, dock, annotations and filters; no official editable kit verified."
+    ],
+    "ExamTopics": [
+      "https://www.examtopics.com/",
+      "Question, reveal, discussion and pagination; no official editable kit verified."
+    ],
+    "Readwise Reader": [
+      "https://docs.readwise.io/reader",
+      "Reading workspace, annotation tools and panels; interface typography/tokens not verified."
+    ],
+    "Anki": [
+      "https://docs.ankiweb.net/",
+      "Decks, review, rating controls and spaced repetition; theme-dependent interface."
+    ],
+    "Crucial Exams": [
+      "https://crucialexams.com/",
+      "Practice questions, navigation, flags and mobile views; no official editable kit verified."
+    ],
+    "RemNote": [
+      "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+      "Study queue and progress, sourced from publisher screenshots; official tokens not verified."
+    ],
+    "NotebookLM": [
+      "https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook/",
+      "Source-based learning, quizzes and flashcards; exact product tokens not verified."
+    ],
+    "Obsidian": [
+      "https://docs.obsidian.md/Reference/CSS%20variables/Foundations/Colors",
+      "Documented default light/dark neutral colors; customizable accent. CSS variable docs are source of truth."
+    ],
+    "Quizlet": [
+      "https://quizlet.com/blog/brand-refresh-quizlet",
+      "Official historical brand refresh; exact current palette unavailable. Use the official documentation before asserting colors."
+    ],
+    "TEC Concursos": [
+      "https://www.tecconcursos.com.br/ajuda/tutoriais-tec-concursos",
+      "Official visual tutorials and demo; pixel palette not retrieved."
+    ],
+    "Gemini Study Notebooks": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks/",
+      "Official product announcement and walkthrough; pixel palette unavailable."
+    ],
+    "Apple": [
+      "https://developer.apple.com/design/resources/",
+      "Official Figma and Sketch UI kits, SF Symbols, San Francisco, semantic colors and platform-specific appearance. Figma native files not imported; use official kit for editable source."
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 765,
+  "y": 6398,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Open design kit",
+  "color": "purple",
+  "textAlign": "center",
+  "by": "agent"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 31240,
+  "y": 33288,
+  "w": 620,
+  "h": 260,
+  "color": "yellow",
+  "textAlign": "left",
+  "text": "**Animated Identity Matrix**\n\nHistorical Exams App exploration, not a current product decision or official Grok Bot interface.\n\nSource: Attempt 01 · commit 8de19825becb59f03b5e1362785b0bc5af687c4b.\n\n[Historical source](https://github.com/ianmaciel7/exams-app/tree/8de19825becb59f03b5e1362785b0bc5af687c4b/archive/attempt-01)",
+  "by": "agent"
+}

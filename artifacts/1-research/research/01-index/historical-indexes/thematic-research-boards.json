@@ -1,0 +1,184 @@
+{
+  "archive_commit": "e965636819a475cba81bc0351d2743d12bea4ee8",
+  "classification": "schematic research synthesis, not approved design or live product screenshots",
+  "boards": [
+    {
+      "id": "e831",
+      "html_id": "e832",
+      "title": "App Shell Patterns | Navigation and workspace topology",
+      "sources": [
+        "docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md",
+        "docs/references/ui-ux-research-sources/app-shell-taxonomy-2026-11-27.md"
+      ],
+      "bounds": [
+        33000,
+        0,
+        43600,
+        2510
+      ]
+    },
+    {
+      "id": "e833",
+      "html_id": "e834",
+      "title": "Page Layout Patterns | Reading and collections",
+      "sources": [
+        "docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md",
+        "docs/references/ui-ux-research-sources/agent-ready-design-system-completeness.md"
+      ],
+      "bounds": [
+        33000,
+        2770,
+        43600,
+        4930
+      ]
+    },
+    {
+      "id": "e835",
+      "html_id": "e836",
+      "title": "Component Anatomy & States | Selection and feedback",
+      "sources": [
+        "docs/references/ui-ux-research-sources/agent-ready-design-system-completeness.md",
+        "docs/references/ui-ux-research-sources/microinteraction-state-and-polish.md",
+        "docs/references/ui-ux-research-sources/component-interaction-behavior-patterns.md"
+      ],
+      "bounds": [
+        33000,
+        5190,
+        43600,
+        7450
+      ]
+    },
+    {
+      "id": "e837",
+      "html_id": "e838",
+      "title": "Adaptive Workspace | Responsive states and panel lifecycle",
+      "sources": [
+        "docs/references/ui-ux-research-sources/app-shell-selection-guide-2026-11-27.md",
+        "docs/references/ui-ux-research-sources/component-interaction-behavior-patterns.md",
+        "docs/references/ui-ux-research-sources/apple-hig-design-craft-2026-11-27.md"
+      ],
+      "bounds": [
+        33000,
+        7710,
+        43600,
+        9870
+      ]
+    },
+    {
+      "id": "e839",
+      "html_id": "e840",
+      "title": "Color Architecture | Semantic roles and theme parity",
+      "sources": [
+        "docs/references/ui-ux-research-sources/design-foundations-and-state-transitions-2026-11-25.md",
+        "docs/references/ui-ux-research-sources/award-backed-art-direction-2025-2026.md",
+        "docs/references/ui-ux-research-sources/identity-direction-before-palette-2026-11-29.md"
+      ],
+      "bounds": [
+        33000,
+        10130,
+        43600,
+        12040
+      ]
+    },
+    {
+      "id": "e841",
+      "html_id": "e842",
+      "title": "Brand Exploration | Visual directions and identity research",
+      "sources": [
+        "docs/references/ui-ux-research-sources/award-backed-art-direction-2025-2026.md",
+        "docs/references/ui-ux-research-sources/identity-direction-before-palette-2026-11-29.md",
+        "docs/references/grok-bot/motion.md"
+      ],
+      "bounds": [
+        33000,
+        12300,
+        43600,
+        14410
+      ]
+    },
+    {
+      "id": "e843",
+      "html_id": "e844",
+      "title": "Motion Library | Source-backed patterns and lifecycle",
+      "sources": [
+        "docs/references/ui-ux-patterns-2026-11-25/motion-source/README.md",
+        "docs/references/grok-bot/motion.md",
+        "docs/references/ui-ux-research-sources/microinteraction-state-and-polish.md"
+      ],
+      "bounds": [
+        33000,
+        14670,
+        43600,
+        16830
+      ]
+    },
+    {
+      "id": "e845",
+      "html_id": "e846",
+      "title": "Accessibility & Reading Quality | Evidence checklist",
+      "sources": [
+        "docs/references/ui-ux-research-sources/apple-hig-design-craft-2026-11-27.md",
+        "docs/references/ui-ux-research-sources/clickup/accessibility-source-evidence-2026-11-27.md",
+        "docs/references/ui-ux-research-sources/design-foundations-and-state-transitions-2026-11-25.md"
+      ],
+      "bounds": [
+        33000,
+        17090,
+        43600,
+        19000
+      ]
+    },
+    {
+      "id": "e847",
+      "html_id": "e848",
+      "title": "Question Anatomy | Comparative exam-reading patterns",
+      "sources": [
+        "docs/references/ui-ux-research-sources/question-platform-comparison-2026-11-26.md",
+        "docs/references/ui-ux-research-sources/domain-research-2026-11-26.md"
+      ],
+      "bounds": [
+        33000,
+        19260,
+        43600,
+        21070
+      ]
+    },
+    {
+      "id": "e849",
+      "html_id": "e850",
+      "title": "AI Workspace References | ChatGPT, Claude and ClickUp",
+      "sources": [
+        "docs/references/ui-ux-research-sources/chatgpt-space-views-and-composable-pages-2026-11-26.md",
+        "docs/references/ui-ux-research-sources/ai-product-views-and-artifacts-2026-11-26.md",
+        "docs/references/ui-ux-research-sources/ai-product-editor-contracts-2026-11-26.md",
+        "docs/references/ui-ux-research-sources/clickup/visual-system-2026-11-27.md"
+      ],
+      "bounds": [
+        33000,
+        21330,
+        43600,
+        23190
+      ]
+    },
+    {
+      "id": "e851",
+      "html_id": "e852",
+      "title": "Research Synthesis | Laws of UX and anti-generic design",
+      "sources": [
+        "docs/references/ui-ux-research-sources/laws-of-ux-2026-11-27.md",
+        "docs/references/ui-ux-research-sources/design-system-practice-2026-11-27.md",
+        "docs/references/agent-skills/anti-ai-slop-2026-11-27.md",
+        "docs/references/ui-ux-research-sources/interaction-evidence-lab-2026-11-26.html",
+        "docs/references/ui-ux-research-sources/state-transition-example-2026-11-26.html"
+      ],
+      "bounds": [
+        33000,
+        23450,
+        43600,
+        25410
+      ]
+    }
+  ],
+  "source_index": "thematic-research-source-index.json",
+  "scope": "research only"
+}

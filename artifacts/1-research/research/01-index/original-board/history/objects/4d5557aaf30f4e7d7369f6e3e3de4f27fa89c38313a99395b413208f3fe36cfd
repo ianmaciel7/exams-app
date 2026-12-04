@@ -1,0 +1,13 @@
+{
+  "type": "note",
+  "x": 3020.2607421874986,
+  "y": 1370.1806640624998,
+  "w": 180,
+  "h": 180,
+  "color": "green",
+  "size": "body",
+  "text": "a",
+  "tilt": -0.2,
+  "author": "You",
+  "authorId": "owner"
+}

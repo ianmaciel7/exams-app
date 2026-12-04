@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 27640,
+  "y": 5730,
+  "size": "large",
+  "wrap": 3300,
+  "color": "ink",
+  "text": "[Primary source / official documentation](https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook/)",
+  "by": "agent"
+}

@@ -1,0 +1,63 @@
+{
+  "entries": [
+    {
+      "product": "Apple",
+      "status": "Official Figma/Sketch kits available; license/usage restrictions and native import not resolved.",
+      "source": "https://developer.apple.com/design/resources/"
+    },
+    {
+      "product": "shadcn/ui",
+      "status": "24 original editable registry JSONs downloaded; community Figma kits linked, not imported.",
+      "source": "https://ui.shadcn.com/docs/figma"
+    },
+    {
+      "product": "Obsidian",
+      "status": "Official CSS foundation and component variables documented; no native Figma import.",
+      "source": "https://docs.obsidian.md/Reference/CSS%20variables/About%20styling"
+    },
+    {
+      "product": "Notes App / Exams App",
+      "status": "Original historical code, CSS, icons, stories and captures recovered; historical source, not external design kit.",
+      "source": ""
+    },
+    {
+      "product": "Linear",
+      "status": "Official brand and redesign references; no verified native UI kit imported.",
+      "source": "https://linear.app/brand"
+    },
+    {
+      "product": "Quizlet",
+      "status": "Designer brand guide and independent visual capture; not a current editable token library.",
+      "source": "https://sarah-im.com/"
+    },
+    {
+      "product": "Anki",
+      "status": "Official styling documentation and historical captures; no native Figma kit verified.",
+      "source": "https://docs.ankiweb.net/templates/styling.html"
+    },
+    {
+      "product": "Grok Bot",
+      "status": "Official illustrations and case study; independent licensed character examples; no native official kit.",
+      "source": "https://x.ai/news/designing-grok-bot"
+    },
+    {
+      "product": "Capacities, Notion, Readwise",
+      "status": "Historical or publisher visual references; no verified official native kit imported.",
+      "source": ""
+    },
+    {
+      "product": "ExamTopics, QConcursos, Crucial Exams, TEC",
+      "status": "Visual and functional research; no verified official native kit imported.",
+      "source": ""
+    },
+    {
+      "product": "NotebookLM, Gemini, RemNote",
+      "status": "Publisher visuals and documented flows; no verified native design kit.",
+      "source": ""
+    }
+  ],
+  "video_frames_selected": 12,
+  "registry_components": 24,
+  "visual_inspection": "Real browser rendering inspected at overview; not every section at full zoom",
+  "remaining": "Native proprietary kits not imported; no authorized access inferred"
+}

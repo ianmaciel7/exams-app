@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 10327,
+  "y": 27230,
+  "size": "body",
+  "color": "ink",
+  "text": "The documents list grouped into Exams, Currently Studying, and No Priority, with each document's due count and a per-document menu on the right.",
+  "wrap": 3380,
+  "by": "agent"
+}

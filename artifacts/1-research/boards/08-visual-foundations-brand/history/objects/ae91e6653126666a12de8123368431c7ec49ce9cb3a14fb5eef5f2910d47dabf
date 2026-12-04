@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 25625,
+  "y": 9298,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Select platform",
+  "color": "blue",
+  "textAlign": "center",
+  "by": "agent"
+}

@@ -1,0 +1,81 @@
+{
+  "commit": "11917c9349bc75ba6231a2cc629823eee3250e3f",
+  "files": [
+    {
+      "name": "Ant Design System for Figma (Free version) (Community).penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Ant%20Design%20System%20for%20Figma%20%28Free%20version%29%20%28Community%29.penpot",
+      "sha256": "8cf8372b767e295140f78f8e6d71247b05294e8e574e791fe9a5c84b893cd96f",
+      "size": 59077196,
+      "format": "zip",
+      "components": 2393,
+      "colors": 11,
+      "typographies": 37
+    },
+    {
+      "name": "Penpot - Design System v2.1.penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Penpot%20-%20Design%20System%20v2.1.penpot",
+      "sha256": "1b7bc4cae5efc32012f07392adfb8fb800982bca0f475895552da73a6a1ab3d2",
+      "size": 14175587,
+      "format": "legacy-binary"
+    },
+    {
+      "name": "Accessibility Documentation Template.penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Accessibility%20Documentation%20Template.penpot",
+      "sha256": "6802d8b406d17f29b8644a4c43145e6c07d8802d0662d556c9b0e975dc745f43",
+      "size": 6427811,
+      "format": "legacy-binary"
+    },
+    {
+      "name": "Typography Tokens Starter Kit.penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Typography%20Tokens%20Starter%20Kit.penpot",
+      "sha256": "acc7ee519244c28f0139457dc2a3d7bae11b80f0d056bc37f76ad1158d261d2e",
+      "size": 1296413,
+      "format": "zip",
+      "components": 1,
+      "colors": 0,
+      "typographies": 0
+    },
+    {
+      "name": "Calendar Interactive UI Kit (Community).penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Calendar%20Interactive%20UI%20Kit%20%28Community%29.penpot",
+      "sha256": "cf3353ea582f63de98f5df6b4a4fb31e071b0e9c88c48641d771cf6d917346b9",
+      "size": 3067662,
+      "format": "zip",
+      "components": 8,
+      "colors": 11,
+      "typographies": 0
+    },
+    {
+      "name": "Grid layout playground.penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Grid%20layout%20playground.penpot",
+      "sha256": "264c073df74e9378cbba9425bdd1e62d77adf6163bcfb80286ca2ab9b4d47c59",
+      "size": 5954656,
+      "format": "zip",
+      "components": 0,
+      "colors": 5,
+      "typographies": 0
+    },
+    {
+      "name": "Flex Layout Playground v2.0.penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Flex%20Layout%20Playground%20v2.0.penpot",
+      "sha256": "9b5a8e294dbc7d49be553b565951b0f9a8c2e23258757c0b033e74e0575dac60",
+      "size": 9621943,
+      "format": "legacy-binary"
+    },
+    {
+      "name": "Lucide-icons.penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/Lucide-icons.penpot",
+      "sha256": "cfa345809f46cec60ffa10382d6f75fea78178c354e178de4457306b0d964215",
+      "size": 1886654,
+      "format": "legacy-binary"
+    },
+    {
+      "name": "radix-ui-icons.penpot",
+      "source": "https://raw.githubusercontent.com/penpot/penpot-files/11917c9349bc75ba6231a2cc629823eee3250e3f/radix-ui-icons.penpot",
+      "sha256": "a80e32860b1d9e7369c760acecfdc5bbd3a7e435762759b228a33221237e18ca",
+      "size": 835684,
+      "format": "legacy-binary"
+    }
+  ],
+  "scope": "local research only; individual asset terms apply"
+}

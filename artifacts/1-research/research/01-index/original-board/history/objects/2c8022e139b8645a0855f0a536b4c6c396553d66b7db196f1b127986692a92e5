@@ -1,0 +1,14 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 15644,
+  "y": 30150,
+  "w": 490,
+  "h": 280,
+  "color": "white",
+  "stroke": "ink",
+  "text": "**Side peek / Center peek / Full page**\nOfficial illustrated documentation\n\nCompare context-preserving side panel, centered modal and full-page navigation.\n\n[Source and context](https://www.notion.com/help/views-filters-and-sorts)",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

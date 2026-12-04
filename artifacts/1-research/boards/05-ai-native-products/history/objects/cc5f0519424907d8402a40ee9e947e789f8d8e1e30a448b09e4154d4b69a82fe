@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 11000,
+  "y": 6038,
+  "size": "body",
+  "color": "ink",
+  "text": "App screen showing shared chats within a Project",
+  "wrap": 3380,
+  "by": "agent"
+}

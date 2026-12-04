@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 18625,
+  "y": 39916,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Review explanations",
+  "color": "blue",
+  "textAlign": "center",
+  "by": "agent"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 36550,
+  "y": 76192,
+  "size": "body",
+  "color": "ink",
+  "text": "Storybook showing a failing accessibility test in both the sidebar story menu and the Accessibility panel",
+  "wrap": 3380,
+  "by": "agent"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 31240,
+  "y": 7180,
+  "size": "large",
+  "wrap": 3300,
+  "color": "ink",
+  "text": "[Primary source / official documentation](https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks/)",
+  "by": "agent"
+}

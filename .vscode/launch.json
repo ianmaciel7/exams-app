@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Open Artifact",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "runtimeExecutable": "open-artifact",
+      "windows": {
+        "runtimeExecutable": "open-artifact.cmd"
+      },
+      "runtimeArgs": ["daemon", "ensure"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 45,
+  "y": 36460,
+  "size": "large",
+  "text": "**Official evidence and visual references**\n- [Three-region redesign](https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-new-features-december-2024/)\n- [Mobile flashcards and quizzes](https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-app-quizzes-flashcards/)\n- [Study tools](https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook/)",
+  "wrap": 3150,
+  "color": "ink",
+  "by": "agent"
+}

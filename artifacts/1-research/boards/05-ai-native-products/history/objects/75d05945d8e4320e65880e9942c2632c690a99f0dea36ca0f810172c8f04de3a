@@ -1,0 +1,10 @@
+{
+  "type": "container",
+  "x": 60,
+  "y": 500,
+  "w": 10600,
+  "h": 1860,
+  "text": "AI Workspace References | ChatGPT, Claude and ClickUp",
+  "color": "white",
+  "by": "agent"
+}

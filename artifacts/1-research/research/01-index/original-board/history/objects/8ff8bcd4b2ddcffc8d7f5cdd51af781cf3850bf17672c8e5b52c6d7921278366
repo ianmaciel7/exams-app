@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 2240,
+  "y": 23345,
+  "size": "large",
+  "color": "ink",
+  "text": "Reference Plus Hover Tooltip",
+  "wrap": 1040,
+  "by": "agent"
+}

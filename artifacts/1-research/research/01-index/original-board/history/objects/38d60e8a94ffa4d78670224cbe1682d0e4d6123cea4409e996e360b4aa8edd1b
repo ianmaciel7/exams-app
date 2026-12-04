@@ -1,0 +1,14 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 28458,
+  "y": 4905,
+  "w": 490,
+  "h": 280,
+  "color": "white",
+  "stroke": "ink",
+  "text": "**Routines and triggers**\nOfficial guide; image link not independently rendered\n\nRecurring and event-based workflows.\n\n[Open original screenshot](https://media.x.ai/cdn-cgi/image/fit%3Dscale-down%2Conerror%3Dredirect%2Cwidth%3D800%2Cheight%3D500%2Cf%3Dauto/v1/website/grok-bot-guides-grok-bot-101-routines-3ee4464a.jpg)\n[Source and context](https://grok.com/guides/bot/grok-bot-101)",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

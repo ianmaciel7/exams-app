@@ -1,0 +1,14 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 15338,
+  "y": 930,
+  "w": 490,
+  "h": 280,
+  "color": "white",
+  "stroke": "ink",
+  "text": "**Agent handoff**\nOfficial screenshot\n\nInter-agent conversation events and orchestration.\n\n[Open original screenshot](https://media.x.ai/cdn-cgi/image/fit%3Dscale-down%2Conerror%3Dredirect%2Cwidth%3D720%2Cheight%3D415%2Cf%3Dauto/v1/website/grok-bot-guides-grok-bot-for-mobile-app-development-bots-handoff-chat-a5851460.jpg)\n[Source and context](https://x.ai/bot/guides/grok-bot-for-mobile-app-development)",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

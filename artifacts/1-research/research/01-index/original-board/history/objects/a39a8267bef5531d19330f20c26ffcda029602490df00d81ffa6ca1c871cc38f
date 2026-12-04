@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 19960,
+  "y": 27780,
+  "w": 1900,
+  "h": 550,
+  "size": "large",
+  "color": "yellow",
+  "textAlign": "left",
+  "text": "**Apple system colors**\nDynamic platform/appearance colors; no fixed universal palette\n[Official source](https://developer.apple.com/design/human-interface-guidelines/color)\nNo color values invented.",
+  "by": "agent"
+}

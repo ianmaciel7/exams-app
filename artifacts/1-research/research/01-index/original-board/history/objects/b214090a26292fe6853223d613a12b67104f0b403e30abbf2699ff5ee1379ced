@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 40,
+  "y": 47390,
+  "w": 10480,
+  "h": 720,
+  "html": "<style>body{font:24px system-ui;margin:20px;color:#222;background:#fff}h2{font-size:30px}.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:16px}.sw{height:84px;border:1px solid #aaa;border-radius:7px}b{display:block;font:21px monospace;margin-top:7px}small{color:#555;font-size:18px}</style><h2>Color references</h2><div class=\"grid\"><div><div class=\"sw\" style=\"background:#4255FF\"></div><b>#4255FF</b></div><div><div class=\"sw\" style=\"background:#423ED8\"></div><b>#423ED8</b></div><div><div class=\"sw\" style=\"background:#1F1C8B\"></div><b>#1F1C8B</b></div><div><div class=\"sw\" style=\"background:#DBDFFF\"></div><b>#DBDFFF</b></div><div><div class=\"sw\" style=\"background:#EDEFFF\"></div><b>#EDEFFF</b></div><div><div class=\"sw\" style=\"background:#FFFFFF\"></div><b>#FFFFFF</b></div></div><p>Twilight from designer portfolio; remaining colors from independent Pixloop measured palette.</p><small>Exact roles, contrast contracts, dark theme and source CSS are not inferred.</small>",
+  "by": "agent"
+}

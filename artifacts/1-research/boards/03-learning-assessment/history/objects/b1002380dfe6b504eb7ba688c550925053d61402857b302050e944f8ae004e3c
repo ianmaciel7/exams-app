@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 40,
+  "y": 50630,
+  "size": "large",
+  "wrap": 10400,
+  "text": "[Primary source](https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks/) | [Original demonstration video](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Study_notebooks_blog_2096x1182_final.mp4) | [Official walkthrough](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/sm-Horizontal_SN_CC_1.mp4)",
+  "color": "ink",
+  "by": "agent"
+}

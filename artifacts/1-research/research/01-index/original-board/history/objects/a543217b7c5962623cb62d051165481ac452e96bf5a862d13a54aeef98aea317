@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 2672,
+  "y": 12070,
+  "text": "Preset Walk",
+  "size": "large",
+  "color": "ink",
+  "wrap": 780,
+  "by": "agent"
+}

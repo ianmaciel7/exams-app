@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 3900,
+  "y": 2300,
+  "w": 4800,
+  "h": 720,
+  "html": "<style>body{margin:22px;background:white;color:#222;font:24px system-ui}h1{font-size:36px;margin:0 0 12px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}b{display:block;font:22px monospace;margin-top:8px}</style><h1>Sampled color palette</h1><p>Exact RGB samples in publisher image. Neutral and chromatic samples; roles and official tokens not verified.</p><div class=\"grid\"><div><div style=\"height:105px;background:#FDFDFC;border:1px solid #aaa5;border-radius:8px\"></div><b>#FDFDFC</b></div><div><div style=\"height:105px;background:#0A0A0A;border:1px solid #aaa5;border-radius:8px\"></div><b>#0A0A0A</b></div><div><div style=\"height:105px;background:#6B6B6B;border:1px solid #aaa5;border-radius:8px\"></div><b>#6B6B6B</b></div><div><div style=\"height:105px;background:#E3E1E0;border:1px solid #aaa5;border-radius:8px\"></div><b>#E3E1E0</b></div><div><div style=\"height:105px;background:#00C972;border:1px solid #aaa5;border-radius:8px\"></div><b>#00C972</b></div><div><div style=\"height:105px;background:#107BFE;border:1px solid #aaa5;border-radius:8px\"></div><b>#107BFE</b></div><div><div style=\"height:105px;background:#2ED28B;border:1px solid #aaa5;border-radius:8px\"></div><b>#2ED28B</b></div><div><div style=\"height:105px;background:#9FEAC8;border:1px solid #aaa5;border-radius:8px\"></div><b>#9FEAC8</b></div></div>",
+  "by": "agent"
+}

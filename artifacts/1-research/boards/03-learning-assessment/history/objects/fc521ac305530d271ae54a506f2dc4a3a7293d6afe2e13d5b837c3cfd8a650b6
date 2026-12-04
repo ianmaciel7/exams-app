@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 13837,
+  "y": 24820,
+  "size": "body",
+  "color": "ink",
+  "text": "The weekly graph on the Flashcard Home, one bar per day with markers for the streak goal, daily goal, and stretch goal.",
+  "wrap": 3380,
+  "by": "agent"
+}

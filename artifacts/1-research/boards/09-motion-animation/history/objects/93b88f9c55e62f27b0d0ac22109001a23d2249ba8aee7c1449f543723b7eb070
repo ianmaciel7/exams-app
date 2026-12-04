@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 16062,
+  "y": 1760,
+  "text": "Wobble",
+  "size": "large",
+  "color": "ink",
+  "wrap": 780,
+  "by": "agent"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 2040,
+  "y": 4696,
+  "w": 460,
+  "h": 370,
+  "color": "purple",
+  "text": "**Grok Bot Characters**\nIndependent reference · pending review\n\n☐ Appearance\n☐ Features\n☐ Technologies\n☐ Reuse and license\n\nSource: https://github.com/ThePeeps191/grok-bot-characters\nDemo: https://thepeeps191.github.io/grok-bot-characters/",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

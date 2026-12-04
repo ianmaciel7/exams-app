@@ -1,0 +1,10 @@
+{
+  "type": "container",
+  "x": -32,
+  "y": 220,
+  "w": 824,
+  "h": 400,
+  "text": "Grok Bot",
+  "by": "agent",
+  "color": "white"
+}

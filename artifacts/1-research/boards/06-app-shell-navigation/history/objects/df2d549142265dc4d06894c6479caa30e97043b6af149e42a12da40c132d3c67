@@ -1,0 +1,10 @@
+{
+  "type": "container",
+  "x": 33000,
+  "y": -800,
+  "w": 10600,
+  "h": 2510,
+  "text": "App Shell Patterns | Navigation and workspace topology",
+  "color": "white",
+  "by": "agent"
+}

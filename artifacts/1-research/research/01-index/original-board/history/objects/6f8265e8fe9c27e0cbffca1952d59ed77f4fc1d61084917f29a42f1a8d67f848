@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 1540,
+  "y": 996,
+  "w": 460,
+  "h": 480,
+  "color": "blue",
+  "text": "**29. Character Creator**\n\n☐ Character Creation Interface\n☐ Shape Picker\n☐ Color Picker\n☐ Character Preview\n☐ Character Configuration\n☐ Accessory Picker\n☐ Expression Editor\n☐ Motion Composer\n☐ Animation Timeline\n☐ Animation Parameter Controls\n☐ Character Export\n\nSeparar funcionalidades oficiais de ferramentas\npresentes apenas nos estudos independentes.",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

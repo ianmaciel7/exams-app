@@ -1,0 +1,857 @@
+[
+  {
+    "status": "error",
+    "product": "Notion",
+    "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Ftip-illustration-v4.png&w=96&q=75",
+    "error": "Small or non-interface asset"
+  },
+  {
+    "status": "error",
+    "product": "Notion",
+    "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Fnote-illustration.png&w=96&q=75",
+    "error": "Small or non-interface asset"
+  },
+  {
+    "status": "excluded-promotional-or-plan-comparison",
+    "product": "Notion",
+    "source": "https://www.notion.com/help/intro-to-workspaces",
+    "url": "https://img.youtube.com/vi/tefoC3wP8n0/maxresdefault.jpg",
+    "file": "notion\\asset-00-02.jpg",
+    "sha256": "093da07c807eadbb0188ee6bdc5a94b8bf4660e388ab3e22e484c255dae3c3f5",
+    "alt": "",
+    "size": [
+      1280,
+      720
+    ],
+    "frames": 1,
+    "bytes": 140714
+  },
+  {
+    "status": "image",
+    "product": "Notion",
+    "source": "https://www.notion.com/help/navigate-with-the-sidebar",
+    "url": "https://images.ctfassets.net/spoqsaf9291f/2tpJheiXLOwBH9ZdZGnQt3/514bd06e33972f166580fa5c50bcdbdf/Group_61.png",
+    "file": "notion\\asset-01-01.png",
+    "sha256": "c5d9a749b23c3119a1a1690d6f8225d1ad400cf33854f2b5f6af6b97eb383c8b",
+    "alt": "hc: sidebar section settings",
+    "size": [
+      3840,
+      2395
+    ],
+    "frames": 1,
+    "bytes": 535037,
+    "board_blob": "/_blob/c5d9a749b23c3119a1a1690d6f8225d1",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "Notion",
+    "source": "https://www.notion.com/help/navigate-with-the-sidebar",
+    "url": "https://images.ctfassets.net/spoqsaf9291f/7uyAupp0Q6w9tivfcSme0y/fdac27a956edbd1fd5ff22049eff0450/Group_62__1_.png",
+    "file": "notion\\asset-01-03.png",
+    "sha256": "ab9801865fb557834b326f865575a21d6869877179301c429b8ce9bd033c6fd2",
+    "alt": "hc: private pane",
+    "size": [
+      3840,
+      2394
+    ],
+    "frames": 1,
+    "bytes": 517607,
+    "board_blob": "/_blob/ab9801865fb557834b326f865575a21d",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "excluded-promotional-or-plan-comparison",
+    "product": "Notion",
+    "source": "https://www.notion.com/help/database-properties",
+    "url": "https://img.youtube.com/vi/mWQyAkOFA_A/maxresdefault.jpg",
+    "file": "notion\\asset-02-02.jpg",
+    "sha256": "576edc287b5c0d4d5e981fe6da77bf2fa4b008ccaa42a74c25bd5c8af1a643c0",
+    "alt": "",
+    "size": [
+      1280,
+      720
+    ],
+    "frames": 1,
+    "bytes": 108522
+  },
+  {
+    "status": "image",
+    "product": "Notion",
+    "source": "https://www.notion.com/help/views-filters-and-sorts",
+    "url": "https://images.ctfassets.net/spoqsaf9291f/nfJxbTGWexijW7BSAEPZL/a39afeb87300553e7fb97fc7006d320d/layouts.png",
+    "file": "notion\\asset-03-00.png",
+    "sha256": "517ec97e586ca141a7f44e02a31c21602ad2a971b775d0dbae51e49743b12ac9",
+    "alt": "View Layout",
+    "size": [
+      3840,
+      2400
+    ],
+    "frames": 1,
+    "bytes": 723704,
+    "board_blob": "/_blob/517ec97e586ca141a7f44e02a31c2160",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "Notion",
+    "source": "https://www.notion.com/help/views-filters-and-sorts",
+    "url": "https://images.ctfassets.net/spoqsaf9291f/2KRCKUbMb1AYfqJUWafwSr/03dfbdd1149dfbc3525543d373925722/Group_158.png",
+    "file": "notion\\asset-03-02.png",
+    "sha256": "1b03a6b0c20157078bf9d4323e0bcbe479fd388bc2ba926423e598b10441a85d",
+    "alt": "Switch between views",
+    "size": [
+      3840,
+      2400
+    ],
+    "frames": 1,
+    "bytes": 886640,
+    "board_blob": "/_blob/1b03a6b0c20157078bf9d4323e0bcbe4",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "error",
+    "product": "Notion",
+    "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fshared%2Fcallouts%2Fresources-illustration-v3.png&w=96&q=75",
+    "error": "Small or non-interface asset"
+  },
+  {
+    "status": "excluded-promotional-or-plan-comparison",
+    "product": "Notion",
+    "source": "https://www.notion.com/help/views-filters-and-sorts",
+    "url": "https://img.youtube.com/vi/-izAC1eour4/maxresdefault.jpg",
+    "file": "notion\\asset-03-05.jpg",
+    "sha256": "ea0163afade66c5c62be805d76c8c5dbae442dcb76265927ddfcd1b16c805c07",
+    "alt": "",
+    "size": [
+      1280,
+      720
+    ],
+    "frames": 1,
+    "bytes": 52178
+  },
+  {
+    "status": "image",
+    "product": "Notion",
+    "source": "https://www.notion.com/help/relations-and-rollups",
+    "url": "https://images.ctfassets.net/spoqsaf9291f/2ZxBndJzurrMDC8TGewWRu/6d9f33c3cb998233bda8fa3d3d525ab4/two_database_relation.png",
+    "file": "notion\\asset-05-01.png",
+    "sha256": "d5017031b240af6ec4efc1cca7028fed736f7a1950feb7dee0399319e5e73931",
+    "alt": "Relation setup",
+    "size": [
+      1920,
+      1200
+    ],
+    "frames": 1,
+    "bytes": 191705,
+    "board_blob": "/_blob/d5017031b240af6ec4efc1cca7028fed",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "Notion",
+    "source": "https://www.notion.com/help/relations-and-rollups",
+    "url": "https://images.ctfassets.net/spoqsaf9291f/3tW6M9iul7rd1kZOFwArh2/e463b72de22cc09f9fa47c1cd09c0ffe/Group_90.png",
+    "file": "notion\\asset-05-03.png",
+    "sha256": "6b5fcdca5b4af6e5a18c4b341d7133aa6bb397684c443de049a2bc92b8f580bc",
+    "alt": "",
+    "size": [
+      3840,
+      2400
+    ],
+    "frames": 1,
+    "bytes": 710262,
+    "board_blob": "/_blob/6b5fcdca5b4af6e5a18c4b341d7133aa",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "Claude",
+    "source": "https://www.anthropic.com/news/projects",
+    "url": "https://assets.claude.com/b7230b4cb617c18619ef32614b21667801d83a83.png?w=2560&q=70&fm=webp&fit=max",
+    "file": "claude\\asset-09-00.webp",
+    "sha256": "a223d4f62cbd668e62ab5a773e026e4b872eaa4e566050cadd3f8567a4421f7b",
+    "alt": "App screen showing a user uploading docs to Claude.ai",
+    "size": [
+      1920,
+      1080
+    ],
+    "frames": 1,
+    "bytes": 44216,
+    "board_blob": "/_blob/a223d4f62cbd668e62ab5a773e026e4b",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "Claude",
+    "source": "https://www.anthropic.com/news/projects",
+    "url": "https://assets.claude.com/cc93fb25eee286dd473f00325a800275a9725a1b.png?w=2560&q=70&fm=webp&fit=max",
+    "file": "claude\\asset-09-01.webp",
+    "sha256": "76736dbdd611df4dfafd429f0569aaf538711198e001be4466f76e9a27a27a89",
+    "alt": "App screen showing custom instructions",
+    "size": [
+      1920,
+      1080
+    ],
+    "frames": 1,
+    "bytes": 59208,
+    "board_blob": "/_blob/76736dbdd611df4dfafd429f0569aaf5",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "Claude",
+    "source": "https://www.anthropic.com/news/projects",
+    "url": "https://assets.claude.com/95ecd50cd239a837a8c381db2fa55438f196d897.png?w=2560&q=70&fm=webp&fit=max",
+    "file": "claude\\asset-09-02.webp",
+    "sha256": "ffbddffc419ad6149dbaf91dd72595187dea607965597a60a64f4f0a76491072",
+    "alt": "App screen that shows the Artifacts panel alongside the user chat",
+    "size": [
+      1920,
+      1080
+    ],
+    "frames": 1,
+    "bytes": 78312,
+    "board_blob": "/_blob/ffbddffc419ad6149dbaf91dd7259518",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "Claude",
+    "source": "https://www.anthropic.com/news/projects",
+    "url": "https://assets.claude.com/959ca5d0dff9fc11136bf188399c3e03e68579d9.png?w=2560&q=70&fm=webp&fit=max",
+    "file": "claude\\asset-09-03.webp",
+    "sha256": "1d1622f3bcc8539aa52bd8c3f593be586574f4931f741f60a498b266596dc8f4",
+    "alt": "App screen showing shared chats within a Project",
+    "size": [
+      1920,
+      1080
+    ],
+    "frames": 1,
+    "bytes": 58130,
+    "board_blob": "/_blob/1d1622f3bcc8539aa52bd8c3f593be58",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "error",
+    "product": "ChatGPT",
+    "url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_eQt1S_25rF6KxOjjPKOwJr8vgg824mYCyLKOnoxgngo/0387c30189cfc6077fdde12a142f4c45/lbas_img_eQt1S_25rF6KxOjjPKOwJr8vgg824mYCyLKOnoxgngo.png",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "status": "image",
+    "product": "ChatGPT",
+    "source": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+    "url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_9St4D35kjFCZ3dpQ-Gy9C01dg9GdE4UGUrxPGTdcrkQ/6d967bfa2b4fb50f18782ebecfb6bac4/lbas_img_9St4D35kjFCZ3dpQ-Gy9C01dg9GdE4UGUrxPGTdcrkQ.gif",
+    "file": "chatgpt\\asset-11-01.gif",
+    "sha256": "9f6cb011a221b8d5c8d7a7de01f6e989570d40a47457f8d8c43e02d469b0874b",
+    "alt": "The user drags Neighborhood garden picnic from Recents into the Garden picnic project. The chat appears in the project’s Chats tab.",
+    "size": [
+      1920,
+      894
+    ],
+    "frames": 68,
+    "bytes": 630838,
+    "board_blob": "/_blob/9f6cb011a221b8d5c8d7a7de01f6e989",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "error",
+    "product": "ChatGPT",
+    "url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_UyKUguos4i6eQYIXAkvMpYplJvZh1KEQcVX_85mqVkg/7df239dc522df78d192198d8eaa5e679/lbas_img_UyKUguos4i6eQYIXAkvMpYplJvZh1KEQcVX_85mqVkg.png",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "status": "error",
+    "product": "ChatGPT",
+    "url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_SCupyIVVPWlVJHq2YibXujZYxWPzRwOFeQWUFAiZKgM/18eeb08d2ce85911a01778a9796504d0/lbas_img_SCupyIVVPWlVJHq2YibXujZYxWPzRwOFeQWUFAiZKgM.png",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "status": "excluded-promotional-or-plan-comparison",
+    "product": "ClickUp",
+    "source": "https://clickup.com/features/docs",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/4Mngzh8w1yNoFljPs5wbuX/ce691e1ba01bd1dc558c1061628a16e1/docs_hero_may_26.png",
+    "file": "clickup\\asset-15-04.png",
+    "sha256": "c0492453eae236ee65622dc7bb75465b0bb7c5d572c06f9d2118e32317610a86",
+    "alt": "docs hero may 26",
+    "size": [
+      1062,
+      580
+    ],
+    "frames": 1,
+    "bytes": 436204
+  },
+  {
+    "status": "image",
+    "product": "ClickUp",
+    "source": "https://clickup.com/features/docs",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/3A7vUI9bZ7PxhKTZxJpGHs/edeaa396c29e5eabe774817ba90158dd/Docs_that_live_next_to_the_work.png",
+    "file": "clickup\\asset-15-07.png",
+    "sha256": "8e23751df78147a067e3f6f046f1a7de63f549b85ee7ab5f332fc09e1239a257",
+    "alt": "Docs that live next to the work",
+    "size": [
+      1080,
+      850
+    ],
+    "frames": 1,
+    "bytes": 349533,
+    "board_blob": "/_blob/8e23751df78147a067e3f6f046f1a7de",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "ClickUp",
+    "source": "https://clickup.com/features/docs",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/4L4l3nZLeuMqSWAwD85ah6/162b14cf63da42b31bd0dc406199d053/Write_together__decide_faster.png",
+    "file": "clickup\\asset-15-10.png",
+    "sha256": "3d917f05a9f2c5131ea5952c35f2af8fe1247cc62691e07fe17a81e6d19672f8",
+    "alt": "Write together, decide faster",
+    "size": [
+      1082,
+      850
+    ],
+    "frames": 1,
+    "bytes": 103394,
+    "board_blob": "/_blob/3d917f05a9f2c5131ea5952c35f2af8f",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "ClickUp",
+    "source": "https://clickup.com/features/docs",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/18rfEoPIAuKWC8KUX9cl9b/ad3ed822e5e3b446e102ebc478e930cd/Knowledge_that_grows_with_your_team.png",
+    "file": "clickup\\asset-15-13.png",
+    "sha256": "9f3f6ef14628c1977f6e21361e6f72c213cb85467f89125d1fb0b379f6d20724",
+    "alt": "Knowledge that grows with your team",
+    "size": [
+      1080,
+      850
+    ],
+    "frames": 1,
+    "bytes": 190925,
+    "board_blob": "/_blob/9f3f6ef14628c1977f6e21361e6f72c2",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "error",
+    "product": "ClickUp",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/6dcpgoy0PfrJwvwYYXDUEv/272c394a092439c9368b6e74e7dfd267/whiteboards-hero.png",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "status": "error",
+    "product": "ClickUp",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/2AsopfPAMWLqtiQ6XvFdhp/088478ff3474c8c4d5080cca71b20f75/ai-flowcharts.png",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "status": "error",
+    "product": "ClickUp",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/5TqdUtbPPM49OcgnWVCJKh/ab59ba732166d07b1e86d9cf9e487e2d/shape-to-task.png",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "status": "error",
+    "product": "ClickUp",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/1FHl2NTSVaIcf78ZoTs0yn/8dafbbc5f1da6f7e868b404400fa80c6/team-artifacts.png",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "status": "error",
+    "product": "ClickUp",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/ghc7VtwMThl3pGM4Utk1F/45711e3bb45b07f4f6835ee3a235caea/views-list.png",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "status": "video",
+    "product": "ClickUp",
+    "source": "https://clickup.com/features/views",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/4ihgauPOY215YXUB6ewRdu/53ff3303c8c5a9133aa921f5c8c76849/Software_Teams_LP_Tab_IMage_1__Plan__Docs.avif",
+    "file": "clickup\\asset-17-07.mp4",
+    "sha256": "c096371e6d2a7b493073423240c8c2026d12ec6458f38c0ececb2bbd37192e47",
+    "alt": "Software Teams LP Tab IMage 1 Plan Docs",
+    "bytes": 42522
+  },
+  {
+    "status": "image",
+    "product": "ClickUp",
+    "source": "https://clickup.com/features/views",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/2fX0E5PtQWea3EmVgxR5os/000b2ba1e46f780fc75abf2de05c29f6/v5_Chat.png",
+    "file": "clickup\\asset-17-10.png",
+    "sha256": "b7be9209784eab9f5c638f1906add2d47fa7691659d90f06bbd8559d8a121d5d",
+    "alt": "v5 Chat",
+    "size": [
+      1920,
+      1362
+    ],
+    "frames": 1,
+    "bytes": 320948,
+    "board_blob": "/_blob/b7be9209784eab9f5c638f1906add2d4",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "error",
+    "product": "ClickUp",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/52ck9zmuQAgIYEEzjYIeoG/c18852f78beff3299da0e66ee8162fb2/views-whiteboards.png",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "status": "error",
+    "product": "ClickUp",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/6skgA9s0Zpebu0FENHu4Hz/be02d0d1ae4a04c0d055396ed636703f/form.png",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "status": "error",
+    "product": "ClickUp",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/4u2ajoafzPu1C0sDI95ohS/9361d57b4c40a431bdbbb9ae367cd50a/dashboard_hero_may_26.png",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "status": "error",
+    "product": "ClickUp",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/3zrwTZM2rceoWsRnWZyM4U/231bb13f1c7428e5d739ab9ac2ae8e33/illustration.png",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "status": "error",
+    "product": "ClickUp",
+    "url": "https://images.ctfassets.net/w8fc6tgspyjz/1UxgBH60ZcrYpeWhRxNEN5/417f4a1001dbc967f910dcecbdcf5f42/illustration-1.png",
+    "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+    "status": "image",
+    "product": "RemNote",
+    "source": "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+    "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2558628767/8f35cafca884de92e4b514d93be5/image.png?expires=1796335200&signature=d3062a2ce6e951fd8308deaff8baaf273af85d45ab97527fc357473fdee13f33&req=diUiHs98lYZZXvMW1HO4zbp%2BQhVJuMePRtUyuf073Vl1S1Rf14wBaqiprnoP%0AMvvg98dagLrJV9%2FVyuM%3D%0A",
+    "file": "remnote\\asset-20-02.png",
+    "sha256": "2de1185e93cef8e190f07d7160448aec9c70e7b1a24f7d171d3368afe2c8e95c",
+    "alt": "The left sidebar with the Flashcards entry, showing the streak flame and the count of due cards beside it.",
+    "size": [
+      496,
+      340
+    ],
+    "frames": 1,
+    "bytes": 30987,
+    "board_blob": "/_blob/2de1185e93cef8e190f07d7160448aec",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "RemNote",
+    "source": "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+    "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2563253132/6fc7f0e97e08db4fc173966714c9/CleanShot+2026-07-24+at+14_49_56%402x.png?expires=1796335200&signature=6c727755a110eabb954a9be94294d91beba99a3a5781a15bde5f693d6b6802e6&req=diUhFct7noBcW%2FMW1HO4zem8PUNwirmrcbcuhDhJHolCFODGmjiz5CoT1VYa%0AaPucRU716xmNwz7LPa4%3D%0A",
+    "file": "remnote\\asset-20-03.png",
+    "sha256": "2f7753c03129c4e6cdb5b7fbef0f2be2c35a67cbfcad02166d1cb0772f5fc2cb",
+    "alt": "The weekly graph on the Flashcard Home, one bar per day with markers for the streak goal, daily goal, and stretch goal.",
+    "size": [
+      556,
+      480
+    ],
+    "frames": 1,
+    "bytes": 48184,
+    "board_blob": "/_blob/2f7753c03129c4e6cdb5b7fbef0f2be2",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "RemNote",
+    "source": "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+    "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2581217809/5d6f39892400bcc311c32872cae8/CleanShot+2026-08-02+at+12_10_19.gif?expires=1796335200&signature=83164c650b2a7ff5b9b752a5df8ea746c7e7bb797918ab51f2b56807d75589f4&req=diUvF8t%2FmolfUPMW1HO4zZdmyP3UFSfuM%2FyD1%2FBx%2Bp5Gj4dGqz5vcleZ4%2BDf%0AikUQU5fe28T7ioq7E74%3D%0A",
+    "file": "remnote\\asset-20-04.gif",
+    "sha256": "04382d44f1f799dade9fb64dfc778221f59a43b5f324c09f8e932978b9b666cc",
+    "alt": "",
+    "size": [
+      1200,
+      489
+    ],
+    "frames": 34,
+    "bytes": 393619,
+    "board_blob": "/_blob/04382d44f1f799dade9fb64dfc778221",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "RemNote",
+    "source": "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+    "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2578302805/358857c06f2ea3c25e371e351a02/image.png?expires=1796335200&signature=3bd7ac9a6d92a683b24aaec082610ef5be7c2d9f21412a579f4dffdccc5c3d53&req=diUgHsp%2Bn4lfXPMW1HO4zQ781ifoTlPFYgtX3mHTmEcd9lbvYfmtIkb9hf%2FF%0AgXAKI75VCDeBW1l6CTQ%3D%0A",
+    "file": "remnote\\asset-20-05.png",
+    "sha256": "6a1d0ef41843071b3d3700cdbf13a95e252c3065d932068990d8239c10d4bc2c",
+    "alt": "The documents list grouped into Exams, Currently Studying, and No Priority, with each document's due count and a per-document menu on the right.",
+    "size": [
+      2000,
+      1346
+    ],
+    "frames": 1,
+    "bytes": 236524,
+    "board_blob": "/_blob/6a1d0ef41843071b3d3700cdbf13a95e",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "RemNote",
+    "source": "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+    "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2581468584/7b172d8a2f8b43793ffd0bf57cfa/file-5a9a79df7aa4b752148618d236d7e866.png?expires=1796335200&signature=195f078dcce63b09549251cbc66beec02822dd9edee6d494683044a5ba5302e2&req=diUvF814lYRXXfMW1HO4zWrikVacdDtalPL%2BR7XiBupLDNrmLzxsQpr2xIUj%0AvLuE%0A",
+    "file": "remnote\\asset-20-06.png",
+    "sha256": "e404ff3e4e01453f4c54b3eed5dc45004df6a3434afb4b520002fcd45992eb0b",
+    "alt": "The Exams section at the top of the documents list, showing each exam's days remaining, an on-track status, a progress bar, and a cards-for-today button.",
+    "size": [
+      1726,
+      1176
+    ],
+    "frames": 1,
+    "bytes": 138523,
+    "board_blob": "/_blob/e404ff3e4e01453f4c54b3eed5dc4500",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "RemNote",
+    "source": "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+    "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2581470556/c371541561f9818f7a25fef0547b/image.png?expires=1796335200&signature=775512b2a49c195a6fa8e6724cd3f7f9d051a374dc91aee67ce94f3dad525ea3&req=diUvF815nYRaX%2FMW1HO4zS4KdL6GDhmcfZxs5xowQHgFQOIK0xzdOn8zD5wx%0A3yIQ%0A",
+    "file": "remnote\\asset-20-07.png",
+    "sha256": "b3fa51c6d967cc590a0ce36ffaa87d59418c59addb54aefa329f3583df2b6eda",
+    "alt": "Today's Goal split into Due Reviews, broken down by exam and category, and a Learn New Exam Content card listing the sources of new cards.",
+    "size": [
+      1686,
+      1144
+    ],
+    "frames": 1,
+    "bytes": 354105,
+    "board_blob": "/_blob/b3fa51c6d967cc590a0ce36ffaa87d59",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "RemNote",
+    "source": "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+    "url": "https://downloads.intercomcdn.com/i/o/akxf7g7x/2581225832/52d39dbbc6fa3cd196d59187363a/file-070481aefec24e3e753a43bfac58331d.png?expires=1796335200&signature=5d2eccde30537098fbac5fb11cf859498786d92f483a2183d8e669c7dfe7a340&req=diUvF8t8mIlcW%2FMW1HO4zaKII87IBOGzCvOBqMO39BeyCnlkVHiEKH0k1cjf%0Ad6a9%0A",
+    "file": "remnote\\asset-20-08.png",
+    "sha256": "5ed694c1568dfacabdfddedd7648d2261ac7b67547e65c799dee8f13a50aa1fe",
+    "alt": "A Catch Up warning banner on the Flashcard Home showing how many cards behind you are, the previous and suggested daily goals, and buttons to accept or open other catch-up options.",
+    "size": [
+      1485,
+      741
+    ],
+    "frames": 1,
+    "bytes": 282184,
+    "board_blob": "/_blob/5ed694c1568dfacabdfddedd7648d226",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "RemNote",
+    "source": "https://www.remnote.com/",
+    "url": "https://www.remnote.com/assets/homepage/images/homepage-editor-sample.webp",
+    "file": "remnote\\asset-23-11.webp",
+    "sha256": "6238df9cc430780a1999cc19c10b65af13671798eecd4ebd475d2213bcdf268a",
+    "alt": "",
+    "size": [
+      2310,
+      1452
+    ],
+    "frames": 1,
+    "bytes": 191790,
+    "board_blob": "/_blob/6238df9cc430780a1999cc19c10b65af",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "RemNote",
+    "source": "https://www.remnote.com/",
+    "url": "https://www.remnote.com/assets/onboarding/v2/paywall/drawing.webp",
+    "file": "remnote\\asset-23-12.webp",
+    "sha256": "24283cebe88e6fcfbeac47918977508ab110344c072ae17f5c0ec18483a440fb",
+    "alt": "Handwritten Notes",
+    "size": [
+      835,
+      673
+    ],
+    "frames": 1,
+    "bytes": 72440,
+    "board_blob": "/_blob/24283cebe88e6fcfbeac47918977508a",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "RemNote",
+    "source": "https://www.remnote.com/",
+    "url": "https://www.remnote.com/assets/onboarding/v2/paywall/pdf.webp",
+    "file": "remnote\\asset-23-13.webp",
+    "sha256": "10a84807f0d8393110d0408948c0ad364957bfa28e48e54ecfacae0d0e400ea8",
+    "alt": "PDF & Slide Annotation",
+    "size": [
+      1044,
+      905
+    ],
+    "frames": 1,
+    "bytes": 145824,
+    "board_blob": "/_blob/10a84807f0d8393110d0408948c0ad36",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "RemNote",
+    "source": "https://www.remnote.com/",
+    "url": "https://www.remnote.com/assets/onboarding/v2/paywall/exam-scheduler.webp",
+    "file": "remnote\\asset-23-14.webp",
+    "sha256": "9ea8fe02207c1ef518eb95f13807393355d0077e2371da8213185bf8a3a62d34",
+    "alt": "Exam Scheduler",
+    "size": [
+      1800,
+      1302
+    ],
+    "frames": 1,
+    "bytes": 61990,
+    "board_blob": "/_blob/9ea8fe02207c1ef518eb95f138073933",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "RemNote",
+    "source": "https://www.remnote.com/",
+    "url": "https://www.remnote.com/assets/onboarding/v2/paywall/occlusion.webp",
+    "file": "remnote\\asset-23-16.webp",
+    "sha256": "d5479f01f54efa3bc21cbaa71dd1b6cfa6e06b369d178f49ebafd2a4566b957b",
+    "alt": "Image Occlusion & More",
+    "size": [
+      1044,
+      654
+    ],
+    "frames": 1,
+    "bytes": 87760,
+    "board_blob": "/_blob/d5479f01f54efa3bc21cbaa71dd1b6cf",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "RemNote",
+    "source": "https://www.remnote.com/",
+    "url": "https://www.remnote.com/assets/onboarding/v2/paywall/ai-cards.webp",
+    "file": "remnote\\asset-23-17.webp",
+    "sha256": "4d09fe42713b0e24cd4f9670897af10792549369236f69d147f0322cc4a00516",
+    "alt": "AI Flashcards & Quizzes",
+    "size": [
+      827,
+      746
+    ],
+    "frames": 1,
+    "bytes": 70046,
+    "board_blob": "/_blob/4d09fe42713b0e24cd4f9670897af107",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "NotebookLM",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-new-features-december-2024/",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/3_panel_ui_keyword_final_7_sources.gif",
+    "file": "notebooklm\\asset-26-00.gif",
+    "sha256": "101ebbbb763358d2a78a53d41e25c34c3778cbeffd29c00dd7c537224316ab77",
+    "alt": "Animation of new three panel layout in NotebookLM",
+    "size": [
+      1440,
+      1024
+    ],
+    "frames": 566,
+    "bytes": 7598854,
+    "board_blob": "/_blob/101ebbbb763358d2a78a53d41e25c34c",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "excluded-promotional-or-plan-comparison",
+    "product": "NotebookLM",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-new-features-december-2024/",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL_FOR_BLOG.width-1200.format-webp.webp",
+    "file": "notebooklm\\asset-26-01.webp",
+    "sha256": "3575b2c4c57348226f78a30b775df1a6d6c38b2643de3aea04621cf99f8842b8",
+    "alt": "Side by side comparison of NotebookLM and NotebookLM Plus",
+    "size": [
+      1200,
+      675
+    ],
+    "frames": 1,
+    "bytes": 36058
+  },
+  {
+    "status": "image",
+    "product": "Apple",
+    "source": "https://developer.apple.com/design/resources/",
+    "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-UIKit-iOS27_2x.png?3",
+    "file": "apple\\asset-38-00.png",
+    "sha256": "ca34e8c6e1235055c29364d21fc17bdcd1662f9686ef3e559eee014c351910cc",
+    "alt": "",
+    "size": [
+      2046,
+      1248
+    ],
+    "frames": 1,
+    "bytes": 836525,
+    "board_blob": "/_blob/ca34e8c6e1235055c29364d21fc17bdc",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "error",
+    "product": "Apple",
+    "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-UIKit-macOS27_2x.png",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "status": "error",
+    "product": "Apple",
+    "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-UIKit-visionS26_2x.png",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "status": "image",
+    "product": "Storybook",
+    "source": "https://storybook.js.org/docs/get-started/whats-a-story",
+    "url": "https://storybook.js.org/docs-assets/11.0/get-started/example-button-args.png",
+    "file": "storybook\\asset-41-01.png",
+    "sha256": "180286a5808286ef49fc8803a239c84ae60104a7ee80a19fdb7697e30c7d03de",
+    "alt": "Button story with args",
+    "size": [
+      1282,
+      890
+    ],
+    "frames": 1,
+    "bytes": 49486,
+    "board_blob": "/_blob/180286a5808286ef49fc8803a239c84a",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "video",
+    "product": "Storybook",
+    "source": "https://storybook.js.org/docs/get-started/whats-a-story",
+    "url": "https://storybook.js.org/docs-assets/11.0/get-started/new-story-from-controls-optimized.mp4",
+    "file": "storybook\\asset-41-03.mp4",
+    "sha256": "fd1a5021447846d5caa1d44c2fe6990c5c646caf2131c9c8be5f1439d1283a99",
+    "alt": "",
+    "bytes": 1940649
+  },
+  {
+    "status": "video",
+    "product": "Storybook",
+    "source": "https://storybook.js.org/docs/get-started/whats-a-story",
+    "url": "https://storybook.js.org/docs-assets/11.0/get-started/edit-story-from-controls-optimized.mp4",
+    "file": "storybook\\asset-41-05.mp4",
+    "sha256": "6419f4335df84286a3bc963f8da9a0b89ca41dd389d25f275295d5ebb6c3c1d3",
+    "alt": "",
+    "bytes": 2027242
+  },
+  {
+    "status": "video",
+    "product": "Storybook",
+    "source": "https://storybook.js.org/docs/get-started/whats-a-story",
+    "url": "https://storybook.js.org/docs-assets/11.0/get-started/example-button-browse-stories-optimized.mp4",
+    "file": "storybook\\asset-41-07.mp4",
+    "sha256": "4e2c0a5b4690973a7a2b12fce02aa9b02cbc4b1eb4c434bd98d50b88e1fb07bf",
+    "alt": "",
+    "bytes": 518530
+  },
+  {
+    "status": "video",
+    "product": "Storybook",
+    "source": "https://storybook.js.org/docs/writing-stories",
+    "url": "https://storybook.js.org/docs-assets/11.0/writing-stories/addon-controls-demo-optimized.mp4",
+    "file": "storybook\\asset-42-01.mp4",
+    "sha256": "3f2c540f0d28d96d88ab476632a06ab2526560f59d075b6e7b29dfa2d302e3f8",
+    "alt": "",
+    "bytes": 787406
+  },
+  {
+    "status": "video",
+    "product": "Storybook",
+    "source": "https://storybook.js.org/docs/writing-stories",
+    "url": "https://storybook.js.org/docs-assets/11.0/writing-stories/addon-actions-demo-optimized.mp4",
+    "file": "storybook\\asset-42-03.mp4",
+    "sha256": "b4a9e0799f099bf84a06d6ca9ae590f3767abe563c43fae2129c8d580f50b05a",
+    "alt": "",
+    "bytes": 701237
+  },
+  {
+    "status": "image",
+    "product": "Storybook",
+    "source": "https://storybook.js.org/docs/writing-stories",
+    "url": "https://storybook.js.org/docs-assets/11.0/writing-stories/parameters-background-colors.png",
+    "file": "storybook\\asset-42-04.png",
+    "sha256": "2a0696892b06acb2d6b5a1115ff94274400e120b019f51fe88e250e307f660ef",
+    "alt": "Parameters background color",
+    "size": [
+      1282,
+      890
+    ],
+    "frames": 1,
+    "bytes": 52068,
+    "board_blob": "/_blob/2a0696892b06acb2d6b5a1115ff94274",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "Storybook",
+    "source": "https://storybook.js.org/docs/writing-tests/accessibility-testing",
+    "url": "https://storybook.js.org/docs-assets/11.0/writing-tests/addon-a11y-annotated.png",
+    "file": "storybook\\asset-43-01.png",
+    "sha256": "1be701a455916fe3b1ae52d04df8041adf782e9ad1fd0cfddf5d4e3a92074704",
+    "alt": "Storybook UI with accessibility features annotated",
+    "size": [
+      1282,
+      890
+    ],
+    "frames": 1,
+    "bytes": 200455,
+    "board_blob": "/_blob/1be701a455916fe3b1ae52d04df8041a",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "Storybook",
+    "source": "https://storybook.js.org/docs/writing-tests/accessibility-testing",
+    "url": "https://storybook.js.org/docs-assets/11.0/writing-tests/test-widget-a11y-enabled.png",
+    "file": "storybook\\asset-43-02.png",
+    "sha256": "a6d45a9163db829403e5c203cd77dee9722467a1962f9a426e02116033a5fc4b",
+    "alt": "Test widget, expanded, with accessibility checked",
+    "size": [
+      490,
+      252
+    ],
+    "frames": 1,
+    "bytes": 34530,
+    "board_blob": "/_blob/a6d45a9163db829403e5c203cd77dee9",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "Storybook",
+    "source": "https://storybook.js.org/docs/writing-tests/accessibility-testing",
+    "url": "https://storybook.js.org/docs-assets/11.0/writing-tests/test-a11y-overview.png",
+    "file": "storybook\\asset-43-03.png",
+    "sha256": "076cceb526972c2cefa4eaba4e87d9dc8d6be9e5e291463ba31af98ee8c49090",
+    "alt": "Storybook showing a failing accessibility test in both the sidebar story menu and the Accessibility panel",
+    "size": [
+      1282,
+      890
+    ],
+    "frames": 1,
+    "bytes": 171450,
+    "board_blob": "/_blob/076cceb526972c2cefa4eaba4e87d9dc",
+    "visual_review": "contact sheet inspected"
+  },
+  {
+    "status": "image",
+    "product": "Storybook",
+    "source": "https://storybook.js.org/docs/writing-tests/accessibility-testing",
+    "url": "https://storybook.js.org/docs-assets/11.0/writing-tests/addon-a11y-debug-violations.png",
+    "file": "storybook\\asset-43-04.png",
+    "sha256": "b174e8b27d42ad4f61f1138520ab254df886420267223f59f0a32d69377d8f97",
+    "alt": "Storybook UI with a highlighted element with a popover menu showing accessbility violation details",
+    "size": [
+      1282,
+      890
+    ],
+    "frames": 1,
+    "bytes": 215987,
+    "board_blob": "/_blob/b174e8b27d42ad4f61f1138520ab254d",
+    "visual_review": "contact sheet inspected"
+  }
+]
