@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 32,
+  "y": 10830,
+  "text": "Sortable List",
+  "size": "large",
+  "color": "ink",
+  "wrap": 780,
+  "by": "agent"
+}

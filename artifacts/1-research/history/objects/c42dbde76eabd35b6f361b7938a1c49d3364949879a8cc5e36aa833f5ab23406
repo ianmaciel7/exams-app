@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 2040,
+  "y": 5084,
+  "w": 460,
+  "h": 370,
+  "color": "purple",
+  "text": "**Grok Bot Animation Study**\nIndependent reference · pending review\n\n☐ Appearance\n☐ Features\n☐ Technologies\n☐ Reuse and license\n\nSource: https://github.com/iiiiiiiian/grok-bot-animation-study\nDemo: https://github.com/user-attachments/assets/89aab788-5b74-495e-b90f-e39274e54337",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 1040,
+  "y": 2628,
+  "w": 460,
+  "h": 1104,
+  "color": "yellow",
+  "text": "**34. Full Application References**\n\nInvestigar especialmente a interface visual\ndas implementações independentes inspiradas\nno Grok Bot.\n\n☐ Orgo Teammates\nhttps://github.com/nickvasilescu/orgo-teammates\n\n☐ GrokBot Historical Fork\nhttps://github.com/nguyendkn/GrokBot\n\n☐ Rakazo\nhttps://github.com/elie222/rakazo\n\n☐ OpenMausBot\nhttps://github.com/milind-soni/OpenMausBot\n\n☐ OpenGrokBot\nhttps://github.com/nickylin/OpenGrokBot\n\n☐ BotRoster\nhttps://github.com/mandarwagh9/botroster\n\n☐ Errand\nhttps://github.com/runta-dev/errand\n\n☐ Hydo\nhttps://github.com/fortun8te/hydo\n\n☐ CopilotKit OpenBot\nhttps://github.com/CopilotKit/OpenBot\n\nNão confundir estas aplicações com o código\noficial da xAI.\n\nPriorizar a inspeção de screenshots, componentes,\nCSS, tokens, layouts e interfaces com dados fictícios.",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 2672,
+  "y": 10830,
+  "text": "Creator",
+  "size": "large",
+  "color": "ink",
+  "wrap": 780,
+  "by": "agent"
+}

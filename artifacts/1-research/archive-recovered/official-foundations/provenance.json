@@ -1,0 +1,159 @@
+{
+  "sources": [
+    {
+      "product": "Linear",
+      "source": "https://linear.app/now/how-we-redesigned-the-linear-ui",
+      "section": "elements/e713"
+    },
+    {
+      "product": "Obsidian",
+      "source": "https://docs.obsidian.md/Reference/CSS%20variables/Foundations/Colors",
+      "section": "elements/e724"
+    },
+    {
+      "product": "Apple",
+      "source": "https://help.figma.com/hc/en-us/articles/24037833895831-Get-started-with-Apple-s-UI-kit",
+      "section": "elements/e727"
+    },
+    {
+      "product": "Anki",
+      "source": "https://docs.ankiweb.net/templates/styling.html",
+      "section": "elements/e730"
+    }
+  ],
+  "media": [
+    {
+      "name": "Linear",
+      "label": "Platforms",
+      "asset": "https://webassets.linear.app/images/ornj730p/production/2647bee66bc2fd362329d49b4ecd1e47ac5f8e01-2352x2352.png",
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\official-foundations\\Linear-Platforms.png",
+      "w": 2352,
+      "h": 2352,
+      "sha256": "5c0ad42dfa0fe25442c3ab1f087d1a1ed7b6fe4cfca6a75848c3bf2542084a32",
+      "src": "/_blob/5c0ad42dfa0fe25442c3ab1f087d1a1e"
+    },
+    {
+      "name": "Linear",
+      "label": "Sidebar alignment",
+      "asset": "https://webassets.linear.app/images/ornj730p/production/88c9e424655d613e5ccd5e260b7cc1a692d3c068-2352x2808.png",
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\official-foundations\\Linear-Sidebar-alignment.png",
+      "w": 2352,
+      "h": 2808,
+      "sha256": "decd0cc471ad9074bb12becd30f4449e5f1da7fe2a0f4c2a5a6ec7db1c42d173",
+      "src": "/_blob/decd0cc471ad9074bb12becd30f4449e"
+    },
+    {
+      "name": "Linear",
+      "label": "Light and dark themes",
+      "asset": "https://webassets.linear.app/images/ornj730p/production/b7551ae44d0365c0ed87d7e5e23aeb0421233ba5-2352x1656.png",
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\official-foundations\\Linear-Light-and-dark-themes.png",
+      "w": 2352,
+      "h": 1656,
+      "sha256": "252813c98c7baead724249589dfc927155fead26c02c4dbd9c57d0a5ae3ce0e2",
+      "src": "/_blob/252813c98c7baead724249589dfc9271"
+    },
+    {
+      "name": "Linear",
+      "label": "Layout and view exploration",
+      "asset": "https://webassets.linear.app/images/ornj730p/production/6f49fe3e5f0efea0a4c496abd1ed7000a0a19184-2352x1710.png",
+      "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\official-foundations\\Linear-Layout-and-view-exploration.png",
+      "w": 2352,
+      "h": 1710,
+      "sha256": "bbebd54f9071f697deaab96ca97d7cf3f1391f4780df762cda3238dfbb9be7ea",
+      "src": "/_blob/bbebd54f9071f697deaab96ca97d7cf3"
+    },
+    {
+      "name": "Apple",
+      "label": "Official UI kit announcement",
+      "asset": "https://devimages-cdn.apple.com/wwdc-services/articles/images/5903ECCD-08EE-4974-ACF6-141C8B5AAEB2/2048.png",
+      "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+    }
+  ],
+  "obsidian": {
+    "base": {
+      "00": [
+        "#FFFFFF",
+        "#1C1C1C"
+      ],
+      "05": [
+        "#FCFCFC",
+        "#212121"
+      ],
+      "10": [
+        "#FAFAFA",
+        "#232323"
+      ],
+      "20": [
+        "#F6F6F6",
+        "#282828"
+      ],
+      "25": [
+        "#EFEFEF",
+        "#2E2E2E"
+      ],
+      "30": [
+        "#E4E4E4",
+        "#333333"
+      ],
+      "35": [
+        "#DADADA",
+        "#3F3F3F"
+      ],
+      "40": [
+        "#BDBDBD",
+        "#555555"
+      ],
+      "50": [
+        "#ABABAB",
+        "#666666"
+      ],
+      "60": [
+        "#707070",
+        "#999999"
+      ],
+      "70": [
+        "#5C5C5C",
+        "#B3B3B3"
+      ],
+      "100": [
+        "#222222",
+        "#DADADA"
+      ]
+    },
+    "extended": {
+      "red": [
+        "#E93147",
+        "#FB464C"
+      ],
+      "orange": [
+        "#EC7500",
+        "#E9973F"
+      ],
+      "yellow": [
+        "#E0AC00",
+        "#E0DE71"
+      ],
+      "green": [
+        "#08B94E",
+        "#44CF6E"
+      ],
+      "cyan": [
+        "#00BFBC",
+        "#53DFDD"
+      ],
+      "blue": [
+        "#086DDD",
+        "#027AFF"
+      ],
+      "purple": [
+        "#7852EE",
+        "#A882FF"
+      ],
+      "pink": [
+        "#D53984",
+        "#FA99CD"
+      ]
+    }
+  },
+  "scope": "local research only"
+}

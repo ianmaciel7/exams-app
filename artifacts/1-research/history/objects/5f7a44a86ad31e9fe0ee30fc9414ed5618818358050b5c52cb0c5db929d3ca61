@@ -1,0 +1,11 @@
+{
+  "type": "note",
+  "x": 2040,
+  "y": 2868,
+  "w": 460,
+  "h": 576,
+  "color": "purple",
+  "size": "body",
+  "text": "**36. Historical Design Exploration**\n\nRecuperar também os estudos visuais da Attempt 01:\n\n- Ref-xAI-Grok-Bot\n- Animated-Identity-Matrix\n- Animated Identity Matrix Screenshot\n- Static vs Animated Identity\n- Historical Design Decisions\n- Historical Motion Principles\n- Historical Character API\n- Historical Character Engine\n- Historical Motion Film\n\nCommit:\n8de19825becb59f03b5e1362785b0bc5af687c4b\n\nLocalização:\nhttps://github.com/ianmaciel7/exams-app/tree/8de19825becb59f03b5e1362785b0bc5af687c4b/archive/attempt-01",
+  "tilt": 0
+}

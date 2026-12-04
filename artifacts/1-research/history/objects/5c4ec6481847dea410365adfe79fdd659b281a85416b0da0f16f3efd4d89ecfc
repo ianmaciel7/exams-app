@@ -1,0 +1,13 @@
+{
+  "type": "note",
+  "x": 1040,
+  "y": 948,
+  "w": 460,
+  "h": 456,
+  "color": "yellow",
+  "size": "body",
+  "text": "**28. Computer Interaction**\n\n☐ Computer Status\n☐ Live Computer Preview\n☐ Pinned Computer Preview\n☐ Full Computer Takeover\n☐ Computer Activity Disclosure\n☐ Computer Access Levels\n☐ Computer Permission Dialogs\n☐ Human Intervention\n☐ Return Control to Agent\n☐ Computer Error States\n\nInvestigar as três formas documentadas de acesso:\nstatus, preview fixado e controle completo.",
+  "tilt": 0,
+  "author": "Agent",
+  "authorId": "agent"
+}

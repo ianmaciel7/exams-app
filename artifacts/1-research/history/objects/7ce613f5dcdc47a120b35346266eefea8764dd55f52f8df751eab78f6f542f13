@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 9685,
+  "y": 29150,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Analyze progress",
+  "color": "purple",
+  "textAlign": "center",
+  "by": "agent"
+}

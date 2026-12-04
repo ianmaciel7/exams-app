@@ -1,0 +1,11 @@
+{
+  "type": "note",
+  "x": 29020,
+  "y": 32928,
+  "w": 330,
+  "h": 220,
+  "color": "yellow",
+  "size": "body",
+  "tilt": 0,
+  "text": "**Keep context**\nCompare peek, side panel and full-page transitions."
+}

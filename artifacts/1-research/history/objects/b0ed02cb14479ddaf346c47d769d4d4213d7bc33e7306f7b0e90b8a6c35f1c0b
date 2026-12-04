@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 25450,
+  "y": 83758,
+  "size": "large",
+  "color": "ink",
+  "text": "idle",
+  "wrap": 1650,
+  "by": "agent"
+}

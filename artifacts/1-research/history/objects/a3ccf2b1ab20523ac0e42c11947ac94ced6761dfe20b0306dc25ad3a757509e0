@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 4205,
+  "y": 30250,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Define properties",
+  "color": "purple",
+  "textAlign": "center",
+  "by": "agent"
+}

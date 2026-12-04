@@ -1,0 +1,383 @@
+{
+  "archive_commit": "e965636819a475cba81bc0351d2743d12bea4ee8",
+  "files": [
+    [
+      "copied",
+      "docs/UI-MOTION-EVIDENCE.json",
+      "b8040ef3c0bd3be21b9880a9f175c09c152e6586"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/agent-ready-design-system-completeness.json",
+      "7d4cecfa974ca16aff059cc5957ccba0b38554bc"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/agent-ready-design-system-completeness.md",
+      "c7cb171fbf8888e71f2322a2a401d9bdc62d984b"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/ai-native-product-design.json",
+      "24dabd1325ac3d5f991fcff854ded0ae3b77da32"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/ai-native-product-design.md",
+      "96faea53a355e4309f6e31bdc244d45c1990c2eb"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/ai-product-dataviz-and-evidence-coverage-2026-11-26.json",
+      "041e6f9d2f64200edcea54f7ab23d2df89be95bf"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/ai-product-dataviz-and-evidence-coverage-2026-11-26.md",
+      "36a13b9dd8e52b572490056ebe225576e3ed4355"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/ai-product-visual-and-learning-evidence-2026-11-26.json",
+      "de3db1bdd9ff8a2ea3d8e4ad3faa4ff9c00e1363"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/ai-product-visual-and-learning-evidence-2026-11-26.md",
+      "790738ab71ac543370d2cbead1aded89903fbed3"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/assessment-measurement-contract-2026-11-26.md",
+      "edd1c349f7662f6da108d42822f61e29f70de906"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/award-backed-art-direction-2025-2026.json",
+      "f5dc7a44f715fb36326fc4861355553b5eca176e"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/award-backed-art-direction-2025-2026.md",
+      "fa2a236f314f1d9b5fc86d4cf84bcb4259795722"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/behavioral-ux-quality-2026.json",
+      "20ea7644da25f700fd742b839426b6d04c44dbcd"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/behavioral-ux-quality-2026.md",
+      "80bc432d2dc0928ad83d1af4671a8bb3ccf44f06"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/clickup-coverage-audit-2026-11-27.md",
+      "9cb098ee1aad2bde3ce02c932f6d0a989aa43f5d"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/design-foundations-and-state-transitions-2026-11-25.json",
+      "616ceead6bdf6397f8cc43fac8c580f7098a98ff"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/design-foundations-and-state-transitions-2026-11-25.md",
+      "52f90c821ff546699a760dc7bdd8347d02751f80"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/design-system-application-examples-2026-11-27.md",
+      "6ca35e8a211269da496a8904168a6a0a4da21810"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/design-system-practice-2026-11-27.md",
+      "2126028f903ea9d1f53d57d21bdc344a4c17c9b9"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/domain-research-2026-11-26.json",
+      "839553b60f979c4026f375fb12177369abb6c68c"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/domain-research-2026-11-26.md",
+      "25b87b9eb477ba669e8969ac8564359fedb15a7d"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/identity-direction-before-palette-2026-11-29.md",
+      "5e00ef637f1da31a4038dd626d993c580d7aadc3"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/interaction-evidence-lab-2026-11-26.json",
+      "f2f8d38cbf665f3e0e591e32fca3beb0ba97041a"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/interaction-evidence-lab-2026-11-26.md",
+      "3259b678b11d9456b7f5c3df5045f216d4f4a9fc"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/laws-of-ux-2026-11-27.json",
+      "b871397c380e64a2e5993cefcfb4462085d21f73"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/laws-of-ux-2026-11-27.md",
+      "432a6eb68ae40225c49eb114d3a1040d3e8174c5"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/learning-evaluation-contract-2026-11-26.md",
+      "b3698017e1e1056e5c7599159e3dc52f53df43d5"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/oreilly-ux-bibliography-2026-11-27.md",
+      "0bea2e8e8a048085928c5323488e0eff4667ba36"
+    ],
+    [
+      "copied",
+      "docs/references/ui-ux-research-sources/timed-attempt-state-contract-2026-11-26.md",
+      "d7d855b254c3eba82d00b40566495cd337cec79e"
+    ]
+  ],
+  "product_references": [
+    {
+      "title": "Gemini Study Notebooks",
+      "sub": "Adaptive learning | documented flow, not a verified mastery model",
+      "steps": [
+        "Add study sources",
+        "Diagnostic quiz",
+        "Targeted lessons",
+        "Follow-up quizzes",
+        "Topic progress"
+      ],
+      "notes": "Study goals; strengths and focus areas; priority lessons; progress by topic. Research reference only.",
+      "links": [
+        [
+          "Official study notebooks",
+          "https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks/"
+        ],
+        [
+          "Official walkthrough",
+          "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/"
+        ]
+      ]
+    },
+    {
+      "title": "NotebookLM / Gemini Notebook",
+      "sub": "Source-grounded learning | historical and current documented features",
+      "steps": [
+        "Import sources",
+        "Select study material",
+        "Quiz / flashcards",
+        "Review explanations",
+        "Return to sources"
+      ],
+      "notes": "Three-region workspace, mind maps, source selection, citations, study formats. No assumed scoring or availability.",
+      "links": [
+        [
+          "Three-region redesign",
+          "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-new-features-december-2024/"
+        ],
+        [
+          "Mobile flashcards and quizzes",
+          "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-app-quizzes-flashcards/"
+        ],
+        [
+          "Study tools",
+          "https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook/"
+        ]
+      ]
+    },
+    {
+      "title": "RemNote",
+      "sub": "Connected notes + spaced repetition",
+      "steps": [
+        "Write notes",
+        "Create flashcards",
+        "Practice queue",
+        "Review feedback",
+        "Daily progress"
+      ],
+      "notes": "Document-specific and global queues, active study priorities, annotations and daily goals. Compare with Anki.",
+      "links": [
+        [
+          "Flashcard basics",
+          "https://help.remnote.com/en/articles/8663109-flashcard-basics"
+        ],
+        [
+          "Flashcard Home",
+          "https://help.remnote.com/en/articles/7925835-the-flashcard-home"
+        ],
+        [
+          "Spaced repetition",
+          "https://help.remnote.com/en/articles/6022755-getting-started-with-spaced-repetition"
+        ],
+        [
+          "PDFs",
+          "https://help.remnote.com/en/articles/6690972-uploading-pdfs-to-remnote"
+        ]
+      ]
+    },
+    {
+      "title": "Quizlet",
+      "sub": "Study sets and practice modalities",
+      "steps": [
+        "Choose study set",
+        "Flashcards",
+        "Learn",
+        "Practice test",
+        "Review"
+      ],
+      "notes": "Card flip, navigation, sorting by familiarity, question formats. Practice Tests and Test are distinct.",
+      "links": [
+        [
+          "Study modes",
+          "https://help.quizlet.com/hc/en-us/articles/360030841732-Studying-on-Quizlet"
+        ],
+        [
+          "Learn",
+          "https://help.quizlet.com/hc/en-us/articles/360030986971-Studying-with-Learn"
+        ],
+        [
+          "Practice Tests",
+          "https://help.quizlet.com/hc/en-us/articles/25946589648013-Studying-with-Practice-Tests"
+        ]
+      ]
+    },
+    {
+      "title": "Obsidian",
+      "sub": "Knowledge organization | graph, canvas and typed metadata",
+      "steps": [
+        "Create note",
+        "Add properties",
+        "Link notes",
+        "Explore graph",
+        "Arrange canvas"
+      ],
+      "notes": "Local/global graph; filters and groups; note cards, media, connectors and JSON Canvas; typed properties. Compare with Capacities.",
+      "links": [
+        [
+          "Graph view",
+          "https://obsidian.md/help/plugins/graph"
+        ],
+        [
+          "Canvas",
+          "https://obsidian.md/help/plugins/canvas"
+        ],
+        [
+          "Properties",
+          "https://obsidian.md/help/properties"
+        ]
+      ]
+    },
+    {
+      "title": "TEC Concursos",
+      "sub": "Brazilian question platform | documented study flow",
+      "steps": [
+        "Choose content",
+        "Create notebook",
+        "Open question",
+        "Navigate / review",
+        "Analyze progress"
+      ],
+      "notes": "Question notebooks, advanced filters, bookmarks, annotations and answer-sheet navigation. Reference only; not new prototype scope.",
+      "links": [
+        [
+          "Notebook creation",
+          "https://tecconcursos.zendesk.com/hc/pt-br/articles/48232327822491--Tutorial-Como-criar-um-caderno-de-estudos-no-Tec-Concursos"
+        ],
+        [
+          "Tools",
+          "https://tecconcursos.zendesk.com/hc/pt-br/articles/48231250314523-Principais-ferramentas-do-Tec-Concursos"
+        ],
+        [
+          "Official visual tutorial",
+          "https://www.tecconcursos.com.br/tutorial-sistema-questoes"
+        ]
+      ]
+    },
+    {
+      "title": "Learning science and progress",
+      "sub": "Research principles | distinguish evidence from product features",
+      "steps": [
+        "Retrieve",
+        "Check feedback",
+        "Space practice",
+        "Revisit weak areas",
+        "Track progress"
+      ],
+      "notes": "Practice testing and distributed practice have research support. Product dashboards are not validated mastery estimates by themselves. Assessment and timed-attempt contracts remain research.",
+      "links": [
+        [
+          "Dunlosky - Strengthening the Student Toolbox",
+          "https://www.aft.org/ae/fall2013/dunlosky"
+        ],
+        [
+          "Meta-analysis of learning techniques",
+          "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.581216/full"
+        ]
+      ]
+    },
+    {
+      "title": "Notion - Structured knowledge views",
+      "sub": "Official documentation | supplement existing board",
+      "steps": [
+        "Create database",
+        "Define properties",
+        "Create views",
+        "Filter / sort",
+        "Open item page"
+      ],
+      "notes": "Table, gallery and other views, relation/rollup properties, page hierarchy. Do not confuse documented functions with an official UI kit.",
+      "links": [
+        [
+          "Views and filters",
+          "https://www.notion.com/help/views-filters-and-sorts"
+        ],
+        [
+          "Properties",
+          "https://www.notion.com/help/database-properties"
+        ],
+        [
+          "Database introduction",
+          "https://www.notion.com/help/intro-to-databases"
+        ]
+      ]
+    },
+    {
+      "title": "Apple Design Resources",
+      "sub": "Official editable design kits | source access, not yet imported",
+      "steps": [
+        "Select platform",
+        "Open design kit",
+        "Inspect foundations",
+        "Compare components",
+        "Study states"
+      ],
+      "notes": "Official Figma and Sketch resources for Apple platforms; HIG and Icon Composer. Follow resource-specific license; no claim that native frames were imported.",
+      "links": [
+        [
+          "Official design resources",
+          "https://developer.apple.com/design/resources/"
+        ],
+        [
+          "WWDC26 design",
+          "https://developer.apple.com/wwdc26/guides/design/"
+        ],
+        [
+          "Human Interface Guidelines",
+          "https://developer.apple.com/design/human-interface-guidelines/"
+        ]
+      ]
+    }
+  ],
+  "scope": "Research only; no external media copied without verified rights; no product implementation"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 26945,
+  "y": 10098,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Inspect foundations",
+  "color": "green",
+  "textAlign": "center",
+  "by": "agent"
+}

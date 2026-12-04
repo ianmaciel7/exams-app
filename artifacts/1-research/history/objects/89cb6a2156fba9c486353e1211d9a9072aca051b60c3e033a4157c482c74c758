@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 24040,
+  "y": 295,
+  "w": 3320,
+  "h": 1030,
+  "html": "<style>body{margin:28px;color:#242424;background:#fff;font:25px system-ui}h1{font-size:44px;margin:0 0 12px}h2{font-size:30px;margin:20px 0 10px}.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:14px}.sw{height:95px;border:1px solid #bbb;border-radius:8px}b{display:block;font:21px monospace;margin-top:8px}p{line-height:1.35;margin:14px 0}small{font-size:19px;color:#555;overflow-wrap:anywhere}</style><h1>Grok Bot | Foundations</h1><p>Character silhouettes and eyes; identity exploration; stateful motion; typography and exact UI tokens not published in reviewed case study.</p><h2>Publisher illustration</h2><div class=\"grid\"><div><div class=\"sw\" style=\"background:#FDFDFC\"></div><b>#FDFDFC</b></div><div><div class=\"sw\" style=\"background:#0A0A0A\"></div><b>#0A0A0A</b></div><div><div class=\"sw\" style=\"background:#6B6B6B\"></div><b>#6B6B6B</b></div><div><div class=\"sw\" style=\"background:#E3E1E0\"></div><b>#E3E1E0</b></div><div><div class=\"sw\" style=\"background:#00C972\"></div><b>#00C972</b></div><div><div class=\"sw\" style=\"background:#107BFE\"></div><b>#107BFE</b></div><div><div class=\"sw\" style=\"background:#2ED28B\"></div><b>#2ED28B</b></div><div><div class=\"sw\" style=\"background:#9FEAC8\"></div><b>#9FEAC8</b></div></div><small>Observed image pixels | https://x.ai/news/designing-grok-bot</small><p><small>Reference scope: visual evidence, components and interaction states in the adjoining gallery. Not the approved Exams App design system.</small></p>",
+  "by": "agent"
+}

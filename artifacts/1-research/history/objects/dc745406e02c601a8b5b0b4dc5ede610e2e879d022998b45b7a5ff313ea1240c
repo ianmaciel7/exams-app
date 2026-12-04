@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 1365,
+  "y": 30250,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Space practice",
+  "color": "green",
+  "textAlign": "center",
+  "by": "agent"
+}

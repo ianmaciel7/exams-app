@@ -1,0 +1,14 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 4396,
+  "y": 965,
+  "w": 490,
+  "h": 280,
+  "color": "white",
+  "stroke": "ink",
+  "text": "**Page properties and item actions**\nOfficial illustrated documentation\n\nDatabase item as a page, editable properties and context menu.\n\n[Source and context](https://www.notion.com/help/intro-to-databases)",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 1040,
+  "y": 5116,
+  "w": 460,
+  "h": 370,
+  "color": "yellow",
+  "text": "**GrokBotIcon**\nIndependent reference · pending review\n\n☐ Appearance\n☐ Features\n☐ Technologies\n☐ Reuse and license\n\nSource: https://github.com/AntlerPotato/GrokBotIcon",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

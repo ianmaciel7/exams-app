@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 12040,
+  "y": 27190,
+  "size": "large",
+  "wrap": 4800,
+  "text": "[Official source](https://www.notion.com/help/what-is-a-database) | Source image and crop coordinates in provenance.json",
+  "color": "ink",
+  "by": "agent"
+}

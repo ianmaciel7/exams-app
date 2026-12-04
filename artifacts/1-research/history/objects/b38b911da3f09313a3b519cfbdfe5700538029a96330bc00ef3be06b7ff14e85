@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 51060,
+  "y": 36234,
+  "text": "canvas-hero",
+  "size": "body",
+  "color": "ink",
+  "wrap": 3380,
+  "by": "agent"
+}

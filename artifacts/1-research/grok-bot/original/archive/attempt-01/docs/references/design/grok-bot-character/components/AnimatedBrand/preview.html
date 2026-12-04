@@ -1,0 +1,20 @@
+<!-- @dsCard group="Motion" height=520 page -->
+<style>body{margin:0;font-family:var(--ex-font);color:var(--ex-text);font-size:15px}.p{padding:16px;display:grid;gap:12px;max-width:760px}.tag{display:inline-block;font-size:12px;font-weight:600;background:var(--ex-annulled-bg);color:var(--ex-annulled-fg);border-radius:999px;padding:2px 10px}.m{color:var(--ex-text-2);font-size:13px}.box{background:var(--ex-surface-2);border-radius:var(--ex-r-md);padding:12px}.btn{border:0;background:var(--ex-bubble);color:var(--ex-text);border-radius:999px;padding:8px 14px;font:inherit;cursor:pointer}.btn[aria-pressed=true]{background:var(--ex-ink);color:var(--ex-on-ink)}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center}.ch{cursor:pointer}.lab{font-size:12px;color:var(--ex-text-2);text-align:center;min-width:64px}</style>
+<div class="p"><span class="tag">Proposal · not approved</span>
+<h3 style="margin:0">Animated brand identity: procedural characters</h3>
+<p class="m" style="margin:0">Each character has its own seed, random starting phase and weighted action queue (blink, glance, expression, bob, tilt, hop). Gaze follows the pointer with limited reach. Click one to squash and stretch.</p>
+<div class="box"><div class="row" id="big" style="gap:24px"></div><div class="row" id="labs" style="gap:24px;margin-top:4px"></div></div>
+<div class="box"><b>Compact mode (under 48px)</b> <span class="m">no tilt, hop, expressions or double blink; smaller gaze reach</span><div class="row" id="small" style="justify-content:flex-start;margin-top:8px"></div></div>
+<div class="box"><div class="row" style="justify-content:flex-start"><span class="m">Expression:</span><button class="btn" data-e="neutral">Neutral</button><button class="btn" data-e="wide">Wide</button><button class="btn" data-e="squint">Squint</button><button class="btn" data-e="happy">Happy</button><button class="btn" data-e="sleepy">Sleepy</button></div>
+<div class="row" style="justify-content:flex-start;margin-top:8px"><button class="btn" id="off" aria-pressed="false">Simulate off-screen (paused)</button><button class="btn" id="stat" aria-pressed="false">Static (reduced motion)</button></div></div></div>
+<script>
+var COLORS=["#8b5cf6","#3b8cf5","#22c55e","#f97316","#ec4899","#14b8a6"],NAMES=["DATAPREV","PPSA","Exemplo A","Exemplo B","Exemplo C","Exemplo D"],chars=[];
+function mk(host,size,color,seed){var s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("viewBox","0 0 48 48");s.setAttribute("width",size);s.setAttribute("height",size);s.setAttribute("class","ch");
+s.innerHTML="<g class=\"b\"><circle cx=\"24\" cy=\"24\" r=\"21\" fill=\""+color+"\"/><g class=\"ex-look\"><ellipse class=\"ex-eye\" cx=\"18\" cy=\"22\" rx=\"2.8\" ry=\"4\" fill=\"#fff\" transform=\"rotate(-12 18 22)\"/><ellipse class=\"ex-eye\" cx=\"30\" cy=\"21\" rx=\"2.8\" ry=\"4\" fill=\"#fff\" transform=\"rotate(-12 30 21)\"/></g></g>";
+host.appendChild(s);var c=ExamsCharacter.create(s,{seed:seed});s.onclick=function(){c.squash()};chars.push(c);return c}
+COLORS.forEach(function(c,i){mk(big,64,c,"demo-"+NAMES[i]);var l=document.createElement("div");l.className="lab";l.textContent=NAMES[i];labs.appendChild(l)});
+COLORS.slice(0,4).forEach(function(c,i){mk(small,32,c,"compact-"+i)});
+[].forEach.call(document.querySelectorAll("[data-e]"),function(b){b.onclick=function(){chars.forEach(function(c){c.setExpression(b.dataset.e)})}});
+off.onclick=function(){var on=off.getAttribute("aria-pressed")!=="true";off.setAttribute("aria-pressed",on);chars.forEach(function(c){c.visible=!on})};
+stat.onclick=function(){var on=stat.getAttribute("aria-pressed")!=="true";stat.setAttribute("aria-pressed",on);chars.forEach(function(c){c.setStatic(on)})};
+</script>

@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Animated Identity &amp; 5-Layer Behaviour</title>
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #F7F7F7;
+      color: #191919;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      padding: 30px 38px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      height: 1120px;
+      background: #F7F7F7;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      border-bottom: 1px solid #E1E1E1;
+      padding-bottom: 16px;
+    }
+    .eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #0060CC;
+    }
+    h1 {
+      margin: 6px 0 0;
+      font-size: 27px;
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+    }
+    .sub {
+      margin: 6px 0 0;
+      font-size: 13.5px;
+      line-height: 1.48;
+      color: #4A4943;
+      max-width: 720px;
+    }
+    .gate-banner {
+      background: #FFF8EB;
+      border: 1px solid #E5C78B;
+      border-radius: 10px;
+      padding: 12px 16px;
+      max-width: 390px;
+      flex-shrink: 0;
+    }
+    .gate-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #7A4F0B;
+      margin-bottom: 4px;
+    }
+    .gate-text {
+      margin: 0;
+      font-size: 12px;
+      line-height: 1.42;
+      color: #5B3E10;
+    }
+    .layers-section {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .sec-head h2 {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .sec-head span {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: #63625B;
+    }
+    .layers-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .layer-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E0D8;
+      border-radius: 10px;
+      padding: 13px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .layer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .layer-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #161614;
+      background: #EFECE5;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+    .layer-req {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      text-transform: uppercase;
+      color: #5C5B55;
+    }
+    .layer-req.mandatory {
+      color: #1B4D3E;
+      font-weight: 600;
+    }
+    .layer-card h3 {
+      margin: 2px 0 0;
+      font-size: 13px;
+      font-weight: 600;
+      color: #161614;
+    }
+    .layer-card p {
+      margin: 0;
+      font-size: 11.5px;
+      line-height: 1.4;
+      color: #4F4E48;
+    }
+    .matrix-box {
+      background: #FFFFFF;
+      border: 1px solid #DFDDD5;
+      border-radius: 12px;
+      overflow: hidden;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      flex: 1;
+    }
+    thead th {
+      background: #FAF9F6;
+      border-bottom: 1px solid #DFDDD5;
+      padding: 12px 14px;
+      text-align: left;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #5C5B55;
+    }
+    th + th, td + td {
+      border-left: 1px solid #ECEAE3;
+    }
+    tbody tr + tr td {
+      border-top: 1px solid #ECEAE3;
+    }
+    tbody td {
+      padding: 14px;
+      vertical-align: top;
+      font-size: 12px;
+      line-height: 1.44;
+      color: #2B2A26;
+    }
+    .dir-cell {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+    }
+    .mini-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+    }
+    .dir-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #161614;
+    }
+    .motion-name {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: #52514B;
+      margin-top: 2px;
+    }
+    .concept-tag {
+      display: inline-block;
+      margin-top: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      font-weight: 500;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: #F4F2EC;
+      color: #5A4A28;
+      border: 1px solid #E2D9C2;
+    }
+    .keyframe-strip {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .kf {
+      padding: 3px 6px;
+      border-radius: 4px;
+      background: #FAF9F6;
+      border: 1px solid #E5E3DC;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      color: #4D4C46;
+    }
+    .kf-arrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      color: #9A988F;
+    }
+    .invariants-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .inv-card {
+      background: #1B1B19;
+      color: #E7E6E0;
+      border-radius: 10px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .inv-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #A8A79E;
+    }
+    .inv-card h3 {
+      margin: 0;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+    .inv-card p {
+      margin: 0;
+      font-size: 12px;
+      line-height: 1.44;
+      color: #D5D4CD;
+    }
+  </style>
+</helmet>
+<div class="wrap">
+  <div class="header">
+    <div>
+      <div class="eyebrow">Stage 2 · Brand Exploration · Motion &amp; Behavioural Architecture</div>
+      <h1>Animated Identity &amp; 5-Layer Behaviour Matrix</h1>
+      <p class="sub">Mapping how each creative direction expresses behaviour without violating reading serenity. Animation is <strong>optional</strong>, static-first, and strictly confined to UI chrome outside the reading plane.</p>
+    </div>
+    <div class="gate-banner">
+      <div class="gate-title">Conceptual (Block B) · Block D Verification Gate</div>
+      <p class="gate-text">All motion descriptions below are conceptual specifications only. Timing, easing, and felt rhythm cannot be inferred from stills and require live played demos in Block D.</p>
+    </div>
+  </div>
+
+  <div class="layers-section">
+    <div class="sec-head">
+      <h2>5-Layer Identity Separation (Block A Architecture)</h2>
+      <span>Decouples static silhouette from optional motion and interaction</span>
+    </div>
+    <div class="layers-grid">
+      <div class="layer-card">
+        <div class="layer-top">
+          <span class="layer-num">L1</span>
+          <span class="layer-req mandatory">Mandatory</span>
+        </div>
+        <h3>Visual Identity</h3>
+        <p>16–32px static monochrome silhouette. Must remain recognizable with zero color or motion.</p>
+      </div>
+      <div class="layer-card">
+        <div class="layer-top">
+          <span class="layer-num">L2</span>
+          <span class="layer-req">Event-Backed</span>
+        </div>
+        <h3>Semantic State</h3>
+        <p>Reflects real study events only (exam switched, loading, boundary reached) — never fake chatter.</p>
+      </div>
+      <div class="layer-card">
+        <div class="layer-top">
+          <span class="layer-num">L3</span>
+          <span class="layer-req">Optional</span>
+        </div>
+        <h3>Expression / Focus</h3>
+        <p>Subtle geometric orientation or aperture focus, strictly decoupled from base mark geometry.</p>
+      </div>
+      <div class="layer-card">
+        <div class="layer-top">
+          <span class="layer-num">L4</span>
+          <span class="layer-req">Optional</span>
+        </div>
+        <h3>Interaction</h3>
+        <p>Progressive disclosure on deliberate pointer hover or keyboard focus in the sidebar rail.</p>
+      </div>
+      <div class="layer-card">
+        <div class="layer-top">
+          <span class="layer-num">L5</span>
+          <span class="layer-req mandatory">Fallback Req.</span>
+        </div>
+        <h3>Effect &amp; Physics</h3>
+        <p>Measured micro-transitions with instant static swap under <code>prefers-reduced-motion: reduce</code>.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="matrix-box">
+    <table>
+      <colgroup>
+        <col style="width: 230px;">
+        <col style="width: 195px;">
+        <col style="width: 245px;">
+        <col style="width: 230px;">
+        <col style="width: 256px;">
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Direction &amp; Concept</th>
+          <th>Idle / Ambient</th>
+          <th>Active / State Transition</th>
+          <th>Reading Plane &amp; Scope</th>
+          <th>Reduced-Motion &amp; Block D Gate</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <div class="dir-cell">
+              <div class="mini-mark" style="background:#F7F7F7;">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 3H15L20 8V21H5V3Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round"/><path d="M15 3V8H20" fill="none" stroke="#191919" stroke-width="1.8"/><line x1="8.5" y1="16" x2="16.5" y2="16" stroke="#0F81FF" stroke-width="2.1"/></svg>
+              </div>
+              <div>
+                <div class="dir-title" style="font-family:'Newsreader', Georgia, serif;">01 · Folio &amp; Ink</div>
+                <div class="motion-name">Page-Turn / Index-Settle</div>
+                <span class="concept-tag">Conceptual (Block B)</span>
+              </div>
+            </div>
+          </td>
+          <td><strong>Completely still.</strong> Zero ambient loop while reading; behaves like printed paper on a desk.</td>
+          <td>Folded corner crease settles smoothly when switching between DATAPREV 2026 and PPSA 2025; baseline ink rule aligns on index jump.
+            <div class="keyframe-strip">
+              <span class="kf">Rest</span><span class="kf-arrow">-&gt;</span><span class="kf">Crease</span><span class="kf-arrow">-&gt;</span><span class="kf">Settle</span>
+            </div>
+          </td>
+          <td>Confined to sidebar brand header only. Question stem, options, and tables remain 100% static.</td>
+          <td><code>prefers-reduced-motion</code> renders crisp static mark with instant exam swap. <strong>Block D:</strong> test 180ms crease settle vs. static snap.</td>
+        </tr>
+        <tr>
+          <td>
+            <div class="dir-cell">
+              <div class="mini-mark" style="background:#F7F7F7;">
+                <svg viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="3" width="7.5" height="7.5" rx="1" fill="#0F81FF"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1" fill="none" stroke="#191919" stroke-width="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#191919" stroke-width="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1" fill="none" stroke="#191919" stroke-width="2"/></svg>
+              </div>
+              <div>
+                <div class="dir-title" style="font-family:'IBM Plex Sans', sans-serif;">02 · Lattice</div>
+                <div class="motion-name">Coordinate Detent Snap</div>
+                <span class="concept-tag">Conceptual (Block B)</span>
+              </div>
+            </div>
+          </td>
+          <td><strong>Completely still.</strong> Locked to pixel grid; active quadrant holds steady as a calibration datum.</td>
+          <td>Filled datum cell steps cleanly across the 2x2 grid on prev/next question navigation or sidebar drawer toggle, like a mechanical detent.
+            <div class="keyframe-strip">
+              <span class="kf">Cell 1</span><span class="kf-arrow">-&gt;</span><span class="kf">Detent</span><span class="kf-arrow">-&gt;</span><span class="kf">Cell 2</span>
+            </div>
+          </td>
+          <td>Sidebar rail &amp; navigation bar chrome only. Code blocks and exam text never shift or animate.</td>
+          <td><code>prefers-reduced-motion</code> keeps top-left datum permanently anchored. <strong>Block D:</strong> test crisp 120ms stepped detent feel.</td>
+        </tr>
+        <tr>
+          <td>
+            <div class="dir-cell">
+              <div class="mini-mark" style="background:#F7F7F7;">
+                <svg viewBox="0 0 24 24" width="20" height="20"><line x1="3" y1="18" x2="21" y2="18" stroke="#191919" stroke-width="2" stroke-linecap="round"/><path d="M5 18A7 7 0 0 1 19 18" fill="none" stroke="#191919" stroke-width="2"/><circle cx="12" cy="6.5" r="2.2" fill="#0F81FF"/></svg>
+              </div>
+              <div>
+                <div class="dir-title" style="font-family:'Plus Jakarta Sans', sans-serif;">03 · Meridian</div>
+                <div class="motion-name">Orientation Sweep</div>
+                <span class="concept-tag">Conceptual (Block B)</span>
+              </div>
+            </div>
+          </td>
+          <td><strong>Still during study.</strong> Calm horizon holds steady so peripheral vision never detects movement.</td>
+          <td>On exam switch, the zenith dot traces a proposed 220 ms eased arc.
+            <div class="keyframe-strip">
+              <span class="kf">Origin</span><span class="kf-arrow">-&gt;</span><span class="kf">Arc</span><span class="kf-arrow">-&gt;</span><span class="kf">Zenith</span>
+            </div>
+          </td>
+          <td>Header / exam-switch chrome only. Zero motion on reading surface, options, or shared base text.</td>
+          <td><code>prefers-reduced-motion</code> freezes zenith dot at center apex. <strong>Block D:</strong> validate arc duration stays calm and non-decorative.</td>
+        </tr>
+        <tr>
+          <td>
+            <div class="dir-cell">
+              <div class="mini-mark" style="background:#F7F7F7;">
+                <svg viewBox="0 0 24 24" width="20" height="20"><polygon points="8,3 16,3 21,8 21,16 16,21 8,21 3,16 3,8" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round"/><circle cx="13.4" cy="10.6" r="2.7" fill="#0F81FF"/></svg>
+              </div>
+              <div>
+                <div class="dir-title" style="font-family:'Space Grotesk', sans-serif;">04 · Aperture</div>
+                <div class="motion-name">5-Layer State Presence</div>
+                <span class="concept-tag">Conceptual (Block B)</span>
+              </div>
+            </div>
+          </td>
+          <td><strong>Quiet geometric poise.</strong> Centered dot at rest.</td>
+          <td>The frame marks the selected exam. The dot shifts on question navigation. Hover or focus reveals the inner lozenge.
+            <div class="keyframe-strip">
+              <span class="kf">Quiet</span><span class="kf-arrow">-&gt;</span><span class="kf">Focus</span><span class="kf-arrow">-&gt;</span><span class="kf">Lock</span>
+            </div>
+          </td>
+          <td>Sidebar mark slot only. Reading plane remains strictly motion-free and achromatic at all times.</td>
+          <td><code>prefers-reduced-motion</code> switches immediately to a static state, reinforced by text. <strong>Block D:</strong> prove restraint in live demo.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="invariants-grid">
+    <div class="inv-card">
+      <div class="inv-label">Invariant 01</div>
+      <h3>Reading Plane Is Strictly Motion-Free</h3>
+      <p>Question stems, shared base texts, A–E / A–D options, tables, diagrams, and SQL/Java code listings never bounce, parallax, shimmer, or animate during reading.</p>
+    </div>
+    <div class="inv-card">
+      <div class="inv-label">Invariant 02</div>
+      <h3>Real Events Only — Zero Decorative Loops</h3>
+      <p>Every behavioural transition maps to an actual Spec R1–R11 event (exam selection, question navigation, mobile sidebar toggle). No chat-bot banter, no gamified bursts.</p>
+    </div>
+    <div class="inv-card">
+      <div class="inv-label">Invariant 03</div>
+      <h3>Static-First &amp; Accessibility Fallback</h3>
+      <p>Every direction ships a complete static identity under <code>prefers-reduced-motion: reduce</code> and pairs any state indicator with explicit text labels (zero color-only cues).</p>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1240,"height":1120}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

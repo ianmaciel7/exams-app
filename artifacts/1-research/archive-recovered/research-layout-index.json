@@ -1,0 +1,252 @@
+{
+  "groups": [
+    {
+      "lane": "01 | Exam and learning products",
+      "product": "QConcursos",
+      "section_ids": [
+        "e633",
+        "e60",
+        "e198",
+        "e535"
+      ],
+      "x": 0,
+      "y": 1160,
+      "height": 9570
+    },
+    {
+      "lane": "01 | Exam and learning products",
+      "product": "ExamTopics",
+      "section_ids": [
+        "e636",
+        "e228",
+        "e520"
+      ],
+      "x": 0,
+      "y": 11170,
+      "height": 6430
+    },
+    {
+      "lane": "01 | Exam and learning products",
+      "product": "Crucial Exams",
+      "section_ids": [
+        "e645",
+        "e278",
+        "e515"
+      ],
+      "x": 0,
+      "y": 18040,
+      "height": 2650
+    },
+    {
+      "lane": "01 | Exam and learning products",
+      "product": "TEC Concursos",
+      "section_ids": [
+        "e660",
+        "e433"
+      ],
+      "x": 0,
+      "y": 21130,
+      "height": 1300
+    },
+    {
+      "lane": "01 | Exam and learning products",
+      "product": "Anki",
+      "section_ids": [
+        "e642",
+        "e268"
+      ],
+      "x": 0,
+      "y": 22870,
+      "height": 1700
+    },
+    {
+      "lane": "01 | Exam and learning products",
+      "product": "RemNote",
+      "section_ids": [
+        "e648",
+        "e598",
+        "e391"
+      ],
+      "x": 0,
+      "y": 25010,
+      "height": 3960
+    },
+    {
+      "lane": "01 | Exam and learning products",
+      "product": "Quizlet",
+      "section_ids": [
+        "e657",
+        "e405"
+      ],
+      "x": 0,
+      "y": 29410,
+      "height": 1300
+    },
+    {
+      "lane": "01 | Exam and learning products",
+      "product": "Gemini Study Notebooks",
+      "section_ids": [
+        "e663",
+        "e363"
+      ],
+      "x": 0,
+      "y": 31150,
+      "height": 1300
+    },
+    {
+      "lane": "01 | Exam and learning products",
+      "product": "NotebookLM",
+      "section_ids": [
+        "e651",
+        "e593",
+        "e377"
+      ],
+      "x": 0,
+      "y": 32890,
+      "height": 3960
+    },
+    {
+      "lane": "02 | Knowledge and workspace products",
+      "product": "Capacities",
+      "section_ids": [
+        "e624",
+        "e49",
+        "e158",
+        "e302",
+        "e495"
+      ],
+      "x": 11000,
+      "y": 1160,
+      "height": 17470
+    },
+    {
+      "lane": "02 | Knowledge and workspace products",
+      "product": "Readwise Reader",
+      "section_ids": [
+        "e639",
+        "e238",
+        "e544"
+      ],
+      "x": 11000,
+      "y": 19070,
+      "height": 10210
+    },
+    {
+      "lane": "02 | Knowledge and workspace products",
+      "product": "Notion",
+      "section_ids": [
+        "e627",
+        "e38",
+        "e605",
+        "e461"
+      ],
+      "x": 11000,
+      "y": 29720,
+      "height": 3960
+    },
+    {
+      "lane": "02 | Knowledge and workspace products",
+      "product": "Linear",
+      "section_ids": [
+        "e630",
+        "e292",
+        "e531"
+      ],
+      "x": 11000,
+      "y": 34120,
+      "height": 1700
+    },
+    {
+      "lane": "02 | Knowledge and workspace products",
+      "product": "Obsidian",
+      "section_ids": [
+        "e654",
+        "e419"
+      ],
+      "x": 11000,
+      "y": 36260,
+      "height": 1300
+    },
+    {
+      "lane": "03 | Visual design and historical research",
+      "product": "Grok Bot",
+      "section_ids": [
+        "e621",
+        "e610",
+        "e142",
+        "e4"
+      ],
+      "x": 22000,
+      "y": 1160,
+      "height": 8298
+    },
+    {
+      "lane": "03 | Visual design and historical research",
+      "product": "Apple",
+      "section_ids": [
+        "e666",
+        "e475"
+      ],
+      "x": 22000,
+      "y": 9898,
+      "height": 1300
+    },
+    {
+      "lane": "03 | Visual design and historical research",
+      "product": "Exams App / Notes App",
+      "section_ids": [
+        "e320",
+        "e346",
+        "e360",
+        "historical-low-frame",
+        "historical-notes-frame",
+        "e561",
+        "e567"
+      ],
+      "x": 22000,
+      "y": 11638,
+      "height": 12740
+    },
+    {
+      "lane": "03 | Visual design and historical research",
+      "product": "Component and motion references",
+      "section_ids": [
+        "e104",
+        "e116",
+        "e128"
+      ],
+      "x": 22000,
+      "y": 24818,
+      "height": 1400
+    },
+    {
+      "lane": "03 | Visual design and historical research",
+      "product": "Color atlas",
+      "section_ids": [
+        "e579",
+        "e615"
+      ],
+      "x": 22000,
+      "y": 26658,
+      "height": 3600
+    },
+    {
+      "lane": "03 | Visual design and historical research",
+      "product": "Research synthesis",
+      "section_ids": [
+        "e447",
+        "e489",
+        "e71",
+        "e79",
+        "e87",
+        "e91",
+        "e97"
+      ],
+      "x": 22000,
+      "y": 30698,
+      "height": 3160
+    }
+  ],
+  "scope": "reference research only; no feature approval",
+  "source": "existing board sections"
+}

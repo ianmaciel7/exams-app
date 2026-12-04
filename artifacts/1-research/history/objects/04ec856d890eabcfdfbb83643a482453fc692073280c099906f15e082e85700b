@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 16240,
+  "y": 44260,
+  "size": "large",
+  "text": "Light and dark themes",
+  "wrap": 2500,
+  "color": "ink",
+  "by": "agent"
+}

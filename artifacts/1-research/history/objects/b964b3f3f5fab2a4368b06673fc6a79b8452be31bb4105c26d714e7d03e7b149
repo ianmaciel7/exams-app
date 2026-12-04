@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 3625,
+  "y": 31350,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Add study sources",
+  "color": "blue",
+  "textAlign": "center",
+  "by": "agent"
+}

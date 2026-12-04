@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 24040,
+  "y": 8630,
+  "size": "large",
+  "wrap": 3300,
+  "color": "ink",
+  "text": "[Primary source / official documentation](https://developer.apple.com/design/resources/)",
+  "by": "agent"
+}

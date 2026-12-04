@@ -1,0 +1,415 @@
+{
+  "source_commit": "2dd0922f7094f8c7f305fbb733bfa4dd7cc518f7",
+  "source_repo": "historical exams-app bundle",
+  "scope": "local visual research only; no publication or push; historical screenshots not official kits",
+  "items": [
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/01-capacities-workspace-baseline.png",
+      "w": 1280,
+      "h": 720,
+      "blob": "6a3ab1fd758f8149cf5d43fd148bbffed8e54a28",
+      "src": "/_blob/2a0bb6ac662864d35ac0b6fd5528eb70"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/capacities_live_3pane_explorar_grid.png",
+      "w": 1024,
+      "h": 686,
+      "blob": "f199a1ae3bb329815304ede7c3ef59f4adbe90eb",
+      "src": "/_blob/8f4ecf57c47d7ef4552de462c03a371c"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/capacities_live_3pane_local_graph.png",
+      "w": 1024,
+      "h": 686,
+      "blob": "35a1a10bba2005965dde400b63bf4bcbaec992d2",
+      "src": "/_blob/c1c7cf6dac56e06d683a803dca95bdb8"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/capacities_live_collapsed_sidebar.png",
+      "w": 1024,
+      "h": 686,
+      "blob": "6ef2956142f2ef4226acb328f3d734d8d41bd00c",
+      "src": "/_blob/9d443c51824b7e086a5f7c08bc22a6a8"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/capacities_live_new_popover.png",
+      "w": 1024,
+      "h": 686,
+      "blob": "da5dfd592217991d884723ddae2aade28752e455",
+      "src": "/_blob/bc691f1c5369658bace7f38ea8a2b124"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/capacities_live_object_page_anatomy.png",
+      "w": 1024,
+      "h": 686,
+      "blob": "3d061115395ee55738a34ae7c0e1d76a0f163125",
+      "src": "/_blob/e2206689b7dc5f8b97a63c9915a0edb6"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/capacities_live_right_panel_related.png",
+      "w": 1024,
+      "h": 853,
+      "blob": "e0596cb14c8dfb005b8221bcb0d2ddd2dcfb866c",
+      "src": "/_blob/b6504a6648a5d7d939c505891be65f8e"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/capacities_live_right_panel_tab_overflow.png",
+      "w": 1024,
+      "h": 853,
+      "blob": "856fb35c8302b1059b92bb8e3ccf46007240c41d",
+      "src": "/_blob/46ddb9a44dfed428fbb89cd63ef7a278"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/capacities_live_type_context_menu.png",
+      "w": 1024,
+      "h": 686,
+      "blob": "99940667189bc991cd7fda6ae84b51a8ab31b42d",
+      "src": "/_blob/fbee1b56c937bfa75fa77944b8ea1bc0"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/capacities_live_type_dashboard_gallery.png",
+      "w": 1024,
+      "h": 686,
+      "blob": "92dc60cf97a91fb12129112f8034a14b546cff79",
+      "src": "/_blob/21dc7c85d42e5e097f8a3dbc1aa174d9"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-layout-open.png",
+      "w": 235,
+      "h": 245,
+      "blob": "fe655a5cd2037c271112d73f0a7fe234e8900aea",
+      "src": "/_blob/dc3b13bdb35b96a77a301a18580128c3"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-mobile-390-header-closed.png",
+      "w": 390,
+      "h": 170,
+      "blob": "095acb6dbd55626f627792ac9cb356771d3aa50a",
+      "src": "/_blob/d8e628570e694f17f1117b02733dd610"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-new-disclosure-open.png",
+      "w": 214,
+      "h": 132,
+      "blob": "ce38d0a987423a5ad4573cc8435d4b6a56204be2",
+      "src": "/_blob/0204586d07e62c4fc4fc6994cc1322b5"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-overflow-open.png",
+      "w": 274,
+      "h": 258,
+      "blob": "76330388c019322cd45edb1e1968c7855127a3d1",
+      "src": "/_blob/f70d6eb6958b4483fae62c9cf1e1f98e"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-primary-nav-idle.png",
+      "w": 288,
+      "h": 175,
+      "blob": "49ca2ba1a100f36ae8f96645a496c9722935725b",
+      "src": "/_blob/b77eb1209d7d633f75bf06bd3cc79a12"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-sidepanel-menu-open.png",
+      "w": 261,
+      "h": 79,
+      "blob": "132f4ce5280749cbe3bf2d76713716c924b39222",
+      "src": "/_blob/dfb7309c5c2a597b0704d7175bfc9d76"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-sort-open.png",
+      "w": 227,
+      "h": 48,
+      "blob": "f269fa7642832d5538bed48aa9f01e940a231a71",
+      "src": "/_blob/457ad95fc71253027a8c1b7ab1651716"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/reference-trash-surface-header.png",
+      "w": 351,
+      "h": 81,
+      "blob": "d041b1249ed9b456aa6559a3abeac5b0d13b2709",
+      "src": "/_blob/5b7c69427ef2ca635d4736b32a6b726c"
+    },
+    {
+      "prod": "capacities",
+      "path": "docs/Documentos/02-referencias/capacities/imagens/recuperadas/side-tab-hint-dark.webp",
+      "w": 413,
+      "h": 207,
+      "blob": "c01f197d2fe7c9864d42a59a633803d32ce8d6ac",
+      "src": "/_blob/feaf130a087bc1cb0a04477a4af8f49f"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_alternative_scissors_struck.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "8c2790c45bb88ea16814cfd6feacb17137743686",
+      "src": "/_blob/93bfe25e881e51beb2c47a39b015ced6"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_configuracoes_questoes_drawer.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "a9e0496e276b3f12cf3444b9cbf0485133cc7d78",
+      "src": "/_blob/e44b428a7faa82529e6ff1e30e7467d8"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_criar_simulado_config_modal.png",
+      "w": 1024,
+      "h": 640,
+      "blob": "0943bb44ca13072bc599b2d456ca479cc3c11d65",
+      "src": "/_blob/0b8ce5898cb43853bb780340ddf4ee04"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_dock_cronometro_open.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "b2566653b064f1be95e71508b9c8a4347402a1d8",
+      "src": "/_blob/885478c866f2415f83d68914a88847c5"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_dock_folha_respostas.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "84081c49cdef8dba5d90fca9fbec90ca0dc2e5d0",
+      "src": "/_blob/e7a3af353bc3ec7b7ad2380cc0c0fb67"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_dock_fonte_aa_active.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "ab6eba231020d4e690090f90261f879dce8039b2",
+      "src": "/_blob/1f0dea729dca9d8e179287c5b485c85e"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_dock_marcatexto_open.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "459a8830ccfe45444e1f11f68fe25af6a24dc76f",
+      "src": "/_blob/d87bac25bc9feda78a0e470280187989"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_dock_modo_foco.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "4086fbbd9f627a0ed141770c1a7c234d2fef58ef",
+      "src": "/_blob/6bb153632729942d72c76bd057b34a9f"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_dock_resumos_paywall_modal.png",
+      "w": 1024,
+      "h": 640,
+      "blob": "95beaf523adafb1ffa322abe7b5d256a30c5fecf",
+      "src": "/_blob/4358b836495b3c018810761945656896"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_filter_assunto_open.png",
+      "w": 1024,
+      "h": 640,
+      "blob": "1c0a410e6217d6f80792e50eca67badb7223f89d",
+      "src": "/_blob/0e1e7e3fd738e41c7cac287c21237364"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_filter_banca_open.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "9c8c59c0c278aa577d5f8d84a3e1e08575b1f0f3",
+      "src": "/_blob/e78384c348296697ee3ab4cf3f7743f1"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_filter_disciplina_open.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "0232b9b940dc781ca28b1c03462e5ea849e6ceb5",
+      "src": "/_blob/87ddcc091414d1383b21f8fc05e21108"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_highlighter_applied.png",
+      "w": 1024,
+      "h": 640,
+      "blob": "fb2669993dc2598bd062634d56f3cd59e021da16",
+      "src": "/_blob/f1dda7d3c63ccc4c7bd6361d16986bb0"
+    },
+    {
+      "prod": "qconcursos",
+      "path": "docs/Documentos/02-referencias/qconcursos/imagens/recuperadas/qconcursos_live_filter_builder_top.png",
+      "w": 1024,
+      "h": 853,
+      "blob": "be0ce95ad69a470b00992714dfcae731e50c2320",
+      "src": "/_blob/aed4e0e463c963b58436e08eb270485e"
+    },
+    {
+      "prod": "examtopics",
+      "path": "docs/Documentos/02-referencias/examtopics/imagens/recuperadas/examtopics_az104_header_and_overview.png",
+      "w": 1024,
+      "h": 640,
+      "blob": "41e19e54c9bdf58da0453493e48ff769a00593d0",
+      "src": "/_blob/613f0acdf5d174fe3f0f69c3af655b85"
+    },
+    {
+      "prod": "examtopics",
+      "path": "docs/Documentos/02-referencias/examtopics/imagens/recuperadas/examtopics_az104_pagination_and_footer.png",
+      "w": 1024,
+      "h": 640,
+      "blob": "036e2560dfe4dfc5f5090fdbcc1164295b29418a",
+      "src": "/_blob/3d670b86a176d8d1e708054906863277"
+    },
+    {
+      "prod": "examtopics",
+      "path": "docs/Documentos/02-referencias/examtopics/imagens/recuperadas/examtopics_az104_question_card.png",
+      "w": 1024,
+      "h": 640,
+      "blob": "0441e4877a8de24f9072420da243a6bd8d8620d4",
+      "src": "/_blob/1487ab9bf0e5e8ead21908da2f885c85"
+    },
+    {
+      "prod": "examtopics",
+      "path": "docs/Documentos/02-referencias/examtopics/imagens/recuperadas/examtopics_az104_solution_reveal.png",
+      "w": 1024,
+      "h": 640,
+      "blob": "501259ad9173549342dfde307c3f79ab5932c147",
+      "src": "/_blob/7e315a441f340937a7c3e31a5c03f24c"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_3pane_reading.png",
+      "w": 1024,
+      "h": 640,
+      "blob": "fa6fe40c9afc658ca4e8f35a3b39b809c4f2f3e1",
+      "src": "/_blob/1de5e5d910430c6010a72a0835111206"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_appearance_menu.png",
+      "w": 1024,
+      "h": 640,
+      "blob": "782a99ae8b13f11a6c2223a8ee545401e19ea949",
+      "src": "/_blob/09fa730180ba12bb553204ce88afc4f7"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_command_palette_help.png",
+      "w": 1024,
+      "h": 640,
+      "blob": "234c6a5775e692f8ece1a13275bfd4c4a94d396b",
+      "src": "/_blob/ee94f5bf7f3091b64dc3cfc430c53304"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_doc2_highlight_add_note.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "03988b32a6af98ecd8fa8c897560816049138f05",
+      "src": "/_blob/13adf3e59e9960c4291b5d5ffe28bb24"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_doc2_highlight_more_dropdown.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "9fe7bc1775ccdea4947d2ce99244651292dcc1eb",
+      "src": "/_blob/5c9f2aab8e60d872c9e9182ce7a697af"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_doc2_highlight_popover.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "02c06f476a4a5987aec76f2121da7694e1e5df06",
+      "src": "/_blob/4e37c27e0abf310fbd861e9e633af3af"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_doc2_highlight_tag_picker.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "29154cd2c830e3cc433b0a50cd90a86438a50913",
+      "src": "/_blob/162377af2e275df3084c39201185eedb"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_doc2_left_panel.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "b954c9387670f56b70cf810239c50072da6e2932",
+      "src": "/_blob/e11210035540e5b7fd9653c7fc16d9ca"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_doc2_loaded.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "337e00c2ac464a61b22a51a636dede39097a6994",
+      "src": "/_blob/9da9e1d9021999e9487c2432e13ef92e"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_doc2_more_menu.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "b57efa3cb31a14e918a0eb724bc81551d62b3a0d",
+      "src": "/_blob/ae25d51f813f88d4d6b61a33e56e992c"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_doc2_text_selected_popover.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "71148915a6737bb5f4254f657aa72f88092402b6",
+      "src": "/_blob/0dd3c1b70d2a27290721e08386485c8a"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_doc2_tts_player.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "94448ee05ac07188667834706077352765cf34ea",
+      "src": "/_blob/3e00ba1ae7f7cfc17416ad0724c24344"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_doc2_tts_speeds.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "03d7e4bf88acfddbb307a1cfb90dd31a7aa0e193",
+      "src": "/_blob/65c79ba799b76cf70b05e237a661a6ca"
+    },
+    {
+      "prod": "readwise-reader",
+      "path": "docs/Documentos/02-referencias/readwise-reader/imagens/recuperadas/readwise_reader_doc2_tts_voices.png",
+      "w": 1024,
+      "h": 717,
+      "blob": "36574897af08521fc58a926e3370751e923a07ae",
+      "src": "/_blob/ba1a63478812f883abd36a1a97058cfc"
+    }
+  ]
+}

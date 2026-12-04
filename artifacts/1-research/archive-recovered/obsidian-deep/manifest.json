@@ -1,0 +1,1494 @@
+{
+  "repos": {
+    "help": {
+      "repo": "obsidian-help",
+      "sha": "dfcde45808a911f65e64de4337eb9d479a8d51bc"
+    },
+    "developer": {
+      "repo": "obsidian-developer-docs",
+      "sha": "663ebfc61060c22e85e0af12e681f63aa74b99bd"
+    }
+  },
+  "docs": [
+    {
+      "kind": "help",
+      "path": "en/Bases/Bases syntax.md",
+      "file": "help\\en\\Bases\\Bases syntax.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Bases%20syntax.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Bases%20syntax.md",
+      "sha256": "bacb5c96516390c9f200f607037003da97f8cf4152b2959cbad0e29dfba8c152",
+      "size_bytes": 18390
+    },
+    {
+      "kind": "help",
+      "path": "en/Bases/Create a base.md",
+      "file": "help\\en\\Bases\\Create a base.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Create%20a%20base.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Create%20a%20base.md",
+      "sha256": "47ff0babc48ca4aebbca0b9aaf2b47e85ef88d493e9d3ad13754fba01f82111b",
+      "size_bytes": 1092
+    },
+    {
+      "kind": "help",
+      "path": "en/Bases/Formulas.md",
+      "file": "help\\en\\Bases\\Formulas.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Formulas.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Formulas.md",
+      "sha256": "414637e862fb1767a76759b0d952b96f4de370e24fc87c510cbc5eafbd7000b6",
+      "size_bytes": 7262
+    },
+    {
+      "kind": "help",
+      "path": "en/Bases/Functions.md",
+      "file": "help\\en\\Bases\\Functions.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Functions.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Functions.md",
+      "sha256": "76f69464ce96a359fcc81a7806f68f555705d6f8e75c023183851d5b4651f14c",
+      "size_bytes": 19144
+    },
+    {
+      "kind": "help",
+      "path": "en/Bases/Introduction to Bases.md",
+      "file": "help\\en\\Bases\\Introduction to Bases.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Introduction%20to%20Bases.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Introduction%20to%20Bases.md",
+      "sha256": "e6da456c090f943781198012497ab179bb95928c051aa1748eebd56cb591953f",
+      "size_bytes": 2030
+    },
+    {
+      "kind": "help",
+      "path": "en/Bases/Layouts/Cards view.md",
+      "file": "help\\en\\Bases\\Layouts\\Cards view.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Layouts/Cards%20view.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Layouts/Cards%20view.md",
+      "sha256": "14369cb49d9f1dee8e586e94855da5bcd48ac52e2bb1a42fbcfbf4c2d7330908",
+      "size_bytes": 1352
+    },
+    {
+      "kind": "help",
+      "path": "en/Bases/Layouts/Kanban view.md",
+      "file": "help\\en\\Bases\\Layouts\\Kanban view.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Layouts/Kanban%20view.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Layouts/Kanban%20view.md",
+      "sha256": "bf0779d1fd86760ae599107668a68692e9532cad08c635606d8ee4657cf5b541",
+      "size_bytes": 2668
+    },
+    {
+      "kind": "help",
+      "path": "en/Bases/Layouts/List view.md",
+      "file": "help\\en\\Bases\\Layouts\\List view.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Layouts/List%20view.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Layouts/List%20view.md",
+      "sha256": "466d3157480948e4fc310cf2b005688cdc2fe4d6889094f30586a5358ce26830",
+      "size_bytes": 1005
+    },
+    {
+      "kind": "help",
+      "path": "en/Bases/Layouts/Map view.md",
+      "file": "help\\en\\Bases\\Layouts\\Map view.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Layouts/Map%20view.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Layouts/Map%20view.md",
+      "sha256": "631101c8fceae2854bad0416aa816df5b21c82b7e949435fda0ab64aeefb0314",
+      "size_bytes": 6013
+    },
+    {
+      "kind": "help",
+      "path": "en/Bases/Layouts/Table view.md",
+      "file": "help\\en\\Bases\\Layouts\\Table view.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Layouts/Table%20view.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Layouts/Table%20view.md",
+      "sha256": "4fd012f8979649a92b11c122eb41f36901fa28992154877c19fcd24a72f48c94",
+      "size_bytes": 5889
+    },
+    {
+      "kind": "help",
+      "path": "en/Bases/Views.md",
+      "file": "help\\en\\Bases\\Views.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Views.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Bases/Views.md",
+      "sha256": "0cbc2e02315c98a0952ee9d295872550f44033bccabfb82822a428ac28ef044f",
+      "size_bytes": 8565
+    },
+    {
+      "kind": "help",
+      "path": "en/Editing and formatting/Basic formatting syntax.md",
+      "file": "help\\en\\Editing and formatting\\Basic formatting syntax.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Editing%20and%20formatting/Basic%20formatting%20syntax.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Editing%20and%20formatting/Basic%20formatting%20syntax.md",
+      "sha256": "38db5d30f637adfcbe212fd8b5616412b93bd8c0387845e5ff5355f5195235bd",
+      "size_bytes": 16149
+    },
+    {
+      "kind": "help",
+      "path": "en/Editing and formatting/Properties.md",
+      "file": "help\\en\\Editing and formatting\\Properties.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Editing%20and%20formatting/Properties.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Editing%20and%20formatting/Properties.md",
+      "sha256": "75c85e422f5e2b17c9c8fe9125b6c9b4159fd6635cefbbef6b72c3272b623db6",
+      "size_bytes": 10453
+    },
+    {
+      "kind": "help",
+      "path": "en/Extending Obsidian/CSS snippets.md",
+      "file": "help\\en\\Extending Obsidian\\CSS snippets.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Extending%20Obsidian/CSS%20snippets.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Extending%20Obsidian/CSS%20snippets.md",
+      "sha256": "76f06be1182f2381ba0df6c0aa9ce444fbd71241f1303b28a7e4c4fe2e47a018",
+      "size_bytes": 4593
+    },
+    {
+      "kind": "help",
+      "path": "en/Extending Obsidian/Community plugins.md",
+      "file": "help\\en\\Extending Obsidian\\Community plugins.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Extending%20Obsidian/Community%20plugins.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Extending%20Obsidian/Community%20plugins.md",
+      "sha256": "7093086daa5a14a814307b113f435eff2a80e90e836a728fec681e33c236e9a1",
+      "size_bytes": 3632
+    },
+    {
+      "kind": "help",
+      "path": "en/Extending Obsidian/Themes.md",
+      "file": "help\\en\\Extending Obsidian\\Themes.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Extending%20Obsidian/Themes.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Extending%20Obsidian/Themes.md",
+      "sha256": "6eebd565dc60b01a4354e7c4054da6cbc344d330580fd136ee8546746541c937",
+      "size_bytes": 1719
+    },
+    {
+      "kind": "help",
+      "path": "en/Getting started/Mobile app.md",
+      "file": "help\\en\\Getting started\\Mobile app.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Getting%20started/Mobile%20app.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Getting%20started/Mobile%20app.md",
+      "sha256": "05446e93744e037dc9248072c3fa02177adb8976af5de7fc8b8ed4c60aab20be",
+      "size_bytes": 3841
+    },
+    {
+      "kind": "help",
+      "path": "en/Linking notes and files/Aliases.md",
+      "file": "help\\en\\Linking notes and files\\Aliases.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Linking%20notes%20and%20files/Aliases.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Linking%20notes%20and%20files/Aliases.md",
+      "sha256": "c108b0e8d90888a49ea34092b2d2dc375fb027d2b7599268b20fe48283470909",
+      "size_bytes": 1777
+    },
+    {
+      "kind": "help",
+      "path": "en/Linking notes and files/Embed files.md",
+      "file": "help\\en\\Linking notes and files\\Embed files.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Linking%20notes%20and%20files/Embed%20files.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Linking%20notes%20and%20files/Embed%20files.md",
+      "sha256": "5757a6269949f507f3b5f1605ab9bfe81f247738d5b44c3bf096efc6215fbc54",
+      "size_bytes": 3125
+    },
+    {
+      "kind": "help",
+      "path": "en/Linking notes and files/Internal links.md",
+      "file": "help\\en\\Linking notes and files\\Internal links.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Linking%20notes%20and%20files/Internal%20links.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Linking%20notes%20and%20files/Internal%20links.md",
+      "sha256": "0256da27a66e45d1d8daeaae3249c0bd502429965a46af951ef5c6cd1b3ff891",
+      "size_bytes": 9009
+    },
+    {
+      "kind": "help",
+      "path": "en/Linking notes and files/PDFs.md",
+      "file": "help\\en\\Linking notes and files\\PDFs.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Linking%20notes%20and%20files/PDFs.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Linking%20notes%20and%20files/PDFs.md",
+      "sha256": "6b3a56175de9f4f32ca3075cedc97d68b95ad4ade486f7ed5bd302dca5ab78a9",
+      "size_bytes": 5846
+    },
+    {
+      "kind": "help",
+      "path": "en/Obsidian Web Clipper/Templates.md",
+      "file": "help\\en\\Obsidian Web Clipper\\Templates.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Obsidian%20Web%20Clipper/Templates.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Obsidian%20Web%20Clipper/Templates.md",
+      "sha256": "23ed16dea66b82927024711c0f3223a3fdabe85da71cf314c182607480e3a063",
+      "size_bytes": 3744
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Backlinks.md",
+      "file": "help\\en\\Plugins\\Backlinks.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Backlinks.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Backlinks.md",
+      "sha256": "d6f71bc20352f1af0338cad780095d0c32c65af6bfffd0065f315b3a8685d928",
+      "size_bytes": 3045
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Bookmarks.md",
+      "file": "help\\en\\Plugins\\Bookmarks.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Bookmarks.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Bookmarks.md",
+      "sha256": "230e8848ab27b4c8af1c710319f53f83940c601d7e6b2e71b27241ca4f729da6",
+      "size_bytes": 3955
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Canvas.md",
+      "file": "help\\en\\Plugins\\Canvas.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Canvas.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Canvas.md",
+      "sha256": "090e2c0e69cfb1c9147171e5f52178f269d7f191b2020ab858be04cf564a2f94",
+      "size_bytes": 17335
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Command palette.md",
+      "file": "help\\en\\Plugins\\Command palette.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Command%20palette.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Command%20palette.md",
+      "sha256": "ea73d9ea05ad2b431adf61b192d12128b985286de12dd72d51ed60a4566cd4a5",
+      "size_bytes": 1694
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Core plugins.md",
+      "file": "help\\en\\Plugins\\Core plugins.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Core%20plugins.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Core%20plugins.md",
+      "sha256": "d9d06a9f8d344d0f19da90ab16953db55ad88c301703daea56ef9daa36951e0f",
+      "size_bytes": 3261
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Daily notes.md",
+      "file": "help\\en\\Plugins\\Daily notes.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Daily%20notes.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Daily%20notes.md",
+      "sha256": "cc8892e0443faafa1a12412fc3d96891fd8cd9d2075814378ddca17021eb15bc",
+      "size_bytes": 2249
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/File explorer.md",
+      "file": "help\\en\\Plugins\\File explorer.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/File%20explorer.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/File%20explorer.md",
+      "sha256": "d0d70aebc6539f0fae3fd6be263f977c0eb798ebf420fcb815abbf4e69f90abb",
+      "size_bytes": 6489
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/File recovery.md",
+      "file": "help\\en\\Plugins\\File recovery.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/File%20recovery.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/File%20recovery.md",
+      "sha256": "57ae93fa2bd4d0729663d61367a3c7a3fa9c424fa275166f579b081d6d1aeefd",
+      "size_bytes": 3486
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Graph view.md",
+      "file": "help\\en\\Plugins\\Graph view.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Graph%20view.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Graph%20view.md",
+      "sha256": "b6e2ea91d67b4cbdd09f45c42dfa97547614bc51ace09761fa7df4fd19e0161c",
+      "size_bytes": 4001
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Outgoing links.md",
+      "file": "help\\en\\Plugins\\Outgoing links.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Outgoing%20links.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Outgoing%20links.md",
+      "sha256": "eb19e4331f43b70b2f33c35cd8e8ea6ea73b8f2e7f37c5f185068fa0e315ae07",
+      "size_bytes": 1444
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Outline.md",
+      "file": "help\\en\\Plugins\\Outline.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Outline.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Outline.md",
+      "sha256": "ac779b3ebc6ad8861a4fc2fb420daf1ca1232d9121b39e104b81454e235919bd",
+      "size_bytes": 282
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Page preview.md",
+      "file": "help\\en\\Plugins\\Page preview.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Page%20preview.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Page%20preview.md",
+      "sha256": "06e580bf7034d979e414ae5d9079a8a00a2854bdc33f8ca779657602786d0c27",
+      "size_bytes": 703
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Properties view.md",
+      "file": "help\\en\\Plugins\\Properties view.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Properties%20view.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Properties%20view.md",
+      "sha256": "61f6a209a4f8c4c50e18e7209355c227f1368973da91ec649faf5d744c02ed65",
+      "size_bytes": 780
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Quick switcher.md",
+      "file": "help\\en\\Plugins\\Quick switcher.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Quick%20switcher.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Quick%20switcher.md",
+      "sha256": "4f30e487954b0f751d6d3fa507d5f4df849e7fc3c07db0e274b30a74f980699a",
+      "size_bytes": 1605
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Search.md",
+      "file": "help\\en\\Plugins\\Search.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Search.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Search.md",
+      "sha256": "1d7cd531ea24dff744f3a307daea7aa236bb756ff0320f4c7bfe4b1aef82cdfa",
+      "size_bytes": 12207
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Templates.md",
+      "file": "help\\en\\Plugins\\Templates.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Templates.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Templates.md",
+      "sha256": "6fec28dd49714ea11a6592aba9b8531dbfc17260c8dd8478a17879ce4b116fb7",
+      "size_bytes": 3908
+    },
+    {
+      "kind": "help",
+      "path": "en/Plugins/Workspaces.md",
+      "file": "help\\en\\Plugins\\Workspaces.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Workspaces.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Plugins/Workspaces.md",
+      "sha256": "c97470228e659f246b16681dd30472ed0010e0373a41c20571828516c78f53ee",
+      "size_bytes": 1208
+    },
+    {
+      "kind": "help",
+      "path": "en/User interface/Appearance.md",
+      "file": "help\\en\\User interface\\Appearance.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Appearance.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Appearance.md",
+      "sha256": "2f0f2a5a53dfbd4706d8d842b4103e3c084720e55e739b8703edc98bf4d954cf",
+      "size_bytes": 2187
+    },
+    {
+      "kind": "help",
+      "path": "en/User interface/Drag and drop.md",
+      "file": "help\\en\\User interface\\Drag and drop.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Drag%20and%20drop.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Drag%20and%20drop.md",
+      "sha256": "10ea1871a65dcdcf3bcb1150863763bd011341c87156b59a44e2136025442d9d",
+      "size_bytes": 1603
+    },
+    {
+      "kind": "help",
+      "path": "en/User interface/Hotkeys.md",
+      "file": "help\\en\\User interface\\Hotkeys.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Hotkeys.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Hotkeys.md",
+      "sha256": "9669b61322a5ed72a8cc9591526f9211ab7bae16962ba7303f90cdbec40e1ba5",
+      "size_bytes": 1883
+    },
+    {
+      "kind": "help",
+      "path": "en/User interface/Language settings.md",
+      "file": "help\\en\\User interface\\Language settings.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Language%20settings.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Language%20settings.md",
+      "sha256": "3b23db4b7f66730bb76c85176e533a459a7dc69cdb6828aaa1df03520cacc90b",
+      "size_bytes": 489
+    },
+    {
+      "kind": "help",
+      "path": "en/User interface/More options menu.md",
+      "file": "help\\en\\User interface\\More options menu.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/More%20options%20menu.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/More%20options%20menu.md",
+      "sha256": "e34f9cc788642ea187ae318914d0b464bf13a320650fa787b298390fac31fd26",
+      "size_bytes": 4208
+    },
+    {
+      "kind": "help",
+      "path": "en/User interface/Pop-out windows.md",
+      "file": "help\\en\\User interface\\Pop-out windows.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Pop-out%20windows.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Pop-out%20windows.md",
+      "sha256": "df128eb34fe246415579492d26d689776b6cebebd29d8e65854a3a9b9c573352",
+      "size_bytes": 1350
+    },
+    {
+      "kind": "help",
+      "path": "en/User interface/Ribbon.md",
+      "file": "help\\en\\User interface\\Ribbon.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Ribbon.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Ribbon.md",
+      "sha256": "90a1bff9cad1ed2c2bbdb841bcc9fea97a405a00c4429ca64bc7e26a9762a27e",
+      "size_bytes": 3645
+    },
+    {
+      "kind": "help",
+      "path": "en/User interface/Settings.md",
+      "file": "help\\en\\User interface\\Settings.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Settings.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Settings.md",
+      "sha256": "ebaaa4b9bbdb2decf59b84b949874ec9727b44b2b6d81c0de7f7bc1d2ff4a3d0",
+      "size_bytes": 15502
+    },
+    {
+      "kind": "help",
+      "path": "en/User interface/Sidebar.md",
+      "file": "help\\en\\User interface\\Sidebar.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Sidebar.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Sidebar.md",
+      "sha256": "8484681603763e05598f6b2d457e0319193809f417ac46394f129611d3787ada",
+      "size_bytes": 3898
+    },
+    {
+      "kind": "help",
+      "path": "en/User interface/Status bar.md",
+      "file": "help\\en\\User interface\\Status bar.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Status%20bar.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Status%20bar.md",
+      "sha256": "d4e69a1fd8f47a06590b6333e39c9980a7f9c2cc87019f8e2487cf5a69de58fa",
+      "size_bytes": 978
+    },
+    {
+      "kind": "help",
+      "path": "en/User interface/Tabs.md",
+      "file": "help\\en\\User interface\\Tabs.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Tabs.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Tabs.md",
+      "sha256": "1b79b32f48a04ade5aa04e9eb515a6ae45afa7f61d70eda9704c9ff6cb6a8fe5",
+      "size_bytes": 4893
+    },
+    {
+      "kind": "help",
+      "path": "en/User interface/Workspace.md",
+      "file": "help\\en\\User interface\\Workspace.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Workspace.md",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/User%20interface/Workspace.md",
+      "sha256": "d544c734e6df8c74f330c1b7751d84bf62ddd15ea693a228f516a70a5012baa6",
+      "size_bytes": 1510
+    },
+    {
+      "kind": "developer",
+      "path": "LICENSE",
+      "file": "developer\\LICENSE",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/LICENSE",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/LICENSE",
+      "sha256": "7b51eac3e786118e59ff13d51a8988843632e4b3537bdb4859d2bc11724f3f3f",
+      "size_bytes": 991
+    },
+    {
+      "kind": "developer",
+      "path": "en/Plugins/Getting started/Build a plugin.md",
+      "file": "developer\\en\\Plugins\\Getting started\\Build a plugin.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Plugins/Getting%20started/Build%20a%20plugin.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Plugins/Getting%20started/Build%20a%20plugin.md",
+      "sha256": "a10d5efd4cec34f748143f7dff893ea01c65f5df7b8cb25ee87053c2b58ffc94",
+      "size_bytes": 5276
+    },
+    {
+      "kind": "developer",
+      "path": "en/Plugins/User interface/HTML elements.md",
+      "file": "developer\\en\\Plugins\\User interface\\HTML elements.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Plugins/User%20interface/HTML%20elements.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Plugins/User%20interface/HTML%20elements.md",
+      "sha256": "4bcec4b5e5036253040013ee086e4d508e31a4032fc0e7cf85f4c0489ba32b9d",
+      "size_bytes": 2418
+    },
+    {
+      "kind": "developer",
+      "path": "en/Plugins/User interface/Icons.md",
+      "file": "developer\\en\\Plugins\\User interface\\Icons.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Plugins/User%20interface/Icons.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Plugins/User%20interface/Icons.md",
+      "sha256": "54f6e0dbafec3836e5facc81eb556877632cc3c3680cb03cbbde4fe8775b694f",
+      "size_bytes": 2538
+    },
+    {
+      "kind": "developer",
+      "path": "en/Plugins/User interface/Settings.md",
+      "file": "developer\\en\\Plugins\\User interface\\Settings.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Plugins/User%20interface/Settings.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Plugins/User%20interface/Settings.md",
+      "sha256": "35246416a908e77c0e1e8d9fd988c9ff8c6a784e5b9fbaef90ae5b90b4e113a5",
+      "size_bytes": 39025
+    },
+    {
+      "kind": "developer",
+      "path": "en/Plugins/User interface/Views.md",
+      "file": "developer\\en\\Plugins\\User interface\\Views.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Plugins/User%20interface/Views.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Plugins/User%20interface/Views.md",
+      "sha256": "fba59182b94d3954f08418477dd21fc25212e6abf5be6a595141f78447b5783d",
+      "size_bytes": 3274
+    },
+    {
+      "kind": "developer",
+      "path": "en/Plugins/User interface/Workspace.md",
+      "file": "developer\\en\\Plugins\\User interface\\Workspace.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Plugins/User%20interface/Workspace.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Plugins/User%20interface/Workspace.md",
+      "sha256": "398ce20cdd04367bd3d46525570c90d3f3897d5f141f5c0f8b2d24301d2c9ada",
+      "size_bytes": 5331
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/About styling.md",
+      "file": "developer\\en\\Reference\\CSS variables\\About styling.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/About%20styling.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/About%20styling.md",
+      "sha256": "61a6b83c3d16cac4dfc02967ec47d411ee1aa11dd4ece32d4830d431d1b23670",
+      "size_bytes": 1180
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/CSS variables.md",
+      "file": "developer\\en\\Reference\\CSS variables\\CSS variables.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/CSS%20variables.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/CSS%20variables.md",
+      "sha256": "2a0ec459d7232f2040add7bcd7c0a979dab2fb28b753c318c3eff4728e129e9e",
+      "size_bytes": 1385
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Button.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Button.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Button.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Button.md",
+      "sha256": "38414e93bf4df378e541838389d2a83f681d7aee56e925ab5fe8cb3678e79a15",
+      "size_bytes": 306
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Checkbox.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Checkbox.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Checkbox.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Checkbox.md",
+      "sha256": "e664aa15c88cd10a064d4f2024ba7da187d6c63fd147713b5f49e94bb87f428e",
+      "size_bytes": 1025
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Color input.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Color input.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Color%20input.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Color%20input.md",
+      "sha256": "c32e43727bdf081239208b9e09f8109e5792c9acbc3578dd97a9932ca78fb05b",
+      "size_bytes": 422
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Dialog.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Dialog.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Dialog.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Dialog.md",
+      "sha256": "c5f3ef45f9117741ff7449b3e0cf2e3d70ad59bc48fe888e50d9970b4f779647",
+      "size_bytes": 433
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Dragging.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Dragging.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Dragging.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Dragging.md",
+      "sha256": "939e321b32b090937e623c8c467c8fd03f75c41d3b1708cdd08dbf7dd42835d2",
+      "size_bytes": 387
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Dropdowns.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Dropdowns.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Dropdowns.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Dropdowns.md",
+      "sha256": "d96c6ab7c35aa957583a976cbf85027a883858b1d1b9ee61f05ea3f9a4d73daf",
+      "size_bytes": 673
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Indentation guides.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Indentation guides.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Indentation%20guides.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Indentation%20guides.md",
+      "sha256": "b5525e4328029d2cd208ade7c261c2166e33aa323ddf339717302ac1a3ab98ca",
+      "size_bytes": 952
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Modal.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Modal.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Modal.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Modal.md",
+      "sha256": "ef9d0bce2d729f24083aa9343187eeb680e2031f2cd4984dab6aa62276f83515",
+      "size_bytes": 1089
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Multi-select.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Multi-select.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Multi-select.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Multi-select.md",
+      "sha256": "3647179e2cf09717833024cf132bf133acc49ee6ca222520ce6e8cfc27e83372",
+      "size_bytes": 1405
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Navigation.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Navigation.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Navigation.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Navigation.md",
+      "sha256": "bc6b4151bab86614d1b1ebe4a13df47e945dca1e6f3e6329844c72a2c55856bf",
+      "size_bytes": 3030
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Popover.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Popover.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Popover.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Popover.md",
+      "sha256": "da111d13a5771186df6bcfa857600406b42dbfc13ea920489077418cce4eb4ac",
+      "size_bytes": 559
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Prompt.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Prompt.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Prompt.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Prompt.md",
+      "sha256": "393ece73e60a36f157498910bccb86c4c83ca8f2d50e201ee8c1c0ba736f6024",
+      "size_bytes": 810
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Slider.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Slider.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Slider.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Slider.md",
+      "sha256": "0d416a4b4f2c9e926583ca7f295c2d5d001fe924e68cc2f7f1b0debad23e038b",
+      "size_bytes": 809
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Tabs.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Tabs.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Tabs.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Tabs.md",
+      "sha256": "4d5c3ee2817c71c0992f0d0fa6507da492edeff37b45c03ad067a159c4378c19",
+      "size_bytes": 2713
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Text input.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Text input.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Text%20input.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Text%20input.md",
+      "sha256": "a085a42cbddb5848e5be1eea34e4034a2668651cab72e2c258e3e986a74744aa",
+      "size_bytes": 411
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Components/Toggle.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Components\\Toggle.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Toggle.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Components/Toggle.md",
+      "sha256": "2145a66ebee9b950092e8a01facad41ffca23c9592f52d9978296780d4a7c266",
+      "size_bytes": 917
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Bases.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Bases.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Bases.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Bases.md",
+      "sha256": "e72869536643e59db32855a7cfeb15aaef51f1cb107c199664170c6439ffda6f",
+      "size_bytes": 2966
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Block.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Block.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Block.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Block.md",
+      "sha256": "5b244ae749f551c231baf5a2ada0349fc464b0547c9af4112640895b4e00f4d0",
+      "size_bytes": 408
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Blockquote.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Blockquote.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Blockquote.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Blockquote.md",
+      "sha256": "8b65c038fec1d46da4b226d21398575d091f5f2ea9762695976ee07d7bc66713",
+      "size_bytes": 697
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Callout.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Callout.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Callout.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Callout.md",
+      "sha256": "789ddb937bd73f2a1947fef3e1142775e2ccc2bf9a3b4c8c93ff8496c60908bc",
+      "size_bytes": 2798
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Code.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Code.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Code.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Code.md",
+      "sha256": "af959e631598b67951ae3f07d2651986c3e5f97adafea8a570ad1c137c3ff4ea",
+      "size_bytes": 1241
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Embed.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Embed.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Embed.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Embed.md",
+      "sha256": "d9a95b89cad1dafed8c2c6933123be519b8ced56e18cd7ddaf26c100c58a89ae",
+      "size_bytes": 1014
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/File.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\File.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/File.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/File.md",
+      "sha256": "04164db389d3c909fade29c160af1a559a7dceeb7560bea1ff598dd2e26d4e8b",
+      "size_bytes": 922
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Footnote.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Footnote.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Footnote.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Footnote.md",
+      "sha256": "ea7592a9abc017648e33cea9a69b278945c5935fcc4df2e8bcd1b8020610df66",
+      "size_bytes": 248
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Headings.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Headings.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Headings.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Headings.md",
+      "sha256": "bfd1e2c14e083183af94fb8887d279797640f6d88181dc51ea411bd1e97de809",
+      "size_bytes": 3522
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Horizontal rule.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Horizontal rule.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Horizontal%20rule.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Horizontal%20rule.md",
+      "sha256": "2610622d6e9b22ec53473645fec525bd605cbcd2c971622e9af281434f8c8798",
+      "size_bytes": 357
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Inline title.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Inline title.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Inline%20title.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Inline%20title.md",
+      "sha256": "abffe7e34b0652734c6be56f4307ecda310ccd613ffb0feaf623fb89365fbfa7",
+      "size_bytes": 781
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Link.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Link.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Link.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Link.md",
+      "sha256": "4fcc685d05b4118f7c044896dfaaa0eeb90612150ef403d94bb56403c0cd46ca",
+      "size_bytes": 1777
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/List.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\List.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/List.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/List.md",
+      "sha256": "80621a07c04af01962da6764a385493f87c294ee396f5d49f97c56cd6f0d3122",
+      "size_bytes": 1257
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Properties.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Properties.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Properties.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Properties.md",
+      "sha256": "291142088cc1a4811c7323309d91a577e29e62036a146afe0e2ce7ce01c53a18",
+      "size_bytes": 3613
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Table.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Table.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Table.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Table.md",
+      "sha256": "9dd6506f67535128446d56c00612cc96db5b38f87c579bb33d615a1a73f84e82",
+      "size_bytes": 3420
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Editor/Tag.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Editor\\Tag.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Tag.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Editor/Tag.md",
+      "sha256": "f0ad83d97f308bdf6d5a4fbe794e87cae81d735819a25fe549cc7054fb693232",
+      "size_bytes": 1102
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Foundations/Borders.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Foundations\\Borders.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Borders.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Borders.md",
+      "sha256": "b939cec5c9a839f575b48e9cb144e78aa44fa22fe0f1c8b7fcb57fd12ed38739",
+      "size_bytes": 210
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Foundations/Colors.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Foundations\\Colors.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Colors.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Colors.md",
+      "sha256": "ddf61da4ea7925e9e54588c6015145e5453f63b387d799c888050e05d556cbf0",
+      "size_bytes": 10269
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Foundations/Cursor.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Foundations\\Cursor.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Cursor.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Cursor.md",
+      "sha256": "729aa44d3f8426624337222e93cce6ee3244fa2fb8415ba3891667a26854f276",
+      "size_bytes": 478
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Foundations/Icons.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Foundations\\Icons.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Icons.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Icons.md",
+      "sha256": "97973558cfee7435cb277bd6c74b8a0b4a50875077489376c23b19403d914273",
+      "size_bytes": 2010
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Foundations/Layers.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Foundations\\Layers.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Layers.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Layers.md",
+      "sha256": "6e768e77ca959dcd19c022f983cb19890695967c4eccce74a4dce61ed77e8612",
+      "size_bytes": 622
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Foundations/Radiuses.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Foundations\\Radiuses.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Radiuses.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Radiuses.md",
+      "sha256": "fb5289468d3b2ebe19b76831d300a3fb1d3e5f99308aa0ae6770539231a77ad9",
+      "size_bytes": 313
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Foundations/Spacing.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Foundations\\Spacing.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Spacing.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Spacing.md",
+      "sha256": "29e47c9817b5aba638c4b3e80ad491394c51ac7894d3f995d465e6b087aa507e",
+      "size_bytes": 1388
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Foundations/Typography.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Foundations\\Typography.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Typography.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Foundations/Typography.md",
+      "sha256": "f06fceb3a48e4a2b75a7d9b1c10569b38110ce4071a1d77d96e4ff886cb2f7b3",
+      "size_bytes": 3752
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Plugins/Canvas.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Plugins\\Canvas.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Plugins/Canvas.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Plugins/Canvas.md",
+      "sha256": "2f4dac91aa941e7f7538798627cc5cad27bae0323cb660e25212249eebf80c62",
+      "size_bytes": 1015
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Plugins/File explorer.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Plugins\\File explorer.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Plugins/File%20explorer.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Plugins/File%20explorer.md",
+      "sha256": "e98338ffcf94636c6f05cdadc82d5acf962e734bf009bf77c9dc2f53f2711e6c",
+      "size_bytes": 1078
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Plugins/Graph.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Plugins\\Graph.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Plugins/Graph.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Plugins/Graph.md",
+      "sha256": "bda5a5ebc72aa3aba28f4d1a2330b933113df48478bc0446142f7a2b658b53c0",
+      "size_bytes": 719
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Plugins/Search.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Plugins\\Search.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Plugins/Search.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Plugins/Search.md",
+      "sha256": "021da5f826dcc57dae2c12f797277493f2dac8eb794e04e2ca62e8f4a4abe078",
+      "size_bytes": 669
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Plugins/Sync.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Plugins\\Sync.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Plugins/Sync.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Plugins/Sync.md",
+      "sha256": "bb0b24c10b8a7115e3b5cfb2415c7d01915695c81394cc1509caa0680ebf1eff",
+      "size_bytes": 1101
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Publish/Publish.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Publish\\Publish.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Publish.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Publish.md",
+      "sha256": "4ea7a9acefb50a951237a0f539283aca17827b5199f7b6f642ae09a728886a53",
+      "size_bytes": 565
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Publish/Site components.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Publish\\Site components.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20components.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20components.md",
+      "sha256": "7df9aa39cb3482a5aa6bee81d474bc38f14b321a3f6bfc824f651cb5ca062c2d",
+      "size_bytes": 1977
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Publish/Site fonts.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Publish\\Site fonts.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20fonts.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20fonts.md",
+      "sha256": "a1b00a33637403885497b156899b521ef34d33a82747c33541d489a9f5d75e9f",
+      "size_bytes": 1682
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Publish/Site footer.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Publish\\Site footer.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20footer.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20footer.md",
+      "sha256": "78641e0692cadbd1870c0498d9aea1e054393a8c80e1da4ec5e8f4f04a22186c",
+      "size_bytes": 409
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Publish/Site header.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Publish\\Site header.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20header.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20header.md",
+      "sha256": "ed5531a41686c988a3bd391a80efe22dfb1c9b158c753e2f50f604a72f8f5a64",
+      "size_bytes": 1708
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Publish/Site navigation.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Publish\\Site navigation.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20navigation.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20navigation.md",
+      "sha256": "18a1f07d738d79b4543d1c01e1af23f4dd45a4921f6dc3c621ca8bf376d90641",
+      "size_bytes": 1521
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Publish/Site pages.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Publish\\Site pages.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20pages.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20pages.md",
+      "sha256": "6650a2488bcb337947f0fc5b0aacdf916c6d0a92fdfbfdaa7ee92cbb81846b41",
+      "size_bytes": 1338
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Publish/Site sidebars.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Publish\\Site sidebars.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20sidebars.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Publish/Site%20sidebars.md",
+      "sha256": "61ca03fd8cd2f06cdf22a1520d6dd099ed2a0ab7ddca8b53ef8d4eb77f332e3c",
+      "size_bytes": 1137
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Window/Divider.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Window\\Divider.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Divider.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Divider.md",
+      "sha256": "c82bb2787b4068960a808772e81d273beb74353a6e89a046939b3374640cb8f4",
+      "size_bytes": 616
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Window/Ribbon.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Window\\Ribbon.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Ribbon.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Ribbon.md",
+      "sha256": "ca83ad5624fd82b97b8a310e97706e6c80b89bc0b63e5402d00e42db6af3ebf1",
+      "size_bytes": 670
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Window/Scrollbar.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Window\\Scrollbar.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Scrollbar.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Scrollbar.md",
+      "sha256": "0175f015c9a35373c0d1176362741c8ae68d9f6d9a83934c5a129e67d4759fc6",
+      "size_bytes": 589
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Window/Sidebar.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Window\\Sidebar.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Sidebar.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Sidebar.md",
+      "sha256": "9edda86f97491eecd72e97c3dfc83a18d88cd850e7b21b148594094d238b4f29",
+      "size_bytes": 505
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Window/Status bar.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Window\\Status bar.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Status%20bar.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Status%20bar.md",
+      "sha256": "3dee2990d784bae7db4d377b90aedde75b40e0ee3c71c063c17e71510ce1daa9",
+      "size_bytes": 860
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Window/Vault profile.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Window\\Vault profile.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Vault%20profile.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Vault%20profile.md",
+      "sha256": "de5f23989b437301b37efe711b5d0dd51ef2e7e083c7d2db6f45e798addac05c",
+      "size_bytes": 1008
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Window/Window frame.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Window\\Window frame.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Window%20frame.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Window%20frame.md",
+      "sha256": "3a8554de0d955a324e1cc2f8ec38baeb6ed0d37bd2fee1f07b73461077ecfc98",
+      "size_bytes": 1093
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/CSS variables/Window/Workspace.md",
+      "file": "developer\\en\\Reference\\CSS variables\\Window\\Workspace.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Workspace.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/CSS%20variables/Window/Workspace.md",
+      "sha256": "eda6c183b5482425d11eae6e53f17fb5722ed1da582ea5d847b5f0a341e48438",
+      "size_bytes": 354
+    },
+    {
+      "kind": "developer",
+      "path": "en/Reference/TypeScript API/Workspace.md",
+      "file": "developer\\en\\Reference\\TypeScript API\\Workspace.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/TypeScript%20API/Workspace.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Reference/TypeScript%20API/Workspace.md",
+      "sha256": "f8f35a923d2a0ac406d3f08d1cd509a475214db95166b671869e26038044a8e9",
+      "size_bytes": 10501
+    },
+    {
+      "kind": "developer",
+      "path": "en/Themes/App themes/Build a theme.md",
+      "file": "developer\\en\\Themes\\App themes\\Build a theme.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Themes/App%20themes/Build%20a%20theme.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Themes/App%20themes/Build%20a%20theme.md",
+      "sha256": "8969ebba6dcf804eb79d45d5c8ffe90089c4e85d7872a34d1bbf931ea271c8df",
+      "size_bytes": 7502
+    },
+    {
+      "kind": "developer",
+      "path": "en/Themes/App themes/Theme guidelines.md",
+      "file": "developer\\en\\Themes\\App themes\\Theme guidelines.md",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-developer-docs/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Themes/App%20themes/Theme%20guidelines.md",
+      "source": "https://github.com/obsidianmd/obsidian-developer-docs/blob/663ebfc61060c22e85e0af12e681f63aa74b99bd/en/Themes/App%20themes/Theme%20guidelines.md",
+      "sha256": "e31bd9565ceabf6226e56985a45019744bea6da10e84fb1e34717ac9f501dd4b",
+      "size_bytes": 1945
+    }
+  ],
+  "media": [
+    {
+      "kind": "help",
+      "path": "en/Attachments/Engelbart.jpg",
+      "file": "help\\en\\Attachments\\Engelbart.jpg",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/Engelbart.jpg",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/Engelbart.jpg",
+      "sha256": "d73f80a4feadb3171cac8b045cfba34d467fea4c7eae073bb453ee0a6089194b",
+      "size_bytes": 10720,
+      "references": [
+        "en/Editing and formatting/Basic formatting syntax.md",
+        "en/Editing and formatting/Basic formatting syntax.md",
+        "en/Editing and formatting/Basic formatting syntax.md",
+        "en/Editing and formatting/Basic formatting syntax.md",
+        "en/Linking notes and files/Embed files.md",
+        "en/Linking notes and files/Embed files.md",
+        "en/Linking notes and files/Embed files.md",
+        "en/Linking notes and files/Embed files.md",
+        "en/Linking notes and files/Embed files.md",
+        "en/Linking notes and files/Embed files.md",
+        "en/Linking notes and files/Embed files.md"
+      ],
+      "size": [
+        200,
+        289
+      ],
+      "frames": 1
+    },
+    {
+      "kind": "help",
+      "path": "en/Attachments/Mac-OS-DateTime.png",
+      "file": "help\\en\\Attachments\\Mac-OS-DateTime.png",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/Mac-OS-DateTime.png",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/Mac-OS-DateTime.png",
+      "sha256": "003944351fadc0c7a87d13484a536b3a3677fce46354c0247156cc789ec273da",
+      "size_bytes": 218847,
+      "references": [
+        "en/Editing and formatting/Properties.md"
+      ],
+      "size": [
+        1654,
+        1690
+      ],
+      "frames": 1
+    },
+    {
+      "kind": "help",
+      "path": "en/Attachments/Windows-OS-DateTime.png",
+      "file": "help\\en\\Attachments\\Windows-OS-DateTime.png",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/Windows-OS-DateTime.png",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/Windows-OS-DateTime.png",
+      "sha256": "093fd540fa3d94d5fde964727d62fe5340a7ee050d7bdc26afbd866234c4b34d",
+      "size_bytes": 30574,
+      "references": [
+        "en/Editing and formatting/Properties.md"
+      ],
+      "size": [
+        1131,
+        629
+      ],
+      "frames": 1
+    },
+    {
+      "kind": "help",
+      "path": "en/Attachments/bases-map-places.png",
+      "file": "help\\en\\Attachments\\bases-map-places.png",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/bases-map-places.png",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/bases-map-places.png",
+      "sha256": "c51159115a1862fd392e78b85a4b3d9120cda5ee896e7c6ecdabcf27a9878dec",
+      "size_bytes": 1282022,
+      "references": [
+        "en/Bases/Layouts/Map view.md"
+      ],
+      "size": [
+        1702,
+        1372
+      ],
+      "frames": 1,
+      "board_blob": "/_blob/c51159115a1862fd392e78b85a4b3d91"
+    },
+    {
+      "kind": "help",
+      "path": "en/Attachments/bases-noshadow.png",
+      "file": "help\\en\\Attachments\\bases-noshadow.png",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/bases-noshadow.png",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/bases-noshadow.png",
+      "sha256": "b5aba9e1c2e74bfae6d497cb0b054468d6dc3601f8c87f3fc3723aec691f202e",
+      "size_bytes": 247950,
+      "references": [
+        "en/Bases/Introduction to Bases.md",
+        "en/Bases/Layouts/Table view.md"
+      ],
+      "size": [
+        1924,
+        1230
+      ],
+      "frames": 1,
+      "board_blob": "/_blob/b5aba9e1c2e74bfae6d497cb0b054468"
+    },
+    {
+      "kind": "help",
+      "path": "en/Attachments/daily-notes-and-date-properties.png",
+      "file": "help\\en\\Attachments\\daily-notes-and-date-properties.png",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/daily-notes-and-date-properties.png",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/daily-notes-and-date-properties.png",
+      "sha256": "12b79ce87335a5ab526ecb9db3290483d70713b915cfb79013ad65e464e2f712",
+      "size_bytes": 8433,
+      "references": [
+        "en/Plugins/Daily notes.md"
+      ],
+      "size": [
+        794,
+        370
+      ],
+      "frames": 1,
+      "board_blob": "/_blob/12b79ce87335a5ab526ecb9db3290483"
+    },
+    {
+      "kind": "help",
+      "path": "en/Attachments/internal-links-header.png",
+      "file": "help\\en\\Attachments\\internal-links-header.png",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/internal-links-header.png",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/internal-links-header.png",
+      "sha256": "6b48a1f94b1b754c8c026cccdc3dc4a0c4662d29b609d562fd30812309070c9b",
+      "size_bytes": 56477,
+      "references": [
+        "en/Linking notes and files/Internal links.md"
+      ],
+      "size": [
+        1548,
+        890
+      ],
+      "frames": 1,
+      "board_blob": "/_blob/6b48a1f94b1b754c8c026cccdc3dc4a0"
+    },
+    {
+      "kind": "help",
+      "path": "en/Attachments/link-block-heading.png",
+      "file": "help\\en\\Attachments\\link-block-heading.png",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/link-block-heading.png",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/link-block-heading.png",
+      "sha256": "2ba57b15a8830e1711ae6bef12e4dad514ee5e2c99d3d7b667435c29f66fc923",
+      "size_bytes": 93871,
+      "references": [
+        "en/Linking notes and files/Internal links.md"
+      ],
+      "size": [
+        1582,
+        1422
+      ],
+      "frames": 1,
+      "board_blob": "/_blob/2ba57b15a8830e1711ae6bef12e4dad5"
+    },
+    {
+      "kind": "help",
+      "path": "en/Attachments/obsidian-graph-view.png",
+      "file": "help\\en\\Attachments\\obsidian-graph-view.png",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/obsidian-graph-view.png",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/obsidian-graph-view.png",
+      "sha256": "70d2b9f8aef3428fea490a9cdaf6fdc1b8071d95296b38d8e8d17c72a3e2f276",
+      "size_bytes": 83340,
+      "references": [
+        "en/Plugins/Graph view.md"
+      ],
+      "size": [
+        1989,
+        1331
+      ],
+      "frames": 1,
+      "board_blob": "/_blob/70d2b9f8aef3428fea490a9cdaf6fdc1"
+    },
+    {
+      "kind": "help",
+      "path": "en/Attachments/ribbon-rearrange-visibility.jpeg",
+      "file": "help\\en\\Attachments\\ribbon-rearrange-visibility.jpeg",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/ribbon-rearrange-visibility.jpeg",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/ribbon-rearrange-visibility.jpeg",
+      "sha256": "da8a7c52d0fdecb3e4e077554d1061543b0731e4aee2a8d14ea7c10df5e9fc6b",
+      "size_bytes": 25392,
+      "references": [
+        "en/User interface/Ribbon.md"
+      ],
+      "size": [
+        1242,
+        411
+      ],
+      "frames": 1,
+      "board_blob": "/_blob/da8a7c52d0fdecb3e4e077554d106154"
+    },
+    {
+      "kind": "help",
+      "path": "en/Attachments/search-query-rendered.png",
+      "file": "help\\en\\Attachments\\search-query-rendered.png",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/search-query-rendered.png",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/search-query-rendered.png",
+      "sha256": "d04e4449dc4b9e11df9656be36dc11b77638fff22af6e0b20f215d456bf0995e",
+      "size_bytes": 32006,
+      "references": [
+        "en/Plugins/Search.md"
+      ],
+      "size": [
+        659,
+        830
+      ],
+      "frames": 1,
+      "board_blob": "/_blob/d04e4449dc4b9e11df9656be36dc11b7"
+    },
+    {
+      "kind": "help",
+      "path": "en/Attachments/status-bar-desktop.png",
+      "file": "help\\en\\Attachments\\status-bar-desktop.png",
+      "url": "https://raw.githubusercontent.com/obsidianmd/obsidian-help/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/status-bar-desktop.png",
+      "source": "https://github.com/obsidianmd/obsidian-help/blob/dfcde45808a911f65e64de4337eb9d479a8d51bc/en/Attachments/status-bar-desktop.png",
+      "sha256": "e77dbb75d7fb1504acaf5e3aeaa1e8d8fc9ebd5a4d2a081172e3a370d260609b",
+      "size_bytes": 5550,
+      "references": [
+        "en/User interface/Status bar.md"
+      ],
+      "size": [
+        646,
+        84
+      ],
+      "frames": 1,
+      "board_blob": "/_blob/e77dbb75d7fb1504acaf5e3aeaa1e8d8"
+    },
+    {
+      "kind": "website",
+      "path": "obsidian-canvas-cookies.png",
+      "file": "obsidian-canvas-cookies.png",
+      "url": "https://obsidian.md/images/canvas/obsidian-canvas-cookies.png",
+      "source": "https://obsidian.md/canvas",
+      "sha256": "9ea09262ea730feca8d891e1475f268c2d4f5edf9902426d37be1febd98291d5",
+      "size": [
+        3028,
+        2120
+      ],
+      "frames": 1,
+      "references": [
+        "Canvas product page"
+      ],
+      "board_blob": "/_blob/9ea09262ea730feca8d891e1475f268c"
+    },
+    {
+      "kind": "website",
+      "path": "demo-help-vault.png",
+      "file": "demo-help-vault.png",
+      "url": "https://obsidian.md/images/canvas/demo-help-vault.png",
+      "source": "https://obsidian.md/canvas",
+      "sha256": "bc3e9abaf5a0a48a03983d2a3911745cb85f7059b32ed3011648cb780dda420a",
+      "size": [
+        5860,
+        2882
+      ],
+      "frames": 1,
+      "references": [
+        "Canvas product page"
+      ],
+      "board_blob": "/_blob/bc3e9abaf5a0a48a03983d2a3911745c"
+    },
+    {
+      "kind": "website",
+      "path": "canvas-hero.png",
+      "file": "canvas-hero.png",
+      "url": "https://obsidian.md/images/canvas/canvas-hero.png",
+      "source": "https://obsidian.md/canvas",
+      "sha256": "a06faa45a4e768634d4d8c0b2d7c830ad81fc17bc979133c5685b26353a86212",
+      "size": [
+        2684,
+        1958
+      ],
+      "frames": 1,
+      "references": [
+        "Canvas product page"
+      ],
+      "board_blob": "/_blob/a06faa45a4e768634d4d8c0b2d7c830a"
+    }
+  ],
+  "board_sections": [
+    {
+      "title": "Obsidian | Workspace, tabs and panels",
+      "section": "e1021",
+      "ids": [
+        "e1021",
+        "e1022",
+        "e1023",
+        "e1024",
+        "e1025",
+        "e1026"
+      ],
+      "tokens": 92,
+      "images": 2
+    },
+    {
+      "title": "Obsidian | Knowledge graph and relationships",
+      "section": "e1027",
+      "ids": [
+        "e1027",
+        "e1028",
+        "e1029",
+        "e1030",
+        "e1031",
+        "e1032",
+        "e1033",
+        "e1034"
+      ],
+      "tokens": 37,
+      "images": 3
+    },
+    {
+      "title": "Obsidian | Bases and structured properties",
+      "section": "e1035",
+      "ids": [
+        "e1035",
+        "e1036",
+        "e1037",
+        "e1038",
+        "e1039",
+        "e1040",
+        "e1041",
+        "e1042"
+      ],
+      "tokens": 131,
+      "images": 3
+    },
+    {
+      "title": "Obsidian | Canvas, editor and attachments",
+      "section": "e1043",
+      "ids": [
+        "e1043",
+        "e1044",
+        "e1045",
+        "e1046",
+        "e1047",
+        "e1048",
+        "e1049",
+        "e1050"
+      ],
+      "tokens": 116,
+      "images": 3
+    },
+    {
+      "title": "Obsidian | Search, discovery and note workflow",
+      "section": "e1051",
+      "ids": [
+        "e1051",
+        "e1052",
+        "e1053",
+        "e1054"
+      ],
+      "tokens": 33,
+      "images": 1
+    },
+    {
+      "title": "Obsidian | Design foundations and component tokens",
+      "section": "e1055",
+      "ids": [
+        "e1055",
+        "e1056"
+      ],
+      "tokens": 187,
+      "images": 0
+    }
+  ],
+  "token_entries": 700
+}

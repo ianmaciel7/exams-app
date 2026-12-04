@@ -1,0 +1,3207 @@
+{
+  "artifact": "open-artifact://artifact/art_0mx7t708o0bf8ebfe2a515cbc",
+  "audit": {
+    "title": "1 - Research",
+    "elements": 1080,
+    "sections": 134,
+    "types": {
+      "text": 385,
+      "image": 303,
+      "note": 30,
+      "shape": 99,
+      "html": 92,
+      "container": 134,
+      "arrow": 36,
+      "table": 1
+    },
+    "missing_blob_refs": [],
+    "image_decode_errors": [],
+    "duplicate_image_refs": [],
+    "out_of_section_image_or_html": [],
+    "dangling_arrow_ids": [],
+    "unknown_order_ids": [],
+    "unordered_ids": [],
+    "corrected_image_ids": [
+      "e804",
+      "e811",
+      "e814"
+    ],
+    "review": "Geometry and stored image integrity; not individual live visual inspection of all sections",
+    "native_penpot_kits": 10,
+    "legacy_native_files": [
+      "Accessibility Documentation Template.penpot",
+      "Basic layouts template.penpot",
+      "Flex Layout Playground v2.0.penpot",
+      "Heroicons.penpot",
+      "Lucide-icons.penpot",
+      "Penpot - Design System v2.1.penpot",
+      "radix-ui-icons.penpot"
+    ],
+    "original_svg_libraries": [
+      {
+        "name": "Lucide",
+        "repository": "https://github.com/lucide-icons/lucide",
+        "commit": "8e3f283942b76e31d97515695d2cc250db1f2fa4",
+        "archive_sha256": "b874a3cd9ae057cae9e15fc1c41d3c6f7b0bb0beed2e8a4d136b0871404fea72",
+        "svg_count": 2177,
+        "licenses": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "Heroicons",
+        "repository": "https://github.com/tailwindlabs/heroicons",
+        "commit": "616b7a4dbbf3d011760af8066262cd5c6b3868f3",
+        "archive_sha256": "4253ff225f0b2f00bab3283df0e45c8d513b697d81b7a9554e3c1bee37e25363",
+        "svg_count": 1288,
+        "licenses": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "Radix Icons",
+        "repository": "https://github.com/radix-ui/icons",
+        "commit": "112af91ad275a63c3a29b0da2588342af74ef9bf",
+        "archive_sha256": "410bd8e3a9d9b17c0f3db97dcb82bd56c5eafdbe58168929911d51891dbbe0f9",
+        "svg_count": 332,
+        "licenses": [
+          "LICENSE"
+        ]
+      }
+    ],
+    "repaired_order_count": 462
+  },
+  "sections": [
+    {
+      "id": "e669",
+      "title": "01 | Exam and learning products",
+      "bounds": [
+        0,
+        200,
+        10600,
+        710
+      ],
+      "elements": [
+        "e670",
+        "e671"
+      ],
+      "types": {
+        "text": 2
+      }
+    },
+    {
+      "id": "e633",
+      "title": "QConcursos | Foundations and source status",
+      "bounds": [
+        0,
+        1160,
+        3400,
+        2460
+      ],
+      "elements": [
+        "e634",
+        "e635"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e60",
+      "title": "Qconcursos - Interface in use",
+      "bounds": [
+        3580,
+        1160,
+        5180,
+        2280
+      ],
+      "elements": [
+        "e61",
+        "e62",
+        "e63",
+        "e64",
+        "e65",
+        "e66",
+        "e67",
+        "e68",
+        "e69",
+        "e70"
+      ],
+      "types": {
+        "text": 1,
+        "shape": 9
+      }
+    },
+    {
+      "id": "e198",
+      "title": "QConcursos - Question interface and controls",
+      "bounds": [
+        5360,
+        1160,
+        8720,
+        5340
+      ],
+      "elements": [
+        "e199",
+        "e200",
+        "e201",
+        "e202",
+        "e203",
+        "e204",
+        "e205",
+        "e206",
+        "e207",
+        "e208",
+        "e209",
+        "e210",
+        "e211",
+        "e212",
+        "e213",
+        "e214",
+        "e215",
+        "e216",
+        "e217",
+        "e218",
+        "e219",
+        "e220",
+        "e221",
+        "e222",
+        "e223",
+        "e224",
+        "e225",
+        "e226",
+        "e227"
+      ],
+      "types": {
+        "text": 15,
+        "image": 14
+      }
+    },
+    {
+      "id": "e535",
+      "title": "Qconcursos | Complete historical visual gallery",
+      "bounds": [
+        0,
+        5560,
+        3260,
+        10730
+      ],
+      "elements": [
+        "e536",
+        "e537",
+        "e538",
+        "e539",
+        "e540",
+        "e541",
+        "e542",
+        "e543"
+      ],
+      "types": {
+        "text": 1,
+        "image": 7
+      }
+    },
+    {
+      "id": "e636",
+      "title": "ExamTopics | Foundations and source status",
+      "bounds": [
+        0,
+        11170,
+        3400,
+        12470
+      ],
+      "elements": [
+        "e637",
+        "e638"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e228",
+      "title": "ExamTopics - Question anatomy and navigation",
+      "bounds": [
+        3580,
+        11170,
+        6940,
+        12950
+      ],
+      "elements": [
+        "e229",
+        "e230",
+        "e231",
+        "e232",
+        "e233",
+        "e234",
+        "e235",
+        "e236",
+        "e237"
+      ],
+      "types": {
+        "text": 5,
+        "image": 4
+      }
+    },
+    {
+      "id": "e520",
+      "title": "Examtopics | Complete historical visual gallery",
+      "bounds": [
+        7120,
+        11170,
+        10380,
+        17600
+      ],
+      "elements": [
+        "e521",
+        "e522",
+        "e523",
+        "e524",
+        "e525",
+        "e526",
+        "e527",
+        "e528",
+        "e529",
+        "e530"
+      ],
+      "types": {
+        "text": 1,
+        "image": 9
+      }
+    },
+    {
+      "id": "e645",
+      "title": "Crucial Exams | Foundations and source status",
+      "bounds": [
+        0,
+        18040,
+        3400,
+        19340
+      ],
+      "elements": [
+        "e646",
+        "e647"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e278",
+      "title": "Crucial Exams - Practice and question navigation",
+      "bounds": [
+        3580,
+        18040,
+        6940,
+        19740
+      ],
+      "elements": [
+        "e279",
+        "e280",
+        "e281",
+        "e282",
+        "e283",
+        "e284",
+        "e285",
+        "e286",
+        "e287",
+        "e288",
+        "e289",
+        "e290",
+        "e291"
+      ],
+      "types": {
+        "text": 7,
+        "image": 6
+      }
+    },
+    {
+      "id": "e515",
+      "title": "Crucial Exams | Complete historical visual gallery",
+      "bounds": [
+        7120,
+        18040,
+        10380,
+        20690
+      ],
+      "elements": [
+        "e516",
+        "e517",
+        "e518",
+        "e519"
+      ],
+      "types": {
+        "text": 1,
+        "image": 3
+      }
+    },
+    {
+      "id": "e660",
+      "title": "TEC Concursos | Foundations and source status",
+      "bounds": [
+        0,
+        21130,
+        3400,
+        22430
+      ],
+      "elements": [
+        "e661",
+        "e662"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e433",
+      "title": "TEC Concursos",
+      "bounds": [
+        3580,
+        21130,
+        6940,
+        22090
+      ],
+      "elements": [
+        "e434",
+        "e435",
+        "e436",
+        "e437",
+        "e439",
+        "e441",
+        "e443",
+        "e445",
+        "e446"
+      ],
+      "types": {
+        "text": 4,
+        "shape": 5
+      }
+    },
+    {
+      "id": "e642",
+      "title": "Anki | Foundations and source status",
+      "bounds": [
+        0,
+        22870,
+        3400,
+        24170
+      ],
+      "elements": [
+        "e643",
+        "e644"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e268",
+      "title": "Anki - Decks, cards and spaced repetition",
+      "bounds": [
+        3580,
+        22870,
+        6940,
+        24570
+      ],
+      "elements": [
+        "e269",
+        "e270",
+        "e271",
+        "e272",
+        "e273",
+        "e274",
+        "e275",
+        "e276",
+        "e277"
+      ],
+      "types": {
+        "text": 5,
+        "image": 4
+      }
+    },
+    {
+      "id": "e648",
+      "title": "RemNote | Foundations and source status",
+      "bounds": [
+        0,
+        25010,
+        3400,
+        26310
+      ],
+      "elements": [
+        "e649",
+        "e650"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e598",
+      "title": "RemNote | Publisher visual references and color samples",
+      "bounds": [
+        3580,
+        25010,
+        8500,
+        27790
+      ],
+      "elements": [
+        "e599",
+        "e600",
+        "e601",
+        "e602",
+        "e603",
+        "e604"
+      ],
+      "types": {
+        "text": 2,
+        "image": 3,
+        "html": 1
+      }
+    },
+    {
+      "id": "e391",
+      "title": "RemNote",
+      "bounds": [
+        0,
+        28010,
+        3360,
+        28970
+      ],
+      "elements": [
+        "e392",
+        "e393",
+        "e394",
+        "e395",
+        "e397",
+        "e399",
+        "e401",
+        "e403",
+        "e404"
+      ],
+      "types": {
+        "text": 4,
+        "shape": 5
+      }
+    },
+    {
+      "id": "e657",
+      "title": "Quizlet | Foundations and source status",
+      "bounds": [
+        0,
+        29410,
+        3400,
+        30710
+      ],
+      "elements": [
+        "e658",
+        "e659"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e405",
+      "title": "Quizlet",
+      "bounds": [
+        3580,
+        29410,
+        6940,
+        30370
+      ],
+      "elements": [
+        "e406",
+        "e407",
+        "e408",
+        "e409",
+        "e411",
+        "e413",
+        "e415",
+        "e417",
+        "e418"
+      ],
+      "types": {
+        "text": 4,
+        "shape": 5
+      }
+    },
+    {
+      "id": "e663",
+      "title": "Gemini Study Notebooks | Foundations and source status",
+      "bounds": [
+        0,
+        31150,
+        3400,
+        32450
+      ],
+      "elements": [
+        "e664",
+        "e665"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e363",
+      "title": "Gemini Study Notebooks",
+      "bounds": [
+        3580,
+        31150,
+        6940,
+        32110
+      ],
+      "elements": [
+        "e364",
+        "e365",
+        "e366",
+        "e367",
+        "e369",
+        "e371",
+        "e373",
+        "e375",
+        "e376"
+      ],
+      "types": {
+        "text": 4,
+        "shape": 5
+      }
+    },
+    {
+      "id": "e651",
+      "title": "NotebookLM | Foundations and source status",
+      "bounds": [
+        0,
+        32890,
+        3400,
+        34190
+      ],
+      "elements": [
+        "e652",
+        "e653"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e593",
+      "title": "NotebookLM | Publisher visual references and color samples",
+      "bounds": [
+        3580,
+        32890,
+        8500,
+        35670
+      ],
+      "elements": [
+        "e594",
+        "e595",
+        "e596",
+        "e597"
+      ],
+      "types": {
+        "text": 2,
+        "image": 1,
+        "html": 1
+      }
+    },
+    {
+      "id": "e377",
+      "title": "NotebookLM / Gemini Notebook",
+      "bounds": [
+        0,
+        35890,
+        3360,
+        36850
+      ],
+      "elements": [
+        "e378",
+        "e379",
+        "e380",
+        "e381",
+        "e383",
+        "e385",
+        "e387",
+        "e389",
+        "e390"
+      ],
+      "types": {
+        "text": 4,
+        "shape": 5
+      }
+    },
+    {
+      "id": "e709",
+      "title": "Gemini Canvas | Supplemental official visual evidence",
+      "bounds": [
+        0,
+        37150,
+        10600,
+        39470
+      ],
+      "elements": [
+        "e710",
+        "e711",
+        "e712"
+      ],
+      "types": {
+        "text": 2,
+        "image": 1
+      }
+    },
+    {
+      "id": "e730",
+      "title": "Anki | Official card styling",
+      "bounds": [
+        0,
+        39730,
+        10600,
+        41830
+      ],
+      "elements": [
+        "e731",
+        "e732"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e733",
+      "title": "TEC Concursos | Remaining visual evidence and palette",
+      "bounds": [
+        0,
+        42090,
+        10600,
+        45090
+      ],
+      "elements": [
+        "e734",
+        "e735",
+        "e736",
+        "e737",
+        "e738",
+        "e739",
+        "e740"
+      ],
+      "types": {
+        "text": 4,
+        "image": 2,
+        "html": 1
+      }
+    },
+    {
+      "id": "e741",
+      "title": "Quizlet | Remaining visual evidence and palette",
+      "bounds": [
+        0,
+        45370,
+        10600,
+        48370
+      ],
+      "elements": [
+        "e742",
+        "e743",
+        "e744",
+        "e745",
+        "e746",
+        "e747",
+        "e748",
+        "e749",
+        "e750"
+      ],
+      "types": {
+        "text": 5,
+        "image": 3,
+        "html": 1
+      }
+    },
+    {
+      "id": "e751",
+      "title": "Gemini Study Notebooks | Remaining visual evidence and palette",
+      "bounds": [
+        0,
+        48650,
+        10600,
+        51650
+      ],
+      "elements": [
+        "e752",
+        "e753",
+        "e754",
+        "e755",
+        "e756"
+      ],
+      "types": {
+        "text": 3,
+        "image": 1,
+        "html": 1
+      }
+    },
+    {
+      "id": "e769",
+      "title": "Gemini Study Notebooks | Official video frames and study flow",
+      "bounds": [
+        0,
+        51910,
+        10600,
+        60530
+      ],
+      "elements": [
+        "e770",
+        "e771",
+        "e772",
+        "e773",
+        "e774",
+        "e775",
+        "e776",
+        "e777",
+        "e778",
+        "e779",
+        "e780",
+        "e781",
+        "e782",
+        "e783",
+        "e784",
+        "e785",
+        "e786",
+        "e787",
+        "e788",
+        "e789",
+        "e790",
+        "e791",
+        "e792",
+        "e793",
+        "e794"
+      ],
+      "types": {
+        "text": 13,
+        "image": 12
+      }
+    },
+    {
+      "id": "e672",
+      "title": "02 | Knowledge and workspace products",
+      "bounds": [
+        11000,
+        200,
+        21600,
+        710
+      ],
+      "elements": [
+        "e673",
+        "e674"
+      ],
+      "types": {
+        "text": 2
+      }
+    },
+    {
+      "id": "e624",
+      "title": "Capacities | Foundations and source status",
+      "bounds": [
+        11000,
+        1160,
+        14400,
+        2460
+      ],
+      "elements": [
+        "e625",
+        "e626"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e49",
+      "title": "Capacities - Interface in use",
+      "bounds": [
+        14580,
+        1160,
+        16180,
+        2280
+      ],
+      "elements": [
+        "e50",
+        "e51",
+        "e52",
+        "e53",
+        "e54",
+        "e55",
+        "e56",
+        "e57",
+        "e58",
+        "e59"
+      ],
+      "types": {
+        "text": 1,
+        "shape": 9
+      }
+    },
+    {
+      "id": "e158",
+      "title": "Capacities - Workspace and adaptive layout",
+      "bounds": [
+        16360,
+        1160,
+        19720,
+        6940
+      ],
+      "elements": [
+        "e159",
+        "e160",
+        "e161",
+        "e162",
+        "e163",
+        "e164",
+        "e165",
+        "e166",
+        "e167",
+        "e168",
+        "e169",
+        "e170",
+        "e171",
+        "e172",
+        "e173",
+        "e174",
+        "e175",
+        "e176",
+        "e177",
+        "e178",
+        "e179",
+        "e180",
+        "e181",
+        "e182",
+        "e183",
+        "e184",
+        "e185",
+        "e186",
+        "e187",
+        "e188",
+        "e189",
+        "e190",
+        "e191",
+        "e192",
+        "e193",
+        "e194",
+        "e195",
+        "e196",
+        "e197"
+      ],
+      "types": {
+        "text": 20,
+        "image": 19
+      }
+    },
+    {
+      "id": "e302",
+      "title": "Capacities - Additional menu and object states",
+      "bounds": [
+        11000,
+        7160,
+        14360,
+        9620
+      ],
+      "elements": [
+        "e303",
+        "e304",
+        "e305",
+        "e306",
+        "e307",
+        "e308",
+        "e309",
+        "e310",
+        "e311",
+        "e312",
+        "e313",
+        "e314",
+        "e315",
+        "e316",
+        "e317",
+        "e318",
+        "e319"
+      ],
+      "types": {
+        "text": 9,
+        "image": 8
+      }
+    },
+    {
+      "id": "e495",
+      "title": "Capacities | Complete historical visual gallery",
+      "bounds": [
+        14540,
+        7160,
+        17800,
+        18630
+      ],
+      "elements": [
+        "e496",
+        "e497",
+        "e498",
+        "e499",
+        "e500",
+        "e501",
+        "e502",
+        "e503",
+        "e504",
+        "e505",
+        "e506",
+        "e507",
+        "e508",
+        "e509",
+        "e510",
+        "e511",
+        "e512",
+        "e513",
+        "e514"
+      ],
+      "types": {
+        "text": 1,
+        "image": 18
+      }
+    },
+    {
+      "id": "e639",
+      "title": "Readwise Reader | Foundations and source status",
+      "bounds": [
+        11000,
+        19070,
+        14400,
+        20370
+      ],
+      "elements": [
+        "e640",
+        "e641"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e238",
+      "title": "Readwise Reader - Reading workspace and controls",
+      "bounds": [
+        14580,
+        19070,
+        17940,
+        23250
+      ],
+      "elements": [
+        "e239",
+        "e240",
+        "e241",
+        "e242",
+        "e243",
+        "e244",
+        "e245",
+        "e246",
+        "e247",
+        "e248",
+        "e249",
+        "e250",
+        "e251",
+        "e252",
+        "e253",
+        "e254",
+        "e255",
+        "e256",
+        "e257",
+        "e258",
+        "e259",
+        "e260",
+        "e261",
+        "e262",
+        "e263",
+        "e264",
+        "e265",
+        "e266",
+        "e267"
+      ],
+      "types": {
+        "text": 15,
+        "image": 14
+      }
+    },
+    {
+      "id": "e544",
+      "title": "Readwise Reader | Complete historical visual gallery",
+      "bounds": [
+        18120,
+        19070,
+        21380,
+        29280
+      ],
+      "elements": [
+        "e545",
+        "e546",
+        "e547",
+        "e548",
+        "e549",
+        "e550",
+        "e551",
+        "e552",
+        "e553",
+        "e554",
+        "e555",
+        "e556",
+        "e557",
+        "e558",
+        "e559",
+        "e560"
+      ],
+      "types": {
+        "text": 1,
+        "image": 15
+      }
+    },
+    {
+      "id": "e627",
+      "title": "Notion | Foundations and source status",
+      "bounds": [
+        11000,
+        29720,
+        14400,
+        31020
+      ],
+      "elements": [
+        "e628",
+        "e629"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e38",
+      "title": "Notion - Interface in use",
+      "bounds": [
+        14580,
+        29720,
+        16180,
+        30840
+      ],
+      "elements": [
+        "e39",
+        "e40",
+        "e41",
+        "e42",
+        "e43",
+        "e44",
+        "e45",
+        "e46",
+        "e47",
+        "e48"
+      ],
+      "types": {
+        "text": 1,
+        "shape": 9
+      }
+    },
+    {
+      "id": "e605",
+      "title": "Notion | Publisher visual references and color samples",
+      "bounds": [
+        16360,
+        29720,
+        21280,
+        32500
+      ],
+      "elements": [
+        "e606",
+        "e607",
+        "e608",
+        "e609"
+      ],
+      "types": {
+        "text": 2,
+        "image": 1,
+        "html": 1
+      }
+    },
+    {
+      "id": "e461",
+      "title": "Notion - Structured knowledge views",
+      "bounds": [
+        11000,
+        32720,
+        14360,
+        33680
+      ],
+      "elements": [
+        "e462",
+        "e463",
+        "e464",
+        "e465",
+        "e467",
+        "e469",
+        "e471",
+        "e473",
+        "e474"
+      ],
+      "types": {
+        "text": 4,
+        "shape": 5
+      }
+    },
+    {
+      "id": "e630",
+      "title": "Linear | Foundations and source status",
+      "bounds": [
+        11000,
+        34120,
+        14400,
+        35420
+      ],
+      "elements": [
+        "e631",
+        "e632"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e292",
+      "title": "Linear - Product and design documentation",
+      "bounds": [
+        14580,
+        34120,
+        17940,
+        35820
+      ],
+      "elements": [
+        "e293",
+        "e294",
+        "e295",
+        "e296",
+        "e297",
+        "e298",
+        "e299",
+        "e300",
+        "e301"
+      ],
+      "types": {
+        "text": 5,
+        "image": 4
+      }
+    },
+    {
+      "id": "e531",
+      "title": "Linear | Complete historical visual gallery",
+      "bounds": [
+        18120,
+        34120,
+        21380,
+        35510
+      ],
+      "elements": [
+        "e532",
+        "e533",
+        "e534"
+      ],
+      "types": {
+        "text": 1,
+        "image": 2
+      }
+    },
+    {
+      "id": "e654",
+      "title": "Obsidian | Foundations and source status",
+      "bounds": [
+        11000,
+        36260,
+        14400,
+        37560
+      ],
+      "elements": [
+        "e655",
+        "e656"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e419",
+      "title": "Obsidian",
+      "bounds": [
+        14580,
+        36260,
+        17940,
+        37220
+      ],
+      "elements": [
+        "e420",
+        "e421",
+        "e422",
+        "e423",
+        "e425",
+        "e427",
+        "e429",
+        "e431",
+        "e432"
+      ],
+      "types": {
+        "text": 4,
+        "shape": 5
+      }
+    },
+    {
+      "id": "e701",
+      "title": "Obsidian | Supplemental official visual evidence",
+      "bounds": [
+        11000,
+        37860,
+        21600,
+        40180
+      ],
+      "elements": [
+        "e702",
+        "e703",
+        "e704",
+        "e705",
+        "e706",
+        "e707",
+        "e708"
+      ],
+      "types": {
+        "text": 4,
+        "image": 3
+      }
+    },
+    {
+      "id": "e713",
+      "title": "Linear | Official design language",
+      "bounds": [
+        11000,
+        40440,
+        21600,
+        44440
+      ],
+      "elements": [
+        "e714",
+        "e715",
+        "e716",
+        "e717",
+        "e718",
+        "e719",
+        "e720",
+        "e721",
+        "e722",
+        "e723"
+      ],
+      "types": {
+        "html": 1,
+        "text": 5,
+        "image": 4
+      }
+    },
+    {
+      "id": "e724",
+      "title": "Obsidian | Official CSS token library",
+      "bounds": [
+        11000,
+        44700,
+        21600,
+        46800
+      ],
+      "elements": [
+        "e725",
+        "e726"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e675",
+      "title": "03 | Visual design and historical research",
+      "bounds": [
+        22000,
+        200,
+        32600,
+        710
+      ],
+      "elements": [
+        "e676",
+        "e677"
+      ],
+      "types": {
+        "text": 2
+      }
+    },
+    {
+      "id": "e621",
+      "title": "Grok Bot | Foundations and source status",
+      "bounds": [
+        22000,
+        1160,
+        25400,
+        2460
+      ],
+      "elements": [
+        "e622",
+        "e623"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e610",
+      "title": "Grok Bot | Publisher visual references and color samples",
+      "bounds": [
+        25580,
+        1160,
+        30500,
+        3940
+      ],
+      "elements": [
+        "e611",
+        "e612",
+        "e613",
+        "e614"
+      ],
+      "types": {
+        "text": 2,
+        "image": 1,
+        "html": 1
+      }
+    },
+    {
+      "id": "e142",
+      "title": "Animated identity - Independent character studies",
+      "bounds": [
+        22000,
+        4160,
+        24530,
+        6180
+      ],
+      "elements": [
+        "e143",
+        "e144",
+        "e145",
+        "e146",
+        "e147",
+        "e148",
+        "e149",
+        "e150",
+        "e151",
+        "e152",
+        "e153",
+        "e154",
+        "e155",
+        "e156",
+        "e157"
+      ],
+      "types": {
+        "text": 8,
+        "image": 7
+      }
+    },
+    {
+      "id": "e4",
+      "title": "Grok Bot",
+      "bounds": [
+        24710,
+        4160,
+        29010,
+        9458
+      ],
+      "elements": [
+        "archive-t1",
+        "archive-t2",
+        "archive-t3",
+        "archive-t4",
+        "archive-t5",
+        "archive-v1",
+        "archive-v2",
+        "archive-v3",
+        "archive-v4",
+        "archive-v5",
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14",
+        "e15",
+        "e16",
+        "e17",
+        "e18",
+        "e19",
+        "e20",
+        "e21",
+        "e22",
+        "e23",
+        "e24",
+        "e25",
+        "e27",
+        "e28",
+        "e29",
+        "e3",
+        "e30",
+        "e31",
+        "e32",
+        "e33",
+        "e34",
+        "e35",
+        "e36",
+        "e37",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9"
+      ],
+      "types": {
+        "text": 6,
+        "image": 5,
+        "note": 21,
+        "shape": 10,
+        "html": 1
+      }
+    },
+    {
+      "id": "e666",
+      "title": "Apple | Foundations and source status",
+      "bounds": [
+        22000,
+        9898,
+        25400,
+        11198
+      ],
+      "elements": [
+        "e667",
+        "e668"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e475",
+      "title": "Apple Design Resources",
+      "bounds": [
+        25580,
+        9898,
+        28940,
+        10858
+      ],
+      "elements": [
+        "e476",
+        "e477",
+        "e478",
+        "e479",
+        "e481",
+        "e483",
+        "e485",
+        "e487",
+        "e488"
+      ],
+      "types": {
+        "text": 4,
+        "shape": 5
+      }
+    },
+    {
+      "id": "e320",
+      "title": "Exams App - Historical sidebar state matrix",
+      "bounds": [
+        22000,
+        11638,
+        25360,
+        14858
+      ],
+      "elements": [
+        "e321",
+        "e322",
+        "e323",
+        "e324",
+        "e325",
+        "e326",
+        "e327",
+        "e328",
+        "e329",
+        "e330",
+        "e331",
+        "e332",
+        "e333",
+        "e334",
+        "e335",
+        "e336",
+        "e337",
+        "e338",
+        "e339",
+        "e340",
+        "e341",
+        "e342",
+        "e343",
+        "e344",
+        "e345"
+      ],
+      "types": {
+        "text": 13,
+        "image": 12
+      }
+    },
+    {
+      "id": "e346",
+      "title": "Exams App - Historical responsive shell matrix",
+      "bounds": [
+        25540,
+        11638,
+        28900,
+        13338
+      ],
+      "elements": [
+        "e347",
+        "e348",
+        "e349",
+        "e350",
+        "e351",
+        "e352",
+        "e353",
+        "e354",
+        "e355",
+        "e356",
+        "e357",
+        "e358",
+        "e359"
+      ],
+      "types": {
+        "text": 7,
+        "image": 6
+      }
+    },
+    {
+      "id": "e360",
+      "title": "Notes App old-5 - Original design tokens and component sources",
+      "bounds": [
+        29080,
+        11638,
+        32440,
+        12938
+      ],
+      "elements": [
+        "e361",
+        "e362"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "historical-low-frame",
+      "title": "Historical Exams App · light and dark shell comparison",
+      "bounds": [
+        22000,
+        15078,
+        24600,
+        16238
+      ],
+      "elements": [
+        "historical-low-dark",
+        "historical-low-label",
+        "historical-low-light",
+        "historical-low-sub"
+      ],
+      "types": {
+        "image": 2,
+        "text": 2
+      }
+    },
+    {
+      "id": "historical-notes-frame",
+      "title": "Capacities reference · historical Notes App studies",
+      "bounds": [
+        24780,
+        15078,
+        27380,
+        16178
+      ],
+      "elements": [
+        "historical-notes-4-label",
+        "historical-notes-4",
+        "historical-notes-5-label",
+        "historical-notes-5",
+        "historical-notes-sub"
+      ],
+      "types": {
+        "text": 3,
+        "image": 2
+      }
+    },
+    {
+      "id": "e561",
+      "title": "Sidebar States | Complete historical visual gallery",
+      "bounds": [
+        27560,
+        15078,
+        30820,
+        17728
+      ],
+      "elements": [
+        "e562",
+        "e563",
+        "e564",
+        "e565",
+        "e566"
+      ],
+      "types": {
+        "text": 1,
+        "image": 4
+      }
+    },
+    {
+      "id": "e567",
+      "title": "Low Chrome | Complete historical visual gallery",
+      "bounds": [
+        22000,
+        17948,
+        25260,
+        24378
+      ],
+      "elements": [
+        "e568",
+        "e569",
+        "e570",
+        "e571",
+        "e572",
+        "e573",
+        "e574",
+        "e575",
+        "e576",
+        "e577",
+        "e578"
+      ],
+      "types": {
+        "text": 1,
+        "image": 10
+      }
+    },
+    {
+      "id": "e104",
+      "title": "shadcn/ui - Component and layout references",
+      "bounds": [
+        22000,
+        24818,
+        24530,
+        26218
+      ],
+      "elements": [
+        "e105",
+        "e106",
+        "e107",
+        "e108",
+        "e109",
+        "e110",
+        "e111",
+        "e112",
+        "e113",
+        "e114",
+        "e115"
+      ],
+      "types": {
+        "text": 6,
+        "image": 5
+      }
+    },
+    {
+      "id": "e116",
+      "title": "Excalidraw - Canvas and whiteboard references",
+      "bounds": [
+        24710,
+        24818,
+        27240,
+        26218
+      ],
+      "elements": [
+        "e117",
+        "e118",
+        "e119",
+        "e120",
+        "e121",
+        "e122",
+        "e123",
+        "e124",
+        "e125",
+        "e126",
+        "e127"
+      ],
+      "types": {
+        "text": 6,
+        "image": 5
+      }
+    },
+    {
+      "id": "e128",
+      "title": "Interaction & motion - Independent examples",
+      "bounds": [
+        27420,
+        24818,
+        29950,
+        26218
+      ],
+      "elements": [
+        "e129",
+        "e130",
+        "e131",
+        "e132",
+        "e133",
+        "e134",
+        "e135",
+        "e136",
+        "e137",
+        "e138",
+        "e139",
+        "e140",
+        "e141"
+      ],
+      "types": {
+        "text": 7,
+        "image": 6
+      }
+    },
+    {
+      "id": "e579",
+      "title": "Color atlas | Sampled application palettes",
+      "bounds": [
+        22000,
+        26658,
+        32060,
+        29278
+      ],
+      "elements": [
+        "e580",
+        "e581",
+        "e582",
+        "e583",
+        "e584",
+        "e585",
+        "e586",
+        "e587",
+        "e588",
+        "e589",
+        "e590",
+        "e591",
+        "e592"
+      ],
+      "types": {
+        "text": 1,
+        "html": 12
+      }
+    },
+    {
+      "id": "e615",
+      "title": "Color atlas | Unresolved official references",
+      "bounds": [
+        22000,
+        29498,
+        32020,
+        30258
+      ],
+      "elements": [
+        "e616",
+        "e617",
+        "e618",
+        "e619",
+        "e620"
+      ],
+      "types": {
+        "shape": 5
+      }
+    },
+    {
+      "id": "e447",
+      "title": "Learning science and progress",
+      "bounds": [
+        22000,
+        30698,
+        25360,
+        31658
+      ],
+      "elements": [
+        "e448",
+        "e449",
+        "e450",
+        "e451",
+        "e453",
+        "e455",
+        "e457",
+        "e459",
+        "e460"
+      ],
+      "types": {
+        "text": 4,
+        "shape": 5
+      }
+    },
+    {
+      "id": "e489",
+      "title": "Research synthesis - design and learning evidence library",
+      "bounds": [
+        22000,
+        31878,
+        32360,
+        32568
+      ],
+      "elements": [
+        "e490",
+        "e491",
+        "e492",
+        "e493",
+        "e494"
+      ],
+      "types": {
+        "shape": 4,
+        "text": 1
+      }
+    },
+    {
+      "id": "e71",
+      "title": "Benchmarking · navigation and context",
+      "bounds": [
+        22000,
+        32788,
+        24680,
+        33818
+      ],
+      "elements": [
+        "e72",
+        "e73",
+        "e74",
+        "e75"
+      ],
+      "types": {
+        "text": 1,
+        "shape": 3
+      }
+    },
+    {
+      "id": "e79",
+      "title": "Study products · verified sources",
+      "bounds": [
+        24860,
+        32788,
+        26560,
+        33858
+      ],
+      "elements": [
+        "e80",
+        "e81",
+        "e82",
+        "e83",
+        "e84",
+        "e85",
+        "e86"
+      ],
+      "types": {
+        "text": 1,
+        "note": 6
+      }
+    },
+    {
+      "id": "e87",
+      "title": "Competitive analysis · context and navigation",
+      "bounds": [
+        26740,
+        32788,
+        28780,
+        33708
+      ],
+      "elements": [
+        "e88",
+        "e89",
+        "e90"
+      ],
+      "types": {
+        "text": 2,
+        "table": 1
+      }
+    },
+    {
+      "id": "e91",
+      "title": "Affinity mapping · emerging themes",
+      "bounds": [
+        28960,
+        32788,
+        30480,
+        33708
+      ],
+      "elements": [
+        "e92",
+        "e93",
+        "e94",
+        "e95",
+        "e96"
+      ],
+      "types": {
+        "text": 2,
+        "note": 3
+      }
+    },
+    {
+      "id": "e97",
+      "title": "Visual inspiration · historical study",
+      "bounds": [
+        30660,
+        32788,
+        32320,
+        33818
+      ],
+      "elements": [
+        "e100",
+        "e101",
+        "e102",
+        "e103",
+        "e76",
+        "e77",
+        "e78",
+        "e98",
+        "e99"
+      ],
+      "types": {
+        "shape": 5,
+        "text": 3,
+        "image": 1
+      }
+    },
+    {
+      "id": "e727",
+      "title": "Apple | Official editable UI kit directory",
+      "bounds": [
+        22000,
+        34118,
+        32600,
+        36218
+      ],
+      "elements": [
+        "e728",
+        "e729"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e757",
+      "title": "Notes App | Original historical icon library",
+      "bounds": [
+        22000,
+        36538,
+        27140,
+        37834
+      ],
+      "elements": [
+        "e758",
+        "e759"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e760",
+      "title": "Notes App | Typography and measured component anatomy",
+      "bounds": [
+        27320,
+        36538,
+        32460,
+        37948
+      ],
+      "elements": [
+        "e761",
+        "e762"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e763",
+      "title": "Motion | 13 source-verified historical declarations",
+      "bounds": [
+        22000,
+        38168,
+        27140,
+        39578
+      ],
+      "elements": [
+        "e764",
+        "e765"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e766",
+      "title": "Component states | Original Ladle stories index",
+      "bounds": [
+        27320,
+        38168,
+        32460,
+        39928
+      ],
+      "elements": [
+        "e767",
+        "e768"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e795",
+      "title": "Editable UI source kits | Original shadcn registry",
+      "bounds": [
+        22000,
+        40228,
+        32600,
+        42628
+      ],
+      "elements": [
+        "e796",
+        "e797"
+      ],
+      "types": {
+        "html": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e798",
+      "title": "Research closure | Design-kit provenance and remaining limitations",
+      "bounds": [
+        22000,
+        42928,
+        32600,
+        44628
+      ],
+      "elements": [
+        "e799"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e800",
+      "title": "@shadcn_ui - Design System (Community) | Native editable design kit",
+      "bounds": [
+        22000,
+        44928,
+        32600,
+        46428
+      ],
+      "elements": [
+        "e801"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e802",
+      "title": "Color palette kit - design tokens v1 | Native editable design kit",
+      "bounds": [
+        22000,
+        46688,
+        32600,
+        49438
+      ],
+      "elements": [
+        "e803",
+        "e804"
+      ],
+      "types": {
+        "html": 1,
+        "image": 1
+      }
+    },
+    {
+      "id": "e805",
+      "title": "Dashboard UI Starter Kit | Native editable design kit",
+      "bounds": [
+        22000,
+        49698,
+        32600,
+        51198
+      ],
+      "elements": [
+        "e806"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e807",
+      "title": "Data Visualization Graphs _ Charts Kit (Community) | Native editable design kit",
+      "bounds": [
+        22000,
+        51458,
+        32600,
+        52958
+      ],
+      "elements": [
+        "e808"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e809",
+      "title": "Material Design 3 | Native editable design kit",
+      "bounds": [
+        22000,
+        53218,
+        32600,
+        55968
+      ],
+      "elements": [
+        "e810",
+        "e811"
+      ],
+      "types": {
+        "html": 1,
+        "image": 1
+      }
+    },
+    {
+      "id": "e812",
+      "title": "shadcn_ui for Penpot | Native editable design kit",
+      "bounds": [
+        22000,
+        56228,
+        32600,
+        58978
+      ],
+      "elements": [
+        "e813",
+        "e814"
+      ],
+      "types": {
+        "html": 1,
+        "image": 1
+      }
+    },
+    {
+      "id": "e815",
+      "title": "Ant Design System for Figma (Free version) (Community) | Native source kit",
+      "bounds": [
+        22000,
+        59968,
+        32600,
+        62528
+      ],
+      "elements": [
+        "e816"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e817",
+      "title": "Calendar Interactive UI Kit (Community) | Native source kit",
+      "bounds": [
+        22000,
+        62788,
+        32600,
+        65348
+      ],
+      "elements": [
+        "e818"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e819",
+      "title": "Grid layout playground | Native source kit",
+      "bounds": [
+        22000,
+        65608,
+        32600,
+        70248
+      ],
+      "elements": [
+        "e820",
+        "e821"
+      ],
+      "types": {
+        "html": 1,
+        "image": 1
+      }
+    },
+    {
+      "id": "e822",
+      "title": "Typography Tokens Starter Kit | Native source kit",
+      "bounds": [
+        22000,
+        70508,
+        32600,
+        75148
+      ],
+      "elements": [
+        "e823",
+        "e824"
+      ],
+      "types": {
+        "html": 1,
+        "image": 1
+      }
+    },
+    {
+      "id": "e825",
+      "title": "Lucide | Original editable vector library",
+      "bounds": [
+        22000,
+        75448,
+        27140,
+        76828
+      ],
+      "elements": [
+        "e826"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e827",
+      "title": "Heroicons | Original editable vector library",
+      "bounds": [
+        27320,
+        75448,
+        32460,
+        76828
+      ],
+      "elements": [
+        "e828"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e829",
+      "title": "Radix Icons | Original editable vector library",
+      "bounds": [
+        22000,
+        77048,
+        27140,
+        78428
+      ],
+      "elements": [
+        "e830"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e853",
+      "title": "OpenAI Dots | Official character identity and workspace",
+      "bounds": [
+        22000,
+        78728,
+        32600,
+        83248
+      ],
+      "elements": [
+        "e854",
+        "e855",
+        "e856",
+        "e857",
+        "e858",
+        "e859",
+        "e860",
+        "e861",
+        "e862",
+        "e863",
+        "e864",
+        "e865",
+        "e866"
+      ],
+      "types": {
+        "text": 7,
+        "image": 6
+      }
+    },
+    {
+      "id": "e867",
+      "title": "OpenAI Pets | Codey original spritesheet and animation states",
+      "bounds": [
+        22000,
+        83528,
+        32600,
+        87138
+      ],
+      "elements": [
+        "e868",
+        "e869",
+        "e870",
+        "e871",
+        "e872",
+        "e873",
+        "e874",
+        "e875",
+        "e876",
+        "e877",
+        "e878",
+        "e879",
+        "e880",
+        "e881",
+        "e882",
+        "e883",
+        "e884",
+        "e885",
+        "e886",
+        "e887",
+        "e888",
+        "e889",
+        "e890",
+        "e891",
+        "e892",
+        "e893",
+        "e894",
+        "e895",
+        "e896"
+      ],
+      "types": {
+        "text": 19,
+        "image": 10
+      }
+    },
+    {
+      "id": "e897",
+      "title": "OpenAI Dots and Pets | Character design and interaction contract",
+      "bounds": [
+        22000,
+        87418,
+        32600,
+        89598
+      ],
+      "elements": [
+        "e898"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e899",
+      "title": "OpenAI Dots | Official launch motion, light and dark",
+      "bounds": [
+        22000,
+        89898,
+        32600,
+        97608
+      ],
+      "elements": [
+        "e900",
+        "e901",
+        "e902",
+        "e903",
+        "e904",
+        "e905",
+        "e906",
+        "e907",
+        "e908",
+        "e909",
+        "e910",
+        "e911",
+        "e912"
+      ],
+      "types": {
+        "text": 7,
+        "image": 6
+      }
+    },
+    {
+      "id": "e831",
+      "title": "App Shell Patterns | Navigation and workspace topology",
+      "bounds": [
+        33000,
+        0,
+        43600,
+        2510
+      ],
+      "elements": [
+        "e832"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e833",
+      "title": "Page Layout Patterns | Reading and collections",
+      "bounds": [
+        33000,
+        2770,
+        43600,
+        4930
+      ],
+      "elements": [
+        "e834"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e835",
+      "title": "Component Anatomy & States | Selection and feedback",
+      "bounds": [
+        33000,
+        5190,
+        43600,
+        7450
+      ],
+      "elements": [
+        "e836"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e837",
+      "title": "Adaptive Workspace | Responsive states and panel lifecycle",
+      "bounds": [
+        33000,
+        7710,
+        43600,
+        9870
+      ],
+      "elements": [
+        "e838"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e839",
+      "title": "Color Architecture | Semantic roles and theme parity",
+      "bounds": [
+        33000,
+        10130,
+        43600,
+        12040
+      ],
+      "elements": [
+        "e840"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e841",
+      "title": "Brand Exploration | Visual directions and identity research",
+      "bounds": [
+        33000,
+        12300,
+        43600,
+        14410
+      ],
+      "elements": [
+        "e842"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e843",
+      "title": "Motion Library | Source-backed patterns and lifecycle",
+      "bounds": [
+        33000,
+        14670,
+        43600,
+        16830
+      ],
+      "elements": [
+        "e844"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e845",
+      "title": "Accessibility & Reading Quality | Evidence checklist",
+      "bounds": [
+        33000,
+        17090,
+        43600,
+        19000
+      ],
+      "elements": [
+        "e846"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e847",
+      "title": "Question Anatomy | Comparative exam-reading patterns",
+      "bounds": [
+        33000,
+        19260,
+        43600,
+        21070
+      ],
+      "elements": [
+        "e848"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e849",
+      "title": "AI Workspace References | ChatGPT, Claude and ClickUp",
+      "bounds": [
+        33000,
+        21330,
+        43600,
+        23190
+      ],
+      "elements": [
+        "e850"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e851",
+      "title": "Research Synthesis | Laws of UX and anti-generic design",
+      "bounds": [
+        33000,
+        23450,
+        43600,
+        25410
+      ],
+      "elements": [
+        "e852"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "research-animated-icons-frame",
+      "title": "Animated Icons | Library references",
+      "bounds": [
+        44000,
+        14670,
+        47740,
+        15730
+      ],
+      "elements": [
+        "research-animated-icons-panel"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e913",
+      "title": "OpenAI Dot | Compact navigation icon and avatar reduction",
+      "bounds": [
+        22000,
+        97908,
+        32600,
+        104048
+      ],
+      "elements": [
+        "e914",
+        "e915",
+        "e916",
+        "e917",
+        "e918",
+        "e919",
+        "e920",
+        "e921",
+        "e922",
+        "e923",
+        "e924"
+      ],
+      "types": {
+        "text": 7,
+        "image": 4
+      }
+    },
+    {
+      "id": "e925",
+      "title": "Notion | Documentation, visual evidence and navigation study",
+      "bounds": [
+        33000,
+        25710,
+        43600,
+        31896
+      ],
+      "elements": [
+        "e926",
+        "e927",
+        "e928",
+        "e929",
+        "e930",
+        "e931",
+        "e932",
+        "e933",
+        "e934",
+        "e935",
+        "e936",
+        "e937",
+        "e938"
+      ],
+      "types": {
+        "html": 1,
+        "image": 6,
+        "text": 6
+      }
+    },
+    {
+      "id": "e939",
+      "title": "Claude | Documentation, visual evidence and navigation study",
+      "bounds": [
+        33000,
+        32156,
+        43600,
+        37914
+      ],
+      "elements": [
+        "e940",
+        "e941",
+        "e942",
+        "e943",
+        "e944",
+        "e945",
+        "e946",
+        "e947",
+        "e948"
+      ],
+      "types": {
+        "html": 1,
+        "image": 4,
+        "text": 4
+      }
+    },
+    {
+      "id": "e949",
+      "title": "ChatGPT | Documentation, visual evidence and navigation study",
+      "bounds": [
+        33000,
+        38174,
+        43600,
+        41446
+      ],
+      "elements": [
+        "e950",
+        "e951",
+        "e952"
+      ],
+      "types": {
+        "html": 1,
+        "image": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e953",
+      "title": "ClickUp | Documentation, visual evidence and navigation study",
+      "bounds": [
+        33000,
+        41706,
+        43600,
+        47976
+      ],
+      "elements": [
+        "e954",
+        "e955",
+        "e956",
+        "e957",
+        "e958",
+        "e959",
+        "e960",
+        "e961",
+        "e962"
+      ],
+      "types": {
+        "html": 1,
+        "image": 4,
+        "text": 4
+      }
+    },
+    {
+      "id": "e963",
+      "title": "RemNote | Documentation, visual evidence and navigation study",
+      "bounds": [
+        33000,
+        48236,
+        43600,
+        61736
+      ],
+      "elements": [
+        "e964",
+        "e965",
+        "e966",
+        "e967",
+        "e968",
+        "e969",
+        "e970",
+        "e971",
+        "e972",
+        "e973",
+        "e974",
+        "e975",
+        "e976",
+        "e977",
+        "e978",
+        "e979",
+        "e980",
+        "e981",
+        "e982",
+        "e983",
+        "e984",
+        "e985",
+        "e986",
+        "e987",
+        "e988",
+        "e989",
+        "e990"
+      ],
+      "types": {
+        "html": 1,
+        "image": 13,
+        "text": 13
+      }
+    },
+    {
+      "id": "e991",
+      "title": "NotebookLM | Documentation, visual evidence and navigation study",
+      "bounds": [
+        33000,
+        61996,
+        43600,
+        65856
+      ],
+      "elements": [
+        "e992",
+        "e993",
+        "e994"
+      ],
+      "types": {
+        "html": 1,
+        "image": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e995",
+      "title": "Apple | Documentation, visual evidence and navigation study",
+      "bounds": [
+        33000,
+        66116,
+        43600,
+        69882
+      ],
+      "elements": [
+        "e996",
+        "e997",
+        "e998"
+      ],
+      "types": {
+        "html": 1,
+        "image": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e999",
+      "title": "Storybook | Documentation, visual evidence and navigation study",
+      "bounds": [
+        33000,
+        70142,
+        43600,
+        76412
+      ],
+      "elements": [
+        "e1000",
+        "e1001",
+        "e1002",
+        "e1003",
+        "e1004",
+        "e1005",
+        "e1006",
+        "e1007",
+        "e1008",
+        "e1009",
+        "e1010",
+        "e1011",
+        "e1012"
+      ],
+      "types": {
+        "html": 1,
+        "image": 6,
+        "text": 6
+      }
+    },
+    {
+      "id": "e1013",
+      "title": "Geist | Documentation, visual evidence and navigation study",
+      "bounds": [
+        33000,
+        76672,
+        43600,
+        78122
+      ],
+      "elements": [
+        "e1014"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e1015",
+      "title": "Radix Colors | Documentation, visual evidence and navigation study",
+      "bounds": [
+        33000,
+        78382,
+        43600,
+        79832
+      ],
+      "elements": [
+        "e1016"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e1017",
+      "title": "Obsidian | Documentation, visual evidence and navigation study",
+      "bounds": [
+        33000,
+        80092,
+        43600,
+        81542
+      ],
+      "elements": [
+        "e1018"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e1019",
+      "title": "TEC Concursos | Documentation, visual evidence and navigation study",
+      "bounds": [
+        33000,
+        81802,
+        43600,
+        83252
+      ],
+      "elements": [
+        "e1020"
+      ],
+      "types": {
+        "html": 1
+      }
+    },
+    {
+      "id": "e1021",
+      "title": "Obsidian | Workspace, tabs and panels",
+      "bounds": [
+        44000,
+        18200,
+        54600,
+        21912
+      ],
+      "elements": [
+        "e1022",
+        "e1023",
+        "e1024",
+        "e1025",
+        "e1026"
+      ],
+      "types": {
+        "html": 1,
+        "image": 2,
+        "text": 2
+      }
+    },
+    {
+      "id": "e1027",
+      "title": "Obsidian | Knowledge graph and relationships",
+      "bounds": [
+        44000,
+        22172,
+        54600,
+        26592
+      ],
+      "elements": [
+        "e1028",
+        "e1029",
+        "e1030",
+        "e1031",
+        "e1032",
+        "e1033",
+        "e1034"
+      ],
+      "types": {
+        "html": 1,
+        "image": 3,
+        "text": 3
+      }
+    },
+    {
+      "id": "e1035",
+      "title": "Obsidian | Bases and structured properties",
+      "bounds": [
+        44000,
+        26852,
+        54600,
+        31442
+      ],
+      "elements": [
+        "e1036",
+        "e1037",
+        "e1038",
+        "e1039",
+        "e1040",
+        "e1041",
+        "e1042"
+      ],
+      "types": {
+        "html": 1,
+        "image": 3,
+        "text": 3
+      }
+    },
+    {
+      "id": "e1043",
+      "title": "Obsidian | Canvas, editor and attachments",
+      "bounds": [
+        44000,
+        31702,
+        54600,
+        36462
+      ],
+      "elements": [
+        "e1044",
+        "e1045",
+        "e1046",
+        "e1047",
+        "e1048",
+        "e1049",
+        "e1050"
+      ],
+      "types": {
+        "html": 1,
+        "image": 3,
+        "text": 3
+      }
+    },
+    {
+      "id": "e1051",
+      "title": "Obsidian | Search, discovery and note workflow",
+      "bounds": [
+        44000,
+        36722,
+        54600,
+        41312
+      ],
+      "elements": [
+        "e1052",
+        "e1053",
+        "e1054"
+      ],
+      "types": {
+        "html": 1,
+        "image": 1,
+        "text": 1
+      }
+    },
+    {
+      "id": "e1055",
+      "title": "Obsidian | Design foundations and component tokens",
+      "bounds": [
+        44000,
+        41572,
+        54600,
+        44102
+      ],
+      "elements": [
+        "e1056"
+      ],
+      "types": {
+        "html": 1
+      }
+    }
+  ],
+  "source_manifests": [
+    "research-kit-coverage.json",
+    "complete-visual-reference\\provenance.json",
+    "component-motion-atlas\\source-index.json",
+    "editable-ui-source-kit\\manifest.json",
+    "final-publisher-evidence\\provenance.json",
+    "historical-product-references\\provenance.json",
+    "historical-shells\\provenance.json",
+    "official-foundations\\provenance.json",
+    "public-editable-kits\\extracted-library-index.json",
+    "public-editable-kits\\manifest.json",
+    "public-editable-kits\\supplemental-manifest.json",
+    "public-visual-references\\provenance.json",
+    "remaining-official-evidence\\provenance.json",
+    "selected-historical-design\\provenance.json",
+    "docs\\references\\visual-evidence-library\\manifest.json",
+    "docs\\references\\grok-bot\\media\\manifest.json",
+    "public-editable-kits\\original-icon-libraries\\manifest.json",
+    "remaining-official-evidence\\video-frames\\selected-frames.json"
+  ],
+  "thematic_research": "thematic-research-boards.json",
+  "openai_animated_identity": {
+    "manifest": "openai-animated-identity/manifest.json",
+    "sections": [
+      {
+        "id": "e853",
+        "title": "OpenAI Dots | Official character identity and workspace",
+        "elements": [
+          "e854",
+          "e855",
+          "e856",
+          "e857",
+          "e858",
+          "e859",
+          "e860",
+          "e861",
+          "e862",
+          "e863",
+          "e864",
+          "e865",
+          "e866"
+        ]
+      },
+      {
+        "id": "e867",
+        "title": "OpenAI Pets | Codey original spritesheet and animation states",
+        "elements": [
+          "e868",
+          "e869",
+          "e870",
+          "e871",
+          "e872",
+          "e873",
+          "e874",
+          "e875",
+          "e876",
+          "e877",
+          "e878",
+          "e879",
+          "e880",
+          "e881",
+          "e882",
+          "e883",
+          "e884",
+          "e885",
+          "e886",
+          "e887",
+          "e888",
+          "e889",
+          "e890",
+          "e891",
+          "e892",
+          "e893",
+          "e894",
+          "e895",
+          "e896"
+        ]
+      },
+      {
+        "id": "e897",
+        "title": "OpenAI Dots and Pets | Character design and interaction contract",
+        "elements": [
+          "e898"
+        ]
+      },
+      {
+        "id": "e899",
+        "title": "OpenAI Dots | Official launch motion, light and dark",
+        "elements": [
+          "e900",
+          "e901",
+          "e902",
+          "e903",
+          "e904",
+          "e905",
+          "e906",
+          "e907",
+          "e908",
+          "e909",
+          "e910",
+          "e911",
+          "e912"
+        ]
+      }
+    ],
+    "verified_motion_blobs": [
+      {
+        "file": "dots-intro-light.mp4",
+        "frames": 46,
+        "format": "GIF"
+      },
+      {
+        "file": "dots-intro-dark.mp4",
+        "frames": 46,
+        "format": "GIF"
+      },
+      {
+        "file": "dots-plus-motion.mp4",
+        "frames": 120,
+        "format": "GIF"
+      }
+    ]
+  },
+  "coverage_expansion": "coverage-expansion/board-expansion.json",
+  "obsidian_deep": "obsidian-deep/manifest.json"
+}

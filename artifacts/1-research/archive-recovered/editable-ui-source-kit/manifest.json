@@ -1,0 +1,248 @@
+{
+  "publisher": "shadcn/ui",
+  "scope": "Reference source snapshots; not installed in application; Figma files not imported",
+  "records": [
+    {
+      "name": "button",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/button.json",
+      "file": "button.json",
+      "sha256": "4b8d7d848742727973c1b088af8d15f0b628272a1316f2d2fa344e73ddff9e9c",
+      "source_files": [
+        "registry/new-york-v4/ui/button.tsx"
+      ]
+    },
+    {
+      "name": "input",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/input.json",
+      "file": "input.json",
+      "sha256": "b1fffa12ba72ce30a291749012b47235eda110648b8106725ced22b5b31c8f1b",
+      "source_files": [
+        "registry/new-york-v4/ui/input.tsx"
+      ]
+    },
+    {
+      "name": "tooltip",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/tooltip.json",
+      "file": "tooltip.json",
+      "sha256": "1b7b452b34beab05b22bd653963abd1c88ebd8e9ebcc89dcaebf4ac4938c929e",
+      "source_files": [
+        "registry/new-york-v4/ui/tooltip.tsx"
+      ]
+    },
+    {
+      "name": "dropdown-menu",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/dropdown-menu.json",
+      "file": "dropdown-menu.json",
+      "sha256": "235b1231cf71d94225eccd6c19117e7fa7b09cf256d23a199d63aee53265fd52",
+      "source_files": [
+        "registry/new-york-v4/ui/dropdown-menu.tsx"
+      ]
+    },
+    {
+      "name": "context-menu",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/context-menu.json",
+      "file": "context-menu.json",
+      "sha256": "e9680a7b71840b7203e1625acab8754d7c18122b66289baf281c3a6e31246ada",
+      "source_files": [
+        "registry/new-york-v4/ui/context-menu.tsx"
+      ]
+    },
+    {
+      "name": "popover",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/popover.json",
+      "file": "popover.json",
+      "sha256": "78793171b536e0c335ad51b1313619e533566b514d3503ef60c94dc9d3ccfbef",
+      "source_files": [
+        "registry/new-york-v4/ui/popover.tsx"
+      ]
+    },
+    {
+      "name": "tabs",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/tabs.json",
+      "file": "tabs.json",
+      "sha256": "49320e6dcf56570753bb14ed3f5d66acf07d12e183c0e9024466995b25be5b1d",
+      "source_files": [
+        "registry/new-york-v4/ui/tabs.tsx"
+      ]
+    },
+    {
+      "name": "dialog",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/dialog.json",
+      "file": "dialog.json",
+      "sha256": "0115e3a57aa55a978c5fed0d77f7e98edd694215aae3e569def3fff722ba9f26",
+      "source_files": [
+        "registry/new-york-v4/ui/dialog.tsx"
+      ]
+    },
+    {
+      "name": "sheet",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/sheet.json",
+      "file": "sheet.json",
+      "sha256": "bdf118300491675f05a9181af491217ba690929338aefd108437c2b07d25432f",
+      "source_files": [
+        "registry/new-york-v4/ui/sheet.tsx"
+      ]
+    },
+    {
+      "name": "sidebar",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/sidebar.json",
+      "file": "sidebar.json",
+      "sha256": "421f1735955361a12466c5c6e7d4c1124cc7f76422b4fdd5dcdf8451b8ae4052",
+      "source_files": [
+        "registry/new-york-v4/ui/sidebar.tsx"
+      ]
+    },
+    {
+      "name": "resizable",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/resizable.json",
+      "file": "resizable.json",
+      "sha256": "d6aa302ab794f451e9a38a68c746ded280eba15bcc4b9cf7a453624c4bcbafc6",
+      "source_files": [
+        "registry/new-york-v4/ui/resizable.tsx"
+      ]
+    },
+    {
+      "name": "skeleton",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/skeleton.json",
+      "file": "skeleton.json",
+      "sha256": "1ed4d99f9d632d9697a054eefcd19932abd68cef7808407986f6e14da401edf7",
+      "source_files": [
+        "registry/new-york-v4/ui/skeleton.tsx"
+      ]
+    },
+    {
+      "name": "badge",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/badge.json",
+      "file": "badge.json",
+      "sha256": "0f988b37cf1c56e7ecc83b1dcf24c9af4e73ce4341da5caf2c9d9b07a551319b",
+      "source_files": [
+        "registry/new-york-v4/ui/badge.tsx"
+      ]
+    },
+    {
+      "name": "card",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/card.json",
+      "file": "card.json",
+      "sha256": "c7ebaa49ba2a0613838558f3892c5007523c2dc26d6b36a244145d454a796106",
+      "source_files": [
+        "registry/new-york-v4/ui/card.tsx"
+      ]
+    },
+    {
+      "name": "command",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/command.json",
+      "file": "command.json",
+      "sha256": "c1f02d0805a0c5c55428e3350214ca8150a4ce98a40ec962118ec66709f60038",
+      "source_files": [
+        "registry/new-york-v4/ui/command.tsx"
+      ]
+    },
+    {
+      "name": "scroll-area",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/scroll-area.json",
+      "file": "scroll-area.json",
+      "sha256": "a5e2e040b90e584c5282ee7ea758d1af5f5fbd88ecc89f11dddb098462d1e865",
+      "source_files": [
+        "registry/new-york-v4/ui/scroll-area.tsx"
+      ]
+    },
+    {
+      "name": "separator",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/separator.json",
+      "file": "separator.json",
+      "sha256": "4242a9fe839cae9083acff1280b7cccfda10e97bbc83283aed12d2d12bebdc6a",
+      "source_files": [
+        "registry/new-york-v4/ui/separator.tsx"
+      ]
+    },
+    {
+      "name": "toggle",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/toggle.json",
+      "file": "toggle.json",
+      "sha256": "8c9f96fb87e2aa88961f4ded82fa9867ef0dadbc3e5ec51d16f1ebfa820037ea",
+      "source_files": [
+        "registry/new-york-v4/ui/toggle.tsx"
+      ]
+    },
+    {
+      "name": "checkbox",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/checkbox.json",
+      "file": "checkbox.json",
+      "sha256": "567b649e4cd68c05bfdc58ca00fa04aee38bca291cd6f16ed7776ec06ba3d6bd",
+      "source_files": [
+        "registry/new-york-v4/ui/checkbox.tsx"
+      ]
+    },
+    {
+      "name": "radio-group",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/radio-group.json",
+      "file": "radio-group.json",
+      "sha256": "299fa36d5c5df3aefa40a59d8d3f92a1ccc9feae6b5187135851d9846348f1af",
+      "source_files": [
+        "registry/new-york-v4/ui/radio-group.tsx"
+      ]
+    },
+    {
+      "name": "select",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/select.json",
+      "file": "select.json",
+      "sha256": "ca3189ea8101a04f144b6d0f0e7330841639bfa5f4d57e7cca0894d39b30817b",
+      "source_files": [
+        "registry/new-york-v4/ui/select.tsx"
+      ]
+    },
+    {
+      "name": "avatar",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/avatar.json",
+      "file": "avatar.json",
+      "sha256": "f843fc6e2d2fea1337bdcdc8b70c5189f84562d87f8e852e994f4bbdd7cd229d",
+      "source_files": [
+        "registry/new-york-v4/ui/avatar.tsx"
+      ]
+    },
+    {
+      "name": "pagination",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/pagination.json",
+      "file": "pagination.json",
+      "sha256": "e70ae7251fdb0f3c4c7473b158a15b35fa0a84ce999ce3aea66e6d6d3d409750",
+      "source_files": [
+        "registry/new-york-v4/ui/pagination.tsx"
+      ]
+    },
+    {
+      "name": "table",
+      "style": "new-york-v4",
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/table.json",
+      "file": "table.json",
+      "sha256": "35a45f90ee92883533c4c1029212d38bd263694e90ea54fbfaf66a099f7d3cc4",
+      "source_files": [
+        "registry/new-york-v4/ui/table.tsx"
+      ]
+    }
+  ],
+  "source": "https://ui.shadcn.com/docs/figma",
+  "license_source": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md"
+}

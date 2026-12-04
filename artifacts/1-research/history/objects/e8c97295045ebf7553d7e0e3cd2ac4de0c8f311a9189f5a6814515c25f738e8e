@@ -1,0 +1,10 @@
+{
+  "type": "container",
+  "x": 7200,
+  "y": 14480,
+  "w": 3360,
+  "h": 4180,
+  "text": "Readwise Reader - Reading workspace and controls",
+  "color": "white",
+  "by": "agent"
+}

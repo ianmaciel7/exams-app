@@ -1,0 +1,324 @@
+[
+  {
+    "product": "Notion",
+    "section": "e925",
+    "ids": [
+      "e925",
+      "e926",
+      "e927",
+      "e928",
+      "e929",
+      "e930",
+      "e931",
+      "e932",
+      "e933",
+      "e934",
+      "e935",
+      "e936",
+      "e937",
+      "e938"
+    ],
+    "images": 6,
+    "sampled_colors": [
+      "#FFFFFF",
+      "#F7F7F5",
+      "#F4F0EE",
+      "#B6C6AF",
+      "#FAFAF9",
+      "#FEFFFE",
+      "#F2F8F2",
+      "#FFFFFE"
+    ],
+    "sources": [
+      "https://www.notion.com/help/intro-to-workspaces",
+      "https://www.notion.com/help/navigate-with-the-sidebar",
+      "https://www.notion.com/help/database-properties",
+      "https://www.notion.com/help/views-filters-and-sorts",
+      "https://www.notion.com/help/relations-and-rollups"
+    ]
+  },
+  {
+    "product": "Claude",
+    "section": "e939",
+    "ids": [
+      "e939",
+      "e940",
+      "e941",
+      "e942",
+      "e943",
+      "e944",
+      "e945",
+      "e946",
+      "e947",
+      "e948"
+    ],
+    "images": 4,
+    "sampled_colors": [
+      "#EFEEE5",
+      "#ECEAE2",
+      "#9190C6",
+      "#DADEDB",
+      "#F4F4EF",
+      "#F0EEE5",
+      "#EFEEE4",
+      "#EEEEE5"
+    ],
+    "sources": [
+      "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+      "https://support.claude.com/en/articles/9517075-what-are-projects",
+      "https://www.anthropic.com/news/projects"
+    ]
+  },
+  {
+    "product": "ChatGPT",
+    "section": "e949",
+    "ids": [
+      "e949",
+      "e950",
+      "e951",
+      "e952"
+    ],
+    "images": 1,
+    "sampled_colors": [
+      "#FCFCFC",
+      "#F0F0F0",
+      "#FBFBFB",
+      "#C6C8CB",
+      "#FFFFFF",
+      "#F8F8F8",
+      "#FAFAFA",
+      "#FDFDFD"
+    ],
+    "sources": [
+      "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+      "https://openai.com/index/introducing-canvas/",
+      "https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app"
+    ]
+  },
+  {
+    "product": "ClickUp",
+    "section": "e953",
+    "ids": [
+      "e953",
+      "e954",
+      "e955",
+      "e956",
+      "e957",
+      "e958",
+      "e959",
+      "e960",
+      "e961",
+      "e962"
+    ],
+    "images": 4,
+    "sampled_colors": [
+      "#FFFFFF",
+      "#000000",
+      "#FBFAF9",
+      "#FDFDFD",
+      "#DDE0E3",
+      "#738BA0",
+      "#FFFFFE",
+      "#FEFFFF"
+    ],
+    "sources": [
+      "https://clickup.com/features/docs",
+      "https://clickup.com/features/whiteboards",
+      "https://clickup.com/features/views",
+      "https://clickup.com/features/dashboards"
+    ]
+  },
+  {
+    "product": "RemNote",
+    "section": "e963",
+    "ids": [
+      "e963",
+      "e964",
+      "e965",
+      "e966",
+      "e967",
+      "e968",
+      "e969",
+      "e970",
+      "e971",
+      "e972",
+      "e973",
+      "e974",
+      "e975",
+      "e976",
+      "e977",
+      "e978",
+      "e979",
+      "e980",
+      "e981",
+      "e982",
+      "e983",
+      "e984",
+      "e985",
+      "e986",
+      "e987",
+      "e988",
+      "e989",
+      "e990"
+    ],
+    "images": 13,
+    "sampled_colors": [
+      "#FCFCFC",
+      "#F4F4F9",
+      "#B1B3C4",
+      "#FEFEFE",
+      "#FDFCFC",
+      "#F7F7FA",
+      "#FBFCFC",
+      "#FCFCFF"
+    ],
+    "sources": [
+      "https://help.remnote.com/en/articles/7925835-the-flashcard-home",
+      "https://www.remnote.com/"
+    ]
+  },
+  {
+    "product": "NotebookLM",
+    "section": "e991",
+    "ids": [
+      "e991",
+      "e992",
+      "e993",
+      "e994"
+    ],
+    "images": 1,
+    "sampled_colors": [
+      "#FFFFFF",
+      "#EDEDF7",
+      "#CFD0D6",
+      "#FCFCFC",
+      "#F5F5F8",
+      "#FDFDFE",
+      "#FEFFFF",
+      "#FFFFFE"
+    ],
+    "sources": [
+      "https://notebook.google/",
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-app-quizzes-flashcards/",
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-new-features-december-2024/"
+    ]
+  },
+  {
+    "product": "Apple",
+    "section": "e995",
+    "ids": [
+      "e995",
+      "e996",
+      "e997",
+      "e998"
+    ],
+    "images": 1,
+    "sampled_colors": [
+      "#7F7F7F",
+      "#DADAD9",
+      "#5E5253",
+      "#B6AEA8",
+      "#847F85",
+      "#7F7F7E",
+      "#77918A",
+      "#4A7FAB"
+    ],
+    "sources": [
+      "https://developer.apple.com/design/resources/"
+    ]
+  },
+  {
+    "product": "Storybook",
+    "section": "e999",
+    "ids": [
+      "e999",
+      "e1000",
+      "e1001",
+      "e1002",
+      "e1003",
+      "e1004",
+      "e1005",
+      "e1006",
+      "e1007",
+      "e1008",
+      "e1009",
+      "e1010",
+      "e1011",
+      "e1012"
+    ],
+    "images": 6,
+    "sampled_colors": [
+      "#FFFFFF",
+      "#090909",
+      "#F9FBFC",
+      "#FDFEFE",
+      "#F3F6F8",
+      "#949CA4",
+      "#FFFEFD",
+      "#FFFEFF"
+    ],
+    "sources": [
+      "https://storybook.js.org/docs/get-started/whats-a-story",
+      "https://storybook.js.org/docs/writing-stories",
+      "https://storybook.js.org/docs/writing-tests/accessibility-testing"
+    ]
+  },
+  {
+    "product": "Geist",
+    "section": "e1013",
+    "ids": [
+      "e1013",
+      "e1014"
+    ],
+    "images": 0,
+    "sampled_colors": [],
+    "sources": [
+      "https://vercel.com/geist/colors",
+      "https://vercel.com/geist/typography",
+      "https://vercel.com/geist/button"
+    ]
+  },
+  {
+    "product": "Radix Colors",
+    "section": "e1015",
+    "ids": [
+      "e1015",
+      "e1016"
+    ],
+    "images": 0,
+    "sampled_colors": [],
+    "sources": [
+      "https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale",
+      "https://www.radix-ui.com/colors/docs/palette-composition/composing-a-palette"
+    ]
+  },
+  {
+    "product": "Obsidian",
+    "section": "e1017",
+    "ids": [
+      "e1017",
+      "e1018"
+    ],
+    "images": 0,
+    "sampled_colors": [],
+    "sources": [
+      "https://obsidian.md/",
+      "https://obsidian.md/canvas",
+      "https://obsidian.md/help/bases",
+      "https://obsidian.md/help/plugins/graph"
+    ]
+  },
+  {
+    "product": "TEC Concursos",
+    "section": "e1019",
+    "ids": [
+      "e1019",
+      "e1020"
+    ],
+    "images": 0,
+    "sampled_colors": [],
+    "sources": [
+      "https://www.tecconcursos.com.br/ajuda/tutoriais-tec-concursos"
+    ]
+  }
+]

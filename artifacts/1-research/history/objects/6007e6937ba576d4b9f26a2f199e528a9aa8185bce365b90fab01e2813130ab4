@@ -1,0 +1,14 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 14604,
+  "y": 1590,
+  "w": 490,
+  "h": 280,
+  "color": "white",
+  "stroke": "ink",
+  "text": "**App Shell and inspector**\nOfficial illustrated documentation\n\nLeft sidebar, main content, right inspector and context surfaces.\n\n[Source and context](https://docs.capacities.io/reference/user-interface)",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

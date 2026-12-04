@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Obsidian",
+    "page": "https://obsidian.md/canvas",
+    "asset": "https://obsidian.md/images/canvas/obsidian-canvas-cookies.png",
+    "label": "Research canvas",
+    "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\final-publisher-evidence\\obsidian-canvas-cookies.png",
+    "w": 3028,
+    "h": 2120,
+    "sha256": "ca228cef14a96e492d4a6c67f8be7df279864304723c51e11b735ee40db8c847",
+    "src": "/_blob/ca228cef14a96e492d4a6c67f8be7df2"
+  },
+  {
+    "name": "Obsidian",
+    "page": "https://obsidian.md/canvas",
+    "asset": "https://obsidian.md/images/canvas/demo-help-vault.png",
+    "label": "Knowledge organization",
+    "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\final-publisher-evidence\\demo-help-vault.png",
+    "w": 5860,
+    "h": 2882,
+    "sha256": "3db3ad4c84a012e1bcdb17e93760342fe15491c2ab23a2620086b2c7cf9ed2a1",
+    "src": "/_blob/3db3ad4c84a012e1bcdb17e93760342f"
+  },
+  {
+    "name": "Obsidian",
+    "page": "https://obsidian.md/canvas",
+    "asset": "https://obsidian.md/images/canvas/canvas-hero.png",
+    "label": "Mixed-media cards",
+    "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\final-publisher-evidence\\canvas-hero.png",
+    "w": 2684,
+    "h": 1958,
+    "sha256": "e61cb86e15026bb680695ecaac4957f0a73edf2427a3afebc602b062911600fe",
+    "src": "/_blob/e61cb86e15026bb680695ecaac4957f0"
+  },
+  {
+    "name": "Gemini Canvas",
+    "page": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/",
+    "asset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/03_for_students_1_personalize_le.width-1200.format-webp.webp",
+    "label": "Quiz illustration - distinct from Study Notebooks",
+    "file": "C:\\Users\\ianma\\workspace\\exams-app\\artifacts\\1-research\\archive-recovered\\final-publisher-evidence\\03_for_students_1_personalize_le.png",
+    "w": 1200,
+    "h": 678,
+    "sha256": "720bc7ba885dee59c79f216db3b2988c801429a3a535fb5f68eca401c2cbc8a4",
+    "src": "/_blob/720bc7ba885dee59c79f216db3b2988c"
+  }
+]

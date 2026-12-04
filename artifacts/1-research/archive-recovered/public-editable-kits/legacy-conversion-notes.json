@@ -1,0 +1,13 @@
+{
+  "legacy_files": [
+    "Accessibility Documentation Template.penpot",
+    "Basic layouts template.penpot",
+    "Flex Layout Playground v2.0.penpot",
+    "Heroicons.penpot",
+    "Lucide-icons.penpot",
+    "Penpot - Design System v2.1.penpot",
+    "radix-ui-icons.penpot"
+  ],
+  "official_format": "https://help.penpot.dev/user-guide/export-import/penpot-file-format/",
+  "method": "Import legacy v1 in an authorized current Penpot workspace and re-export as v3 ZIP; no conversion performed."
+}

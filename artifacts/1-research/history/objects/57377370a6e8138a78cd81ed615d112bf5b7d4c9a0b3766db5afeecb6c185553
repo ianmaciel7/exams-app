@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 40,
+  "y": 51945,
+  "size": "large",
+  "wrap": 10400,
+  "text": "Selected decoded frames from original Google videos; timestamps are video positions, not measured interface animation durations. Full MP4 files preserved locally.",
+  "color": "ink",
+  "by": "agent"
+}

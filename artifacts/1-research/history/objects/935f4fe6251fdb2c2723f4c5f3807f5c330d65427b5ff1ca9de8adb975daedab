@@ -1,0 +1,11 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 3890,
+  "y": 5960,
+  "w": 150,
+  "h": 80,
+  "color": "#f97316",
+  "text": "#F97316",
+  "by": "agent"
+}

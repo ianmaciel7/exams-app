@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 705,
+  "y": 28210,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Create flashcards",
+  "color": "purple",
+  "textAlign": "center",
+  "by": "agent"
+}

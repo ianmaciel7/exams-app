@@ -1,0 +1,11 @@
+{
+  "type": "note",
+  "x": 1040,
+  "y": 3780,
+  "w": 460,
+  "h": 456,
+  "color": "yellow",
+  "size": "body",
+  "text": "**37. Licensing and Security**\n\n[ ] Original vs Independent Implementations\n[ ] Code Licensing\n[ ] Media Licensing\n[ ] Trademark Restrictions\n[ ] Asset Provenance\n[ ] Dependency Security\n[ ] Safe Preview Execution\n[ ] Application Security Comparison\n\nConsultar a revisão de segurança existente:\n\nhttps://github.com/ianmaciel7/exams-app-archive/blob/main/docs/references/grok-bot/security-review-2026-12-02.md",
+  "tilt": 0
+}

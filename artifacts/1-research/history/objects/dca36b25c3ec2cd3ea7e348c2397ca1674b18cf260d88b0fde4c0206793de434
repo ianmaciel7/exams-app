@@ -1,0 +1,14 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 15644,
+  "y": 1275,
+  "w": 490,
+  "h": 280,
+  "color": "white",
+  "stroke": "ink",
+  "text": "**Calendar and daily notes**\nOfficial documentation screenshot\n\nDay view, quick object creation, references and timeline.\n\n[Open original screenshot](https://docs.capacities.io/assets/today-view.CCg0d_UJ.png)\n[Source and context](https://docs.capacities.io/reference/dates-and-daily-notes)",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

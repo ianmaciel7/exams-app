@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 14625,
+  "y": 36460,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Create note",
+  "color": "blue",
+  "textAlign": "center",
+  "by": "agent"
+}

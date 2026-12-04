@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 11040,
+  "y": 40520,
+  "w": 10480,
+  "h": 1850,
+  "html": "<style>body{font:24px system-ui;margin:28px;color:#252525;background:#fff}h1{font-size:42px;margin:0 0 14px}h2{font-size:30px;margin:18px 0 10px}.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:12px}.sw{height:65px;border:1px solid #bbb;border-radius:7px}b{display:block;font:18px monospace;margin:5px 0}p{line-height:1.4}small{font-size:18px;color:#555}</style><h1>Linear | Official brand and UI design</h1><div class=\"grid\"><div><div class=\"sw\" style=\"background:#F7F8F8\"></div><b>Mercury White</b><small>#F7F8F8</small></div><div><div class=\"sw\" style=\"background:#232326\"></div><b>Nordic Gray</b><small>#232326</small></div></div><h2>Typography</h2><p>Inter Display for headings; Inter for interface text (2024 redesign).</p><h2>Theme engine</h2><p>LCH-derived surfaces, text, icons and controls from base color, accent and contrast. Supports light, dark and high contrast.</p><h2>Components</h2><p>Sidebar, tabs, app/view headers, list, board, timeline, split and fullscreen. Brand colors are not a full UI palette.</p><small>Official 2024 redesign article and brand guidelines.</small>",
+  "by": "agent"
+}
