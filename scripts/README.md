@@ -10,3 +10,7 @@
 Node.js and the local Open Artifact runtime are required. `OPEN_ARTIFACT_CLI` may override the path to `open-artifact.mjs`; `FOUNDATION_TARGET` selects an isolated test artifact. Reports are separated by target ID and ignored by Git with the local backups.
 
 The script does not delete, move or deduplicate originals. A failure after image upload can leave unreferenced assets in the destination; it does not remove them automatically. Checker success does not replace visual review, document audits, license verification or owner approval.
+
+
+
+ode scripts/foundation-relayout.mjs <map.csv> <artifact-url> apply|revert: set element coordinates from a map of old and new positions. It skips any element whose current position differs from the expected one, so user edits are not overwritten.
