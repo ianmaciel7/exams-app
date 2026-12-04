@@ -10,7 +10,7 @@ Source-of-truth order: the current owner instruction; the linked GitHub issue an
 
 ## Repository structure and environment
 
-The canonical research root is `artifacts/1-research/`. Open Artifact manages the original manifest, database, blobs, agent state and history; use its native operations for managed writes. Thematic boards are under `artifacts/1-research/boards/`; their current state and limitations are documented in the research README. Local backups under `.foundation-backups/` are ignored by Git and are not off-machine backups. The project has no verified application build or production application. The scoped migration tool and its verified commands are described in `scripts/README.md`; do not invent build or lint commands.
+The canonical research root is `artifacts/1-research/`. The original whiteboard (`art_0mx7t708o0bf8ebfe2a515cbc`) was retired as a live board on 2026-12-04; its manifest, element database, agent state and history are archived verbatim under `research/01-index/original-board/`, and its images live in the thematic boards. Do not delete that archive. Use Open Artifact native operations for managed writes to the thematic boards. Thematic boards are under `artifacts/1-research/boards/`; their current state and limitations are documented in the research README. Local backups under `.foundation-backups/` are ignored by Git and are not off-machine backups. The project has no verified application build or production application. The scoped migration tool and its verified commands are described in `scripts/README.md`; do not invent build or lint commands.
 
 ## Proactive collaboration
 
@@ -42,7 +42,7 @@ The canonical research root is `artifacts/1-research/`. Open Artifact manages th
 
 - Root documents are Markdown in English; keep paths, identifiers, contest names and quoted evidence in their original form. Use relative links between repository documents.
 - Verified checks for the current phase: `node --test scripts/foundation-migrate.test.mjs`, `git diff --check`, and the native Open Artifact checker for boards (see `scripts/README.md`). There is no application build, linter or test suite; do not invent one.
-- Reading the original board through the native API once deleted `artifacts/1-research/_agent/edits.json` from the working tree. Read the original through the filesystem and confirm with `git status` afterwards.
+- Reading a board through the native API once deleted an `_agent/edits.json` from the working tree. Read boards and the archived original through the filesystem and confirm with `git status` afterwards.
 - Add a nested `AGENTS.md` only for a real subproject that needs extra rules; the nearest file takes precedence where the agent supports it.
 - Do not run `apply` for new migration groups without an isolated test, a current backup and a before/after comparison.
 

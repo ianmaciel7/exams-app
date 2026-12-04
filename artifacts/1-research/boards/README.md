@@ -1,6 +1,6 @@
 # Research boards — migration in progress
 
-The [local master index](http://127.0.0.1:4800/a/art_0mx99a9y93f0426421bc3e593) links to the original board and thematic boards. Local service URLs are not public. The original `art_0mx7t708o0bf8ebfe2a515cbc` remains preserved.
+The [local master index](http://127.0.0.1:4800/a/art_0mx99a9y93f0426421bc3e593) links to the thematic boards. Local service URLs are not public. The original board `art_0mx7t708o0bf8ebfe2a515cbc` is no longer a live board: its data is archived in `../research/01-index/original-board/` (see its README) and the 12 link cards that opened it were removed.
 
 | Source | Destination | Copied elements | Evidence |
 |---|---|---:|---|

@@ -96,7 +96,7 @@ function list(url) {
   return docs;
 }
 function readSource() {
-  const folder = join(root, 'db', 'elements');
+  const folder = join(root, 'research', '01-index', 'original-board', 'db', 'elements');
   return readdirSync(folder).filter(name => name.endsWith('.json')).map(name => {
     const bytes = readFileSync(join(folder, name));
     return { id: basename(name, '.json'), sha256: digest(bytes), data: JSON.parse(bytes.toString('utf8')) };
@@ -114,10 +114,13 @@ function assetPath(src) {
   if (typeof src !== 'string' || !src.startsWith('/_blob/')) throw new Error(`Unsupported image reference: ${src}`);
   const id = src.slice(7);
   if (!/^[a-f0-9]+$/.test(id)) throw new Error('Unexpected blob ID.');
-  const folder = join(root, '_blobs');
-  const matches = readdirSync(folder).filter(name => name.startsWith(`${id}.`));
-  if (matches.length !== 1) throw new Error(`Missing or ambiguous blob: ${id}`);
-  return join(folder, matches[0]);
+  // The original board's _blobs/ folder was retired; the same bytes live in the thematic boards' _blobs/.
+  const found = readdirSync(join(root, 'boards'), { withFileTypes: true }).filter(d => d.isDirectory()).flatMap(d => {
+    const folder = join(root, 'boards', d.name, '_blobs');
+    return existsSync(folder) ? readdirSync(folder).filter(name => name.startsWith(`${id}.`)).map(name => join(folder, name)) : [];
+  });
+  if (!found.length) throw new Error(`Missing blob: ${id}`);
+  return found[0];
 }
 export function buildPlan(sourceDocs, targetDocs, ids, layout = {}) {
   const from = new Map(sourceDocs.map(d => [d.id, d]));

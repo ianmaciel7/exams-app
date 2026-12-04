@@ -1,6 +1,6 @@
 # Research collection
 
-This is the shared research root for [Foundation #246](https://github.com/ianmaciel7/exams-app/issues/246). The original Open Artifact whiteboard is `art_0mx7t708o0bf8ebfe2a515cbc`. The owner approved a master index with linked thematic whiteboards. Migration is in progress and has not passed complete visual or documentary review.
+This is the shared research root for [Foundation #246](https://github.com/ianmaciel7/exams-app/issues/246). The original Open Artifact whiteboard `art_0mx7t708o0bf8ebfe2a515cbc` was retired on 2026-12-04 and archived under `research/01-index/original-board/`. The owner approved a master index with linked thematic whiteboards. Migration is in progress and has not passed complete visual or documentary review.
 
 ## Navigation and structure
 
@@ -10,8 +10,9 @@ This is the shared research root for [Foundation #246](https://github.com/ianmac
 - [Foundation integrity report](foundation-integrity-report.md): before/after inventory, board dependencies, native checks, visual review and remaining gaps.
 - `research/`: source files, organized with the same two-digit numbering as the boards. Each folder groups material by product, then by collection (`visual-reference/`, `coverage-expansion/`, `historical-references/` and so on). Licenses remain under review.
   - `01-index/`: `historical-indexes/` (the former root indexes), `provenance/`, `collections/` (collection-level manifests) and [`move-map-20261204.csv`](research/01-index/move-map-20261204.csv), which lists the old path, new path and SHA-256 of each of the 4,991 moved files.
+  - `original-board/`: the retired original whiteboard, archived byte for byte (manifest, 1,082-element `db/`, 1,987 history objects, `_agent/`) plus `element-coverage.csv` and `blob-coverage.csv`, which prove every element and image is in a thematic board. Its 302 root blobs were removed because identical bytes (same names) exist in the boards' `_blobs/`.
   - `03-learning-assessment/` to `12-history-previews/`: material for the board with the same number. Boards 02, 11 and 13 have no source files; the contest PDFs stay outside the repository.
-- `boards/`: the master index and thematic boards. The original `.artifact.json`, `_agent/`, `_blobs/`, `db/` and `history/` are runtime-managed; preserve their integrity and use native operations for managed writes.
+- `boards/`: the master index and thematic boards. Each board has its own runtime-managed `.artifact.json`, `_agent/`, `_blobs/`, `db/` and `history/`; use native operations for managed writes. The former root-level storage of the original board now lives in `research/01-index/original-board/` (see below).
 - `project/` was empty in the baseline inventory; its purpose has not been confirmed. Do not remove it by inference.
 
 On 2026-12-04 the former `archive-recovered/` (4,958 files) and `grok-bot/` (33 files) were moved into `research/`. Every file kept its bytes (SHA-256 checked after the move), and the 14 board elements that cited the old paths were updated with native writes. Paths inside the moved historical files still use the old layout; resolve them with the move map.

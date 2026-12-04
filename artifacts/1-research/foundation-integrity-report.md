@@ -105,6 +105,21 @@ I opened every board in a 1600 × 1000 browser viewport on the local service and
 
 1. Owner visual review at detail zoom of each board, including the blank HTML embeds and the four oversized boards, which need a second layout pass or a split.
 2. Export test for at least one board.
-3. Owner decision on the original board `art_0mx7t708o0bf8ebfe2a515cbc`: delete it, now that its content is in the thematic boards, or keep it as an archive.
+3. ~~Owner decision on the original board~~ Resolved 2026-12-04: the original board was retired and archived (see the section below); nothing was deleted without proof of coverage.
 4. Project fields Priority, Stage, Size and Approval, which need configuration by the owner.
 5. Contest-document gaps listed in [contest-documents-audit.md](contest-documents-audit.md).
+
+## Retirement of the original board (2026-12-04)
+
+The owner asked that the repository hold only the new organization without losing any data. The original board `art_0mx7t708o0bf8ebfe2a515cbc` was checked against the thematic boards before anything was removed from the root:
+
+| Item | Original | Result |
+| --- | --- | --- |
+| Elements (`db/elements`) | 1,082 | 1,082 of 1,082 present by ID in the thematic boards: 20 identical, 1,024 identical except position/size, 38 differing only in arrow defaults, text wrap or path strings rewritten for `research/`. 0 missing. |
+| Images (`_blobs/`) | 302 | 302 of 302 present by SHA-256 and by file name in the boards' `_blobs/`. 0 missing. Root folder removed (still in Git history). |
+| Board metadata, order, inks (`db/board`) | 2 files | Not copied to any board, so archived verbatim. |
+| History (`history/`) | 1 index + 1,987 objects | Not copied to any board, so archived verbatim. |
+| Agent state (`_agent/`) | 13 files | Not copied to any board, so archived verbatim. |
+| Manifest | `.artifact.json` | Archived as `manifest.json`. |
+
+Archived items were moved with `git mv` (3,086 renames, all 100% similar, so bytes are unchanged) into `research/01-index/original-board/`, together with `element-coverage.csv` and `blob-coverage.csv`. The 12 link cards that opened the original board (11 `e1086` cards and `e4` in board 01) were removed from the live boards and from each board's element order; their earlier versions remain in each board's `history/`. The rule in `AGENTS.md` that required preserving the original board was replaced by a rule to keep the archive. `scripts/foundation-migrate.mjs` now reads the archived elements and finds images in the boards; its 3 tests pass. The checker was not run here because the Open Artifact runtime is not available in this environment, so the boards still need the native checker locally. Retired `.foundation-backups` ZIP and inventories (local, ignored by Git) still describe the pre-move layout.
