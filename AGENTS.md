@@ -6,6 +6,8 @@ Use only the tools relevant to the current request. Do not infer product require
 
 Exams App is in Foundation: preserve and organize research before Define and release-specific Research. Historical attempts are evidence, not current requirements. Do not implement the application, introduce application dependencies or approve design as part of Foundation. Write new or revised project-authored documentation and technical notes in English; retain original contest names, sources and historical evidence when needed for accuracy.
 
+Source-of-truth order: the current owner instruction; the linked GitHub issue and its native metadata; this file and the other root documents; the research collection as evidence; historical attempts and the Exams Archive as context only. Explicit exclusions for Foundation: application code, application dependencies, backend or authentication, contest CRUD or importers, and approval of design, brand or prototypes.
+
 ## Repository structure and environment
 
 The canonical research root is `artifacts/1-research/`. Open Artifact manages the original manifest, database, blobs, agent state and history; use its native operations for managed writes. Thematic boards are under `artifacts/1-research/boards/`; their current state and limitations are documented in the research README. Local backups under `.foundation-backups/` are ignored by Git and are not off-machine backups. The project has no verified application build or production application. The scoped migration tool and its verified commands are described in `scripts/README.md`; do not invent build or lint commands.
@@ -35,6 +37,14 @@ The canonical research root is `artifacts/1-research/`. Open Artifact manages th
 - Test each changed tool or integration at the smallest safe scope. Report the command or check performed, outcome, and any remaining limitation.
 - On failure, preserve evidence, identify the likely cause, and use a safe alternative or request direction; do not invent configuration or commands.
 - Use clear Markdown, preserve established source names and paths, and apply more specific nested agent instructions where applicable. Validate only changes and integrations actually made; record visual evidence and limitations where relevant.
+
+## Conventions and testing
+
+- Root documents are Markdown in English; keep paths, identifiers, contest names and quoted evidence in their original form. Use relative links between repository documents.
+- Verified checks for the current phase: `node --test scripts/foundation-migrate.test.mjs`, `git diff --check`, and the native Open Artifact checker for boards (see `scripts/README.md`). There is no application build, linter or test suite; do not invent one.
+- Reading the original board through the native API once deleted `artifacts/1-research/_agent/edits.json` from the working tree. Read the original through the filesystem and confirm with `git status` afterwards.
+- Add a nested `AGENTS.md` only for a real subproject that needs extra rules; the nearest file takes precedence where the agent supports it.
+- Do not run `apply` for new migration groups without an isolated test, a current backup and a before/after comparison.
 
 ## Definition of done
 

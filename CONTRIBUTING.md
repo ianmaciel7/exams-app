@@ -12,6 +12,19 @@ Use English for new or revised project-authored material. Issues should state ob
 
 Use the issue-linked branch and focused commits. A pull request should describe its purpose, scope, linked issue, evidence, validation and known limitations. Review the diff, run relevant checks and report failures accurately. Keep originals, provenance, identifiers, comments, history and references when changing research; inventory and create a recoverable backup before moving it. Do not merge Foundation into `dev` or close its issue before owner approval. Consider rollback when changes require it.
 
+## Optional repository files
+
+Assessed for #246; none is created without a real need or an owner decision.
+
+| File | Decision | Reason |
+|---|---|---|
+| `LICENSE` | Deferred | The owner has not chosen a licence; third-party rights in research material differ and are unverified. |
+| `CODE_OF_CONDUCT.md` | Deferred | No conduct policy has been chosen; the section below states expectations only. |
+| `CHANGELOG.md` | Not applicable | There are no releases. |
+| `SUPPORT.md` | Not applicable | No support channel exists beyond public issues and the private security route. |
+| `.github/CODEOWNERS` | Deferred | One owner; add if more reviewers join. |
+| `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md` | Deferred | Templates must complement native fields and relationships; wait for the owner's workflow decision. |
+
 ## Security and conduct
 
 Follow [SECURITY.md](SECURITY.md), protect private data and respect third-party rights. Collaborate respectfully and keep research evidence distinct from approved product requirements. No additional release or branch-naming policy is established at this stage.
