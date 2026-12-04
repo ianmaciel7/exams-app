@@ -11,10 +11,8 @@ Node.js and the local Open Artifact runtime are required. `OPEN_ARTIFACT_CLI` ma
 
 The script does not delete, move or deduplicate originals. A failure after image upload can leave unreferenced assets in the destination; it does not remove them automatically. Checker success does not replace visual review, document audits, license verification or owner approval.
 
+- `node scripts/foundation-relayout.mjs <map.csv> <artifact-url> apply|revert`: set element coordinates from a map of old and new positions. It skips any element whose current position differs from the expected one, so user edits are not overwritten. Pass the artifact as `open-artifact://artifact/<id>`; the local `http://127.0.0.1:4800/a/<id>` form is not accepted.
 
+- `node scripts/foundation-layout.mjs <board-dir> <out.csv> [maxRowWidth] [gap]`: read-only planner that writes a position map for `foundation-relayout.mjs`.
 
-ode scripts/foundation-relayout.mjs <map.csv> <artifact-url> apply|revert: set element coordinates from a map of old and new positions. It skips any element whose current position differs from the expected one, so user edits are not overwritten.
-
-
-
-ode scripts/foundation-layout.mjs <board-dir> <out.csv> [maxRowWidth] [gap]: read-only planner that writes a position map for `foundation-relayout.mjs`.
+Both layout scripts expect all arguments and do not print usage. Unlike the migration script, they ignore `OPEN_ARTIFACT_CLI` and always use the Open Artifact 0.17.0 CLI in the Codex plugin cache under the home directory.
