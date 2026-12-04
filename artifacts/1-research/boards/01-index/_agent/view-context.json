@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-04T18:22:27.755Z",
+  "client": "c4d32e762b17650f",
+  "context": {
+    "viewer": {
+      "id": "owner",
+      "name": "You"
+    },
+    "selected": [
+      "e20"
+    ],
+    "selection": [
+      {
+        "id": "e20",
+        "kind": "link",
+        "label": "02 — Contests & Documents · partial"
+      }
+    ],
+    "viewport": {
+      "x": -85,
+      "y": -87,
+      "w": 1541,
+      "h": 1169,
+      "zoom": 0.6
+    },
+    "claim": "czxhhnk6"
+  }
+}

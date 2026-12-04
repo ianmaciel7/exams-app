@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 4945,
+  "y": 20530,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Open question",
+  "color": "green",
+  "textAlign": "center",
+  "by": "agent"
+}

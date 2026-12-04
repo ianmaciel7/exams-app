@@ -1,0 +1,9 @@
+{
+  "type": "text",
+  "x": 60,
+  "y": 425,
+  "text": "All 177 files opened during a technical inspection; none has been published here. The local inventory with hashes and page counts is kept outside Git. Candidate documents and private access require authorized handling.",
+  "size": "body",
+  "wrap": 1200,
+  "color": "ink"
+}

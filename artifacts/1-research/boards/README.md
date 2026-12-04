@@ -1,0 +1,27 @@
+# Research boards — migration in progress
+
+The [local master index](http://127.0.0.1:4800/a/art_0mx99a9y93f0426421bc3e593) links to the original board and thematic boards. Local service URLs are not public. The original `art_0mx7t708o0bf8ebfe2a515cbc` remains preserved.
+
+| Source | Destination | Copied elements | Evidence |
+|---|---|---:|---|
+| QConcursos foundations | `03-learning-assessment` | 3 | `e633`, `e634`, `e635`; IDs and content preserved. |
+| QConcursos interface and gallery | `03-learning-assessment` | 50 | Sections `e60`, `e198`, `e535`; 21 images uploaded natively. |
+| ExamTopics, Crucial Exams, TEC Concursos, Anki, RemNote, Quizlet, Gemini Study Notebooks | `03-learning-assessment` | 217 | 24 sections, including 16 connected arrows; 60 images. |
+| Capacities, Readwise Reader, Notion, Linear, Obsidian, NotebookLM | `04-knowledge-workspace` | 315 | 33 sections, including 12 connected arrows; 110 images. |
+| Gemini Canvas, Claude, ChatGPT, ClickUp, AI workspace | `05-ai-native-products` | 30 | Five sections; 10 images. |
+| Shell and page patterns | `06-app-shell-navigation` | 6 | Three sections. |
+| Components, accessibility and questions | `07-components-interaction` | 9 | Four sections. |
+| Identity and visual foundations | `08-visual-foundations-brand` | 171 | Fifteen sections and four connected arrows. |
+| Interaction and motion | `09-motion-animation` | 35 | Five sections. |
+| Editable kits and libraries | `10-design-systems-source-kits` | 81 | Nineteen sections and four elements outside the old index. |
+| Learning science and charts | `11-dataviz-learning-science` | 16 | Two sections and four connected arrows. |
+| Historical studies and indexes | `12-history-previews` | 106 | Eight sections and 34 historical title/index elements. |
+| Comparisons and synthesis | `13-synthesis-gaps` | 43 | Eight sections. |
+
+Copied elements retained IDs and content; their `y` coordinate was initially reduced by 800. Board 06 was subsequently compacted in cohesive groups: anchors `e831`, `e833` and `e837` moved from `(33000,-800)`, `(33000,1970)` and `(33000,6910)` to `(60,500)`, `(60,3300)` and `(60,5750)` respectively; their paired embeds `e832`, `e834` and `e838` moved by the same offsets. This is reversible, and the migration script records the destination coordinates. Destination headings, status text and links are new elements `e1083` to `e1086`. Per-ID reports are in the local ignored `.foundation-backups/` directory. Board 02 contains only a preliminary document inventory summary, not copies of the PDFs.
+
+Board 07 was compacted in four cohesive groups. Anchors `e835`, `e845`, `e847` and `e766` moved from `(33000,4390)`, `(33000,16290)`, `(33000,18460)` and `(27320,37368)` to `(60,500)`, `(60,3060)`, `(60,5270)` and `(60,7380)` respectively. Their member elements moved by the same group offsets. Original coordinates remain recoverable from the source board and the migration script records the current target coordinates.
+
+On 2026-12-04 an automated comparison found all 1,082 original IDs once across boards 03–13, with fields matching after the initial vertical offset; the six Board 06 positions were later adjusted as described above. All 303 image-element blob references matched source files by SHA-256. Native checks on the 13 boards reported no errors or warnings at that time. These checks do not establish license, external-link integrity, export behavior or complete visual coverage.
+
+Overview screenshots revealed that several boards open at minimum zoom with content outside the viewport and large gaps because source coordinates were retained. Layout and navigation therefore do not yet meet acceptance criteria. Reorganize cohesive groups and relations, review each board at overview and detail, and verify persistence and export. Do not infer complete readability from overview screenshots.

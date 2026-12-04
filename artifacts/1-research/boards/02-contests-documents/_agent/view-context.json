@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-04T18:23:59.754Z",
+  "client": "7173620d93613fda",
+  "context": {
+    "viewer": {
+      "id": "owner",
+      "name": "You"
+    },
+    "selected": [
+      "e6"
+    ],
+    "selection": [
+      {
+        "id": "e6",
+        "kind": "link",
+        "label": "Back to index"
+      }
+    ],
+    "viewport": {
+      "x": -75,
+      "y": -259,
+      "w": 1560,
+      "h": 1184,
+      "zoom": 0.59
+    },
+    "claim": "ct63ao1k"
+  }
+}

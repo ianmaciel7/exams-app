@@ -1,0 +1,9 @@
+{
+  "type": "html",
+  "x": 27350,
+  "y": 35808,
+  "w": 5080,
+  "h": 1250,
+  "html": "<style>body{margin:24px;background:#fff;color:#242424;font:24px system-ui}h1{font-size:42px;margin:0 0 12px}h2{font-size:30px;margin:16px 0}.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:12px}.cell{border:1px solid #ddd;border-radius:10px;padding:12px;text-align:center;min-height:88px}.cell svg{display:block;margin:0 auto 7px}small{font-size:18px;color:#666}table{border-collapse:collapse;width:100%;font-size:22px}td,th{padding:10px;border-bottom:1px solid #ddd;text-align:left}code{font-size:19px}p{line-height:1.35}</style><h1>Historical typography and spacing</h1><p>Inter (original CSS declaration). Preview uses local system font if Inter is unavailable.</p><div style=\"font-family:Inter,system-ui\"><h1 style=\"font-size:30.6px;line-height:1.2;font-weight:700\">Heading 1</h1><h2 style=\"font-size:25.5px;line-height:1.25;font-weight:700\">Heading 2</h2><h3 style=\"font-size:21.25px;line-height:1.3;font-weight:650\">Heading 3</h3><p style=\"font-size:17px;line-height:28px\">Editor body text. Original font size 17px, line height 28px.</p></div><h2>Historical old-4 measured contract</h2><table><tr><td>Rail</td><td>46 px</td></tr><tr><td>Gutter</td><td>10 px</td></tr><tr><td>Sidebar</td><td>288 px</td></tr><tr><td>Editor card radius</td><td>12 px</td></tr><tr><td>Context menu width</td><td>269 px</td></tr><tr><td>Menu row / label / item radius</td><td>32 / 14 / 8 px</td></tr></table><p>Sources: old-5 globals.css; old-4 docs/DESIGN.md. Historical reference only.</p>",
+  "by": "agent"
+}

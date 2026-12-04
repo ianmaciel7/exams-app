@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-04T18:25:42.771Z",
+  "client": "814e4a1eacbde1ef",
+  "context": {
+    "viewer": {
+      "id": "owner",
+      "name": "You"
+    },
+    "viewport": {
+      "x": 12500,
+      "y": 34216,
+      "w": 18480,
+      "h": 14020,
+      "zoom": 0.05
+    },
+    "claim": "c34t65te"
+  }
+}

@@ -4,6 +4,12 @@
 
 Use only the tools relevant to the current request. Do not infer product requirements, architecture, implementation choices, or persistent project knowledge from previous attempts.
 
+Exams App is in Foundation: preserve and organize research before Define and release-specific Research. Historical attempts are evidence, not current requirements. Do not implement the application, introduce application dependencies or approve design as part of Foundation. Write new or revised project-authored documentation and technical notes in English; retain original contest names, sources and historical evidence when needed for accuracy.
+
+## Repository structure and environment
+
+The canonical research root is `artifacts/1-research/`. Open Artifact manages the original manifest, database, blobs, agent state and history; use its native operations for managed writes. Thematic boards are under `artifacts/1-research/boards/`; their current state and limitations are documented in the research README. Local backups under `.foundation-backups/` are ignored by Git and are not off-machine backups. The project has no verified application build or production application. The scoped migration tool and its verified commands are described in `scripts/README.md`; do not invent build or lint commands.
+
 ## Proactive collaboration
 
 - Carry authorized work through to a verified result, including related updates needed to keep documents, artifacts, and project memories consistent with confirmed decisions.
@@ -13,7 +19,9 @@ Use only the tools relevant to the current request. Do not infer product require
 
 - Use Context7 first for current library, framework, SDK, API, CLI, and cloud-service documentation. Prefer its official-source results; use official vendor documentation when Context7 does not cover the subject.
 - Use Serena first in repositories configured with `.serena/`: activate the project, inspect only relevant project context, and prefer symbol-level navigation and edits. Record confirmed, durable project decisions when relevant; avoid speculative or duplicate memories.
-- Use CodeGraph before text search when `.codegraph/` exists; use it to trace symbols, callers, dependencies, and code relationships. Do not create or refresh an index without code or explicit approval.
+- When `.codegraph/` exists and a task requires locating or understanding code, start with a focused CodeGraph exploration naming the relevant file and symbols before text search or reading source files. Use the MCP `codegraph_explore` tool when available, or `rtk proxy codegraph explore` as a fallback. Activate Serena and use its symbol-level tools as required above; the tools are complementary.
+- Before changing code, use CodeGraph callers, callees, or impact queries when useful to understand the affected relationships. After changes, use `codegraph affected <file>` when useful to identify candidate tests, then run the appropriate checks; graph results do not prove test coverage or correctness. Check `codegraph status` if index freshness is uncertain. Do not create or refresh an index without code or explicit approval.
+- Prefer specific paths and symbol names to limit unrelated historical results. CodeGraph is for indexed code relationships; use the appropriate native tools for artifact data, documents, images, and visual work. If CodeGraph is unavailable or does not answer the question, use a targeted alternative and continue.
 - Use RTK for concise command output. Use Context Mode or `ctx` for large outputs, cross-session recovery, and focused retrieval rather than loading large files or logs into context.
 - Use Engram only to record validated, durable knowledge when persistence is explicitly useful. Never record credentials, secrets, or unverified assumptions.
 - Use Token Saviour to minimize token use; use Ponytail to avoid needless complexity; use Caveman for concise communication when appropriate; and use Grill-me to resolve material ambiguity before making consequential choices.
@@ -26,6 +34,11 @@ Use only the tools relevant to the current request. Do not infer product require
 - Prefer the narrowest authoritative source and inspect current official documentation before installing or configuring a tool.
 - Test each changed tool or integration at the smallest safe scope. Report the command or check performed, outcome, and any remaining limitation.
 - On failure, preserve evidence, identify the likely cause, and use a safe alternative or request direction; do not invent configuration or commands.
+- Use clear Markdown, preserve established source names and paths, and apply more specific nested agent instructions where applicable. Validate only changes and integrations actually made; record visual evidence and limitations where relevant.
+
+## Definition of done
+
+Verify scope, relevant checks, evidence, branch state, security and unresolved limitations before handoff. Foundation requires owner approval before issue closure or merge. Never report unverified tests, visual coverage or external effects as successful.
 
 ## Context and memory
 
@@ -36,6 +49,7 @@ Use only the tools relevant to the current request. Do not infer product require
 
 - Never commit tokens, credentials, private keys, or local configuration containing secrets. Keep credentials in user-managed stores or environment configuration.
 - Inspect the current branch and working tree before changes. Preserve unrelated work, use focused commits, do not force-push, and verify the intended branch before handoff.
+- For Foundation issue #246, verify `dev` and the linked working branch at the start and end. Keep `dev` at its initial commit and do not merge or close the issue before owner approval.
 
 ## GitHub issue and project metadata — mandatory completeness gate
 

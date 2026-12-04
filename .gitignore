@@ -3,6 +3,7 @@
 .env.*
 !.env.example
 # Local tool state
+.foundation-backups/
 .codegraph/
 .serena/cache/
 .serena/project.local.yml

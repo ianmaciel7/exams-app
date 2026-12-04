@@ -1,0 +1,14 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 15644,
+  "y": 1105,
+  "w": 490,
+  "h": 280,
+  "color": "white",
+  "stroke": "ink",
+  "text": "**Exams Archive pattern record**\nArchive synthesis · not a current product requirement\n\nHistorical research: object views, panels, inspector, duplicate-tab behavior and proposed tests.\n\n[Source and context](https://github.com/ianmaciel7/exams-app-archive/blob/main/docs/references/ui-ux-patterns-2026-11-25/capacities.md)",
+  "textAlign": "left",
+  "size": "body",
+  "by": "agent"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "container",
+  "x": 11000,
+  "y": 360,
+  "w": 3400,
+  "h": 1300,
+  "text": "Capacities | Foundations and source status",
+  "color": "white",
+  "by": "agent"
+}

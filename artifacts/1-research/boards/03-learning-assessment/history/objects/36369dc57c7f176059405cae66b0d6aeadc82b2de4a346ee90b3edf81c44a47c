@@ -1,0 +1,13 @@
+{
+  "type": "shape",
+  "kind": "rounded",
+  "x": 4285,
+  "y": 28810,
+  "w": 580,
+  "h": 200,
+  "size": "large",
+  "text": "Flashcards",
+  "color": "purple",
+  "textAlign": "center",
+  "by": "agent"
+}

@@ -1,0 +1,12 @@
+# Foundation automation
+
+`foundation-migrate.mjs` inventories the collection and copies explicitly mapped sections with native Open Artifact writes. Presets are `qconcursos`, `learning`, `knowledge`, `ai`, `shell`, `components`, `brand`, `motion`, `kits`, `science`, `history` and `synthesis`. Connected arrows are included when both endpoints are present in the destination or batch; historical titles and two unindexed panels are included in the appropriate presets.
+
+- `node scripts/foundation-migrate.mjs inventory`: write paths, sizes and SHA-256 values to `.foundation-backups/inventory-current.json`.
+- `node scripts/foundation-migrate.mjs plan [preset]`: compare the selected source IDs against the target and write a local report. Default preset: `qconcursos`.
+- `node scripts/foundation-migrate.mjs apply [preset]`: verify the baseline backup, upload images, copy pending elements, compare data, update order and run the checker. Conflicts stop the operation.
+- `node --test scripts/foundation-migrate.test.mjs`: test coordinate transformations, resume/conflict handling and connected arrows.
+
+Node.js and the local Open Artifact runtime are required. `OPEN_ARTIFACT_CLI` may override the path to `open-artifact.mjs`; `FOUNDATION_TARGET` selects an isolated test artifact. Reports are separated by target ID and ignored by Git with the local backups.
+
+The script does not delete, move or deduplicate originals. A failure after image upload can leave unreferenced assets in the destination; it does not remove them automatically. Checker success does not replace visual review, document audits, license verification or owner approval.

@@ -1,0 +1,10 @@
+{
+  "type": "text",
+  "x": 33040,
+  "y": 55423,
+  "size": "body",
+  "color": "ink",
+  "text": "A Catch Up warning banner on the Flashcard Home showing how many cards behind you are, the previous and suggested daily goals, and buttons to accept or open other catch-up options.",
+  "wrap": 3380,
+  "by": "agent"
+}
